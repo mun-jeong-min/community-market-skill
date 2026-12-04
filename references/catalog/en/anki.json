@@ -102,6 +102,88 @@
         "source": "https://forums.ankiweb.net/t/74767.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Names FSRS, the failed action and the exact invalid-parameters error, creating useful search wording.",
+          "urls": [
+            "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Starts with reproducibility across two Windows PCs, then gives the exact button and failure before troubleshooting.",
+          "urls": [
+            "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "System/version blocks, collection history, query and tests, original parameters, then four diagnostic questions with a backup constraint.",
+          "urls": [
+            "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Several preformatted snippets show system versions, queries and parameter values. Screenshots appear later in the OP’s replies, not in the opener.",
+          "urls": [
+            "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks for diagnostic checks before altering the collection; later shares an isolated sample after requested. No acquisition link in original.",
+          "urls": [
+            "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Patient, reported-observation language. Distinguishes the suspicious due dates from the confirmed error.",
+          "urls": [
+            "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “DannyC”. Public compact handle. Describes cross-device daily Anki use; signs as Danny in replies, without an Anki staff claim.",
+          "urls": [
+            "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767",
+            "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Friday 2026-11-27 07:00:39.517 UTC. The earliest visible reply was Friday 2026-11-27 08:53:42.011 UTC (1h 53m 2s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767",
+            "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Danika first suggested a sync/reset sequence (#2), then OP documented repeated failures with screenshots (#3/#5). A sample deck was requested and supplied (#6/#10). Zorn found a rescheduling pattern (#11); a later abdo reply attributed the failure to 79 out-of-range review entries (#20). Treat diagnosis as reported in-thread; no repair success confirmed.",
+          "urls": [
+            "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767",
+            "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767/2",
+            "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767/3",
+            "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767/5",
+            "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767/6",
+            "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767/10",
+            "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767/11",
+            "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767/20",
+            "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a reminder app, build a sanitized sample archive so support can reproduce a sync failure without a real collection. Put diagnostics and the backup procedure before any remediation link.",
+          "urls": [
+            "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767"
+          ]
+        }
       }
     },
     {
@@ -123,6 +205,82 @@
         "source": "https://forums.ankiweb.net/t/74783.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Names CSV rename and the nonnegotiable objective of preserving review history.",
+          "urls": [
+            "https://forums.ankiweb.net/t/how-can-i-rename-flashcards-in-a-csv-without-losing-their-review-history/74783"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Maps Front/Back columns and first-field import behavior onto a small deck with existing reviews.",
+          "urls": [
+            "https://forums.ankiweb.net/t/how-can-i-rename-flashcards-in-a-csv-without-losing-their-review-history/74783"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Provides one concrete before/after title, explains the duplicate-note risk, then proposes ID migration and a one-card test.",
+          "urls": [
+            "https://forums.ankiweb.net/t/how-can-i-rename-flashcards-in-a-csv-without-losing-their-review-history/74783"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No CSV file, screenshot or external link in the opener. The old and renamed card titles are an inline example.",
+          "urls": [
+            "https://forums.ankiweb.net/t/how-can-i-rename-flashcards-in-a-csv-without-losing-their-review-history/74783"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks what the safest migration is and specifically seeks a same-history, same-due-date test.",
+          "urls": [
+            "https://forums.ankiweb.net/t/how-can-i-rename-flashcards-in-a-csv-without-losing-their-review-history/74783"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Concise and low-risk. Uses tentative language to distinguish assumed import behavior from an actual outcome.",
+          "urls": [
+            "https://forums.ankiweb.net/t/how-can-i-rename-flashcards-in-a-csv-without-losing-their-review-history/74783"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “samanaemm”. Public single-token handle. Describes owning a personal practice deck and its spreadsheet, without external affiliation.",
+          "urls": [
+            "https://forums.ankiweb.net/t/how-can-i-rename-flashcards-in-a-csv-without-losing-their-review-history/74783",
+            "https://forums.ankiweb.net/t/how-can-i-rename-flashcards-in-a-csv-without-losing-their-review-history/74783.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Saturday 2026-11-28 01:24:20.582 UTC. The earliest visible reply was Saturday 2026-11-28 01:32:42.774 UTC (8m 22s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://forums.ankiweb.net/t/how-can-i-rename-flashcards-in-a-csv-without-losing-their-review-history/74783",
+            "https://forums.ankiweb.net/t/how-can-i-rename-flashcards-in-a-csv-without-losing-their-review-history/74783.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "The first and only accessible respondent, Danika_Dakika (#2), confirmed the merge concern, distinguished cards from notes, and suggested manual editing for one example. No author confirmation appears in the public stream.",
+          "urls": [
+            "https://forums.ankiweb.net/t/how-can-i-rename-flashcards-in-a-csv-without-losing-their-review-history/74783",
+            "https://forums.ankiweb.net/t/how-can-i-rename-flashcards-in-a-csv-without-losing-their-review-history/74783/2",
+            "https://forums.ankiweb.net/t/how-can-i-rename-flashcards-in-a-csv-without-losing-their-review-history/74783.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For calendar CSV updates, illustrate a stable event ID using one fake renamed event. Run a private before/after import to verify reminders and notes remain attached before recommending bulk changes.",
+          "urls": [
+            "https://forums.ankiweb.net/t/how-can-i-rename-flashcards-in-a-csv-without-losing-their-review-history/74783"
+          ]
+        }
       }
     }
   ],

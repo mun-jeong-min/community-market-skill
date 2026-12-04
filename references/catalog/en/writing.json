@@ -115,6 +115,85 @@
         "origin": "Stack Exchange official API 2.3",
         "body_features": [],
         "has_accepted_answer": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Concrete goal of learning many rhetorical devices with emphasis on time and efficiency.",
+          "urls": [
+            "https://writing.stackexchange.com/questions/72945/what-is-a-quick-way-to-learn-numerous-rhetorical-devices"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Explains wanting to enrich ordinary prose and later work on lyricism and rhythm.",
+          "urls": [
+            "https://writing.stackexchange.com/questions/72945/what-is-a-quick-way-to-learn-numerous-rhetorical-devices"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Personal motivation and difficulty putting a long list into practice, then questions about a syllabus and active exercises.",
+          "urls": [
+            "https://writing.stackexchange.com/questions/72945/what-is-a-quick-way-to-learn-numerous-rhetorical-devices"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No sample prose, named course, flashcard deck or links in the question.",
+          "urls": [
+            "https://writing.stackexchange.com/questions/72945/what-is-a-quick-way-to-learn-numerous-rhetorical-devices"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks which learning practice is efficient, including whether to construct one’s own syllabus.",
+          "urls": [
+            "https://writing.stackexchange.com/questions/72945/what-is-a-quick-way-to-learn-numerous-rhetorical-devices"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Reflective and technical without promising quick writing mastery.",
+          "urls": [
+            "https://writing.stackexchange.com/questions/72945/what-is-a-quick-way-to-learn-numerous-rhetorical-devices"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Mocha”. One-word nickname; self-describes as a prose writer attempting to learn devices.",
+          "urls": [
+            "https://writing.stackexchange.com/questions/72945/what-is-a-quick-way-to-learn-numerous-rhetorical-devices",
+            "https://api.stackexchange.com/2.3/questions/72945?site=writing&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Monday 2026-11-02 05:24:08 UTC. Earliest accessible answer at Monday 2026-11-02 15:33:09 UTC (10h 9m 1s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://writing.stackexchange.com/questions/72945/what-is-a-quick-way-to-learn-numerous-rhetorical-devices",
+            "https://api.stackexchange.com/2.3/questions/72945?site=writing&filter=withbody",
+            "https://writing.stackexchange.com/questions/72945/what-is-a-quick-way-to-learn-numerous-rhetorical-devices#72946"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "wetcircuit first offered a digital-flashcard/context method and was accepted (#72946). Others urged reading and warned against forcing devices (#72947/#119748). A later comment recommended making one’s own cards (#119753); no author reply visible.",
+          "urls": [
+            "https://writing.stackexchange.com/questions/72945/what-is-a-quick-way-to-learn-numerous-rhetorical-devices",
+            "https://writing.stackexchange.com/questions/72945/what-is-a-quick-way-to-learn-numerous-rhetorical-devices#72946",
+            "https://writing.stackexchange.com/questions/72945/what-is-a-quick-way-to-learn-numerous-rhetorical-devices#72947",
+            "https://writing.stackexchange.com/posts/comments/119748",
+            "https://writing.stackexchange.com/posts/comments/119753"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a writing-learning app, test recognizing one genuine device in context before asking the learner to rewrite a sentence. Compare that with a plain list using the same examples.",
+          "urls": [
+            "https://writing.stackexchange.com/questions/72945/what-is-a-quick-way-to-learn-numerous-rhetorical-devices"
+          ]
+        }
       }
     },
     {
@@ -139,6 +218,85 @@
         "origin": "Stack Exchange official API 2.3",
         "body_features": [],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Expert-sounding title names bound modifiers and an abstract “complexify” outcome.",
+          "urls": [
+            "https://writing.stackexchange.com/questions/72954/how-to-complexify-a-clause-effectively-by-using-bound-modifiers"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Distinguishes free and bound modifiers and informally supplies categories of noun modifiers.",
+          "urls": [
+            "https://writing.stackexchange.com/questions/72954/how-to-complexify-a-clause-effectively-by-using-bound-modifiers"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Abstract explanation and disclaimer that the author may not struggle, without a full worked sentence illustrating the desired writing effect.",
+          "urls": [
+            "https://writing.stackexchange.com/questions/72954/how-to-complexify-a-clause-effectively-by-using-bound-modifiers"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No link or excerpt as a standalone asset; the earliest reader explicitly asked for examples.",
+          "urls": [
+            "https://writing.stackexchange.com/questions/72954/how-to-complexify-a-clause-effectively-by-using-bound-modifiers"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Implicitly asks how to apply bound modifiers. No commercial invitation or external link.",
+          "urls": [
+            "https://writing.stackexchange.com/questions/72954/how-to-complexify-a-clause-effectively-by-using-bound-modifiers"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Specialist terminology and tentative purpose; the concrete audience and result are less explicit.",
+          "urls": [
+            "https://writing.stackexchange.com/questions/72954/how-to-complexify-a-clause-effectively-by-using-bound-modifiers"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Mocha”. Same one-word public handle as higher post. Presents general learner interest rather than claiming authority.",
+          "urls": [
+            "https://writing.stackexchange.com/questions/72954/how-to-complexify-a-clause-effectively-by-using-bound-modifiers",
+            "https://api.stackexchange.com/2.3/questions/72954?site=writing&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Thursday 2026-11-05 16:38:43 UTC. Earliest accessible question comment at Friday 2026-11-06 15:58:02 UTC (23h 19m 19s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://writing.stackexchange.com/questions/72954/how-to-complexify-a-clause-effectively-by-using-bound-modifiers",
+            "https://api.stackexchange.com/2.3/questions/72954?site=writing&filter=withbody",
+            "https://writing.stackexchange.com/posts/comments/119764"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Lambie first requested examples and questioned the goal (#119764). OP said they would revise later (#119784). Others discussed readability and an example effect (#119786/#119802). No visible answers, and no revised sample established by the accessible records.",
+          "urls": [
+            "https://writing.stackexchange.com/questions/72954/how-to-complexify-a-clause-effectively-by-using-bound-modifiers",
+            "https://writing.stackexchange.com/posts/comments/119764",
+            "https://writing.stackexchange.com/posts/comments/119784",
+            "https://writing.stackexchange.com/posts/comments/119786",
+            "https://writing.stackexchange.com/posts/comments/119802"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a copy tool, demonstrate one real before/after sentence with an intended pacing and audience effect. Ask whether the edit improves clarity rather than simply demanding longer syntax.",
+          "urls": [
+            "https://writing.stackexchange.com/questions/72954/how-to-complexify-a-clause-effectively-by-using-bound-modifiers"
+          ]
+        }
       }
     }
   ],

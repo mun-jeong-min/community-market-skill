@@ -114,6 +114,86 @@
         "origin": "Stack Exchange official API 2.3",
         "body_features": [],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Concrete desired repair and a hard constraint: match an existing paint colour without cutting the wall.",
+          "urls": [
+            "https://diy.stackexchange.com/questions/333791/how-can-i-identify-an-unknown-wall-paint-color-for-touch-ups-without-cutting-out"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "New homeowner identifies slightly different room colours and missing paint records.",
+          "urls": [
+            "https://diy.stackexchange.com/questions/333791/how-can-i-identify-an-unknown-wall-paint-color-for-touch-ups-without-cutting-out"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "A failed store colour match in daylight motivates a narrow request for non-destructive alternatives.",
+          "urls": [
+            "https://diy.stackexchange.com/questions/333791/how-can-i-identify-an-unknown-wall-paint-color-for-touch-ups-without-cutting-out"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No photo, paint chip or link from author. Daylight and the touch-up patch are described.",
+          "urls": [
+            "https://diy.stackexchange.com/questions/333791/how-can-i-identify-an-unknown-wall-paint-color-for-touch-ups-without-cutting-out"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks for methods that identify paint or a close match without removing a sample.",
+          "urls": [
+            "https://diy.stackexchange.com/questions/333791/how-can-i-identify-an-unknown-wall-paint-color-for-touch-ups-without-cutting-out"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Everyday home-repair note with a direct real-world failure.",
+          "urls": [
+            "https://diy.stackexchange.com/questions/333791/how-can-i-identify-an-unknown-wall-paint-color-for-touch-ups-without-cutting-out"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “bedul”. Single-token handle. Describes owning and repairing the house.",
+          "urls": [
+            "https://diy.stackexchange.com/questions/333791/how-can-i-identify-an-unknown-wall-paint-color-for-touch-ups-without-cutting-out",
+            "https://api.stackexchange.com/2.3/questions/333791?site=diy&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Monday 2026-11-16 13:52:33 UTC. Earliest accessible question comment at Monday 2026-11-16 14:06:57 UTC (14m 24s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://diy.stackexchange.com/questions/333791/how-can-i-identify-an-unknown-wall-paint-color-for-touch-ups-without-cutting-out",
+            "https://api.stackexchange.com/2.3/questions/333791?site=diy&filter=withbody",
+            "https://diy.stackexchange.com/posts/comments/707929"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Burak Ibis first mentioned identification apps (#707929). Answers then gave thin sampling (#333800), measuring devices (#333813), chips (#333818), and repainting (#333899). There is no OP confirmation that one method actually matched.",
+          "urls": [
+            "https://diy.stackexchange.com/questions/333791/how-can-i-identify-an-unknown-wall-paint-color-for-touch-ups-without-cutting-out",
+            "https://diy.stackexchange.com/posts/comments/707929",
+            "https://diy.stackexchange.com/questions/333791/how-can-i-identify-an-unknown-wall-paint-color-for-touch-ups-without-cutting-out#333800",
+            "https://diy.stackexchange.com/questions/333791/how-can-i-identify-an-unknown-wall-paint-color-for-touch-ups-without-cutting-out#333813",
+            "https://diy.stackexchange.com/questions/333791/how-can-i-identify-an-unknown-wall-paint-color-for-touch-ups-without-cutting-out#333818",
+            "https://diy.stackexchange.com/questions/333791/how-can-i-identify-an-unknown-wall-paint-color-for-touch-ups-without-cutting-out#333899"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a colour-matching app, show a real swatch under two lighting conditions and compare against a verified sample reading. Avoid presenting an uncalibrated image as proof of paint identity.",
+          "urls": [
+            "https://diy.stackexchange.com/questions/333791/how-can-i-identify-an-unknown-wall-paint-color-for-touch-ups-without-cutting-out"
+          ]
+        }
       }
     },
     {
@@ -141,6 +221,83 @@
           "inline image"
         ],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Names an old radiator and uncertain lead-paint status in the proposed repair.",
+          "urls": [
+            "https://diy.stackexchange.com/questions/333751/painting-over-an-old-radiator-that-probably-has-lead-paint"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Renter says paint is flaking and refers to a prior swab, establishing constraints.",
+          "urls": [
+            "https://diy.stackexchange.com/questions/333751/painting-over-an-old-radiator-that-probably-has-lead-paint"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Short explanation of why ordinary sanding is inappropriate, asks about surface treatment, then shows the radiator.",
+          "urls": [
+            "https://diy.stackexchange.com/questions/333751/painting-over-an-old-radiator-that-probably-has-lead-paint"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "One radiator photo comes after the thanks, rather than before the safety concern.",
+          "urls": [
+            "https://diy.stackexchange.com/questions/333751/painting-over-an-old-radiator-that-probably-has-lead-paint"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks for the best repair path or whether a spray-over approach is appropriate.",
+          "urls": [
+            "https://diy.stackexchange.com/questions/333751/painting-over-an-old-radiator-that-probably-has-lead-paint"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Informal home repair question with a material uncertainty that matters.",
+          "urls": [
+            "https://diy.stackexchange.com/questions/333751/painting-over-an-old-radiator-that-probably-has-lead-paint"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Tom Hancocks”. Personal-name label, self-disclosed renter and resident.",
+          "urls": [
+            "https://diy.stackexchange.com/questions/333751/painting-over-an-old-radiator-that-probably-has-lead-paint",
+            "https://api.stackexchange.com/2.3/questions/333751?site=diy&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Thursday 2026-11-12 20:29:33 UTC. Earliest accessible question comment at Thursday 2026-11-12 21:01:29 UTC (31m 56s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://diy.stackexchange.com/questions/333751/painting-over-an-old-radiator-that-probably-has-lead-paint",
+            "https://api.stackexchange.com/2.3/questions/333751?site=diy&filter=withbody",
+            "https://diy.stackexchange.com/posts/comments/707804"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "crip659 first flagged loose paint and rental complications (#707804). Jasen proposed a removal route (#333754). Those are user comments/answers only; the thread offers no independently verified outcome or safety authorization.",
+          "urls": [
+            "https://diy.stackexchange.com/questions/333751/painting-over-an-old-radiator-that-probably-has-lead-paint",
+            "https://diy.stackexchange.com/posts/comments/707804",
+            "https://diy.stackexchange.com/questions/333751/painting-over-an-old-radiator-that-probably-has-lead-paint#333754"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a home maintenance app, ask about ownership and material risk before displaying a maintenance task. Avoid turning informal hazardous-material advice into instructions; point to qualified public sources.",
+          "urls": [
+            "https://diy.stackexchange.com/questions/333751/painting-over-an-old-radiator-that-probably-has-lead-paint"
+          ]
+        }
       }
     }
   ],

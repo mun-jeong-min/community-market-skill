@@ -112,6 +112,83 @@
         "origin": "Stack Exchange official API 2.3",
         "body_features": [],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Procurement question specifies baking paper and high-temperature use, making observable properties central.",
+          "urls": [
+            "https://cooking.stackexchange.com/questions/137382/what-should-i-look-for-when-choosing-a-baking-paper-manufacturer-for-high-temper"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "States a commercial baking research purpose and distinguishes thickness, silicone and temperature rating.",
+          "urls": [
+            "https://cooking.stackexchange.com/questions/137382/what-should-i-look-for-when-choosing-a-baking-paper-manufacturer-for-high-temper"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Gives example GSM ranges, then asks four practical questions about heat, coatings, selection and reuse.",
+          "urls": [
+            "https://cooking.stackexchange.com/questions/137382/what-should-i-look-for-when-choosing-a-baking-paper-manufacturer-for-high-temper"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No photographs, safety certificate, supplier link or chart; GSM and temperature values are text examples.",
+          "urls": [
+            "https://cooking.stackexchange.com/questions/137382/what-should-i-look-for-when-choosing-a-baking-paper-manufacturer-for-high-temper"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Requests experience-led feature comparisons, not a contact or sales response.",
+          "urls": [
+            "https://cooking.stackexchange.com/questions/137382/what-should-i-look-for-when-choosing-a-baking-paper-manufacturer-for-high-temper"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Formal category research voice with concrete numbers, though product variants are unnamed.",
+          "urls": [
+            "https://cooking.stackexchange.com/questions/137382/what-should-i-look-for-when-choosing-a-baking-paper-manufacturer-for-high-temper"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Yuki Tanaka”. Personal-name display. Says they are researching use for commercial baking without claiming a manufacturing role.",
+          "urls": [
+            "https://cooking.stackexchange.com/questions/137382/what-should-i-look-for-when-choosing-a-baking-paper-manufacturer-for-high-temper",
+            "https://api.stackexchange.com/2.3/questions/137382?site=cooking&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Thursday 2026-11-12 06:36:35 UTC. Earliest accessible question comment at Thursday 2026-11-12 12:43:09 UTC (6h 6m 34s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://cooking.stackexchange.com/questions/137382/what-should-i-look-for-when-choosing-a-baking-paper-manufacturer-for-high-temper",
+            "https://api.stackexchange.com/2.3/questions/137382?site=cooking&filter=withbody",
+            "https://cooking.stackexchange.com/posts/comments/222796"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Ecnerwal’s first comment linked a similar reuse topic (#222796). bob1 answered point-by-point about thickness, coatings and reuse (#137383). No OP reply appears in the visible API data.",
+          "urls": [
+            "https://cooking.stackexchange.com/questions/137382/what-should-i-look-for-when-choosing-a-baking-paper-manufacturer-for-high-temper",
+            "https://cooking.stackexchange.com/posts/comments/222796",
+            "https://cooking.stackexchange.com/questions/137382/what-should-i-look-for-when-choosing-a-baking-paper-manufacturer-for-high-temper#137383"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For cookware-selection software, model one verified rating and one test condition at a time. Keep product promotion out of the technical Q&A and make supplier claims independently checkable.",
+          "urls": [
+            "https://cooking.stackexchange.com/questions/137382/what-should-i-look-for-when-choosing-a-baking-paper-manufacturer-for-high-temper"
+          ]
+        }
       }
     },
     {
@@ -135,6 +212,82 @@
         "origin": "Stack Exchange official API 2.3",
         "body_features": [],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Leads with a mismatch a reader has directly seen: food sticks to paper labelled non-stick.",
+          "urls": [
+            "https://cooking.stackexchange.com/questions/137389/why-does-food-sometimes-stick-to-parchment-paper-even-when-it-is-labeled-non-sti"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Begins from a first-person observation rather than numerical product comparison.",
+          "urls": [
+            "https://cooking.stackexchange.com/questions/137389/why-does-food-sometimes-stick-to-parchment-paper-even-when-it-is-labeled-non-sti"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Runs through likely axes such as food/temperature/moisture, then asks what to look for in cookies and pastries.",
+          "urls": [
+            "https://cooking.stackexchange.com/questions/137389/why-does-food-sometimes-stick-to-parchment-paper-even-when-it-is-labeled-non-sti"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No batch photo, ingredient list, dimensions or links. Recipe classes are named only in the text.",
+          "urls": [
+            "https://cooking.stackexchange.com/questions/137389/why-does-food-sometimes-stick-to-parchment-paper-even-when-it-is-labeled-non-sti"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks for experienced practical advice about causes and selecting paper.",
+          "urls": [
+            "https://cooking.stackexchange.com/questions/137389/why-does-food-sometimes-stick-to-parchment-paper-even-when-it-is-labeled-non-sti"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Clear and grounded in a situation, with an open list of plausible causes.",
+          "urls": [
+            "https://cooking.stackexchange.com/questions/137389/why-does-food-sometimes-stick-to-parchment-paper-even-when-it-is-labeled-non-sti"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Yuki Tanaka”. Same personal-name display as comparison. The wording presents the author as a user with a baking observation.",
+          "urls": [
+            "https://cooking.stackexchange.com/questions/137389/why-does-food-sometimes-stick-to-parchment-paper-even-when-it-is-labeled-non-sti",
+            "https://api.stackexchange.com/2.3/questions/137389?site=cooking&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Monday 2026-11-16 12:01:04 UTC. Earliest accessible answer at Monday 2026-11-16 14:07:29 UTC (2h 6m 25s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://cooking.stackexchange.com/questions/137389/why-does-food-sometimes-stick-to-parchment-paper-even-when-it-is-labeled-non-sti",
+            "https://api.stackexchange.com/2.3/questions/137389?site=cooking&filter=withbody",
+            "https://cooking.stackexchange.com/questions/137389/why-does-food-sometimes-stick-to-parchment-paper-even-when-it-is-labeled-non-sti#137391"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "AdamO’s first and only accessible reply (#137391) compared parchment types and reported silicone-treated experience. No author follow-up is visible.",
+          "urls": [
+            "https://cooking.stackexchange.com/questions/137389/why-does-food-sometimes-stick-to-parchment-paper-even-when-it-is-labeled-non-sti",
+            "https://cooking.stackexchange.com/questions/137389/why-does-food-sometimes-stick-to-parchment-paper-even-when-it-is-labeled-non-sti#137391"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For recipe workflow testing, show the same recipe with only one verified variable changed. Ask users what single observation would help them pick a material for the next batch.",
+          "urls": [
+            "https://cooking.stackexchange.com/questions/137389/why-does-food-sometimes-stick-to-parchment-paper-even-when-it-is-labeled-non-sti"
+          ]
+        }
       }
     }
   ],

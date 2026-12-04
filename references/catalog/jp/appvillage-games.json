@@ -86,7 +86,80 @@
         "favorites": 1,
         "cheers": 0
       },
-      "notes": "물 위에 돌을 하나 놓는 행동으로 시작해 골목, 난간, 건물 색을 조합하는 iOS 상자 정원 게임을 설명한다."
+      "notes": "물 위에 돌을 하나 놓는 행동으로 시작해 골목, 난간, 건물 색을 조합하는 iOS 상자 정원 게임을 설명한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "영어 제품명 다음에 江南의 수향과 상자 정원 장르를 넣어 첫 조작의 배경을 좁힌다.",
+          "urls": [
+            "https://www.app-village.jp/apps/b0071559-3f96-417d-b191-d8228d02904f-little-eaves"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "설명 첫 문장이 정식 기능 나열 없이 물 위에 돌 받침 하나를 올리는 플레이로 시작한다.",
+          "urls": [
+            "https://www.app-village.jp/apps/b0071559-3f96-417d-b191-d8228d02904f-little-eaves"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "첫 배치와 집 쌓기 → 배색·시점 변화 → 시계·여러 마을 저장 및 공유 코드 → 일본어·유료·iOS 조건 순서. 뒤쪽 제작자 편지는 물가 풍경을 블록처럼 만들고 싶었다는 동기를 덧붙인다.",
+          "urls": [
+            "https://www.app-village.jp/apps/b0071559-3f96-417d-b191-d8228d02904f-little-eaves"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "제목 위 게임 아이콘 뒤 설명을 읽고 나면 번호가 매겨진 스크린샷 5장이 연속으로 나온다. 영상 섹션은 표시되지 않는다.",
+          "urls": [
+            "https://www.app-village.jp/apps/b0071559-3f96-417d-b191-d8228d02904f-little-eaves"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "상단 및 갤러리 뒤 App Store 버튼. 설명 맨 끝에는 중국 본토 App Store 텍스트 링크를 별도로 붙인다. 댓글 위 제작자 편지보다 구매 링크가 먼저다.",
+          "urls": [
+            "https://www.app-village.jp/apps/b0071559-3f96-417d-b191-d8228d02904f-little-eaves"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "짧은 묘사 문장과 정중체를 써서 지붕과 돌다리처럼 눈에 보이는 장면을 만든다.",
+          "urls": [
+            "https://www.app-village.jp/apps/b0071559-3f96-417d-b191-d8228d02904f-little-eaves"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "상단 by와 하단 開発者 카드가 둘 다 영문 핸들 peakcoder를 표시한다. 하단 편지에 본인의 개발 동기를 명시했다.",
+          "urls": [
+            "https://www.app-village.jp/apps/b0071559-3f96-417d-b191-d8228d02904f-little-eaves"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-04 (금요일) 11:17:50 JST. UTC 2026-12-04 02:17:50. 원문 표기 또는 게시 메타데이터 2026-12-04T02:17:50.487518+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://www.app-village.jp/apps/b0071559-3f96-417d-b191-d8228d02904f-little-eaves"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "Talk의 공개 댓글 표기는 0건. 로그인 요청만 있어 최초 댓글, 작성자 응답, 시간 차이가 관측되지 않는다.",
+          "urls": [
+            "https://www.app-village.jp/apps/b0071559-3f96-417d-b191-d8228d02904f-little-eaves"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "상자 정원이나 시각화 제품이라면 첫 사용 행동 한 건을 설명 첫 문장과 첫 화면 자산에 맞춘다. 앱명 다음에 장르를 쓰는 기본안과 동일 링크·본문으로 비교하고 첫 프로젝트 생성률을 측정한다.",
+          "urls": [
+            "https://www.app-village.jp/apps/b0071559-3f96-417d-b191-d8228d02904f-little-eaves"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.app-village.jp/apps/57e9db95-9bbf-4c5b-95a1-2ae68069486a-aisudoku-ai-coach",
@@ -99,7 +172,80 @@
         "favorites": 0,
         "cheers": 0
       },
-      "notes": "숫자 정답뿐 아니라 관찰 위치, 생각, 답과 이유 3단계로 힌트가 표시되는 스도쿠 코치다."
+      "notes": "숫자 정답뿐 아니라 관찰 위치, 생각, 답과 이유 3단계로 힌트가 표시되는 스도쿠 코치다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "일본어 장르명과 영어 이름을 병기하고 AI コーチ로 훈련 도움을 강조한다.",
+          "urls": [
+            "https://www.app-village.jp/apps/57e9db95-9bbf-4c5b-95a1-2ae68069486a-aisudoku-ai-coach"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "수도쿠 풀이를 배우려는 독자를 먼저 호명하고, 정답만 채우는 제안의 부족함을 보완할 3단계 힌트를 소개한다.",
+          "urls": [
+            "https://www.app-village.jp/apps/57e9db95-9bbf-4c5b-95a1-2ae68069486a-aisudoku-ai-coach"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "힌트 3단계 → 난이도 6단계와 유형 연습 → 오늘의 문제·지면 문제 입력 → 광고 기반 무료 및 지원 기기. 제작자 편지가 왜 정답 설명을 나누었는지 다시 설명한다.",
+          "urls": [
+            "https://www.app-village.jp/apps/57e9db95-9bbf-4c5b-95a1-2ae68069486a-aisudoku-ai-coach"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "설명 직후 번호를 붙인 제품 스크린샷 5장. 개발자 섹션 프로필 그림은 제품 자산과 구분한다.",
+          "urls": [
+            "https://www.app-village.jp/apps/57e9db95-9bbf-4c5b-95a1-2ae68069486a-aisudoku-ai-coach"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "헤더와 Screens 직후에 App Store·Google Play·Web版의 선택지가 동일하게 보인다. 마지막 제작자 편지에는 사용자 층을 호명하지만 새 판매 링크를 추가하지 않는다.",
+          "urls": [
+            "https://www.app-village.jp/apps/57e9db95-9bbf-4c5b-95a1-2ae68069486a-aisudoku-ai-coach"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "풀이를 못하는 독자를 평가하지 않고 어떤 단서를 제공하는지를 단계와 숫자로 설명하는 정중체.",
+          "urls": [
+            "https://www.app-village.jp/apps/57e9db95-9bbf-4c5b-95a1-2ae68069486a-aisudoku-ai-coach"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "상단 by에 shinchen03, 제작자 카드에는 표시명·같은 @핸들과 본인이 제작했다고 설명한 편지가 보인다.",
+          "urls": [
+            "https://www.app-village.jp/apps/57e9db95-9bbf-4c5b-95a1-2ae68069486a-aisudoku-ai-coach"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-03 (목요일) 03:48:22 JST. UTC 2026-12-02 18:48:22. 원문 표기 또는 게시 메타데이터 2026-12-02T18:48:22.320980+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://www.app-village.jp/apps/57e9db95-9bbf-4c5b-95a1-2ae68069486a-aisudoku-ai-coach"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공개 댓글 0건. 플랫폼이 반응 버튼을 별도로 노출하므로 이를 댓글로 합치지 않는다.",
+          "urls": [
+            "https://www.app-village.jp/apps/57e9db95-9bbf-4c5b-95a1-2ae68069486a-aisudoku-ai-coach"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "학습 도구라면 출제 정답보다 어떻게 생각할지 한 단계씩 보여주는 스크린샷을 한 장 앞당기는 안을 검증한다. 최초 도움말 사용 뒤 같은 유형의 재시도 성공률을 본다.",
+          "urls": [
+            "https://www.app-village.jp/apps/57e9db95-9bbf-4c5b-95a1-2ae68069486a-aisudoku-ai-coach"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

@@ -84,7 +84,82 @@
       "group": "high",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "전동 보조 자전거의 타이어 교체 시점에서 구체 기종과 교환 선택지에 대한 조언을 구한다. 관측 주제 경로: 電動自転車・電動アシスト自転車 > ヤマハ > PAS Brace PA26B 2024年モデル + 専用充電器"
+      "notes": "전동 보조 자전거의 타이어 교체 시점에서 구체 기종과 교환 선택지에 대한 조언을 구한다. 관측 주제 경로: 電動自転車・電動アシスト自転車 > ヤマハ > PAS Brace PA26B 2024年モデル + 専用充電器",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "브랜드·기종을 정확히 적고 교체 부품을 제목에 밝힌다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000044488/SortID=26467368/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "이전 26×1.5 타이어를 더 넓게 바꾸고 싶다고 적어 원하는 규격과 제품으로 시작한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000044488/SortID=26467368/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "기존 크기 → 희망 크기·제품명 → 물리적 간섭이나 실사용 가능 여부.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000044488/SortID=26467368/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "작성자 원문에 직접 첨부한 이미지나 동영상이 보이지 않는다. 본문의 텍스트 조건과 독자가 뒤에 올린 자료는 분리했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000044488/SortID=26467368/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "끝에서 같은 자전거의 교체 사례를 찾고 외부 링크는 원문에서 안 보인다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000044488/SortID=26467368/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "부품 이름과 폭 수치를 바로 써 정비 경험자가 답할 수 있게 한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000044488/SortID=26467368/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 Kojifu와 スレ主 배지가 첫 게시물에 보인다. 해당 전기 보조 자전거의 실사용자이자 타이어 교체 희망자.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000044488/SortID=26467368/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-05-04 (월요일) 16:45 JST. UTC 2026-05-04 07:45. 원문 표기 또는 게시 메타데이터 2026-05-04T16:45+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000044488/SortID=26467368/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 원문 페이지의 답글 10건. 첫 표시 답글 05월 06일 19:17 JST (게시 후 2일 2시간 32분). 첫 스레드 작성자 후속 05월 08일 08:11 JST. 첫 독자가 다른 연식에서 더 넓은 타이어 사례와 참고 URL을 줬다. 작성자는 폭을 직접 비교했고 타자가 자기 모델에서는 실제 사용했다고 답했다. 뒤에는 권장 공기압을 확인한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000044488/SortID=26467368/",
+            "https://bbs.kakaku.com/bbs/J0000044488/SortID=26467368/#26468889",
+            "https://bbs.kakaku.com/bbs/J0000044488/SortID=26467368/#26469923"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "정비 도구는 수치상의 폭과 프레임·가드 여유를 구분한다. 실제 모델·연식을 맞춰 규격 자료를 고르는 비율을 확인한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000044488/SortID=26467368/"
+          ]
+        }
+      }
     },
     {
       "url": "https://bbs.kakaku.com/bbs/J0000045996/SortID=26453506/",
@@ -97,7 +172,82 @@
       "group": "ordinary",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "다른 전동 보조 자전거의 형식 차이를 조사하는 좁은 질문이다. 관측 주제 경로: 電動自転車・電動アシスト自転車 > パナソニック > ビビライフ BE-FU832 + 専用充電器"
+      "notes": "다른 전동 보조 자전거의 형식 차이를 조사하는 좁은 질문이다. 관측 주제 경로: 電動自転車・電動アシスト自転車 > パナソニック > ビビライフ BE-FU832 + 専用充電器",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "型式만 제목에 넣어 기기 카테고리와 함께 읽히는 형식.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000045996/SortID=26453506/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "가격 비교 페이지와 제조사 사양의 판매 형식이 다르게 보였다고 시작한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000045996/SortID=26453506/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 판매 형식 → 제조사 사양의 다른 코드 → 두 제품의 차이를 물음. 후속으로 재고와 당일 수령 질문이 이어졌다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000045996/SortID=26453506/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "작성자 원문에 직접 첨부한 이미지나 동영상이 보이지 않는다. 본문의 텍스트 조건과 독자가 뒤에 올린 자료는 분리했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000045996/SortID=26453506/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "원문은 차이의 설명을 의뢰한다. 두 소매점과 일반 페이지 링크는 답변에서만 확인됐다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000045996/SortID=26453506/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "앞의 번호 차이와 사양 확인을 정중하게 묻되 처음에는 실제 살 점포를 고르지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000045996/SortID=26453506/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 2510seiiti와 スレ主 배지가 첫 게시물에 보인다. 가격 비교와 제조사 사양을 확인 중인 구매 검토자.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000045996/SortID=26453506/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-04-13 (월요일) 19:11 JST. UTC 2026-04-13 10:11. 원문 표기 또는 게시 메타데이터 2026-04-13T19:11+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000045996/SortID=26453506/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 원문 페이지의 답글 4건. 첫 표시 답글 04월 13일 20:59 JST (게시 후 1시간 48분). 첫 스레드 작성자 후속 04월 18일 21:35 JST. 첫 답은 연식에 따른 832와 833 차이를 설명했다. 다음 답에는 매장 링크와 배송비가 있다. 작성자가 며칠 뒤 당일 재고를 추가로 질문하자 실제 재고·조립 여부에 달렸다는 답이 이어졌다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000045996/SortID=26453506/",
+            "https://bbs.kakaku.com/bbs/J0000045996/SortID=26453506/#26453604",
+            "https://bbs.kakaku.com/bbs/J0000045996/SortID=26453506/#26457150"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "부품 검색 제품에서 제조사 코드와 판매 페이지의 연식 표기를 둘 다 표시한다. 다른 연식을 잘못 고르는 비율을 봐야 한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000045996/SortID=26453506/"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

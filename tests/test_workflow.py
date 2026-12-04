@@ -18,6 +18,7 @@ import catalog
 import cohort
 import oauth
 import providers
+import strategy
 
 
 PROFILE = {"id": "jp-qiita-python", "url": "https://qiita.com/tags/python",
@@ -64,6 +65,45 @@ class WorkflowTest(unittest.TestCase):
         proc = subprocess.run([sys.executable, str(ROOT / "scripts/community_market.py"), *map(str, args)],
                               cwd=ROOT, text=True, capture_output=True, check=True)
         return json.loads(proc.stdout)
+
+    def test_product_post_review_requires_pair_and_element_evidence(self):
+        high = "https://example.com/community/1"
+        ordinary = "https://example.com/community/2"
+        breakdown = {element: {"status": "inferred" if element == "product_application" else "observed",
+                               "note": "Reference detail", "urls": [high]}
+                     for element in catalog.POST_ELEMENTS}
+        samples = [{"url": url, "group": group, "format": "Showcase", "published_at": date,
+                    "observed_on": "2026-01-15", "metrics": {"comments": comments},
+                    "breakdown": breakdown}
+                   for url, group, date, comments in ((high, "high", "2026-01-02", 10),
+                                                      (ordinary, "ordinary", "2026-01-03", 1))]
+        profile = {**PROFILE, "observed_on": "2026-01-15", "samples": samples}
+        plan = {"profile_id": PROFILE["id"], "product": "Demo planner", "post_format": "Showcase",
+                "audience": "Students", "references": {"high": high, "ordinary": ordinary},
+                "community_rule": {"decision": "conditional", "source_url": "https://example.com/rules"},
+                "choices": {element: {"decision": "Actual product choice", "rationale": "Compared the two posts",
+                                      "reference_urls": [high, ordinary]} for element in catalog.POST_ELEMENTS},
+                "experiment": {"variable": "opening", "primary_metric": "Comprehension",
+                               "observation_window": "Immediately", "method": "panel",
+                               "variants": {"A": "Usage story", "B": "Feature in action"}, "controls": ["title"]}}
+        review = strategy.review(profile, plan)
+        self.assertEqual([item["reference"] for item in review["evidence"]["timing"]], [high, ordinary])
+        missing = copy.deepcopy(profile)
+        missing["samples"][1].pop("breakdown")
+        with self.assertRaisesRegex(ValueError, "both reference posts"):
+            strategy.review(missing, plan)
+        unsupported = copy.deepcopy(plan)
+        unsupported["choices"]["comments"]["reference_urls"] = ["https://example.com/other"]
+        with self.assertRaisesRegex(ValueError, "reviewed sample URLs"):
+            strategy.review(profile, unsupported)
+        ignored_ordinary = copy.deepcopy(plan)
+        for choice in ignored_ordinary["choices"].values():
+            choice["reference_urls"] = [high]
+        with self.assertRaisesRegex(ValueError, "both posts in the comparison"):
+            strategy.review(profile, ignored_ordinary)
+        plan["experiment"]["method"] = "public_approved"
+        with self.assertRaisesRegex(ValueError, "verified promotion permission"):
+            strategy.review(profile, plan)
 
     def test_preview_and_manual_use_normal_cli(self):
         with tempfile.TemporaryDirectory() as dest:

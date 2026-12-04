@@ -88,7 +88,146 @@
       "metrics": {
         "replies": 13
       },
-      "notes": "특정 고도길의 시작점과 실제 걸은 km 구간을 명시한다. 제목에 초보·숙련 독자 모두를 언급한다."
+      "notes": "특정 고도길의 시작점과 실제 걸은 km 구간을 명시한다. 제목에 초보·숙련 독자 모두를 언급한다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「〖特富野古道最新實況〗新手、老手都可以來參考！自忠→3.7K實際走一趟🥾🌲」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=628&t=7305038"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "출입구와 걸은 3.7K 구간을 명시하고 트레일·숲·철길의 실제 모습을 직접 기록했다고 밝힌다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=628&t=7305038"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "입구 표지 → 철길과 숲 구간 → 실제 경과와 난도 → 회차 지점 → 초행자·숙련 독자의 댓글 경험 요청.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=628&t=7305038"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 16개를 확인했다. 도입 8개, 중반 8개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=628&t=7305038"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 8
+            },
+            {
+              "position": "중반",
+              "count": 8
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 후반에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=628&t=7305038"
+          ],
+          "text_request_positions": [
+            "후반"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=628&t=7305038"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자·숫자 조합 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=628&t=7305038"
+          ],
+          "display_style": "라틴 문자·숫자 조합 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-10-05 10:40 (달력 표기 기준 월요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=628&t=7305038"
+          ],
+          "published_display": "2026-10-05 10:40",
+          "utc_offset": null,
+          "calendar_weekday": "월요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 4건 중 가장 낮은 표시 번호 #2 2026-10-05 15:42. 화면 시계 기준 발행 후 5시간 2분이다. 관측 저장된 공개 답글수 13개.  같은 작성자 배지가 확인된 회신 2건을 열람했다. 확인한 회신에서 나타나는 주제는 공감·감사다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. 첫 회신은 경사가 덜 어렵다는 개인 경험, 둘째는 숲·철도와 3.7K 왕복에 관심을 보였다. 출입 가능·난도 자료는 별도로 확인해야 한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=628&t=7305038"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-10-05 15:42",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 302,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-10-06 9:51",
+                  "themes": []
+                }
+              ]
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-10-06 9:45",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 1385,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-10-06 9:52",
+                  "themes": [
+                    "공감·감사"
+                  ]
+                }
+              ]
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-10-12 11:08",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 10108
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-10-12 11:24",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "공감·감사"
+              ],
+              "elapsed_display_minutes": 10124
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "등산 앱이면 구간·시간·회차 위치와 현재 공지를 고정한 현지 사진 카드와 지도 카드를 비교한다. 길을 실제로 안전하게 선택했는지 과업으로 잰다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=628&t=7305038"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=628&t=7306610",
@@ -101,7 +240,106 @@
       "metrics": {
         "replies": 1
       },
-      "notes": "여러 동명 산을 돌아보는 경험 중 한 바퀴 종주를 기록한다. 일반 초행자용 안내와 동일 난도는 아니다."
+      "notes": "여러 동명 산을 돌아보는 경험 중 한 바퀴 종주를 기록한다. 일반 초행자용 안내와 동일 난도는 아니다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「〖外鳥嘴山〗蒐集台灣四座名為「鳥嘴山」的主要山峰| 蓮包山一日 O 型縱走」. 장르 태그로 읽기 목적을 표시한다. 괄호/구분 기호로 보충 조건을 덧붙인다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=628&t=7306610"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "같은 이름을 낀 산을 모아 다닌다는 취미의 배경과 이번 하루 종주 목록을 먼저 밝힌다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=628&t=7306610"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "동명이산 소개 → 이번 입구와 원형 경로 → 도중 사진·지점 → 정상의 바위와 표지 여부의 현장 관찰.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=628&t=7306610"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 37개를 확인했다. 중반 10개, 후반 27개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=628&t=7306610"
+          ],
+          "image_markers": [
+            {
+              "position": "중반",
+              "count": 10
+            },
+            {
+              "position": "후반",
+              "count": 27
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=628&t=7306610"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=628&t=7306610"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=628&t=7306610"
+          ],
+          "display_style": "라틴 문자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-10-10 18:36 (달력 표기 기준 토요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=628&t=7306610"
+          ],
+          "published_display": "2026-10-10 18:36",
+          "utc_offset": null,
+          "calendar_weekday": "토요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 1건 중 가장 낮은 표시 번호 #2 2026-11-11 18:20. 화면 시계 기준 발행 후 767시간 44분이다. 관측 저장된 공개 답글수 1개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. 낮은 번호의 보이는 회신은 짧은 감탄이다. 지도 수정·난도 조언이 없던 이유는 추정할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=628&t=7306610"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-11 18:20",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 46064
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "하이킹 도구면 이름이 같은 목적지를 고르는 순간의 구별 정보를 먼저 넣는다. 지도에서 올바른 출발점을 고르는 오류율을 비교한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=628&t=7306610"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

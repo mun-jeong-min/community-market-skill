@@ -112,6 +112,83 @@
         "origin": "https://hacker-news.firebaseio.com/v0/item/50690132.json",
         "linked_artifact": "https://p.migdal.pl/kanly/",
         "has_submission_text": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "“Show HN” plus a task and specific mechanism (break kanji into parts) tells readers what the working project does.",
+          "urls": [
+            "https://news.ycombinator.com/item?id=50690132"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "A trip to Japan and a one-person kana app set up the difficulty finding a kanji approach that clicked.",
+          "urls": [
+            "https://news.ycombinator.com/item?id=50690132"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Personal motivation and existing inspirations precede adaptation and a learner anecdote, then no-account/browser storage and grouped interactive, source and e-ink links.",
+          "urls": [
+            "https://news.ycombinator.com/item?id=50690132"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "No in-thread visual media. The linked working PWA is the headline destination; the interactive URL is repeated alongside source and e-ink links at the end.",
+          "urls": [
+            "https://news.ycombinator.com/item?id=50690132"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "The title and end point to an immediately available exercise and code. No explicit request to buy, promote or vote.",
+          "urls": [
+            "https://news.ycombinator.com/item?id=50690132"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "First-person, understated and generous about prior art. Keeps the comparison to tools the author actually used.",
+          "urls": [
+            "https://news.ycombinator.com/item?id=50690132"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Short lowercase account “stared” appears as poster and GitHub namespace. The author explicitly says they built the tool for themself and later chose to share it.",
+          "urls": [
+            "https://news.ycombinator.com/item?id=50690132"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Sunday 2026-11-29 17:34:59 UTC from the first-party item time. Earliest visible comment node in the captured thread is 17:37:27 UTC (+2m28s), a one-word greeting. First substantive accessible feedback was 20:40:19 UTC (+3h5m20s). No local author/audience timezone established.",
+          "urls": [
+            "https://news.ycombinator.com/item?id=50690132",
+            "https://hacker-news.firebaseio.com/v0/item/50690132.json",
+            "https://hacker-news.firebaseio.com/v0/item/50690150.json",
+            "https://news.ycombinator.com/item?id=50691898"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "In time order: brief greeting, then beginner ease-of-use feedback. Later visible ranked discussions compare Heisig, WaniKani and Anki, ask about voice and mnemonics, and discuss examples and radicals. The author replies inside several branches, including acknowledging a book recommendation. The 82 is public aggregate descendants, not 82 direct replies.",
+          "urls": [
+            "https://news.ycombinator.com/item?id=50690132",
+            "https://news.ycombinator.com/item?id=50691898"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a legitimate human-written Show HN, let a reader complete one anonymous real planning task in a safe demo from the title. Put source and known limitations below, and link an honest comparison to an existing approach. For a closed calendar app, decide first whether an independent demonstration is possible.",
+          "urls": [
+            "https://news.ycombinator.com/item?id=50690132",
+            "https://news.ycombinator.com/showhn.html"
+          ]
+        }
       }
     },
     {
@@ -130,6 +207,85 @@
         "origin": "https://hacker-news.firebaseio.com/v0/item/50704833.json",
         "linked_artifact": "https://github.com/hiAndrewQuinn/fork-point",
         "has_submission_text": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "“Show HN” names the language-learning artifact and the one distinct interaction, rewinding to the first mistake.",
+          "urls": [
+            "https://news.ycombinator.com/item?id=50704833"
+          ]
+        },
+        "opening": {
+          "status": "not_present",
+          "note": "The HN entry is headline and GitHub link only; there is no submitter text beneath the title. The linked README introduces the method.",
+          "urls": [
+            "https://news.ycombinator.com/item?id=50704833",
+            "https://github.com/hiAndrewQuinn/fork-point"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "HN body is absent. The destination README states what the skill does, details its feedback mechanism, then supplies before/after examples and rationale for retaining only the first meaningful error.",
+          "urls": [
+            "https://news.ycombinator.com/item?id=50704833",
+            "https://github.com/hiAndrewQuinn/fork-point"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "HN shows no embedded gallery or video. The repository presents text/code worked examples about halfway through the README, with a marked correction boundary.",
+          "urls": [
+            "https://news.ycombinator.com/item?id=50704833",
+            "https://github.com/hiAndrewQuinn/fork-point"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "The headline link takes the reader directly to source and instructions; there is no closing HN CTA or discussion prompt.",
+          "urls": [
+            "https://news.ycombinator.com/item?id=50704833"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Mechanism-first title and compact task claim. The destination is more instructional and compares the limited feedback to comprehensive correction.",
+          "urls": [
+            "https://news.ycombinator.com/item?id=50704833",
+            "https://github.com/hiAndrewQuinn/fork-point"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Mixed-case public account “hiAndrewQuinn” appears as poster and a matching GitHub owner. The HN item adds no explicit bio claim.",
+          "urls": [
+            "https://news.ycombinator.com/item?id=50704833"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Monday 2026-11-30 19:30:37 UTC from item time. No accessible comment timestamp in this snapshot; audience and author-local zone are unknown.",
+          "urls": [
+            "https://news.ycombinator.com/item?id=50704833",
+            "https://hacker-news.firebaseio.com/v0/item/50704833.json"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "The public HN page shows “discuss” without a count, and the item snapshot contains no child comment IDs. There is no visible reader reply or moderator note.",
+          "urls": [
+            "https://news.ycombinator.com/item?id=50704833",
+            "https://hacker-news.firebaseio.com/v0/item/50704833.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a planner import tool with a genuine technical audience, show one synthetic input and the first line that cannot be parsed. Add a concise before/after body note on a venue that allows it, so readers need not open all the source just to tell what changed.",
+          "urls": [
+            "https://news.ycombinator.com/item?id=50704833",
+            "https://github.com/hiAndrewQuinn/fork-point"
+          ]
+        }
       }
     }
   ],

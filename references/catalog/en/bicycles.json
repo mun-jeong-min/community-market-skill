@@ -116,6 +116,86 @@
           "hyperlink"
         ],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Mechanism-led hook asks what changes if a nominally integrated cockpit is routed semi-externally.",
+          "urls": [
+            "https://bicycles.stackexchange.com/questions/100826/what-are-the-consequences-of-routing-integrated-cockpits-semi-externally"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Contrasts older handlebar-taped cable routing with modern headtube/stem internal routing.",
+          "urls": [
+            "https://bicycles.stackexchange.com/questions/100826/what-are-the-consequences-of-routing-integrated-cockpits-semi-externally"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Explains stiffness and routing limits, gives a personal mechanical-shift build, embeds a photo, then asks which downsides remain beyond aesthetics/aero.",
+          "urls": [
+            "https://bicycles.stackexchange.com/questions/100826/what-are-the-consequences-of-routing-integrated-cockpits-semi-externally"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "One workshop/couch photo appears after the particular stem/handlebar problem and before the list of possible downsides.",
+          "urls": [
+            "https://bicycles.stackexchange.com/questions/100826/what-are-the-consequences-of-routing-integrated-cockpits-semi-externally"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "The final line invites relevant drawbacks and constraints. No product ask.",
+          "urls": [
+            "https://bicycles.stackexchange.com/questions/100826/what-are-the-consequences-of-routing-integrated-cockpits-semi-externally"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Practitioner-curious and candid about visual tradeoffs, with a small self-deprecating aside.",
+          "urls": [
+            "https://bicycles.stackexchange.com/questions/100826/what-are-the-consequences-of-routing-integrated-cockpits-semi-externally"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “jayded-bee”. Pseudonymous handle and first-person bike builder; later clarifies the handlebar is a copy, not original Pinarello.",
+          "urls": [
+            "https://bicycles.stackexchange.com/questions/100826/what-are-the-consequences-of-routing-integrated-cockpits-semi-externally",
+            "https://api.stackexchange.com/2.3/questions/100826?site=bicycles&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Thursday 2026-10-15 12:11:16 UTC. Earliest accessible question comment at Thursday 2026-10-15 17:36:29 UTC (5h 25m 13s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://bicycles.stackexchange.com/questions/100826/what-are-the-consequences-of-routing-integrated-cockpits-semi-externally",
+            "https://api.stackexchange.com/2.3/questions/100826?site=bicycles&filter=withbody",
+            "https://bicycles.stackexchange.com/posts/comments/235472"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Noise first discussed choosing a more flexible housing (#235472). Nathan answered on managing rub (#100827); the writer clarified scope and tight openings in both threads (#235473/#235476) and exchanged further cable and maintenance observations.",
+          "urls": [
+            "https://bicycles.stackexchange.com/questions/100826/what-are-the-consequences-of-routing-integrated-cockpits-semi-externally",
+            "https://bicycles.stackexchange.com/posts/comments/235472",
+            "https://bicycles.stackexchange.com/questions/100826/what-are-the-consequences-of-routing-integrated-cockpits-semi-externally#100827",
+            "https://bicycles.stackexchange.com/posts/comments/235473",
+            "https://bicycles.stackexchange.com/posts/comments/235476",
+            "https://bicycles.stackexchange.com/posts/comments/235499"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For cycling component docs, show cable clearance in one annotated photo and ask one safe maintenance design question. Do not promise compatibility on a hardware model without inspection.",
+          "urls": [
+            "https://bicycles.stackexchange.com/questions/100826/what-are-the-consequences-of-routing-integrated-cockpits-semi-externally"
+          ]
+        }
       }
     },
     {
@@ -142,6 +222,84 @@
           "hyperlink"
         ],
         "has_accepted_answer": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Compatibility and safety question ties a semi-integrated stem to an explicitly non-integrated bike.",
+          "urls": [
+            "https://bicycles.stackexchange.com/questions/100790/is-it-safe-to-install-a-semi-integrated-stem-onto-a-non-integrated-bike-handleba"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Starts from a bike-fitting recommendation and the mistaken/discounted stem choice with exact manufacturer links.",
+          "urls": [
+            "https://bicycles.stackexchange.com/questions/100790/is-it-safe-to-install-a-semi-integrated-stem-onto-a-non-integrated-bike-handleba"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Describes the opening orientation and rain/steel exposure, illustrates the front hole, and ends with a return-or-keep decision.",
+          "urls": [
+            "https://bicycles.stackexchange.com/questions/100790/is-it-safe-to-install-a-semi-integrated-stem-onto-a-non-integrated-bike-handleba"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Manufacturer product links are grouped near the top. A single hole/orientation image appears in the body just after identifying the two stem versions.",
+          "urls": [
+            "https://bicycles.stackexchange.com/questions/100790/is-it-safe-to-install-a-semi-integrated-stem-onto-a-non-integrated-bike-handleba"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks whether to return the part or whether water ingress is material. Product links are identifiers.",
+          "urls": [
+            "https://bicycles.stackexchange.com/questions/100790/is-it-safe-to-install-a-semi-integrated-stem-onto-a-non-integrated-bike-handleba"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Practical rider narrative based on own fit and weather constraints.",
+          "urls": [
+            "https://bicycles.stackexchange.com/questions/100790/is-it-safe-to-install-a-semi-integrated-stem-onto-a-non-integrated-bike-handleba"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Dan”. Simple given-name display. Describes customer/rider experience; no manufacturer affiliation.",
+          "urls": [
+            "https://bicycles.stackexchange.com/questions/100790/is-it-safe-to-install-a-semi-integrated-stem-onto-a-non-integrated-bike-handleba",
+            "https://api.stackexchange.com/2.3/questions/100790?site=bicycles&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Sunday 2026-10-04 04:11:41 UTC. Earliest accessible question comment at Sunday 2026-10-04 08:39:15 UTC (4h 27m 34s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://bicycles.stackexchange.com/questions/100790/is-it-safe-to-install-a-semi-integrated-stem-onto-a-non-integrated-bike-handleba",
+            "https://api.stackexchange.com/2.3/questions/100790?site=bicycles&filter=withbody",
+            "https://bicycles.stackexchange.com/posts/comments/235362"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Noise’s first comment favoured replacing it (#235362). Nathan’s accepted answer articulated why it could retain water (#100792). The OP replied that a prior answer had persuaded them to install it and potentially forego return (#235364).",
+          "urls": [
+            "https://bicycles.stackexchange.com/questions/100790/is-it-safe-to-install-a-semi-integrated-stem-onto-a-non-integrated-bike-handleba",
+            "https://bicycles.stackexchange.com/posts/comments/235362",
+            "https://bicycles.stackexchange.com/questions/100790/is-it-safe-to-install-a-semi-integrated-stem-onto-a-non-integrated-bike-handleba#100792",
+            "https://bicycles.stackexchange.com/posts/comments/235364"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a compatibility selector, test whether the interface captures mounting orientation and riding conditions before giving a result. Use manufacturer specifications for any safety guidance.",
+          "urls": [
+            "https://bicycles.stackexchange.com/questions/100790/is-it-safe-to-install-a-semi-integrated-stem-onto-a-non-integrated-bike-handleba"
+          ]
+        }
       }
     }
   ],

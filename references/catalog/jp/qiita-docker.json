@@ -82,7 +82,81 @@
         "stocks": 1,
         "comments": 0
       },
-      "notes": "Go Asynq·Gin·Redis로 요청과 백그라운드 처리를 나눈 구성이다. 큐 상태와 실제 명령을 포함한다."
+      "notes": "Go Asynq·Gin·Redis로 요청과 백그라운드 처리를 나눈 구성이다. 큐 상태와 실제 명령을 포함한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "느린 처리를 백그라운드로 옮기는 과업과 Go·Asynq·Gin·Redis·Compose를 제목의 전후로 연결한다.",
+          "urls": [
+            "https://qiita.com/rino_yume/items/af8d540795ac806a2931"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "같은 작성자의 Celery 선행 글을 링크하고 Go 기본 병행처리로는 보관·재시도·전달을 함께 다루기 어렵다고 시작한다.",
+          "urls": [
+            "https://qiita.com/rino_yume/items/af8d540795ac806a2931"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "언어 비교 → 아키텍처·파일 배치 → Compose 실행 → 큐·워커·상태 흐름 → 작업 분리와 재시도 → 문서와 재현 자료.",
+          "urls": [
+            "https://qiita.com/rino_yume/items/af8d540795ac806a2931"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "전체 아키텍처가 설정 전에 제일 먼저 보이고, 생애주기·큐·작업 흐름 도식 3개를 해당 설명에 둔다. 코드와 실제 요청 예도 쓴다.",
+          "urls": [
+            "https://qiita.com/rino_yume/items/af8d540795ac806a2931"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "첫 단락에 선행 Python 글. 파일 구성을 읽은 직후 다운로드 소스가 나오고 하단은 라이브러리 공식 문서다.",
+          "urls": [
+            "https://qiita.com/rino_yume/items/af8d540795ac806a2931"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "성능 과장보다 같은 문제를 다른 스택에 놓고 비교하는 튜토리얼 문체.",
+          "urls": [
+            "https://qiita.com/rino_yume/items/af8d540795ac806a2931"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "@rino_yume / rino yume 표시. 앞선 글을 자신의 연속 실험으로 연다. 같은 ID가 비교 글에도 보인다.",
+          "urls": [
+            "https://qiita.com/rino_yume/items/af8d540795ac806a2931"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-01 (화요일) 20:05:42 JST. UTC 2026-12-01 11:05:42. 원문 표기 또는 게시 메타데이터 2026-12-01T20:05:42+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://qiita.com/rino_yume/items/af8d540795ac806a2931"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공식 API 관측 기록에서 댓글이 0건이며 공개 글에 발언 본문이 없었다. 최초 댓글, 답글 순서·작성자 응답 시각은 확인되지 않는다.",
+          "urls": [
+            "https://qiita.com/rino_yume/items/af8d540795ac806a2931",
+            "https://qiita.com/api/v2/items?page=1&per_page=35&query=tag%3ADocker+created%3A%3E%3D2026-11-19+created%3A%3C%3D2026-12-02"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "큐 도구는 같은 앱과 작업 하나를 기준으로 자신의 설치 명령·관찰 로그를 사용한다. 작업 등록부터 진행 상태 확인까지 걸린 시간만 비교한다.",
+          "urls": [
+            "https://qiita.com/rino_yume/items/af8d540795ac806a2931"
+          ]
+        }
+      }
     },
     {
       "url": "https://qiita.com/rino_yume/items/149fe3674ce408551213",
@@ -96,7 +170,81 @@
         "stocks": 0,
         "comments": 0
       },
-      "notes": "같은 작성자가 같은 날 Python Celery·FastAPI·Redis로 작업 분리 예제를 설명했다. 구성·테스트·도해가 비슷하다."
+      "notes": "같은 작성자가 같은 날 Python Celery·FastAPI·Redis로 작업 분리 예제를 설명했다. 구성·테스트·도해가 비슷하다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "최상위 과업은 Go 사례와 같고 Python·Celery·FastAPI라는 구현 선택을 제목에 보인다.",
+          "urls": [
+            "https://qiita.com/rino_yume/items/149fe3674ce408551213"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "파일 변환이나 집계가 요청 안에서 끝나지 않아 지연과 동시 접근 문제가 생기는 설계 조건으로 연다.",
+          "urls": [
+            "https://qiita.com/rino_yume/items/149fe3674ce408551213"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Celery 역할 → Redis·작업 관계 → Compose 구동 → API·워커 → 빠른/느린 큐 → 실패·정기 실행과 조합 → 운영 한계.",
+          "urls": [
+            "https://qiita.com/rino_yume/items/149fe3674ce408551213"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "네 본문 그림은 전체 구조, 상태 생애주기, 두 큐, 작업 흐름이다. 재현 명령과 구성 목록이 설명 속에서 교차한다.",
+          "urls": [
+            "https://qiita.com/rino_yume/items/149fe3674ce408551213"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "구성 예제 다운로드를 Compose 전후의 실행 준비 구간에 둔다. 하단에 Celery 관련 공식 자료를 안내한다.",
+          "urls": [
+            "https://qiita.com/rino_yume/items/149fe3674ce408551213"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "독자가 실행 순서에 따라 조건을 하나씩 확인할 수 있도록 단계와 기술 어휘를 고정한다.",
+          "urls": [
+            "https://qiita.com/rino_yume/items/149fe3674ce408551213"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "@rino_yume / rino yume. Go 짝과 동일 공개 작성자이며 글이 제품 회사 직책을 주장하지 않는다.",
+          "urls": [
+            "https://qiita.com/rino_yume/items/149fe3674ce408551213"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-01 (화요일) 09:27:35 JST. UTC 2026-12-01 00:27:35. 원문 표기 또는 게시 메타데이터 2026-12-01T09:27:35+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://qiita.com/rino_yume/items/149fe3674ce408551213"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공식 API 관측 기록에서 댓글이 0건이며 공개 글에 발언 본문이 없었다. 최초 댓글, 답글 순서·작성자 응답 시각은 확인되지 않는다.",
+          "urls": [
+            "https://qiita.com/rino_yume/items/149fe3674ce408551213",
+            "https://qiita.com/api/v2/items?page=1&per_page=35&query=tag%3ADocker+created%3A%3E%3D2026-11-19+created%3A%3C%3D2026-12-02"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "작업 예약 서비스라면 아키텍처 도식을 실행 명령 앞에 두는 안과 뒤에 두는 안으로 재현한다. 동일한 실행 로그에서 작업 상태를 올바르게 찾는지 본다.",
+          "urls": [
+            "https://qiita.com/rino_yume/items/149fe3674ce408551213"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

@@ -85,7 +85,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "단종·색감·깊이·가격을 빠르게 비교한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6953"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "월넛 책상의 저가 라인이 없다는 큼직한 결론부터 쓴다. 원문 분류는 잡담.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6953"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "단종·색감·깊이·가격을 빠르게 비교한다. 단종, 색 차이, 규격, 가격을 좁혀 독자가 유사 대안을 추가할 수 있다. 책상이나 선반 색 선택을 바꿔야 할지 고민을 공유한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6953"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6953"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "책상이나 선반 색 선택을 바꿔야 할지 고민을 공유한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6953"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "가성비·모션데스크와 짧은 불만을 섞은 커뮤니티 말투.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6953"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임 및 익명 게시 표시이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6953"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-02 수요일 17:54:47 KST. 공개 원문의 게시 시각이다. 독자의 시간대와 노출 시점은 별개다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6953"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 31건, 모바일 원문 총수 31, 읽을 수 있었던 댓글과 답글 31건. 시간상 첫 확인 독자 반응(12월 02일 17:57 KST, 게시 약 3분 뒤)은 상판을 별도 구매해 철제 다리와 조립하는 대안 제안.시간상 첫 확인 작성자 반응은 12월 02일 18:10 KST이며 공개 목록 순서 기준이다. 공개 분 단위 시각이며 화면에서 27건이 들여쓰기 답글이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6953",
+            "https://m.dcinside.com/board/desksetup/6953"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "가구 비교 도구는 실제 길이와 폭을 색감 사진과 함께 보여 준다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6953"
+          ]
+        }
+      }
     },
     {
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6955",
@@ -105,7 +178,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "잘 세팅한 데스크탑은 인테리어 오브제라는 한 줄로 시작한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6955"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "본체 위치의 미적 의견을 강한 단어로 제시한다. 원문 분류는 잡담.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6955"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "잘 세팅한 데스크탑은 인테리어 오브제라는 한 줄로 시작한다. PC 본체를 오브제로 보는 취향 발언이다. 조회는 이쪽이 더 높다. 읽은 본문에 질문이나 링크 행동 요청은 없다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6955"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6955"
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "읽은 본문에 질문이나 링크 행동 요청은 없다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6955"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "의도적으로 짧은 단정과 구어형 문장이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6955"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임 및 익명 게시 표시이 보이며 문자·숫자 또는 기호가 섞인 표시다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6955"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-02 수요일 22:16:06 KST. 공개 원문의 게시 시각이다. 독자의 시간대와 노출 시점은 별개다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6955"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 7건, 모바일 원문 총수 7, 읽을 수 있었던 댓글과 답글 7건. 시간상 첫 확인 독자 반응(12월 02일 22:32 KST, 게시 약 16분 뒤)은 본체뿐 아니라 노트북이나 책상을 중심으로 한 구성도 좋다고 반론. 확인한 항목에서 글쓴이로 표시된 답글은 보이지 않았다. 공개 분 단위 시각이며 화면에서 0건이 들여쓰기 답글이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6955",
+            "https://m.dcinside.com/board/desksetup/6955"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "책상 제품은 미감 평가와 케이블 관리·청소 같은 검증 과업을 구분한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6955"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

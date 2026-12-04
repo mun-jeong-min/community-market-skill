@@ -90,7 +90,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "천체 촬영 준비가 힘들고 복잡하다는 맥락을 묘사한다.",
+          "urls": [
+            "https://www.clien.net/service/board/use/19293149"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "제품 종류·모델·한 달 사용을 함께 제시한다. 원문 분류는 전자기기.",
+          "urls": [
+            "https://www.clien.net/service/board/use/19293149"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "천체 촬영 준비가 힘들고 복잡하다는 맥락을 묘사한다. 도심 천체사진에서 기존 설치 부담을 꺼내고 한 달 동안 실제 찍은 이미지와 장비 맥락으로 후기를 전개했다. 시내와 근교에서 직접 찍은 결과를 마지막에 붙인다.",
+          "urls": [
+            "https://www.clien.net/service/board/use/19293149"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 11개. 글 끝에서 시내와 근교의 실사용 촬영 결과를 묶어 보여 준다.",
+          "urls": [
+            "https://www.clien.net/service/board/use/19293149"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "시내와 근교에서 직접 찍은 결과를 마지막에 붙인다.",
+          "urls": [
+            "https://www.clien.net/service/board/use/19293149"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "현장 경험과 구체 설명 위주의 긴 존댓말.",
+          "urls": [
+            "https://www.clien.net/service/board/use/19293149"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 문자·숫자 또는 기호가 섞인 표시다. 직접 사용한 기간과 천체 촬영 결과를 제시한다.",
+          "urls": [
+            "https://www.clien.net/service/board/use/19293149"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-16 월요일 12:41:12 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/use/19293149"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 44건, 열린 원문에서 읽을 수 있었던 댓글 44건. 시간상 첫 확인 독자 댓글(게시 후 55분 56초, 11월 16일 13:37:08 KST)은 구형 모델을 쓰지 못하고 있다는 경험. 첫 확인 글쓴이 댓글(게시 후 6시간 41분, 11월 16일 19:22:35 KST)은 직접 나가서 촬영해 보는 방법을 권함. 이 화면의 들여쓰기 답글 26건.",
+          "urls": [
+            "https://www.clien.net/service/board/use/19293149",
+            "https://www.clien.net/service/board/use/19293149#comment_152733550",
+            "https://www.clien.net/service/board/use/19293149#comment_152736030"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "촬영 제품이면 기간·장소·세팅 단계와 원본 결과를 함께 제공한다.",
+          "urls": [
+            "https://www.clien.net/service/board/use/19293149"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.clien.net/service/board/use/19293996",
@@ -110,7 +184,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "다른 제품 출시를 기다리다 일본에서 예약 구매한 경로를 소개한다.",
+          "urls": [
+            "https://www.clien.net/service/board/use/19293996"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "모델과 15일 사용을 명확히 한다. 원문 분류는 전자기기.",
+          "urls": [
+            "https://www.clien.net/service/board/use/19293996"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "다른 제품 출시를 기다리다 일본에서 예약 구매한 경로를 소개한다. 15일 착용과 해외 구매 및 착용 경험을 다룬다. 조회가 더 많은 쪽은 이 글이다. 디스플레이가 없는 웨어러블의 미래 형태를 개인 의견으로 제시한다.",
+          "urls": [
+            "https://www.clien.net/service/board/use/19293996"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 3개. 실구매한 기기의 디자인과 사용 결과를 설명하는 데 화면 자료를 사용한다.",
+          "urls": [
+            "https://www.clien.net/service/board/use/19293996"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "디스플레이가 없는 웨어러블의 미래 형태를 개인 의견으로 제시한다.",
+          "urls": [
+            "https://www.clien.net/service/board/use/19293996"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "구매 과정·기능·전망이 이어지는 존댓말.",
+          "urls": [
+            "https://www.clien.net/service/board/use/19293996"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 한글형다. 본문에서 스토어 예약 구매를 했다고 밝힌다.",
+          "urls": [
+            "https://www.clien.net/service/board/use/19293996"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-17 화요일 14:57:33 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/use/19293996"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 12건, 열린 원문에서 읽을 수 있었던 댓글 12건. 시간상 첫 확인 독자 댓글(게시 후 7시간 30분, 11월 17일 22:28:16 KST)은 픽셀 워치와 제품 디자인에 호감 표시. 첫 확인 글쓴이 댓글(게시 후 18시간 13분, 11월 18일 09:11:28 KST)은 제품이 아직 고칠 점과 자신의 운동 코칭 경험을 설명. 이 화면의 들여쓰기 답글 3건.",
+          "urls": [
+            "https://www.clien.net/service/board/use/19293996",
+            "https://www.clien.net/service/board/use/19293996#comment_152744084",
+            "https://www.clien.net/service/board/use/19293996#comment_152745204"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "웨어러블은 화면이나 정기 충전이 없어지는 경험과 아직 부족한 점을 함께 공개한다.",
+          "urls": [
+            "https://www.clien.net/service/board/use/19293996"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

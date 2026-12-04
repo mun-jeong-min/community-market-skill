@@ -85,7 +85,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "촬영한 사진과 기존 컬링 결과를 불러오는 기능 아이디어부터 쓴다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089675"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "커뮤니티 이름과 셀렉 도구의 다음 기능 질문 원문 분류는 일반.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089675"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "촬영한 사진과 기존 컬링 결과를 불러오는 기능 아이디어부터 쓴다. 셀렉 도구 제작자가 PC 사양의 제약과 추가 기능 질문을 드러냈다. 추천 수는 보통 글보다 낮다. 사용자 PC에서 돌릴 수 있는 기능을 무엇으로 좁힐지 묻는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089675"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089675"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "사용자 PC에서 돌릴 수 있는 기능을 무엇으로 좁힐지 묻는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089675"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "디붕이 같은 커뮤니티 호칭, 컬링 같은 작업 용어, 반말을 섞는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089675"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임 및 고정닉 아이콘이 보이며 문자·숫자 또는 기호가 섞인 표시다. 커뮤니티의 사진 워크플로를 위한 기능을 구상한 사람이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089675"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-04 금요일 11:14:10 KST. 공개 원문의 게시 시각이다. 독자의 시간대와 노출 시점은 별개다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089675"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 33건, 모바일 원문 총수 33, 읽을 수 있었던 댓글과 답글 33건. 시간상 첫 확인 독자 반응(12월 04일 11:15 KST, 게시 약 1분 뒤)은 APK로 만들어 달라는 기능·형식 요구.시간상 첫 확인 작성자 반응(12월 04일 11:15 KST, 게시 약 1분 뒤)은 그 방식은 채택하지 않겠다는 짧은 답. 공개 분 단위 시각이며 화면에서 24건이 들여쓰기 답글이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089675",
+            "https://m.dcinside.com/board/digitalpicture/2089675"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "사진 분류 툴이라면 저사양 기기의 실제 처리 속도와 원하는 작업 질문을 붙인다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089675"
+          ]
+        }
+      }
     },
     {
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089699",
@@ -105,7 +178,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "미러리스 입문 구매와 첫 개봉 실수를 짧게 적는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089699"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "박스 개봉 반응을 구하는 인사형 원문 분류는 일반.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089699"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "미러리스 입문 구매와 첫 개봉 실수를 짧게 적는다. 입문자의 개봉기와 사진 두 장이다. 추천은 높고 댓글은 낮아 반응 종류가 다르다. 당분간 지출이 빠듯하다는 감상으로 마친다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089699"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 2개. 개봉기의 제품 사진이 첫 경험에 시각 근거를 더한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089699"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "당분간 지출이 빠듯하다는 감상으로 마친다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089699"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "박스추·ㅋㅋ 같은 축하 관용구와 자조 섞인 존댓말.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089699"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임 및 멤버 아이콘이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089699"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-04 금요일 11:42:42 KST. 공개 원문의 게시 시각이다. 독자의 시간대와 노출 시점은 별개다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089699"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 5건, 모바일 원문 총수 5, 읽을 수 있었던 댓글과 답글 5건. 시간상 첫 확인 독자 반응(12월 04일 11:43 KST, 게시 약 1분 뒤)은 개봉 축하 표현과 같은 분의 이미지 반응.시간상 첫 확인 작성자 반응(12월 04일 11:44 KST, 게시 약 2분 뒤)은 DC콘 이미지 답글. 공개 분 단위 시각이며 화면에서 0건이 들여쓰기 답글이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089699",
+            "https://m.dcinside.com/board/digitalpicture/2089699"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "카메라 제품은 개봉 반응과 실제 과업의 만족을 별도로 읽는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089699"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

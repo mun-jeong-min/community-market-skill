@@ -85,7 +85,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "원문 구조화 시각과 목록 시각 대조"
+      "time_source": "원문 구조화 시각과 목록 시각 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "용량 부족으로 SSD를 추가한 과정과 슬롯을 명시한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_sw/views/189858"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "Windows 11의 드라이브 문자 변경을 문제로 쓴다. 원문 분류는 질문.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_sw/views/189858"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "용량 부족으로 SSD를 추가한 과정과 슬롯을 명시한다. 보드·두 디스크·슬롯 변경과 운영체제 부팅 상황을 읽고 답할 수 있게 설명했다. 새 드라이브에 Windows를 설치하는 방법을 요청한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_sw/views/189858"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_sw/views/189858"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "새 드라이브에 Windows를 설치하는 방법을 요청한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_sw/views/189858"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "기종과 설치 상태를 적고 감사하는 존댓말.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_sw/views/189858"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "프로필 아이콘과 공개 닉네임이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_sw/views/189858"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-23 월요일 18:56:19 KST. 게시물 구조화 시각에서 확인했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_sw/views/189858"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 10건, 열린 원문에서 읽을 수 있었던 댓글 11건. 시간상 첫 확인 독자 댓글(게시 후 2분 30초, 11월 23일 18:58:49 KST)은 기존 SSD를 뺀 상태에서 새 SSD에 설치 권장. 첫 확인 글쓴이 댓글(게시 후 9분 18초, 11월 23일 19:05:37 KST)은 교체할 때 알았더라면 좋았을 것이라고 답함. 이 화면의 들여쓰기 답글 7건.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_sw/views/189858",
+            "https://quasarzone.com/bbs/qf_sw/views/189858#comment189859cider",
+            "https://quasarzone.com/bbs/qf_sw/views/189858#comment189860"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "설치 지원 제품은 기존 디스크 유무를 고정하고 실제 VM에서 동일 과정을 보여 준다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_sw/views/189858"
+          ]
+        }
+      }
     },
     {
       "url": "https://quasarzone.com/bbs/qf_sw/views/189850",
@@ -105,7 +179,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "원문 구조화 시각과 목록 시각 대조"
+      "time_source": "원문 구조화 시각과 목록 시각 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "남아 있는 옵션을 세 개로 정리한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_sw/views/189850"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "개인 설정의 Windows 추천이 사라졌다는 UI 증상을 제목에 쓴다. 원문 분류는 질문.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_sw/views/189850"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "남아 있는 옵션을 세 개로 정리한다. 개인설정 메뉴에서 사라진 항목과 남아 있는 선택지를 짧게 알렸다. 해당 메뉴 동작을 아는 사람이 있는지 묻는다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_sw/views/189850"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_sw/views/189850"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "해당 메뉴 동작을 아는 사람이 있는지 묻는다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_sw/views/189850"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "설명과 질문이 짧은 기술 용어 중심.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_sw/views/189850"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "프로필 아이콘과 공개 닉네임이 보이며 영문형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_sw/views/189850"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-23 월요일 11:28:30 KST. 게시물 구조화 시각에서 확인했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_sw/views/189850"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 3건, 열린 원문에서 읽을 수 있었던 댓글 3건. 시간상 첫 확인 독자 댓글(게시 후 10분 39초, 11월 23일 11:39:09 KST)은 Windows 정품 인증 상태가 원인일 수 있다고 제안. 첫 확인 글쓴이 댓글(게시 후 50분 1초, 11월 23일 12:18:31 KST)은 자신의 시스템은 활성화라고 답하며 기다리겠다고 함. 이 화면의 들여쓰기 답글 1건.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_sw/views/189850",
+            "https://quasarzone.com/bbs/qf_sw/views/189850#comment189851",
+            "https://quasarzone.com/bbs/qf_sw/views/189850#comment189852"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "Windows 유틸리티는 제품 버전과 UI 설정 변경 결과를 두 화면으로 비교한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_sw/views/189850"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

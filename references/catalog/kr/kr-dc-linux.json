@@ -85,7 +85,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "not_present",
+          "note": "확인한 본문에서 설명 문장은 보이지 않는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10552"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "운영체제에 대한 축약과 커뮤니티식 감탄으로 호기심을 만든다. 원문 분류는 일반.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10552"
+          ]
+        },
+        "body_structure": {
+          "status": "not_visible",
+          "note": "확인한 본문에서 설명 문장은 보이지 않는다. 세 장의 이미지 중심 글이다. 화면의 상세 내용은 텍스트로 확인하기 어려웠다. 명시적 질문·링크 요청을 텍스트에서 확인하지 못했다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10552"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 3개.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10552"
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "명시적 질문·링크 요청을 텍스트에서 확인하지 못했다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10552"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "제목은 짧은 감탄. 본문 말투는 판단하지 않는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10552"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임 및 고정닉 아이콘이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10552"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-01 화요일 17:52:46 KST. 공개 원문의 게시 시각이다. 독자의 시간대와 노출 시점은 별개다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10552"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 13건, 모바일 원문 총수 13, 읽을 수 있었던 댓글과 답글 13건. 시간상 첫 확인 독자 반응(12월 01일 18:04 KST, 게시 약 12분 뒤)은 디스크 정리에서 미리보기 사진을 없애는 방법을 묻고, 같은 분에 DC콘 반응도 보인다.시간상 첫 확인 작성자 반응(12월 01일 18:12 KST, 게시 약 20분 뒤)은 원본을 지워도 미리보기 캐시가 남는다는 문제를 설명. 공개 분 단위 시각이며 화면에서 7건이 들여쓰기 답글이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10552",
+            "https://m.dcinside.com/board/linux/10552"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "리눅스 제품은 반응형 짤과 실제 동작 증거를 별개로 평가한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10552"
+          ]
+        }
+      }
     },
     {
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10554",
@@ -105,7 +178,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "원하는 게 보안 업데이트만의 자동화라고 쓴다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10554"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "명령 이름과 Mint 환경을 앞세운 도움 요청 원문 분류는 일반.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10554"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "원하는 게 보안 업데이트만의 자동화라고 쓴다. 민트에서 보안 업데이트만 자동화하려는 목표가 뚜렷한 짧은 질문이다. 검색 후에도 찾지 못했다고 하고 구성 방법을 제목에서 묻는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10554"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10554"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "검색 후에도 찾지 못했다고 하고 구성 방법을 제목에서 묻는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10554"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "명령 이름과 구어체를 붙인 짧은 반말.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10554"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임 및 익명 게시 표시이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10554"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-01 화요일 20:39:30 KST. 공개 원문의 게시 시각이다. 독자의 시간대와 노출 시점은 별개다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10554"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 2건, 모바일 원문 총수 2, 읽을 수 있었던 댓글과 답글 2건. 시간상 첫 확인 독자 반응(12월 01일 20:59 KST, 게시 약 20분 뒤)은 Mint 업데이트 도구를 주기 실행하는 방법과 공개 문서를 같이 제시. 확인한 항목에서 글쓴이로 표시된 답글은 보이지 않았다. 공개 분 단위 시각이며 화면에서 1건이 들여쓰기 답글이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10554",
+            "https://m.dcinside.com/board/linux/10554"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "자동화 제품은 배포판과 대상 작업, 기대 로그를 한 화면에 둔다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=linux&no=10554"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

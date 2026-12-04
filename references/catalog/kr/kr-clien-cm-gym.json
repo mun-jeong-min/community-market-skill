@@ -84,7 +84,81 @@
         "video_or_embed": 0,
         "outbound_links": 1
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "공개 본문 첫 내용은 YouTube 라이브 링크다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_gym/19027621"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "종목명 뒤에 수치와 완료를 붙인 기록형 원문 분류는 운동일지.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_gym/19027621"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 본문 첫 내용은 YouTube 라이브 링크다. 누적 도전 수치와 방송 링크의 조합이다. 본문은 링크 중심이다. 라이브에서 성과를 직접 확인할 수 있다. 별도의 본문 질문은 보이지 않는다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_gym/19027621"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 1개, 외부 링크 1개. YouTube 라이브 URL이 본문의 첫 자료다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_gym/19027621"
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "라이브에서 성과를 직접 확인할 수 있다. 별도의 본문 질문은 보이지 않는다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_gym/19027621"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "제목만 매우 짧은 운동 공동체 기록체다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_gym/19027621"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_gym/19027621"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2025-07-20 일요일 23:19:43 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_gym/19027621"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 3건, 열린 원문에서 읽을 수 있었던 댓글 3건. 시간상 첫 확인 독자 댓글(게시 후 13시간 54분, 07월 21일 13:13:45 KST)은 오랜만이라고 인사하고 응원. 첫 확인 글쓴이 댓글(게시 후 6일 0시간, 07월 26일 23:27:11 KST)은 같은 응원으로 화답. 이 화면의 들여쓰기 답글 1건.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_gym/19027621",
+            "https://www.clien.net/service/board/cm_gym/19027621#comment_150167249",
+            "https://www.clien.net/service/board/cm_gym/19027621#comment_150201946"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "운동 기록 앱이면 완료 단위를 명확히 읽히게 하고 원본 기록 증거를 둔다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_gym/19027621"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.clien.net/service/board/cm_gym/19027925",
@@ -104,7 +178,79 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "주말에 시간이 덜 촉박했다는 느낌으로 시작해 30분 차이를 적는다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_gym/19027925"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "여러 날짜만 적는 운동 일지형 원문 분류는 운동일지.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_gym/19027925"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "주말에 시간이 덜 촉박했다는 느낌으로 시작해 30분 차이를 적는다. 목표 중량, 선택한 종목, 루틴 변경의 이유를 다룬 연속 기록이다. 세트 구성과 중량을 높일지 부상 때문에 고민한다고 남긴다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_gym/19027925"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 3개.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_gym/19027925"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "세트 구성과 중량을 높일지 부상 때문에 고민한다고 남긴다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_gym/19027925"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "일상적인 존댓말과 운동 세트 약식을 섞는다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_gym/19027925"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 영문형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_gym/19027925"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2025-07-21 월요일 13:19:39 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_gym/19027925"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "관측한 화면에 댓글 합계가 0건으로 표시됐고 읽을 본문이 없었다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_gym/19027925"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "루틴 앱이면 시각과 부상 예방 제약을 고정한 기록 한 주 요약을 보여 준다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_gym/19027925"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

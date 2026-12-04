@@ -85,7 +85,94 @@
       "metrics": {
         "bookmarks": 173
       },
-      "notes": "오랫동안 방치한 서버와 웹사이트를 다시 다루는 장면을 보여 주며 AI 도구가 서버 관리에 쓰이는 과정을 소개한다."
+      "notes": "오랫동안 방치한 서버와 웹사이트를 다시 다루는 장면을 보여 주며 AI 도구가 서버 관리에 쓰이는 과정을 소개한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "유행 AI 도구 이름과 방치 사이트를 한 문장에 묶어 오래된 구체 문제를 먼저 보여 준다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/blog.hamachiya.jp/entry/muse",
+            "https://blog.hamachiya.jp/entry/muse"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "「こんにちはこんにちは！！」로 시작하고 뉴스 확인 등 떠도는 사용 예를 언급한 뒤 수년 전 만든 본인의 웹사이트를 꺼낸다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/blog.hamachiya.jp/entry/muse",
+            "https://blog.hamachiya.jp/entry/muse"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "방치 사이트 상황 → 도구의 자체 VM과 실제 관리 사례 → 서버 통합 → 안전에 관한 우려와 점검·백업 우선 선택 → DOOM 부록 → 서비스 및 초대 정보 순이다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/blog.hamachiya.jp/entry/muse",
+            "https://blog.hamachiya.jp/entry/muse"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 후반 부록에서 DOOM 실행 경험의 X 게시물을 배치한다. 뒤쪽 서비스 안내 부분에는 Muse 아바타 이미지가 있으며 방치 사이트가 정리되는 전후 화면은 원문에서 확인되지 않는다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/blog.hamachiya.jp/entry/muse",
+            "https://blog.hamachiya.jp/entry/muse"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "맨 뒤 「Museはこちら」 아래에 가입 링크와 선착순 초대 코드, 입력 기한 및 혜택을 명시한다. 코드는 카탈로그에서 재사용하지 않는다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/blog.hamachiya.jp/entry/muse",
+            "https://blog.hamachiya.jp/entry/muse"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "「ぼく」「＞＜」와 「ほら」의 체험 구어를 사용한다. 운영 작업의 설명과 엉뚱한 DOOM 부록의 온도 차가 크다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/blog.hamachiya.jp/entry/muse",
+            "https://blog.hamachiya.jp/entry/muse"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "원문 표기는 Hamachiya2다. 동일 표시 계정의 Hatena 댓글에는 「オーナー」 표기가 있고 약 7년 만에 직접 쓴 글이라는 자기 진술이 있다. 제품사 근무 여부는 보이지 않는다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/blog.hamachiya.jp/entry/muse",
+            "https://blog.hamachiya.jp/entry/muse",
+            "https://b.hatena.ne.jp/entry/4796689242976310178/comment/Hamachiya2"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-02 (수요일) 17:05:53 JST. UTC 2026-12-02 08:05:53. 원문 표기 또는 게시 메타데이터 2026-12-02T08:05:53Z. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다. Hatena 카테고리 엔트리에는 2026-12-02 17:55로 표기되었다. 원문과 카테고리 표기는 따로 기록한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/blog.hamachiya.jp/entry/muse",
+            "https://blog.hamachiya.jp/entry/muse",
+            "https://b.hatena.ne.jp/entrylist/it"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 페이지 댓글 27개 표시, HTML에서 고유 댓글 27개 확인. 인기순 정렬과 구분해 공개 댓글 datePublished를 시간순으로 재정렬했다. 관측 최초는 Hamachiya2 (오너), 2026-12-02 17:55:58 JST, 게시 후 50분. 첫 오너 외 반응 12-02 19:29:22 JST, 게시 후 2시간 23분. 답글 스레드 형태의 작성자 후속 반응은 보이지 않는다. 첫 댓글은 작성자의 등록이다. 첫 독립 댓글은 복귀를 반겼고 그 뒤 DOOM과 별도의 추천 코드, 방치 운영, 광고에 관한 반응이 섞였다. 개별 댓글의 시간 순서는 글에 직접 달린 연속 답글을 의미하지 않는다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/blog.hamachiya.jp/entry/muse",
+            "https://b.hatena.ne.jp/entry/4796689242976310178/comment/Hamachiya2",
+            "https://b.hatena.ne.jp/entry/4796689242976310178/comment/kimu-u171",
+            "https://b.hatena.ne.jp/entry/4796689242976310178/comment/shoechang",
+            "https://b.hatena.ne.jp/entry/4796689242976310178/comment/north_korea"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "개인 사이트 관리 도구라면 첫 장면에 갱신비는 내면서 내용은 오래 보지 않은 실제 상황을 배치한다. 테스트 전용 사이트의 읽기 전용 재고 요약으로 효용을 증명하고 관계 공개 및 접근 범위 자료를 CTA와 함께 둔다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/blog.hamachiya.jp/entry/muse"
+          ]
+        }
+      }
     },
     {
       "url": "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/ai-speed-failures-engineer-value",
@@ -97,7 +184,92 @@
       "metrics": {
         "bookmarks": 18
       },
-      "notes": "AI로 구현 속도가 빨라졌지만 조직의 방식이 따라가지 못한 실패를 회사 개발 블로그에서 회고한다."
+      "notes": "AI로 구현 속도가 빨라졌지만 조직의 방식이 따라가지 못한 실패를 회사 개발 블로그에서 회고한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "AI가 빨라진 것보다 기존 작업 방식이 따라가지 못했다는 실패를 제목에 넣고, 엔지니어 역할이라는 결론의 질문을 연결한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/ai-speed-failures-engineer-value",
+            "https://tech.speee.jp/entry/ai-speed-failures-engineer-value"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Advent Calendar 4일차 안내와 전날 글 링크 뒤에 소속·입사 배경을 밝히고 팀이 겪은 세 실패를 공유한다고 약속한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/ai-speed-failures-engineer-value",
+            "https://tech.speee.jp/entry/ai-speed-failures-engineer-value"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "현장 이해 부족·리뷰 과부하·설계 기준 부재의 세 실패 → 기반을 마련해 리뷰와 운영을 줄인 변화 → 설명 책임 및 전략과 맞춘 기반 조성 → 개인 결론 → 채용 링크 순이다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/ai-speed-failures-engineer-value",
+            "https://tech.speee.jp/entry/ai-speed-failures-engineer-value"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "목차와 번호가 구조를 드러내며 원문 본문에 이미지·동영상·임베드 미디어는 없다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/ai-speed-failures-engineer-value",
+            "https://tech.speee.jp/entry/ai-speed-failures-engineer-value"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "상단은 연재 목차와 전날 글로 이어지고, 마지막 회사 채용 블록에 신입 전형·커리어 면담·직군 목록을 제공한다. 실패 사례 사이에 체험판 CTA는 없다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/ai-speed-failures-engineer-value",
+            "https://tech.speee.jp/entry/ai-speed-failures-engineer-value"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "「私たちのチーム」「私なり」로 경험 범위를 밝히고 실패를 ①·②·③으로 분리하는 회고 문체다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/ai-speed-failures-engineer-value",
+            "https://tech.speee.jp/entry/ai-speed-failures-engineer-value"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "계정 yuichiro-hayashizaki, 본문에서 Speee 부동산 DX 부서 엔지니어 林崎라고 밝히며 2023년에 신입 입사했다고 설명한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/ai-speed-failures-engineer-value",
+            "https://tech.speee.jp/entry/ai-speed-failures-engineer-value"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-04 (금요일) 11:30:00 JST. UTC 2026-12-04 02:30:00. 원문 표기 또는 게시 메타데이터 2026-12-04T02:30:00Z. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다. Hatena 카테고리 엔트리에는 2026-12-04 11:31로 표기되었다. 원문과 카테고리 표기는 따로 기록한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/ai-speed-failures-engineer-value",
+            "https://tech.speee.jp/entry/ai-speed-failures-engineer-value",
+            "https://b.hatena.ne.jp/entrylist/it"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 페이지 댓글 3개 표시, HTML에서 고유 댓글 3개 확인. 인기순 정렬과 구분해 공개 댓글 datePublished를 시간순으로 재정렬했다. 관측 최초는 nguyen-oi (오너 표시 없는 계정), 2026-12-04 11:35:48 JST, 게시 후 5분. 확보한 Hatena 공개 댓글에 오너 표기나 원문 작성자의 답글은 보이지 않는다. 먼저 독자가 AI가 양산한 PR에 리뷰가 밀리는 경험을 공감했다. 이어 변화에 대응하는 법에 관한 코멘트, 잘 된 회고라는 평가가 붙었다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/ai-speed-failures-engineer-value",
+            "https://b.hatena.ne.jp/entry/4796769643707117666/comment/nguyen-oi",
+            "https://b.hatena.ne.jp/entry/4796769643707117666/comment/kenzy_n",
+            "https://b.hatena.ne.jp/entry/4796769643707117666/comment/chiroruxx"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "개발 리뷰 도구라면 먼저 팀에서 실제 막힌 세 지점을 쓰고 각 단계의 검토량·병합 지연·예외 처리 조건을 권한을 받은 범위에서 공개한다. 자사 차별점은 실패 회고 뒤 워크플로 안에서 근거와 함께 제시한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/ai-speed-failures-engineer-value"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

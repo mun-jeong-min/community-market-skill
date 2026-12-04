@@ -85,7 +85,82 @@
       "group": "high",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "2년 사용한 기종, 지문 인식과 배터리 문제, 대안 기종과 본체 색상까지 구매 의사결정에 필요한 맥락을 같이 적었다. 관측 주제 경로: スマートフォン・携帯電話 > シャープ > AQUOS sense10 SH-M33 128GB SIMフリー"
+      "notes": "2년 사용한 기종, 지문 인식과 배터리 문제, 대안 기종과 본체 색상까지 구매 의사결정에 필요한 맥락을 같이 적었다. 관측 주제 경로: スマートフォン・携帯電話 > シャープ > AQUOS sense10 SH-M33 128GB SIMフリー",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "기종 두 가지의 비교와 본체 색상이라는 사양·취향 문제를 함께 건다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000049329/SortID=26594094/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "2년 된 SIM 프리 SENSE9의 배터리와 지문 인식 실패를 기기 변경 이유로 제시한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000049329/SortID=26594094/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "기존 단말·불편 → 새 단말을 선택할 구체 조건 → 색상과 실제 사용 의견 → 게시판의 재사용 답변.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000049329/SortID=26594094/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "작성자 원문에 직접 첨부한 이미지나 동영상이 보이지 않는다. 본문의 텍스트 조건과 독자가 뒤에 올린 자료는 분리했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000049329/SortID=26594094/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "원문 링크 없이 기종 비교와 색상 판단을 도움받으려 한다. 첫 공식 스펙 링크는 초기 댓글에서 나온다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000049329/SortID=26594094/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "일상 구매의 불편을 서술하면서 제품명을 정확히 쓰고 결정 조건을 좁힌다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000049329/SortID=26594094/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 ダーイソーン와 スレ主 배지가 첫 게시물에 보인다. SIM 프리 SENSE9의 약 2년 사용자라고 밝혔다. 이후 중고 구매와 예산을 추가했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000049329/SortID=26594094/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-11-30 (월요일) 12:41 JST. UTC 2026-11-30 03:41. 원문 표기 또는 게시 메타데이터 2026-11-30T12:41+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000049329/SortID=26594094/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 원문 페이지의 답글 11건. 첫 표시 답글 11월 30일 12:50 JST (게시 후 9분). 첫 스레드 작성자 후속 11월 30일 23:49 JST. 첫 답은 두께 및 발열의 가능성을 추정했고 뒤이어 공식 사양과 검색어가 제안됐다. 작성자는 밤에 구매처와 예산·모델로 질문을 좁혔고 마지막엔 보증이 있는 유통사가 거론됐다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000049329/SortID=26594094/",
+            "https://bbs.kakaku.com/bbs/J0000049329/SortID=26594094/#26594099",
+            "https://bbs.kakaku.com/bbs/J0000049329/SortID=26594094/#26594494"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "기기 옮기기 제품은 실제 구형과 새 기종에서 처음 열리지 않는 순간을 보여주고 데이터 종류별 이전 상태를 제시한다. 이전 계획 저장과 완료를 잰다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000049329/SortID=26594094/"
+          ]
+        }
+      }
     },
     {
       "url": "https://bbs.kakaku.com/bbs/J0000050391/SortID=26594383/",
@@ -98,7 +173,82 @@
       "group": "ordinary",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "구매 대상 기종과 본인의 UQ 회선, 기존 Galaxy의 데이터 이전을 지정해 호환성을 묻는다. 관측 주제 경로: スマートフォン・携帯電話 > NOTHING > Phone (4a) Pro 楽天モバイル"
+      "notes": "구매 대상 기종과 본인의 UQ 회선, 기존 Galaxy의 데이터 이전을 지정해 호환성을 묻는다. 관측 주제 경로: スマートフォン・携帯電話 > NOTHING > Phone (4a) Pro 楽天モバイル",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "구매를 밀어 달라는 공감형 제목. 구체 기기는 하위 제품 게시판 및 본문에서 확인한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000050391/SortID=26594383/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "현재 UQ 회선으로 사려는 기기라고 적고 독자가 답할 질문이 몇 개라고 예고한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000050391/SortID=26594383/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "구매 의사 → 회선 지원 → Galaxy A53에서 데이터 옮기기와 본인 우려 → 조언 요청.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000050391/SortID=26594383/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "작성자 원문에 직접 첨부한 이미지나 동영상이 보이지 않는다. 본문의 텍스트 조건과 독자가 뒤에 올린 자료는 분리했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000050391/SortID=26594383/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "링크나 직접 판매 없이 기기를 살지 판단할 질문을 항목으로 둔다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000050391/SortID=26594383/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "정중한 인사와 ○ 항목으로 구매 전 불확실성을 짧게 분리한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000050391/SortID=26594383/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 仙台一郎와 スレ主 배지가 첫 게시물에 보인다. UQ 회선·Galaxy A53 사용자이며 다음 기기 구매 예정.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000050391/SortID=26594383/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-11-30 (월요일) 20:41 JST. UTC 2026-11-30 11:41. 원문 표기 또는 게시 메타데이터 2026-11-30T20:41+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000050391/SortID=26594383/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 원문 페이지의 답글 4건. 첫 표시 답글 11월 30일 20:46 JST (게시 후 5분). 첫 스레드 작성자 후속 11월 30일 22:03 JST. 첫 답이 UQ 주요 밴드와 이전을 설명했고 다음 답은 그대로 복제되지 않을 항목을 짚었다. 작성자가 같은 밤 두 차례 고맙다며 구매 의사를 밝혔다. 실제 구매는 확인되지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000050391/SortID=26594383/",
+            "https://bbs.kakaku.com/bbs/J0000050391/SortID=26594383/#26594389",
+            "https://bbs.kakaku.com/bbs/J0000050391/SortID=26594383/#26594439"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "통신 지원 앱에 이전할 수 있는 항목과 따로 옮길 항목을 먼저 묻는 화면을 붙인다. 사용자가 실제 옮기기 전에 어떤 사전 준비를 선택하는지 본다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000050391/SortID=26594383/"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

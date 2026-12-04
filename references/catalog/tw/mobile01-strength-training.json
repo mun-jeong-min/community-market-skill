@@ -103,7 +103,147 @@
       "metrics": {
         "replies": 18
       },
-      "notes": "이동 거리와 장비의 인프라 조건을 대치시켜 독자가 실제 이동성을 설명하도록 한다."
+      "notes": "이동 거리와 장비의 인프라 조건을 대치시켜 독자가 실제 이동성을 설명하도록 한다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「健身房是不是離家近，比設備豪華更重要？」. 질문형 어미로 독자 응답을 열어 둔다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7305853"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 제목 다음에 본문이 이어진다. 초반에 독자가 먼저 알게 되는 것은 해결하지 못한 제한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7305853"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 10개. 이동 거리와 장비의 인프라 조건을 대치시켜 독자가 실제 이동성을 설명하도록 한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7305853"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 직접 첨부된 이미지 표식이나 외부 미디어 링크를 확인하지 못했다. 댓글과 사이트 프로필 이미지는 세지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7305853"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 후반에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7305853"
+          ],
+          "text_request_positions": [
+            "후반"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7305853"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자·숫자 조합 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7305853"
+          ],
+          "display_style": "라틴 문자·숫자 조합 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-10-07 13:26 (달력 표기 기준 수요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7305853"
+          ],
+          "published_display": "2026-10-07 13:26",
+          "utc_offset": null,
+          "calendar_weekday": "수요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 8건 중 가장 낮은 표시 번호 #2 2026-10-07 14:13. 화면 시계 기준 발행 후 47분이다. 관측 저장된 공개 답글수 18개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 비교 조건과 결과·개인 사용 조건의 사례·가격·비용다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7305853"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-10-07 14:13",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "비교 조건과 결과"
+              ],
+              "elapsed_display_minutes": 47
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-10-07 14:59",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "가격·비용",
+                "개인 사용 조건의 사례"
+              ],
+              "elapsed_display_minutes": 93
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-10-07 16:30",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "비교 조건과 결과"
+              ],
+              "elapsed_display_minutes": 184
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-10-07 17:06",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 220
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-10-07 18:44",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "가격·비용",
+                "개인 사용 조건의 사례",
+                "비교 조건과 결과"
+              ],
+              "elapsed_display_minutes": 318
+            },
+            {
+              "display_id": "#7",
+              "site_display_time": "2026-10-07 19:12",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "개인 사용 조건의 사례"
+              ],
+              "elapsed_display_minutes": 346
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "운동 일정 제품이라면 실제 같은 주별 달력에서 ‘離家近，比器材多更容易去嗎？’ 2안의 시간·비용 트레이드오프를 보여 주고 의도한 일주일 횟수의 실현 가능성 판단을 측정한다. 이 사례의 질문 방식에서 한 가지 조건을 취한다. 같은 과업에서 제목으로 묻는 안과 끝에 묻는 안을 만들어 명확한 답의 비율을 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7305853"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=697&t=7309739",
@@ -116,7 +256,135 @@
       "metrics": {
         "replies": 15
       },
-      "notes": "시설 유지·가격의 선택지에 집중한 이웃형 질문이다. 시간대별 출석 관찰은 제공하지 않는다."
+      "notes": "시설 유지·가격의 선택지에 집중한 이웃형 질문이다. 시간대별 출석 관찰은 제공하지 않는다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「健身房選擇要穩定還是便宜好?」. 질문형 어미로 독자 응답을 열어 둔다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7309739"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 제목 다음에 본문이 이어진다. 초반에 독자가 먼저 알게 되는 것은 구입·교체의 이유다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7309739"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 12개. 시설 유지·가격의 선택지에 집중한 이웃형 질문이다. 시간대별 출석 관찰은 제공하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7309739"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 직접 첨부된 이미지 표식이나 외부 미디어 링크를 확인하지 못했다. 댓글과 사이트 프로필 이미지는 세지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7309739"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "제목의 질문이 독자 응답을 여는 역할을 한다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7309739"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7309739"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7309739"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-10-22 11:57 (달력 표기 기준 목요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7309739"
+          ],
+          "published_display": "2026-10-22 11:57",
+          "utc_offset": null,
+          "calendar_weekday": "목요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 9건 중 가장 낮은 표시 번호 #2 2026-10-22 12:16. 화면 시계 기준 발행 후 19분이다. 관측 저장된 공개 답글수 15개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 가격·비용·추가 설명 질문·문제·반례 보고·공감·감사다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7309739"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-10-22 12:16",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "가격·비용"
+              ],
+              "elapsed_display_minutes": 19
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-10-22 13:06",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 69
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-10-22 15:24",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 207
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-10-22 16:03",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "공감·감사"
+              ],
+              "elapsed_display_minutes": 246
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-10-22 16:46",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 289
+            },
+            {
+              "display_id": "#7",
+              "site_display_time": "2026-10-22 17:13",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 316
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "운동 일정 제품이라면 실제 같은 주별 달력에서 ‘離家近，比器材多更容易去嗎？’ 2안의 시간·비용 트레이드오프를 보여 주고 의도한 일주일 횟수의 실현 가능성 판단을 측정한다. 이 사례처럼 짧은 서술과 과업 단계형 중 한 가지 변수만 바꿔 같은 제품·독자에서 검증한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7309739"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=697&t=7307336",
@@ -131,7 +399,138 @@
       },
       "notes": "워밍업 세트를 처음 배우고 본인의 루틴에 적용한 경험 뒤에 다른 이용자의 습관을 묻는다.",
       "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=697",
-      "metrics_source_freshness": "today"
+      "metrics_source_freshness": "today",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「重訓前會做暖身組嗎？」. 질문형 어미로 독자 응답을 열어 둔다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7307336"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "혼자 운동할 때 하던 준비 방식과 최근 코칭에서 배운 가벼운 워밍업 세트를 대비한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7307336"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "이전 습관 → 첫 수업의 어깨 운동 준비 → 체감 변화 → 다른 이용자의 준비 루틴을 묻는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7307336"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 직접 첨부된 이미지 표식이나 외부 미디어 링크를 확인하지 못했다. 댓글과 사이트 프로필 이미지는 세지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7307336"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "제목의 질문이 독자 응답을 여는 역할을 한다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7307336"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7307336"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7307336"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-10-13 15:56 (달력 표기 기준 화요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 today.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7307336",
+            "https://www.mobile01.com/topiclist.php?f=697"
+          ],
+          "published_display": "2026-10-13 15:56",
+          "utc_offset": null,
+          "calendar_weekday": "화요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 9건 중 가장 낮은 표시 번호 #2 2026-10-13 16:08. 화면 시계 기준 발행 후 12분이다. 관측 저장된 공개 답글수 19개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문·대안·다음 행동 제안·비교 조건과 결과다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. #2·#3은 가벼운 준비 동작의 필요, #4는 프리웨이트 초보자에서 몸의 느낌이 선명하다는 경험을 설명했다. 부상 예방의 인과 근거는 아니다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7307336"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-10-13 16:08",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "대안·다음 행동 제안"
+              ],
+              "elapsed_display_minutes": 12
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-10-13 16:31",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ],
+              "elapsed_display_minutes": 35
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-10-13 16:31",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 35
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-10-13 18:12",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "비교 조건과 결과"
+              ],
+              "elapsed_display_minutes": 136
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-10-13 18:20",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 144
+            },
+            {
+              "display_id": "#7",
+              "site_display_time": "2026-10-14 10:43",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 1127
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "운동 기록 제품에서는 주 운동 전에 기록한 별도 준비 세트의 누락을 검증한다. 전문가 안전 안내가 없는 실제 훈련 처방을 제시하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7307336"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=697&t=7315444",
@@ -146,7 +545,168 @@
       },
       "notes": "수업의 스트레칭 루틴과 혼자 할 때 자주 빼 먹는 행동 차이를 밝히고, 전후 중 우선순위를 묻는다.",
       "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=697",
-      "metrics_source_freshness": "today"
+      "metrics_source_freshness": "today",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「運動前後的伸展哪個比較重要」. 본문의 주제를 제목에서 직접 명시한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7315444"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "친구와 운동할 때 앞뒤 스트레칭의 중요도가 다르다는 말을 듣고 자율 운동에서는 끝 동작을 빼먹는다고 말한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7315444"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "친구의 조언 → 수업·혼자 운동 차이 → 운동 전후 중 무엇을 하는지 묻는 1인칭 비교다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7315444"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 직접 첨부된 이미지 표식이나 외부 미디어 링크를 확인하지 못했다. 댓글과 사이트 프로필 이미지는 세지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7315444"
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7315444"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7315444"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7315444"
+          ],
+          "display_style": "라틴 문자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-12 20:12 (달력 표기 기준 목요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 today.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7315444",
+            "https://www.mobile01.com/topiclist.php?f=697"
+          ],
+          "published_display": "2026-11-12 20:12",
+          "utc_offset": null,
+          "calendar_weekday": "목요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 8건 중 가장 낮은 표시 번호 #2 2026-11-14 1:02. 화면 시계 기준 발행 후 28시간 50분이다. 관측 저장된 공개 답글수 9개.  같은 작성자 배지가 확인된 회신 5건을 열람했다. 확인한 회신에서 나타나는 주제는 비교 조건과 결과·개인 사용 조건의 사례다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. #2는 앞 부분만 하고 싶은 상황, #3은 앞뒤 모두 하는 빈도, #4는 체육관의 분 단위 요금 구조 같은 생활 제약을 보탰다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7315444"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-14 1:02",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "비교 조건과 결과"
+              ],
+              "elapsed_display_minutes": 1730,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-11-18 21:24",
+                  "themes": []
+                }
+              ]
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-14 12:14",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 2402,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-11-18 21:24",
+                  "themes": []
+                }
+              ]
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-11-14 16:45",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "개인 사용 조건의 사례"
+              ],
+              "elapsed_display_minutes": 2673,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-11-18 21:25",
+                  "themes": []
+                }
+              ]
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-11-17 12:36",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "비교 조건과 결과"
+              ],
+              "elapsed_display_minutes": 6744,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-11-18 21:25",
+                  "themes": []
+                }
+              ]
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-11-17 16:33",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 6981
+            },
+            {
+              "display_id": "#7",
+              "site_display_time": "2026-11-17 17:28",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 7036,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-11-18 21:25",
+                  "themes": []
+                }
+              ]
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "운동 앱이면 시간제 시설과 월회원이라는 제약을 고정하고 ‘준비/정리’ 체크 방식 두 안을 비교한다. 루틴 완성과 기술 지침 이해를 분리한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=697&t=7315444"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

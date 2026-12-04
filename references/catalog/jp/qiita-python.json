@@ -81,7 +81,81 @@
         "stocks": 0,
         "comments": 0
       },
-      "notes": "학제 게임을 만든 장면으로 시작해 사진에서 그림 영역을 떼는 OpenCV와 의미를 읽는 Gemini의 역할을 나눴다. 코드 블록을 여러 단계로 제공한다."
+      "notes": "학제 게임을 만든 장면으로 시작해 사진에서 그림 영역을 떼는 OpenCV와 의미를 읽는 Gemini의 역할을 나눴다. 코드 블록을 여러 단계로 제공한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "학제에서 만든 그림 레이스라는 구체 제작 배경과 이미지 문제라는 좁은 기술 범위를 결합한다.",
+          "urls": [
+            "https://qiita.com/minmmmin/items/9be91891236901b668de"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "두 Advent Calendar Day 2와 자기 인사 뒤 학교 동아리 게임 경험을 놓고 이미지 처리 설명을 예고한다.",
+          "urls": [
+            "https://qiita.com/minmmmin/items/9be91891236901b668de"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "게임의 입력·결과 → 외부 모델만 쓰지 않은 이유 → OpenCV와 Gemini 분리 → 잘라내기·대비·투명 배경 → 사례와 다음 연재.",
+          "urls": [
+            "https://qiita.com/minmmmin/items/9be91891236901b668de"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "첫 게임 설명부터 그림 원본, 화면, 단계별 변환의 예와 후반 동아리 제작 샘플을 배치한다. 중간의 실행 코드와 같은 입력을 따라가도록 배치했다.",
+          "urls": [
+            "https://qiita.com/minmmmin/items/9be91891236901b668de"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "첫머리는 두 행사 링크. 초반 화면 사례 중에 재현 GitHub와 소셜 자료. 말미에 다음 연재를 안내하며 구매 CTA는 확인되지 않는다.",
+          "urls": [
+            "https://qiita.com/minmmmin/items/9be91891236901b668de"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "일상적 팀 경험과 웃음을 쓰되 처리 규칙과 실패 상황을 자세히 설명하는 동료 개발기.",
+          "urls": [
+            "https://qiita.com/minmmmin/items/9be91891236901b668de"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "@minmmmin과 실제 과업을 수행한 동아리 소속 표기. 본문에서 min, 동아리 팀과 학제 프로젝트라고 밝힌다.",
+          "urls": [
+            "https://qiita.com/minmmmin/items/9be91891236901b668de"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-02 (수요일) 15:32:27 JST. UTC 2026-12-02 06:32:27. 원문 표기 또는 게시 메타데이터 2026-12-02T15:32:27+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://qiita.com/minmmmin/items/9be91891236901b668de"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공식 API 관측 기록에서 댓글이 0건이며 공개 글에 발언 본문이 없었다. 최초 댓글, 답글 순서·작성자 응답 시각은 확인되지 않는다.",
+          "urls": [
+            "https://qiita.com/minmmmin/items/9be91891236901b668de",
+            "https://qiita.com/api/v2/items?page=1&per_page=35&query=tag%3APython+created%3A%3E%3D2026-11-19+created%3A%3C%3D2026-12-02"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "사진 분류 도구라면 실제로 어려운 입력과 단계별 표시 결과를 재현 가능한 데이터로 보여준다. 실패 이미지에 맞는 처리 단계를 고르는 비율을 본다.",
+          "urls": [
+            "https://qiita.com/minmmmin/items/9be91891236901b668de"
+          ]
+        }
+      }
     },
     {
       "url": "https://qiita.com/x02bat/items/9524bb1554ed50ae93df",
@@ -95,7 +169,81 @@
         "stocks": 0,
         "comments": 0
       },
-      "notes": "6족 로봇의 브라우저 체험을 직접 제공하고 Pyodide에서 스크립트 실행과 동작 기록을 분리했다."
+      "notes": "6족 로봇의 브라우저 체험을 직접 제공하고 Pyodide에서 스크립트 실행과 동작 기록을 분리했다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "사용자(아이), 실행 장소(브라우저), 처리(Worker), 최종 제어(6족 로봇)를 기능 소개 한 줄에 담는다.",
+          "urls": [
+            "https://qiita.com/x02bat/items/9524bb1554ed50ae93df"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "직접 만든 실물 로봇에 말을 걸어 움직이는 사례에서 시작해 실물 없이 쓰게 하려는 이유를 설명한다.",
+          "urls": [
+            "https://qiita.com/x02bat/items/9524bb1554ed50ae93df"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "제작 동기·체험 링크 → 실행과 동작 로그 분리 → Python 앞 코드를 넣는 방법 → Worker 및 타임아웃 → 일본어 오류 → 실기기 연결.",
+          "urls": [
+            "https://qiita.com/x02bat/items/9524bb1554ed50ae93df"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 대신 Python과 JavaScript 코드, 실행 사례와 자체 브라우저 체험으로 증명한다.",
+          "urls": [
+            "https://qiita.com/x02bat/items/9524bb1554ed50ae93df"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "첫 소개 직후 로그인 없는 체험 링크가 보인다. 구현 설명 끝에는 대회 관련 추가 링크와 같은 교육을 만드는 사람에게 도움이 될 것을 요청한다.",
+          "urls": [
+            "https://qiita.com/x02bat/items/9524bb1554ed50ae93df"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "아이도 따라갈 수 있는 구체 동작을 먼저 보이고 개발 구현 작업을 분리하는 정중한 실험기.",
+          "urls": [
+            "https://qiita.com/x02bat/items/9524bb1554ed50ae93df"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "기억하기 쉬운 공개 @x02bat 핸들. 자신이 로봇을 개인 제작 중임을 서두에서 설명한다.",
+          "urls": [
+            "https://qiita.com/x02bat/items/9524bb1554ed50ae93df"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-02 (수요일) 19:54:30 JST. UTC 2026-12-02 10:54:30. 원문 표기 또는 게시 메타데이터 2026-12-02T19:54:30+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://qiita.com/x02bat/items/9524bb1554ed50ae93df"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공식 API 관측 기록에서 댓글이 0건이며 공개 글에 발언 본문이 없었다. 최초 댓글, 답글 순서·작성자 응답 시각은 확인되지 않는다.",
+          "urls": [
+            "https://qiita.com/x02bat/items/9524bb1554ed50ae93df",
+            "https://qiita.com/api/v2/items?page=1&per_page=35&query=tag%3APython+created%3A%3E%3D2026-11-19+created%3A%3C%3D2026-12-02"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "교육 도구는 실물 없는 독자의 첫 성공 행동으로 한 줄 지시를 바로 실행하도록 만든다. 동작을 완성한 비율과 오류 이해를 확인한다.",
+          "urls": [
+            "https://qiita.com/x02bat/items/9524bb1554ed50ae93df"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

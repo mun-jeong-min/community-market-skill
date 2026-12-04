@@ -96,7 +96,105 @@
         "reactions": 11,
         "comments": 1
       },
-      "notes": "좁은 주거에서 혼자 먹는 일상과 반복해서 만든 저녁을 사진으로 제공한다."
+      "notes": "좁은 주거에서 혼자 먹는 일상과 반복해서 만든 저녁을 사진으로 제공한다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#食譜 #小套房晚餐紀錄 #生活打卡計畫」. 장르 태그로 읽기 목적을 표시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262371181"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭로 연다. 이 확인 범위를 넘어 도입의 효과는 추정하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262371181"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 8개, 그중 눈에 띄는 제목·순서 표지 1개. 좁은 주거에서 혼자 먹는 일상과 반복해서 만든 저녁을 사진으로 제공한다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262371181"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 5개를 확인했다. 도입 2개, 중반 3개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262371181"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 2
+            },
+            {
+              "position": "중반",
+              "count": 3
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 중반에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262371181"
+          ],
+          "text_request_positions": [
+            "중반"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체, 항목을 구분한 설명체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262371181"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자와 라틴 문자의 혼용 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262371181"
+          ],
+          "display_style": "한자와 라틴 문자의 혼용 별명"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262371181"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 1건 중 가장 낮은 표시 번호 B1 10/31 02:33. 관측 저장된 공개 답글수 1개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262371181"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "10/31 02:33",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "식단이나 장보기 도구라면 ‘小套房，兩鍋出一餐’ 같은 제약 중심 안과 완성 사진 중심 안을 패널에 보여 준다. 제한 장비로 재현하는 사람의 누락 재료 수를 비교한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262371181"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/cooking/p/262451828",
@@ -109,7 +207,86 @@
         "reactions": 1,
         "comments": 1
       },
-      "notes": "산미가 진한 반찬과 크리미한 주식의 조합을 강조한다. 본문 내 교실과 사적 문의 안내는 캠페인 소재로 삼지 않는다."
+      "notes": "산미가 진한 반찬과 크리미한 주식의 조합을 강조한다. 본문 내 교실과 사적 문의 안내는 캠페인 소재로 삼지 않는다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「料理分享」. 본문의 주제를 제목에서 직접 명시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262451828"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭·질문형·최근 사건·경험 표시로 연다. 이 확인 범위를 넘어 도입의 효과는 추정하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262451828"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 1개. 산미가 진한 반찬과 크리미한 주식의 조합을 강조한다. 본문 내 교실과 사적 문의 안내는 캠페인 소재로 삼지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262451828"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 직접 첨부된 이미지 표식이나 외부 미디어 링크를 확인하지 못했다. 댓글과 사이트 프로필 이미지는 세지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262451828"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 도입에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262451828"
+          ],
+          "text_request_positions": [
+            "도입"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262451828"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262451828"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262451828"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "열람한 원문 범위에 번호와 내용이 함께 보이는 댓글이 없다. 관측 저장된 공개 답글수 1개. 작성자의 응답 여부와 순서를 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262451828"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "식단이나 장보기 도구라면 ‘小套房，兩鍋出一餐’ 같은 제약 중심 안과 완성 사진 중심 안을 패널에 보여 준다. 제한 장비로 재현하는 사람의 누락 재료 수를 비교한다. 이 사례의 질문 방식에서 한 가지 조건을 취한다. 같은 과업에서 제목으로 묻는 안과 끝에 묻는 안을 만들어 명확한 답의 비율을 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262451828"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/cooking/p/241083301",
@@ -122,7 +299,126 @@
         "reactions": 35,
         "comments": 3
       },
-      "notes": "여러 요리와 도시락을 시간 순으로 소개하지만 이전 게시 기간의 글이어서 가시 수치를 직접 비교하지 않는다."
+      "notes": "여러 요리와 도시락을 시간 순으로 소개하지만 이전 게시 기간의 글이어서 가시 수치를 직접 비교하지 않는다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#料理 近期的料理小紀錄🥘」. 장르 태그로 읽기 목적을 표시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/241083301"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭로 연다. 이 확인 범위를 넘어 도입의 효과는 추정하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/241083301"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 7개, 그중 눈에 띄는 제목·순서 표지 1개. 여러 요리와 도시락을 시간 순으로 소개하지만 이전 게시 기간의 글이어서 가시 수치를 직접 비교하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/241083301"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 5개를 확인했다. 도입 1개, 중반 3개, 후반 1개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/241083301"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 1
+            },
+            {
+              "position": "중반",
+              "count": 3
+            },
+            {
+              "position": "후반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/241083301"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체, 정중한 부탁 또는 감사다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/241083301"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/241083301"
+          ],
+          "display_style": "라틴 문자 별명"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/241083301"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 3건 중 가장 낮은 표시 번호 B1 2/2/23 14:27. 관측 저장된 공개 답글수 3개.  같은 작성자 배지가 확인된 회신 1건을 열람했다. 확인한 회신에서 나타나는 주제는 적용 지점·할인 조건·외관·사진 인상·개인 사용 조건의 사례·공감·감사다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/241083301"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "2/2/23 14:27",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "외관·사진 인상",
+                "개인 사용 조건의 사례",
+                "적용 지점·할인 조건"
+              ]
+            },
+            {
+              "display_id": "B2",
+              "site_display_time": "2/26/23 14:36",
+              "display_role": "글쓴이 표시 확인",
+              "themes": [
+                "적용 지점·할인 조건"
+              ]
+            },
+            {
+              "display_id": "B3",
+              "site_display_time": "3/23/23 22:32",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "공감·감사"
+              ]
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "식단이나 장보기 도구라면 ‘小套房，兩鍋出一餐’ 같은 제약 중심 안과 완성 사진 중심 안을 패널에 보여 준다. 제한 장비로 재현하는 사람의 누락 재료 수를 비교한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/241083301"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/cooking/p/262473808",
@@ -138,7 +434,109 @@
         "comments": 2
       },
       "notes": "집에서 만든 식사의 식단 적합성을 묻고 사진과 함께 보여 준다. 영양·감량 효능을 검증하지는 않는다.",
-      "metrics_source_freshness": "last week"
+      "metrics_source_freshness": "last week",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#料理 這樣算是減脂餐吧」. 장르 태그로 읽기 목적을 표시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262473808"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "점심 탄수화물이 많았다는 상황으로 시작하고, 그날 저녁 직접 만든 새우·주키니 오믈렛을 곧바로 이야기한다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262473808"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "한 끼의 식단 제약 → 완성한 메뉴와 성공 느낌 → 조리 근거 및 사진 → 이용자 판단을 묻는 흐름이다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262473808"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "음식 사진을 조리 설명과 함께 넣는다. 화면 하단의 관련 상품 모듈은 원글 작성자가 넣은 구매 링크인지 따로 검증해야 한다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262473808"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 1
+            },
+            {
+              "position": "중반",
+              "count": 2
+            },
+            {
+              "position": "후반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262473808"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262473808"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262473808"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 11 月 19 日 15:15 (달력 표기 기준 목요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 last week.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262473808"
+          ],
+          "published_display": "11 月 19 日 15:15",
+          "utc_offset": null,
+          "calendar_weekday": "목요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 1건 중 가장 낮은 표시 번호 B1 11/19 22:17. 관측 저장된 공개 답글수 2개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. B1은 사진이나 레시피 평가보다 식재료의 한자 표기를 바로잡았다. 회신 수를 식이 관리 성공에 대한 동의로 해석할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262473808"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "11/19 22:17",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "음식 기록 도구라면 같은 메뉴에 대만 현지 재료명을 정확히 적은 안과 범용명을 쓴 안에서 장바구니 재료 누락률을 비교한다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262473808"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/cooking/p/262475424",
@@ -153,7 +551,103 @@
         "reactions": 1
       },
       "notes": "닭가슴살에 대한 기존의 인상을 바꾼 집밥 경험을 재료와 과정을 들어 설명한다. 건강을 효과로 약속하지 않는다.",
-      "metrics_source_freshness": "last week"
+      "metrics_source_freshness": "last week",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「〖熟女日常〗以前最怕吃雞胸肉，現在竟然愛上自己做健康餐🤣 妳們也有這種轉變嗎？」. 질문형 어미로 독자 응답을 열어 둔다. 장르 태그로 읽기 목적을 표시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262475424"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "예전에 닭가슴살이 퍽퍽해 피했다는 장면에서 시작해 요리 입문 계기를 설명한다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262475424"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "꺼렸던 식감 → 저온 조리 시도 → 곁들인 현지 재료와 맛 변화 → 나와 비슷한 경험이 있었는지 묻는다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262475424"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "저녁 요리 사진과 재료 지식이 본문에 들고, 본문의 구매·수강과 같은 CTA는 확인하지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262475424"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 3
+            },
+            {
+              "position": "중반",
+              "count": 4
+            },
+            {
+              "position": "후반",
+              "count": 3
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 도입에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262475424"
+          ],
+          "text_request_positions": [
+            "도입"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262475424"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자와 라틴 문자의 혼용 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262475424"
+          ],
+          "display_style": "한자와 라틴 문자의 혼용 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 11 月 19 日 17:29 (달력 표기 기준 목요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 last week.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262475424"
+          ],
+          "published_display": "11 月 19 日 17:29",
+          "utc_offset": null,
+          "calendar_weekday": "목요일"
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "열람한 원문 범위에 번호와 내용이 함께 보이는 댓글이 없다. 작성자의 응답 여부와 순서를 확인할 수 없다. 보이는 답글을 읽을 수 없어 공감과 레시피 재현이 얼마나 됐는지 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262475424"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "레시피 앱이면 잘 익지 않거나 퍽퍽했던 실제 실패부터 보여 주는 3컷과 완성 사진 안을 비공개 비교한다. 다음 입력에서 온도와 조리 시간을 정확히 선택했는지 평가한다.",
+          "urls": [
+            "https://www.dcard.tw/f/cooking/p/262475424"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

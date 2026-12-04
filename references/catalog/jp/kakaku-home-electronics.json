@@ -84,7 +84,82 @@
       "group": "high",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "85인치 기존 제품 사용 기간과 브랜드에 대한 선호, 상위 모델의 비용을 설명한 다음 98인치 대안을 요청한다. 관측 주제 경로: 液晶テレビ・有機ELテレビ > パナソニック > VIERA TV-98X97C [98インチ]"
+      "notes": "85인치 기존 제품 사용 기간과 브랜드에 대한 선호, 상위 모델의 비용을 설명한 다음 98인치 대안을 요청한다. 관측 주제 경로: 液晶テレビ・有機ELテレビ > パナソニック > VIERA TV-98X97C [98インチ]",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "비교의 기준을 넓게 묻지만 98인치라는 크기로 후보를 제한한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001806329/SortID=26594256/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "이미 1년가량 85인치 Bravia를 사용해 왔고 같은 브랜드가 비싸다고 풀어 쓴다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001806329/SortID=26594256/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "기존 제품·브랜드 선호 → 다른 회사 고려 → 98인치 추천 → 괄호의 예산 80만 엔, 무게·전력·타사 정보.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001806329/SortID=26594256/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "작성자 원문에 직접 첨부한 이미지나 동영상이 보이지 않는다. 본문의 텍스트 조건과 독자가 뒤에 올린 자료는 분리했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001806329/SortID=26594256/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "마지막 추천 질문에 가격 조건을 추가한다. 별도의 제품 링크나 사적 구매 유도는 없다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001806329/SortID=26594256/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "선호와 가격 한계를 솔직한 일상체에 섞되 기종 답변을 예의 있게 구한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001806329/SortID=26594256/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 歩く氷結ｽﾄ와 スレ主 배지가 첫 게시물에 보인다. 85인치를 소유해 1년 쓰고 더 큰 제품을 보려는 소비자.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001806329/SortID=26594256/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-11-30 (월요일) 17:09 JST. UTC 2026-11-30 08:09. 원문 표기 또는 게시 메타데이터 2026-11-30T17:09+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001806329/SortID=26594256/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 원문 페이지의 답글 10건. 첫 표시 답글 11월 30일 17:25 JST (게시 후 16분). 첫 스레드 작성자 후속 11월 30일 17:46 JST. 첫 독자는 브랜드 합작과 차기 가격을 기다리라고 했고 다음 독자는 구체 후보의 가격·질량·전력과 튜너를 비교했다. 글쓴이는 같은 날 뒤에서 기다려 보겠다고 답하며 원하는 사양을 추가했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001806329/SortID=26594256/",
+            "https://bbs.kakaku.com/bbs/K0001806329/SortID=26594256/#26594270",
+            "https://bbs.kakaku.com/bbs/K0001806329/SortID=26594256/#26594289"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "가전 추천 도구는 제품명 이전에 시청 거리와 이동 가능한 무게·최대 전력을 고르게 한다. 지원 기기로 좁히는 첫 성공을 재현한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001806329/SortID=26594256/"
+          ]
+        }
+      }
     },
     {
       "url": "https://bbs.kakaku.com/bbs/K0001781986/SortID=26595181/",
@@ -97,7 +172,82 @@
       "group": "ordinary",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "55인치 두 모델을 놓고 비교 영상에서 본 시야각 차이가 맞는지 확인한다. 관측 주제 경로: 液晶テレビ・有機ELテレビ > TVS REGZA > REGZA 55Z890S [55インチ]"
+      "notes": "55인치 두 모델을 놓고 비교 영상에서 본 시야각 차이가 맞는지 확인한다. 관측 주제 경로: 液晶テレビ・有機ELテレビ > TVS REGZA > REGZA 55Z890S [55インチ]",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Z875R 한 모델과 비교한다는 제목. 시야각은 본문 첫 두 문장에서 결정한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001781986/SortID=26595181/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "55인치 구매를 고려하며 두 제품 다 넓은 각도로 알려졌지만 영상에서는 차이가 커 보였다고 말한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001781986/SortID=26595181/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "화면 크기 → 공통 주장 → 영상의 인상 → 사실인지 확인. 후속 답에 사용 장소와 기존 모델이 등장한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001781986/SortID=26595181/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "작성자 원문에 직접 첨부한 이미지나 동영상이 보이지 않는다. 본문의 텍스트 조건과 독자가 뒤에 올린 자료는 분리했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001781986/SortID=26595181/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "상황을 확인해 달라고만 요청한다. 본문에 본 비교 영상 자체의 링크나 구매 유도는 없다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001781986/SortID=26595181/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "짧은 스펙 확인형이고 상대가 사실 여부를 바로 판단할 수 있게 초점을 좁힌다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001781986/SortID=26595181/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 神鵰侠侶와 スレ主 배지가 첫 게시물에 보인다. 자기 방의 TV를 검토한다고 후속 공개 발언에서 밝힌다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001781986/SortID=26595181/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-02 (수요일) 08:13 JST. UTC 2026-12-01 23:13. 원문 표기 또는 게시 메타데이터 2026-12-02T08:13+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001781986/SortID=26595181/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 원문 페이지의 답글 6건. 첫 표시 답글 12월 02일 08:20 JST (게시 후 7분). 첫 스레드 작성자 후속 12월 02일 19:50 JST. 첫 답은 제조사가 패널명을 공개하지 않았다는 전제에서 매장 관측과 시야각·명암 차이를 설명했다. 작성자는 저녁에 정면 위주와 사용 목적을 추가했고 후속에서 직접 매장 비교 의사를 밝혔다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001781986/SortID=26595181/",
+            "https://bbs.kakaku.com/bbs/K0001781986/SortID=26595181/#26595186",
+            "https://bbs.kakaku.com/bbs/K0001781986/SortID=26595181/#26595514"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "가전 비교 페이지에 정면·사선이라는 두 환경을 넣되 미확인 패널 방식을 단정하지 않는다. 독자가 자기 방의 조건을 골랐는지 본다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001781986/SortID=26595181/"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

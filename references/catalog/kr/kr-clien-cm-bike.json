@@ -84,7 +84,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "주말 전복을 먼저 밝히고 휠 크기와 노면 상태를 설명한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_bike/19286062"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "낙차 사고를 공통 주의로 넓히고 이모티콘을 붙인다. 원문 분류는 잡담.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_bike/19286062"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "주말 전복을 먼저 밝히고 휠 크기와 노면 상태를 설명한다. 주말 전복이 일어난 노면과 휠 크기를 구체적으로 적은 안전 경험담이다. 재발 조심 맥락과 앞으로 어떤 운동을 할지 고민을 남긴다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_bike/19286062"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_bike/19286062"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "재발 조심 맥락과 앞으로 어떤 운동을 할지 고민을 남긴다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_bike/19286062"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "당혹감과 가족 일화를 섞은 존댓말 사고 회고다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_bike/19286062"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_bike/19286062"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-02 월요일 10:37:59 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_bike/19286062"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 18건, 열린 원문에서 읽을 수 있었던 댓글 18건. 시간상 첫 확인 독자 댓글(게시 후 10분 26초, 11월 02일 10:48:25 KST)은 쾌차를 빌며 자신의 낙차 걱정을 공유. 첫 확인 글쓴이 댓글(게시 후 2시간 6분, 11월 02일 12:44:31 KST)은 대체 운동 제안에 주변 수영장이 없다는 조건을 추가. 이 화면의 들여쓰기 답글 4건.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_bike/19286062",
+            "https://www.clien.net/service/board/cm_bike/19286062#comment_152657410",
+            "https://www.clien.net/service/board/cm_bike/19286062#comment_152658245"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "라이딩 안전 도구는 이미 공개할 수 있는 노면·휠 조합의 관찰과 한계를 그림으로 설명한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_bike/19286062"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.clien.net/service/board/cm_bike/19286172",
@@ -104,7 +178,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "직장인 랜도너, 도전 거리와 피팅 난점을 차례로 소개한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_bike/19286172"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "요청하려는 아카데미 종류를 바로 밝힌다. 원문 분류는 잡담.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_bike/19286172"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "직장인 랜도너, 도전 거리와 피팅 난점을 차례로 소개한다. 랜도너스 경력과 400km 지점에서 중단한 뒤 피팅과 교육 문의로 좁힌다. 겨울 2~3개월 아카데미 효과와 어디를 선택할지 구체적으로 묻는다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_bike/19286172"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_bike/19286172"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "겨울 2~3개월 아카데미 효과와 어디를 선택할지 구체적으로 묻는다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_bike/19286172"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "랜도너 약어 뒤에 불편과 예산 고민을 존댓말로 제시한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_bike/19286172"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 한글형다. 랜도너인 직장인이라는 역할을 본문에서 밝힌다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_bike/19286172"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-02 월요일 13:49:02 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_bike/19286172"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 10건, 열린 원문에서 읽을 수 있었던 댓글 10건. 시간상 첫 확인 독자 댓글(게시 후 1시간 42분, 11월 02일 15:31:26 KST)은 전직 랜도너가 클릿과 피팅 경험을 바탕으로 긴 조언. 첫 확인 글쓴이 댓글(게시 후 2시간 5분, 11월 02일 15:54:47 KST)은 정밀 피팅과 동계 실내 훈련이 이유라고 답함. 이 화면의 들여쓰기 답글 6건.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_bike/19286172",
+            "https://www.clien.net/service/board/cm_bike/19286172#comment_152659374",
+            "https://www.clien.net/service/board/cm_bike/19286172#comment_152659552"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "훈련 서비스라면 일정·피팅·비용 제약을 제시해 초급 사용 환경을 명확히 한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_bike/19286172"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

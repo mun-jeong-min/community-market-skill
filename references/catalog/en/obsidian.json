@@ -101,6 +101,81 @@
         "source": "https://forum.obsidian.md/t/122296.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "“Lightweight” promises less maintenance, and the title names the two levers: folder count and note titles.",
+          "urls": [
+            "https://forum.obsidian.md/t/keeping-a-personal-vault-lightweight-with-fewer-folders-and-clear-note-titles/122296"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "A newcomer greeting leads into a first-person admission of avoiding notes because folder, tag and template setup took more effort than writing.",
+          "urls": [
+            "https://forum.obsidian.md/t/keeping-a-personal-vault-lightweight-with-fewer-folders-and-clear-note-titles/122296"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Moves from the failure of a complicated vault to four folder roles, descriptive titles, and a ten-minute weekly tidy-up; closes by asking how larger vaults stay fast.",
+          "urls": [
+            "https://forum.obsidian.md/t/keeping-a-personal-vault-lightweight-with-fewer-folders-and-clear-note-titles/122296"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No template download, screenshot, recording or external product link appears in the original post. The numbered changes are the working proof.",
+          "urls": [
+            "https://forum.obsidian.md/t/keeping-a-personal-vault-lightweight-with-fewer-folders-and-clear-note-titles/122296"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "The final paragraph solicits practices for vaults with hundreds of files. There is no acquisition CTA or destination URL.",
+          "urls": [
+            "https://forum.obsidian.md/t/keeping-a-personal-vault-lightweight-with-fewer-folders-and-clear-note-titles/122296"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Reflective and concrete. The growth problem is described in terms of two keystrokes, a few bullets and minutes of maintenance.",
+          "urls": [
+            "https://forum.obsidian.md/t/keeping-a-personal-vault-lightweight-with-fewer-folders-and-clear-note-titles/122296"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “vaultleaf_d73”. Separately displayed name “Clara Bennett”. Separately displayed name is public. The author introduces themself as new to the forum and describes their own vault; no product relationship is stated.",
+          "urls": [
+            "https://forum.obsidian.md/t/keeping-a-personal-vault-lightweight-with-fewer-folders-and-clear-note-titles/122296",
+            "https://forum.obsidian.md/t/keeping-a-personal-vault-lightweight-with-fewer-folders-and-clear-note-titles/122296.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Friday 2026-11-27 21:59:49.396 UTC. No visible reply clock in the sampled public stream. The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://forum.obsidian.md/t/keeping-a-personal-vault-lightweight-with-fewer-folders-and-clear-note-titles/122296",
+            "https://forum.obsidian.md/t/keeping-a-personal-vault-lightweight-with-fewer-folders-and-clear-note-titles/122296.json"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "No reply appeared in the public topic stream. The likes displayed in the sample should not be treated as evidence of discussion.",
+          "urls": [
+            "https://forum.obsidian.md/t/keeping-a-personal-vault-lightweight-with-fewer-folders-and-clear-note-titles/122296",
+            "https://forum.obsidian.md/t/keeping-a-personal-vault-lightweight-with-fewer-folders-and-clear-note-titles/122296.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a note or schedule organizer, test a brief before/after workflow using a genuine current user’s consented example. If this venue’s terms rule out promotion, keep the experiment in a user panel.",
+          "urls": [
+            "https://forum.obsidian.md/t/keeping-a-personal-vault-lightweight-with-fewer-folders-and-clear-note-titles/122296"
+          ]
+        }
       }
     },
     {
@@ -122,6 +197,81 @@
         "source": "https://forum.obsidian.md/t/122401.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Names Daily Notes and the lightweight weekly-index method without a personal claim.",
+          "urls": [
+            "https://forum.obsidian.md/t/keeping-daily-notes-practical-with-a-lightweight-weekly-index/122401"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "A generalized filing metaphor frames the problem and immediately suggests separating capture and synthesis.",
+          "urls": [
+            "https://forum.obsidian.md/t/keeping-daily-notes-practical-with-a-lightweight-weekly-index/122401"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Proposes a rolling inbox/daily note, a weekly link-based summary, three maintenance habits and a closing retrieval benefit.",
+          "urls": [
+            "https://forum.obsidian.md/t/keeping-daily-notes-practical-with-a-lightweight-weekly-index/122401"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "Plain paragraphs and one list. No example screenshot, file attachment, template or linked tool is displayed.",
+          "urls": [
+            "https://forum.obsidian.md/t/keeping-daily-notes-practical-with-a-lightweight-weekly-index/122401"
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "The closing paragraph predicts better retrieval and easier writing; it does not ask a question, invite tests or link anywhere.",
+          "urls": [
+            "https://forum.obsidian.md/t/keeping-daily-notes-practical-with-a-lightweight-weekly-index/122401"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Instructional and impersonal compared with the matched post. Uses note-taking language like atomic notes and index entries.",
+          "urls": [
+            "https://forum.obsidian.md/t/keeping-daily-notes-practical-with-a-lightweight-weekly-index/122401"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “vaultsketch37”. Public handle only in the post data. The opener gives general note-taking advice rather than mentioning authorship of a product.",
+          "urls": [
+            "https://forum.obsidian.md/t/keeping-daily-notes-practical-with-a-lightweight-weekly-index/122401",
+            "https://forum.obsidian.md/t/keeping-daily-notes-practical-with-a-lightweight-weekly-index/122401.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Tuesday 2026-12-01 04:35:34.878 UTC. No visible reply clock in the sampled public stream. The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://forum.obsidian.md/t/keeping-daily-notes-practical-with-a-lightweight-weekly-index/122401",
+            "https://forum.obsidian.md/t/keeping-daily-notes-practical-with-a-lightweight-weekly-index/122401.json"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "No visible reply in the public post stream. Reading activity without public replies reveals no commenter preferences.",
+          "urls": [
+            "https://forum.obsidian.md/t/keeping-daily-notes-practical-with-a-lightweight-weekly-index/122401",
+            "https://forum.obsidian.md/t/keeping-daily-notes-practical-with-a-lightweight-weekly-index/122401.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a notes-to-calendar feature, use the suggested capture/review separation as a research hypothesis. A private test could show a real meeting note staying in an inbox until the user confirms a weekly calendar item.",
+          "urls": [
+            "https://forum.obsidian.md/t/keeping-daily-notes-practical-with-a-lightweight-weekly-index/122401"
+          ]
+        }
       }
     }
   ],

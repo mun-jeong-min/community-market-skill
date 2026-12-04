@@ -115,6 +115,85 @@
         "origin": "Stack Exchange official API 2.3",
         "body_features": [],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Identifies one high-stakes role and the change in research ownership, using plain “advisor using AI.”",
+          "urls": [
+            "https://academia.stackexchange.com/questions/228096/phd-advisor-using-ai-to-solve-research-problems"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Opens with a CS PhD in Europe and how the advisor used a model and Lean on problems that included the author’s work.",
+          "urls": [
+            "https://academia.stackexchange.com/questions/228096/phd-advisor-using-ai-to-solve-research-problems"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "One repeated example leads to downstream credit/career concerns and a question about consent. The author adds a correction once the advisor’s actual intent becomes clear.",
+          "urls": [
+            "https://academia.stackexchange.com/questions/228096/phd-advisor-using-ai-to-solve-research-problems"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No asset, appendix, paper, code or product link was attached.",
+          "urls": [
+            "https://academia.stackexchange.com/questions/228096/phd-advisor-using-ai-to-solve-research-problems"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks what is normal, what committees might value and how to approach the advisor.",
+          "urls": [
+            "https://academia.stackexchange.com/questions/228096/phd-advisor-using-ai-to-solve-research-problems"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Candid, concerned and introspective; the final update explicitly walks back an early interpretation.",
+          "urls": [
+            "https://academia.stackexchange.com/questions/228096/phd-advisor-using-ai-to-solve-research-problems"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “SyntasticMonoid”. Public niche technical pseudonym. Self-described PhD student working on a jointly authored paper.",
+          "urls": [
+            "https://academia.stackexchange.com/questions/228096/phd-advisor-using-ai-to-solve-research-problems",
+            "https://api.stackexchange.com/2.3/questions/228096?site=academia&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Saturday 2026-11-14 20:24:37 UTC. Earliest accessible answer at Sunday 2026-11-15 00:15:39 UTC (3h 51m 2s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://academia.stackexchange.com/questions/228096/phd-advisor-using-ai-to-solve-research-problems",
+            "https://api.stackexchange.com/2.3/questions/228096?site=academia&filter=withbody",
+            "https://academia.stackexchange.com/questions/228096/phd-advisor-using-ai-to-solve-research-problems#228097"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "First answers took different stances on adapting and the purpose of PhD work (#228097–#228099). A moderator later moved comments to chat (#613165). Antoine described an advisor’s responsibility (#228115). The asker’s main visible follow-up is the in-body correction; do not treat absent comments as no discussion.",
+          "urls": [
+            "https://academia.stackexchange.com/questions/228096/phd-advisor-using-ai-to-solve-research-problems",
+            "https://academia.stackexchange.com/questions/228096/phd-advisor-using-ai-to-solve-research-problems#228097",
+            "https://academia.stackexchange.com/questions/228096/phd-advisor-using-ai-to-solve-research-problems#228099",
+            "https://academia.stackexchange.com/posts/comments/613165",
+            "https://academia.stackexchange.com/questions/228096/phd-advisor-using-ai-to-solve-research-problems#228115"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For planning tools used in research, demonstrate a shared item that distinguishes suggested steps, human decisions and credit. Use the narrative only as private workflow research.",
+          "urls": [
+            "https://academia.stackexchange.com/questions/228096/phd-advisor-using-ai-to-solve-research-problems"
+          ]
+        }
       }
     },
     {
@@ -139,6 +218,83 @@
         "origin": "Stack Exchange official API 2.3",
         "body_features": [],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Straight question about communicating a transfer rather than seeking broad career advice.",
+          "urls": [
+            "https://academia.stackexchange.com/questions/228119/how-to-tell-phd-advisor-i-want-to-transfer"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "A first-year Canadian biophysics PhD student states dissatisfaction and lists contributing conditions.",
+          "urls": [
+            "https://academia.stackexchange.com/questions/228119/how-to-tell-phd-advisor-i-want-to-transfer"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Reasons, two possible solutions, stage in the program and a closing question about raising the subject.",
+          "urls": [
+            "https://academia.stackexchange.com/questions/228119/how-to-tell-phd-advisor-i-want-to-transfer"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No link or visual asset. The two lists carry the relevant context.",
+          "urls": [
+            "https://academia.stackexchange.com/questions/228119/how-to-tell-phd-advisor-i-want-to-transfer"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks how to raise the potential move with their supervisor. No survey or acquisition request.",
+          "urls": [
+            "https://academia.stackexchange.com/questions/228119/how-to-tell-phd-advisor-i-want-to-transfer"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Personal and deliberative, distinguishing possible arrangements from a chosen decision.",
+          "urls": [
+            "https://academia.stackexchange.com/questions/228119/how-to-tell-phd-advisor-i-want-to-transfer"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “A. Kim”. Initial-and-surname-style public display name. Discloses stage, subject and country as relevant context.",
+          "urls": [
+            "https://academia.stackexchange.com/questions/228119/how-to-tell-phd-advisor-i-want-to-transfer",
+            "https://api.stackexchange.com/2.3/questions/228119?site=academia&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Tuesday 2026-11-17 17:19:24 UTC. Earliest accessible question comment at Wednesday 2026-11-18 01:14:13 UTC (7h 54m 49s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://academia.stackexchange.com/questions/228119/how-to-tell-phd-advisor-i-want-to-transfer",
+            "https://api.stackexchange.com/2.3/questions/228119?site=academia&filter=withbody",
+            "https://academia.stackexchange.com/posts/comments/613202"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "cag51 first asked how the PI discouraged other lab interactions (#613202). The OP supplied a workspace example (#613216). The public thread evidence here contains clarification only, no answer.",
+          "urls": [
+            "https://academia.stackexchange.com/questions/228119/how-to-tell-phd-advisor-i-want-to-transfer",
+            "https://academia.stackexchange.com/posts/comments/613202",
+            "https://academia.stackexchange.com/posts/comments/613216"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a research planning product, test whether a shared availability view helps communicate a hypothetical commuting arrangement. Use fabricated event details and keep this venue as background only.",
+          "urls": [
+            "https://academia.stackexchange.com/questions/228119/how-to-tell-phd-advisor-i-want-to-transfer"
+          ]
+        }
       }
     }
   ],

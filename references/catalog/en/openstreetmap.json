@@ -105,6 +105,86 @@
         "source": "https://community.openstreetmap.org/t/150870.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Asks whether direction adds information to STOP/Yield signs on one-way roads.",
+          "urls": [
+            "https://community.openstreetmap.org/t/stop-yield-signs-direction-on-one-way-highways-is-it-redundant/150870"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Short greeting cites the author’s old help-forum question and narrows the discussion to signs mapped on the road line.",
+          "urls": [
+            "https://community.openstreetmap.org/t/stop-yield-signs-direction-on-one-way-highways-is-it-redundant/150870"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "One linked prior question, scope boundary and a last binary question. Data queries and examples are introduced later by respondents.",
+          "urls": [
+            "https://community.openstreetmap.org/t/stop-yield-signs-direction-on-one-way-highways-is-it-redundant/150870"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No original photo, screenshot or map tile. The only initial asset is a link to the existing question; an Overpass query is a reply asset.",
+          "urls": [
+            "https://community.openstreetmap.org/t/stop-yield-signs-direction-on-one-way-highways-is-it-redundant/150870"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks peers to resolve a tagging choice. Prior question link is early background, no product link.",
+          "urls": [
+            "https://community.openstreetmap.org/t/stop-yield-signs-direction-on-one-way-highways-is-it-redundant/150870"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Concise mapping scope and neutral question wording.",
+          "urls": [
+            "https://community.openstreetmap.org/t/stop-yield-signs-direction-on-one-way-highways-is-it-redundant/150870"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “AntMadeira”. Public user title “Portugal moderator”. Public handle and forum title “Portugal moderator.” The post presents a mapper revisiting their own earlier question, without invoking moderator authority.",
+          "urls": [
+            "https://community.openstreetmap.org/t/stop-yield-signs-direction-on-one-way-highways-is-it-redundant/150870",
+            "https://community.openstreetmap.org/t/stop-yield-signs-direction-on-one-way-highways-is-it-redundant/150870.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Tuesday 2026-12-01 12:18:50.498 UTC. The earliest visible reply was Tuesday 2026-12-01 12:53:28.037 UTC (34m 38s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://community.openstreetmap.org/t/stop-yield-signs-direction-on-one-way-highways-is-it-redundant/150870",
+            "https://community.openstreetmap.org/t/stop-yield-signs-direction-on-one-way-highways-is-it-redundant/150870.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Robot8A first said redundant but valid (#2). rskedgell introduced contraflow (#4). LordGarySugar supplied a reproducible Overpass query and later changed position (#6/#10); others discussed geometry/defaults. No OP follow-up supplied in the public stream.",
+          "urls": [
+            "https://community.openstreetmap.org/t/stop-yield-signs-direction-on-one-way-highways-is-it-redundant/150870",
+            "https://community.openstreetmap.org/t/stop-yield-signs-direction-on-one-way-highways-is-it-redundant/150870/2",
+            "https://community.openstreetmap.org/t/stop-yield-signs-direction-on-one-way-highways-is-it-redundant/150870/4",
+            "https://community.openstreetmap.org/t/stop-yield-signs-direction-on-one-way-highways-is-it-redundant/150870/6",
+            "https://community.openstreetmap.org/t/stop-yield-signs-direction-on-one-way-highways-is-it-redundant/150870/10",
+            "https://community.openstreetmap.org/t/stop-yield-signs-direction-on-one-way-highways-is-it-redundant/150870/16",
+            "https://community.openstreetmap.org/t/stop-yield-signs-direction-on-one-way-highways-is-it-redundant/150870.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a mapping or routing product, make the counterexample geometrically precise and share a synthetic repro or open query. Use the discussion to assess assumptions about cycling direction before any feature messaging.",
+          "urls": [
+            "https://community.openstreetmap.org/t/stop-yield-signs-direction-on-one-way-highways-is-it-redundant/150870"
+          ]
+        }
       }
     },
     {
@@ -126,6 +206,86 @@
         "source": "https://community.openstreetmap.org/t/150862.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Names a specific obstacle-light type and mapping context near hospital helipads.",
+          "urls": [
+            "https://community.openstreetmap.org/t/how-to-add-mapp-red-lights-for-flight-safety-of-helicopters-close-to-helipads-of-hospitals/150862"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "One field-observation paragraph gives the object, location type and two lights mounted with a conventional streetlight.",
+          "urls": [
+            "https://community.openstreetmap.org/t/how-to-add-mapp-red-lights-for-flight-safety-of-helicopters-close-to-helipads-of-hospitals/150862"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Describes the composite physical feature in one example, then implies a request for tags. Details are refined through the public answers.",
+          "urls": [
+            "https://community.openstreetmap.org/t/how-to-add-mapp-red-lights-for-flight-safety-of-helicopters-close-to-helipads-of-hospitals/150862"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No attached site photo, link, map screenshot or public coordinates in the opening. A link to an abandoned proposal appears in the first reply.",
+          "urls": [
+            "https://community.openstreetmap.org/t/how-to-add-mapp-red-lights-for-flight-safety-of-helicopters-close-to-helipads-of-hospitals/150862"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Requests how to tag the mixed feature. No product invitation.",
+          "urls": [
+            "https://community.openstreetmap.org/t/how-to-add-mapp-red-lights-for-flight-safety-of-helicopters-close-to-helipads-of-hospitals/150862"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Descriptive and grounded in mapping observation. Uses ordinary language before the experts introduce native tag keys.",
+          "urls": [
+            "https://community.openstreetmap.org/t/how-to-add-mapp-red-lights-for-flight-safety-of-helicopters-close-to-helipads-of-hospitals/150862"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “roxystar”. Separately displayed name “Roxystar”. Public lowercase nickname and separate capitalization; describes own mapping activity without a moderator role.",
+          "urls": [
+            "https://community.openstreetmap.org/t/how-to-add-mapp-red-lights-for-flight-safety-of-helicopters-close-to-helipads-of-hospitals/150862",
+            "https://community.openstreetmap.org/t/how-to-add-mapp-red-lights-for-flight-safety-of-helicopters-close-to-helipads-of-hospitals/150862.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Tuesday 2026-12-01 10:06:13.199 UTC. The earliest visible reply was Tuesday 2026-12-01 10:26:39.982 UTC (20m 27s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://community.openstreetmap.org/t/how-to-add-mapp-red-lights-for-flight-safety-of-helicopters-close-to-helipads-of-hospitals/150862",
+            "https://community.openstreetmap.org/t/how-to-add-mapp-red-lights-for-flight-safety-of-helicopters-close-to-helipads-of-hospitals/150862.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "mcliquid first cited abandoned proposal and offered a tag example (#2). The OP asked about count (#3). Kovoschiz disagreed about feature versus attribute semantics (#4); the OP said what they would map (#5). A further reader connected the issue to co-located objects (#6).",
+          "urls": [
+            "https://community.openstreetmap.org/t/how-to-add-mapp-red-lights-for-flight-safety-of-helicopters-close-to-helipads-of-hospitals/150862",
+            "https://community.openstreetmap.org/t/how-to-add-mapp-red-lights-for-flight-safety-of-helicopters-close-to-helipads-of-hospitals/150862/2",
+            "https://community.openstreetmap.org/t/how-to-add-mapp-red-lights-for-flight-safety-of-helicopters-close-to-helipads-of-hospitals/150862/3",
+            "https://community.openstreetmap.org/t/how-to-add-mapp-red-lights-for-flight-safety-of-helicopters-close-to-helipads-of-hospitals/150862/4",
+            "https://community.openstreetmap.org/t/how-to-add-mapp-red-lights-for-flight-safety-of-helicopters-close-to-helipads-of-hospitals/150862/5",
+            "https://community.openstreetmap.org/t/how-to-add-mapp-red-lights-for-flight-safety-of-helicopters-close-to-helipads-of-hospitals/150862/6",
+            "https://community.openstreetmap.org/t/how-to-add-mapp-red-lights-for-flight-safety-of-helicopters-close-to-helipads-of-hospitals/150862.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For an editing tool, test a safe synthetic object with two features at the same location. Let participants see whether fields attach to the feature or to a physical mount rather than presenting a universal schema rule.",
+          "urls": [
+            "https://community.openstreetmap.org/t/how-to-add-mapp-red-lights-for-flight-safety-of-helicopters-close-to-helipads-of-hospitals/150862"
+          ]
+        }
       }
     }
   ],

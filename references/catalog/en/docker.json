@@ -105,6 +105,87 @@
         "source": "https://forums.docker.com/t/152426.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Names the repeated Docker Desktop update, Windows builder and fatal failure in practical search language.",
+          "urls": [
+            "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Greeting plus request for similar experience, then a TLDR tying upgrades to reinstalling and container loss.",
+          "urls": [
+            "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Chronological symptom, startup screens, named errors, vanished controls, prior unsuccessful repair and Windows reinstall.",
+          "urls": [
+            "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Three embedded UI captures appear between symptom and error explanation, with the service and builder behavior as visual anchors. Actual diagnostics are later replies.",
+          "urls": [
+            "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks whether others have encountered the issue and what to try; no purchase/feature marketing.",
+          "urls": [
+            "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Troubleshooting anecdote, frank about expertise and repeatability.",
+          "urls": [
+            "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “nh2501”. Separately displayed name “Hubert Bartkowiak”. Public handle and separately displayed personal name. Reports a workplace support context and prior ChatGPT troubleshooting.",
+          "urls": [
+            "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426",
+            "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Tuesday 2026-09-22 05:08:45.616 UTC. The earliest visible reply was Tuesday 2026-09-22 14:06:02.828 UTC (8h 57m 17s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426",
+            "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "rimelek first asks about access/Windows service (#2); the OP returns with details (#3), supplies requested diagnostics (#5), then reports a later failure (#8). After further discussion the OP confirms recovery following a Hyper-V change (#16). An automated closing notice is not a human reply.",
+          "urls": [
+            "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426",
+            "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426/2",
+            "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426/3",
+            "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426/5",
+            "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426/8",
+            "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426/16",
+            "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426/18",
+            "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a local application with upgrades, prepare a reproducible before/after checklist showing actual data availability and an export/recovery endpoint. Preserve exact version labels and separate initial observations from verified recovery.",
+          "urls": [
+            "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426"
+          ]
+        }
       }
     },
     {
@@ -128,6 +209,84 @@
         "source": "https://forums.docker.com/t/152505.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Names build 4.93.0, installation scope and literal missing-registry symptom.",
+          "urls": [
+            "https://forums.docker.com/t/docker-desktop-4-93-0-per-user-install-won-t-start-missing-registry-key/152505"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Asks specifically about keeping WSL 2 data through recovery after per-user registration disappeared.",
+          "urls": [
+            "https://forums.docker.com/t/docker-desktop-4-93-0-per-user-install-won-t-start-missing-registry-key/152505"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Gives exact versions and custom location, literal error, enumerated checks, changes avoided, policy question and similar issue link.",
+          "urls": [
+            "https://forums.docker.com/t/docker-desktop-4-93-0-per-user-install-won-t-start-missing-registry-key/152505"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No screenshot or attachment in the opener. Uses preformatted inline terms and named files/options; close links an existing issue.",
+          "urls": [
+            "https://forums.docker.com/t/docker-desktop-4-93-0-per-user-install-won-t-start-missing-registry-key/152505"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks for a supported data-preserving path, with several exact restoration questions before the last issue link.",
+          "urls": [
+            "https://forums.docker.com/t/docker-desktop-4-93-0-per-user-install-won-t-start-missing-registry-key/152505"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Methodical and explicit about actions already avoided; scopes uncertainty to whether the older ticket shares a cause.",
+          "urls": [
+            "https://forums.docker.com/t/docker-desktop-4-93-0-per-user-install-won-t-start-missing-registry-key/152505"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “nenke”. Separately displayed name “Nenke”. Public handle with separate display capitalization; self-identifies through own install, not as Docker staff.",
+          "urls": [
+            "https://forums.docker.com/t/docker-desktop-4-93-0-per-user-install-won-t-start-missing-registry-key/152505",
+            "https://forums.docker.com/t/docker-desktop-4-93-0-per-user-install-won-t-start-missing-registry-key/152505.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Sunday 2026-10-04 17:07:32.09 UTC. The earliest visible reply was Sunday 2026-10-04 17:27:58.702 UTC (20m 27s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://forums.docker.com/t/docker-desktop-4-93-0-per-user-install-won-t-start-missing-registry-key/152505",
+            "https://forums.docker.com/t/docker-desktop-4-93-0-per-user-install-won-t-start-missing-registry-key/152505.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "rimelek responded first with a timeline clarification (#2); later ckszabi reported the same symptom (#5), followed by rimelek linking a newer issue (#6). No OP resolution is visible.",
+          "urls": [
+            "https://forums.docker.com/t/docker-desktop-4-93-0-per-user-install-won-t-start-missing-registry-key/152505",
+            "https://forums.docker.com/t/docker-desktop-4-93-0-per-user-install-won-t-start-missing-registry-key/152505/2",
+            "https://forums.docker.com/t/docker-desktop-4-93-0-per-user-install-won-t-start-missing-registry-key/152505/5",
+            "https://forums.docker.com/t/docker-desktop-4-93-0-per-user-install-won-t-start-missing-registry-key/152505/6",
+            "https://forums.docker.com/t/docker-desktop-4-93-0-per-user-install-won-t-start-missing-registry-key/152505.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a data migration tool, show exact start state, one authoritative troubleshooting link and an explicit do-not-delete-data requirement. In a test, measure whether a user can identify the safe path without guessing.",
+          "urls": [
+            "https://forums.docker.com/t/docker-desktop-4-93-0-per-user-install-won-t-start-missing-registry-key/152505"
+          ]
+        }
       }
     }
   ],

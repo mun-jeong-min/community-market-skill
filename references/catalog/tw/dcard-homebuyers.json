@@ -106,7 +106,97 @@
         "reactions": 96,
         "comments": 40
       },
-      "notes": "잔금 이후 예산 제약을 제시하고 범위, 공정 날짜, 공간 구성의 실제 선택을 설명한다."
+      "notes": "잔금 이후 예산 제약을 제시하고 범위, 공정 날짜, 공간 구성의 실제 선택을 설명한다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#分享 #新屋裝潢#開箱分享 20坪小宅北歐風裝修」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/260016359"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭로 연다. 초반에 독자가 먼저 알게 되는 것은 구입·교체의 이유, 실사용 또는 시험이라는 전제, 만들게 된 계기다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/260016359"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 7개. 잔금 이후 예산 제약을 제시하고 범위, 공정 날짜, 공간 구성의 실제 선택을 설명한다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/260016359"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 13개를 확인했다. 도입 3개, 중반 6개, 후반 4개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/260016359"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 3
+            },
+            {
+              "position": "중반",
+              "count": 6
+            },
+            {
+              "position": "후반",
+              "count": 4
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/260016359"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체, 정중한 부탁 또는 감사다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/260016359"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/260016359"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/260016359"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "열람한 원문 범위에 번호와 내용이 함께 보이는 댓글이 없다. 관측 저장된 공개 답글수 40개. 작성자의 응답 여부와 순서를 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/260016359"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "인테리어 예산 도구라면 H/W와 인건비를 분리한 ‘20坪，先留哪三筆錢？’ 표와 순수 공간 사진을 포함한 안으로 견적 누락률을 패널에서 측정한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/260016359"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/house_purchase/p/262264538",
@@ -120,7 +210,112 @@
         "reactions": 7,
         "comments": 1
       },
-      "notes": "완성 사진의 미감과 설계 디테일을 중심으로 구성한다. 업체·규모·게시 시점 차가 있다."
+      "notes": "완성 사진의 미감과 설계 디테일을 중심으로 구성한다. 업체·규모·게시 시점 차가 있다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#裝潢 #新家開箱 #裝修分享 #26坪簡約黑白風格 冷氣口藏進天花溝縫，完工後挺滿意的設計。」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262264538"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭·금액·시간·제품 수치처럼 구체 단위를 붙인 설명로 연다. 초반에 독자가 먼저 알게 되는 것은 구입·교체의 이유, 만들게 된 계기다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262264538"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 8개, 그중 눈에 띄는 제목·순서 표지 4개. 완성 사진의 미감과 설계 디테일을 중심으로 구성한다. 업체·규모·게시 시점 차가 있다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262264538"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 12개를 확인했다. 도입 3개, 중반 6개, 후반 3개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262264538"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 3
+            },
+            {
+              "position": "중반",
+              "count": 6
+            },
+            {
+              "position": "후반",
+              "count": 3
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 후반에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262264538"
+          ],
+          "text_request_positions": [
+            "후반"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체, 정중한 부탁 또는 감사다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262264538"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자·숫자 조합 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262264538"
+          ],
+          "display_style": "라틴 문자·숫자 조합 별명"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262264538"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 1건 중 가장 낮은 표시 번호 B1 10/10 23:40. 관측 저장된 공개 답글수 1개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문·비교 조건과 결과다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262264538"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "10/10 23:40",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "비교 조건과 결과"
+              ]
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "인테리어 예산 도구라면 H/W와 인건비를 분리한 ‘20坪，先留哪三筆錢？’ 표와 순수 공간 사진을 포함한 안으로 견적 누락률을 패널에서 측정한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262264538"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/house_purchase/p/259609283",
@@ -133,7 +328,97 @@
         "reactions": 313,
         "comments": 57
       },
-      "notes": "가시 반응이 크지만 비교 글과 게시 시간이 달라 동일 노출 표본으로 쓰지 않는다."
+      "notes": "가시 반응이 크지만 비교 글과 게시 시간이 달라 동일 노출 표본으로 쓰지 않는다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#分享 新家開箱」. 장르 태그로 읽기 목적을 표시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/259609283"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭·최근 사건·경험 표시로 연다. 초반에 독자가 먼저 알게 되는 것은 구입·교체의 이유, 해결하지 못한 제한, 만들게 된 계기다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/259609283"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 1개. 가시 반응이 크지만 비교 글과 게시 시간이 달라 동일 노출 표본으로 쓰지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/259609283"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 16개를 확인했다. 도입 5개, 중반 6개, 후반 5개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/259609283"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 5
+            },
+            {
+              "position": "중반",
+              "count": 6
+            },
+            {
+              "position": "후반",
+              "count": 5
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/259609283"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/259609283"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/259609283"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/259609283"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "열람한 원문 범위에 번호와 내용이 함께 보이는 댓글이 없다. 관측 저장된 공개 답글수 57개. 작성자의 응답 여부와 순서를 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/259609283"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "인테리어 예산 도구라면 H/W와 인건비를 분리한 ‘20坪，先留哪三筆錢？’ 표와 순수 공간 사진을 포함한 안으로 견적 누락률을 패널에서 측정한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/259609283"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/house_purchase/p/262505808",
@@ -150,7 +435,146 @@
         "comments": 7
       },
       "notes": "타이난 20평 집을 친척의 실사 장면과 공정별 예산으로 설명한다. 공사비 정산 예시는 단일 사례다.",
-      "metrics_source_freshness": "2 days ago"
+      "metrics_source_freshness": "2 days ago",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#裝潢 20坪新成屋只花70萬裝潢，台南這間做完真超值！」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262505808"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "수납장 위치를 표시한 벽의 녹색 테이프라는 실사 장면 뒤에서 타이난 신축·20평·70만 대만달러 조건이 나온다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262505808"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "테이프 실측 → 시공업체 협의의 단서 → 공정별 목공·시스템장·도장·전기 비용 → 실내 동선·콘센트·곡면 수정 → 낭비를 줄인 포인트.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262505808"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "공사와 완공 사진을 공정별로 배치해 예산표의 항목을 실제 공간에 연결한다. 사진의 권리와 가격의 시장 대표성은 확인하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262505808"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 7
+            },
+            {
+              "position": "중반",
+              "count": 10
+            },
+            {
+              "position": "후반",
+              "count": 7
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262505808"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262505808"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262505808"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 11 月 26 日 06:40 (달력 표기 기준 목요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 2 days ago.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262505808",
+            "https://www.dcard.tw/f/house_purchase/p/262505808/b/4"
+          ],
+          "published_display": "11 月 26 日 06:40",
+          "utc_offset": null,
+          "calendar_weekday": "목요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 7건 중 가장 낮은 표시 번호 B1 11/26 20:16. 관측 저장된 공개 답글수 7개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문·가격·비용·공감·감사다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. B1부터 B3까지 문의의 중심은 디자인 회사 식별이다. 출처를 찾는 댓글을 구매나 설계 성공 신호로 자동 치환하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262505808"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "11/26 20:16",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ]
+            },
+            {
+              "display_id": "B2",
+              "site_display_time": "11/26 22:52",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B3",
+              "site_display_time": "11/27 12:26",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B4",
+              "site_display_time": "11/27 13:22",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "가격·비용"
+              ]
+            },
+            {
+              "display_id": "B5",
+              "site_display_time": "11/27 14:43",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B6",
+              "site_display_time": "11/28 14:33",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ]
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "집수리 비용 제품이면 동일 20평 모의 사례로 콘센트·치수 체크를 먼저 한 안과 스타일 갤러리형을 비교한다. 사용자가 견적 누락을 몇 개 잡는지로 측정한다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262505808"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/house_purchase/p/262495871",
@@ -166,7 +590,139 @@
         "comments": 7
       },
       "notes": "24평 집, 시공 회사를 정한 과정, 결제 선택과 가족 동선을 공간 사진으로 설명한다. 업체명 노출이 있는 글이다.",
-      "metrics_source_freshness": "last week"
+      "metrics_source_freshness": "last week",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#分享 大成鋼隆美 高質感優雅舒適的輕美式裝修心得」. 장르 태그로 읽기 목적을 표시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262495871"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "여러 해 모아 마련한 네 가족의 24평 집과 예산 압박을 공개하며 특정 인테리어 업체를 알게 된 배경을 설명한다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262495871"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "신축 입주·비용 고민 → 업체 선택과 할부 조건 → 거실·식당·주방 등 공간별 완성 사례 → 감상으로 이어진다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262495871"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "완성 인테리어 사진이 공간별 문장 뒤에 순차적으로 나타난다. 금융·인테리어 조건이 사용자의 자격까지 검증되지는 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262495871"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 3
+            },
+            {
+              "position": "중반",
+              "count": 3
+            },
+            {
+              "position": "후반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262495871"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체, 항목을 구분한 설명체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262495871"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "학교·학과 표기가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262495871"
+          ],
+          "display_style": "학교·학과 표기"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 11 月 24 日 07:03 (달력 표기 기준 화요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 last week.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262495871",
+            "https://www.dcard.tw/f/house_purchase/p/262495871/b/2"
+          ],
+          "published_display": "11 月 24 日 07:03",
+          "utc_offset": null,
+          "calendar_weekday": "화요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 5건 중 가장 낮은 표시 번호 B1 11/24 15:14. 관측 저장된 공개 답글수 7개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 외관·사진 인상·개인 사용 조건의 사례·공감·감사다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. 초기 댓글은 시각적 넓이, 분할 결제, 커튼의 투광 느낌으로 나뉜다. 업체명의 인지도와 광고 관계는 공개 응답만으로 판단할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262495871"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "11/24 15:14",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B2",
+              "site_display_time": "11/24 17:04",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B3",
+              "site_display_time": "11/24 17:20",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B4",
+              "site_display_time": "11/24 21:54",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "개인 사용 조건의 사례"
+              ]
+            },
+            {
+              "display_id": "B5",
+              "site_display_time": "11/24 23:50",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "외관·사진 인상",
+                "공감·감사"
+              ]
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "인테리어 도구면 완공 이미지 한 장마다 공간 기준과 재작업 비용을 함께 보여 준다. 업체명과 결제를 빼고 공간 제약의 기억률을 실험한다.",
+          "urls": [
+            "https://www.dcard.tw/f/house_purchase/p/262495871"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

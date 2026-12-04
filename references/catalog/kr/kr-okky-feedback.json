@@ -86,7 +86,79 @@
       },
       "notes": "반복적인 PCAP 작업의 불편, 오프라인 제약, 공개 정합성 검증과 베타 사용 요청이 이어진다.",
       "observed_on": "2026-12-04",
-      "time_source": "OKKY 공식 게시물 HTML의 DiscussionForumPosting.datePublished"
+      "time_source": "OKKY 공식 게시물 HTML의 DiscussionForumPosting.datePublished",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "PCAP을 열고 필터링하고 Excel로 옮기는 시험 업무 반복을 적는다.",
+          "urls": [
+            "https://cdn.okky.kr/articles/1567962?topic=request-for-comments"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "혼자 만든 오프라인 도구와 Rust·Tauri 구현을 제목에서 공개한다. 원문 분류는 직접 만든 도구 피드백.",
+          "urls": [
+            "https://cdn.okky.kr/articles/1567962?topic=request-for-comments"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "PCAP을 열고 필터링하고 Excel로 옮기는 시험 업무 반복을 적는다. 반복적인 PCAP 작업의 불편, 오프라인 제약, 공개 정합성 검증과 베타 사용 요청이 이어진다. 무료 0.1 베타를 써 보고 불편을 알려 달라고 한다. 릴리스와 개발 자료 링크를 글 끝에 둔다.",
+          "urls": [
+            "https://cdn.okky.kr/articles/1567962?topic=request-for-comments"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "외부 링크 2개. 수치 검증과 소스·릴리스 링크가 실용 근거다. 숫자의 독립 재현 여부는 별도다.",
+          "urls": [
+            "https://cdn.okky.kr/articles/1567962?topic=request-for-comments"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "무료 0.1 베타를 써 보고 불편을 알려 달라고 한다. 릴리스와 개발 자료 링크를 글 끝에 둔다.",
+          "urls": [
+            "https://cdn.okky.kr/articles/1567962?topic=request-for-comments"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "기술 환경·실험 기준이 구체적인 제작자 존댓말.",
+          "urls": [
+            "https://cdn.okky.kr/articles/1567962?topic=request-for-comments"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 한글형다. 본문에서 혼자 만든 프로그램이라고 밝힌다.",
+          "urls": [
+            "https://cdn.okky.kr/articles/1567962?topic=request-for-comments"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-28 토요일 12:12:27 KST. 개인 글 헤더의 datetime 속성을 확인했다. 화면 표기는 상대 일수다.",
+          "urls": [
+            "https://cdn.okky.kr/articles/1567962?topic=request-for-comments"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "공개 집계 3건. 확인한 페이지에 댓글 본문이 없고 첫 반응과 작성자 답변은 확인되지 않았다.",
+          "urls": [
+            "https://cdn.okky.kr/articles/1567962?topic=request-for-comments"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "업무 도구는 공개 입력으로 기존 작업과 동일한 결과인지를 보여 준 뒤, 수행 중 오류 한 가지를 물어본다.",
+          "urls": [
+            "https://cdn.okky.kr/articles/1567962?topic=request-for-comments"
+          ]
+        }
+      }
     },
     {
       "url": "https://cdn.okky.kr/articles/1567958?topic=request-for-comments",
@@ -100,7 +172,79 @@
       },
       "notes": "본인 학습 동기, 접속 링크와 리포지터리, 인증 구현 상태, 여러 지점의 개선 의견을 요청한다.",
       "observed_on": "2026-12-04",
-      "time_source": "OKKY 공식 게시물 HTML의 DiscussionForumPosting.datePublished"
+      "time_source": "OKKY 공식 게시물 HTML의 DiscussionForumPosting.datePublished",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "만들면서 스스로 공부하고 싶다는 이유를 밝힌다.",
+          "urls": [
+            "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "로보틱스 개인 학습 플랫폼과 만든 이유를 제목에 쓴다. 원문 분류는 직접 만든 도구 피드백.",
+          "urls": [
+            "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "만들면서 스스로 공부하고 싶다는 이유를 밝힌다. 본인 학습 동기, 접속 링크와 리포지터리, 인증 구현 상태, 여러 지점의 개선 의견을 요청한다. 서비스·리포지터리 링크 후 기능, 콘텐츠, UI/UX 전반의 의견을 요청한다.",
+          "urls": [
+            "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "외부 링크 2개. 학습 플랫폼과 GitHub를 본문 중간에 병기한다.",
+          "urls": [
+            "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "서비스·리포지터리 링크 후 기능, 콘텐츠, UI/UX 전반의 의견을 요청한다.",
+          "urls": [
+            "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "초기 제품임을 설명하는 정중한 개발자 일인칭.",
+          "urls": [
+            "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 영문형다. 본문에서 로보틱스를 배우며 만든 개인 프로젝트라고 밝힌다.",
+          "urls": [
+            "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-28 토요일 10:38:03 KST. 개인 글 헤더의 datetime 속성을 확인했다. 화면 표기는 상대 일수다.",
+          "urls": [
+            "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "관측한 화면에 댓글 합계가 0건으로 표시됐고 읽을 본문이 없었다.",
+          "urls": [
+            "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "학습 제품의 요청은 첫 수업을 열거나 실습을 찾는 과업 하나로 고정한다.",
+          "urls": [
+            "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

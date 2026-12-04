@@ -116,6 +116,85 @@
           "block quote"
         ],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Quotes a distinctive legal construction and asks for its grammatical structure.",
+          "urls": [
+            "https://english.stackexchange.com/questions/641718/what-is-the-grammatical-structure-found-in-the-phrases-employing-it-satisfactor"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Starts immediately with the target phrase in a full release-pending-trial example.",
+          "urls": [
+            "https://english.stackexchange.com/questions/641718/what-is-the-grammatical-structure-found-in-the-phrases-employing-it-satisfactor"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Gives the original sentence and a generalized version, then asks whether it is grammatical and how to parse the bolded portion.",
+          "urls": [
+            "https://english.stackexchange.com/questions/641718/what-is-the-grammatical-structure-found-in-the-phrases-employing-it-satisfactor"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Two quote blocks are the inspectable textual evidence. The source-document link appears later in an OP comment, not in the initial body.",
+          "urls": [
+            "https://english.stackexchange.com/questions/641718/what-is-the-grammatical-structure-found-in-the-phrases-employing-it-satisfactor"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Closing asks for syntactic analysis and a defensible judgement; no outside action requested.",
+          "urls": [
+            "https://english.stackexchange.com/questions/641718/what-is-the-grammatical-structure-found-in-the-phrases-employing-it-satisfactor"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Concise contrast between an exact expression and a symbolic template.",
+          "urls": [
+            "https://english.stackexchange.com/questions/641718/what-is-the-grammatical-structure-found-in-the-phrases-employing-it-satisfactor"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Ryan Emami”. Personal-name display. Describes a grammatical disagreement in comments, without claiming a legal role.",
+          "urls": [
+            "https://english.stackexchange.com/questions/641718/what-is-the-grammatical-structure-found-in-the-phrases-employing-it-satisfactor",
+            "https://api.stackexchange.com/2.3/questions/641718?site=english&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Saturday 2026-10-17 15:13:39 UTC. Earliest accessible answer at Saturday 2026-10-17 15:50:23 UTC (36m 44s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://english.stackexchange.com/questions/641718/what-is-the-grammatical-structure-found-in-the-phrases-employing-it-satisfactor",
+            "https://api.stackexchange.com/2.3/questions/641718?site=english&filter=withbody",
+            "https://english.stackexchange.com/questions/641718/what-is-the-grammatical-structure-found-in-the-phrases-employing-it-satisfactor#641719"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Barmar first offered an expletive-subject analysis (#641719). Author linked the legal source (#1656472), asked about meaning (#1656486) and clarified it on later analyses. Other replies examined formal usage and wording variants.",
+          "urls": [
+            "https://english.stackexchange.com/questions/641718/what-is-the-grammatical-structure-found-in-the-phrases-employing-it-satisfactor",
+            "https://english.stackexchange.com/questions/641718/what-is-the-grammatical-structure-found-in-the-phrases-employing-it-satisfactor#641719",
+            "https://english.stackexchange.com/posts/comments/1656472",
+            "https://english.stackexchange.com/posts/comments/1656486",
+            "https://english.stackexchange.com/questions/641718/what-is-the-grammatical-structure-found-in-the-phrases-employing-it-satisfactor#641727"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a language assistant, show the source sentence, your proposed parse and one paraphrase together. Ask evaluators to distinguish grammaticality from whether a style is desirable.",
+          "urls": [
+            "https://english.stackexchange.com/questions/641718/what-is-the-grammatical-structure-found-in-the-phrases-employing-it-satisfactor"
+          ]
+        }
       }
     },
     {
@@ -139,6 +218,86 @@
         "origin": "Stack Exchange official API 2.3",
         "body_features": [],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Narrow phrase title asks about what can follow a coordinating construction.",
+          "urls": [
+            "https://english.stackexchange.com/questions/641739/and-the-like-following-clauses"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Gives three candidate expressions and a realistic weekend example.",
+          "urls": [
+            "https://english.stackexchange.com/questions/641739/and-the-like-following-clauses"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Moves from the grammar pattern to consequence in a certificate exam, and asks about severity and justification.",
+          "urls": [
+            "https://english.stackexchange.com/questions/641739/and-the-like-following-clauses"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No source link, rubric, screenshot or exam record is supplied in the original post.",
+          "urls": [
+            "https://english.stackexchange.com/questions/641739/and-the-like-following-clauses"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Requests an acceptability judgement and later asks commenters for published examples.",
+          "urls": [
+            "https://english.stackexchange.com/questions/641739/and-the-like-following-clauses"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Candid personal stakes; the referenced exam is anecdotal context rather than an external rating claim.",
+          "urls": [
+            "https://english.stackexchange.com/questions/641739/and-the-like-following-clauses"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “DWs”. Three-letter public handle. Self-discloses a certificate outcome without naming the examiner.",
+          "urls": [
+            "https://english.stackexchange.com/questions/641739/and-the-like-following-clauses",
+            "https://api.stackexchange.com/2.3/questions/641739?site=english&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Wednesday 2026-10-21 04:45:14 UTC. Earliest accessible question comment at Wednesday 2026-10-21 07:40:44 UTC (2h 55m 30s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://english.stackexchange.com/questions/641739/and-the-like-following-clauses",
+            "https://api.stackexchange.com/2.3/questions/641739?site=english&filter=withbody",
+            "https://english.stackexchange.com/posts/comments/1656572"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Kate Bunting first corrected the title and judged a variant natural (#1656572). OP edited/acknowledged that and asked for sources (#1656573/#1656578). Later answers distinguished noun-phrase patterns from coordinated clauses.",
+          "urls": [
+            "https://english.stackexchange.com/questions/641739/and-the-like-following-clauses",
+            "https://english.stackexchange.com/posts/comments/1656572",
+            "https://english.stackexchange.com/posts/comments/1656573",
+            "https://english.stackexchange.com/posts/comments/1656578",
+            "https://english.stackexchange.com/questions/641739/and-the-like-following-clauses#641742",
+            "https://english.stackexchange.com/questions/641739/and-the-like-following-clauses#641752"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For an app that corrects schedule messages, test minimal-sentence alternatives and show why a change affects acceptability or only register. Do not label a phrase a hard error unless the grammar evidence supports it.",
+          "urls": [
+            "https://english.stackexchange.com/questions/641739/and-the-like-following-clauses"
+          ]
+        }
       }
     }
   ],

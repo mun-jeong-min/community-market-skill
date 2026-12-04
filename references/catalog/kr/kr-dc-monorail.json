@@ -85,7 +85,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "정부 수입 전망 수치와 과거 규모를 내놓는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684326"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "국가철도망 확대에 대한 재정 인과를 제목에서 주장한다. 원문 분류는 자유.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684326"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "정부 수입 전망 수치와 과거 규모를 내놓는다. 정부 수입과 철도 투자 범위를 연결해 주장한 글이다. 원자료 없는 수치는 사실 검증 전 인용하지 않는다. 중장기 재정을 들어 큰 노선 확대가 가능하다고 주장한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684326"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684326"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "중장기 재정을 들어 큰 노선 확대가 가능하다고 주장한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684326"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "숫자와 큰 평가를 붙인 압축 반말.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684326"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임 및 익명 게시 표시이 보이며 문자·숫자 또는 기호가 섞인 표시다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684326"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-04 금요일 11:47:36 KST. 공개 원문의 게시 시각이다. 독자의 시간대와 노출 시점은 별개다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684326"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 9건, 모바일 원문 총수 11, 읽을 수 있었던 댓글과 답글 11건. 시간상 첫 확인 독자 반응(12월 04일 11:47 KST, 게시와 같은 분)은 정부 수입 수치가 물가 상승을 반영할 수 있다고 지적.시간상 첫 확인 작성자 반응은 12월 04일 11:50 KST이며 공개 목록 순서 기준이다. 공개 분 단위 시각이며 화면에서 3건이 들여쓰기 답글이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684326",
+            "https://m.dcinside.com/board/monorail/684326"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "교통 데이터 제품이라면 공공 원자료와 가정·예측을 각기 표시한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684326"
+          ]
+        }
+      }
     },
     {
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684325",
@@ -105,7 +178,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "본문은 독자 생각을 묻는 한 문장으로 시작한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684325"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "노선 이름을 먼저 적고 짧게 평가한다. 원문 분류는 자유.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684325"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "본문은 독자 생각을 묻는 한 문장으로 시작한다. 특정 GTX 구간에 대한 의견을 묻는 한 문장짜리 글이다. GTX-D에 대한 의견을 요청한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684325"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684325"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "GTX-D에 대한 의견을 요청한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684325"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "님과 어떰을 쓰는 짧은 커뮤니티체.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684325"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임 및 멤버 아이콘이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684325"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-04 금요일 11:47:35 KST. 공개 원문의 게시 시각이다. 독자의 시간대와 노출 시점은 별개다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684325"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 1건, 모바일 원문 총수 6, 읽을 수 있었던 댓글과 답글 6건. 시간상 첫 확인 독자 반응(12월 04일 11:49 KST, 게시 약 2분 뒤)은 다른 노선 구간을 줄이는 과정과 연결해 전망. 확인한 항목에서 글쓴이로 표시된 답글은 보이지 않았다. 공개 분 단위 시각이며 화면에서 3건이 들여쓰기 답글이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684325",
+            "https://m.dcinside.com/board/monorail/684325"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "교통 서비스라면 특정 노선의 어느 통행 상황인지 먼저 좁히면 유효 답변을 측정할 수 있다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=monorail&no=684325"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

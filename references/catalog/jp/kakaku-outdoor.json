@@ -85,7 +85,84 @@
       "group": "high",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "SNS에서 접한 스테인리스 보냉제가 어떤지 물으며 사진과 소재에 대한 비교 관심을 드러낸다. 관측 주제 경로: 保冷剤"
+      "notes": "SNS에서 접한 스테인리스 보냉제가 어떤지 물으며 사진과 소재에 대한 비교 관심을 드러낸다. 관측 주제 경로: 保冷剤",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "스테인리스 소재라는 변수를 먼저 쓰고 구어체로 실제 성능을 묻는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26227319/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "SNS에서 본 뒤 써 본 사람의 판단이 필요한 상황을 바로 밝히며 상품 링크를 공유한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26227319/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "상품과 리뷰 → 빠른 냉각·긴 보냉의 의문 → 내부 소재와 열전도 추론 → 손으로 잡을 때 우려 → 사용 경험 요청.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26227319/"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "작성자 첫 글의 본문 위에 사진 2장. 닉네임 아바타와 하단 독자 첨부는 제외했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26227319/",
+            "https://bbsimg03.kakaku.k-img.com/images/bbs/004/054/4054493_s.jpg",
+            "https://bbsimg03.kakaku.k-img.com/images/bbs/004/054/4054494_s.jpg"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "상품은 서두의 쇼핑 링크로만 확인하다가 마지막에 실제 구매·사용자의 경험을 요청한다. 수수료 여부는 원문에서 읽히지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26227319/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "짧은 질문과 이모티콘을 섞고 사용 경험으로 자신의 추정을 검증해 달라고 한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26227319/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 ダンニャバード와 スレ主 배지가 첫 게시물에 보인다. SNS에서 발견한 관심 사용자로 설명한다. 제품의 판매 관계는 공개하지 않았다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26227319/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2025-07-03 (목요일) 05:50 JST. UTC 2025-07-02 20:50. 원문 표기 또는 게시 메타데이터 2025-07-03T05:50+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26227319/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 원문 페이지의 답글 13건. 첫 표시 답글 07월 03일 07:41 JST (게시 후 1시간 51분). 첫 스레드 작성자 후속 07월 03일 10:15 JST. 먼저 자동차 냉장 조건과 두께 이점을 추정한 답, 이어 리뷰 신뢰를 문제 삼는 답과 돌 얼음 대안이 나타났다. 작성자는 예전에 산 보냉제의 동결 경험과 자료를 답했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26227319/",
+            "https://bbs.kakaku.com/bbs/-/SortID=26227319/#26227371",
+            "https://bbs.kakaku.com/bbs/-/SortID=26227319/#26227477"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "보냉 모니터라면 소재를 알린 다음 쿨러·외기·투입 조건을 동일하게 두고 온도 곡선을 제공한다. 사용자가 실사용 가능 시간을 읽을 수 있는지 비교한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26227319/"
+          ]
+        }
+      }
     },
     {
       "url": "https://bbs.kakaku.com/bbs/K0001683288/SortID=26241161/",
@@ -98,7 +175,82 @@
       "group": "ordinary",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "특정 보냉함에서 장시간 보냉이 얼마나 되는지 묻는 개별 모델 질문이다. 관측 주제 경로: クーラーボックス > アイリスオーヤマ > HUGEL 真空断熱クーラーボックス 15L VITC-15 [アッシュホワイト]"
+      "notes": "특정 보냉함에서 장시간 보냉이 얼마나 되는지 묻는 개별 모델 질문이다. 관측 주제 경로: クーラーボックス > アイリスオーヤマ > HUGEL 真空断熱クーラーボックス 15L VITC-15 [アッシュホワイト]",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "長時間保冷 광고 정보가 실제로 어느 정도인지 묻는 일반형 제목.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001683288/SortID=26241161/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "본문 첫 행부터 공식 상품 주소와 20L·6일 주장에 대한 의문.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001683288/SortID=26241161/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "상품 안내 → 6일 냉기 유지의 의미 → 낮은 온도나 개폐 영향 → 가격과 용량을 고려한 구매 의사.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001683288/SortID=26241161/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "작성자 원문에 직접 첨부한 이미지나 동영상이 보이지 않는다. 본문의 텍스트 조건과 독자가 뒤에 올린 자료는 분리했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001683288/SortID=26241161/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "맨 위 제조사 주소. 끝에는 사실이면 큰 용량을 살 의향을 현재 조건으로 표현한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001683288/SortID=26241161/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "항목 나열보다 혼잣말에 가까운 구어체였으며 성능을 단정하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001683288/SortID=26241161/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 ぶうぶうぶう。でも人間です와 スレ主 배지가 첫 게시물에 보인다. 특정 보냉함의 크기와 가격을 고민하는 구매 후보.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001683288/SortID=26241161/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2025-07-18 (금요일) 20:25 JST. UTC 2025-07-18 11:25. 원문 표기 또는 게시 메타데이터 2025-07-18T20:25+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001683288/SortID=26241161/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 원문 페이지의 답글 2건. 첫 표시 답글 07월 22일 16:43 JST (게시 후 3일 20시간 18분). 첫 스레드 작성자 후속 07월 23일 07:35 JST. 첫 독자는 6일과 12~13도 유지가 다른 시험이며 얼음 비율 등 조건을 구분해야 한다고 답했다. 작성자는 현실적인 예상치와 예산을 함께 보겠다고 했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001683288/SortID=26241161/",
+            "https://bbs.kakaku.com/bbs/K0001683288/SortID=26241161/#26244440",
+            "https://bbs.kakaku.com/bbs/K0001683288/SortID=26241161/#26244916"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "장비 소개의 첫 단락에 시험 온도와 투입 비율을 명시하고 스펙만 표시한 버전과 비교한다. 읽은 뒤 같은 시험을 설명할 수 있는지 본다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001683288/SortID=26241161/"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

@@ -83,7 +83,82 @@
       "group": "high",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "보증기간 내 교환을 기대하는 기존 가전 사례를 여럿 제시해 각 회사의 대응에 대한 경험을 요청한다. 관측 주제 경로: プリンタ"
+      "notes": "보증기간 내 교환을 기대하는 기존 가전 사례를 여럿 제시해 각 회사의 대응에 대한 경험을 요청한다. 관측 주제 경로: プリンタ",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "회사별 수리 대응을 제목에 잡아 한 제품을 넘어 이용자가 본 보증을 비교하게 한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26594203/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "전동 자전거와 PC 교환, 가전 연장 보증 및 교환 경험으로 구매 후 문제를 예고한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26594203/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "다양한 기기 교환 사례 → 두 프린터 업체의 수리 비용·시간 → 업계 기준인지 질문.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26594203/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "작성자 원문에 직접 첨부한 이미지나 동영상이 보이지 않는다. 본문의 텍스트 조건과 독자가 뒤에 올린 자료는 분리했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26594203/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "두 업체 대응이 특수한지 확인할 답을 구하고 원문에는 지원·구매 링크가 없다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26594203/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "보증 수리와 교환의 비교를 일상 경험과 불만을 섞어 쓴다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26594203/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 仮面くるみん와 スレ主 배지가 첫 게시물에 보인다. 같은 이름으로 PC 보증 경험과 프린터 사용 사례를 제시한 구매자.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26594203/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-11-30 (월요일) 15:50 JST. UTC 2026-11-30 06:50. 원문 표기 또는 게시 메타데이터 2026-11-30T15:50+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26594203/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 원문 페이지의 답글 11건. 첫 표시 답글 11월 30일 16:17 JST (게시 후 27분). 첫 스레드 작성자 후속 11월 30일 16:38 JST. 첫 두 답변은 약관의 보통 수리틀과 초기 불량 교환의 차이를 설명했다. 글쓴이는 개인 경험을 재차 주장했고 후반에는 소매점 반품 절차의 출처가 달렸다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26594203/",
+            "https://bbs.kakaku.com/bbs/-/SortID=26594203/#26594219",
+            "https://bbs.kakaku.com/bbs/-/SortID=26594203/#26594235"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "AS 안내에서 교환·수리·초기 불량의 처리 기준을 예외와 분리해 표시한다. 문서를 본 구매자가 어떤 경우에 무엇을 신청할지 판단하도록 한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26594203/"
+          ]
+        }
+      }
     },
     {
       "url": "https://bbs.kakaku.com/bbs/J0000048708/SortID=26594232/",
@@ -96,7 +171,81 @@
       "group": "ordinary",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "잉크를 넣지 않고 ADF를 쓰려는 한 가지 제약과 한 브랜드에서 실패했다는 정보를 제시한다. 관측 주제 경로: プリンタ > ブラザー > プリビオ DCP-J929N"
+      "notes": "잉크를 넣지 않고 ADF를 쓰려는 한 가지 제약과 한 브랜드에서 실패했다는 정보를 제시한다. 관측 주제 경로: プリンタ > ブラザー > プリビオ DCP-J929N",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "카트리지를 넣지 않는 조건과 ADF 작업이 가능한지를 제목에서 완전히 설명한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000048708/SortID=26594232/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "전력·잉크 소모와 이후 고장을 걱정해 끼우고 싶지 않다고 바로 밝힌다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000048708/SortID=26594232/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "에너지·소모품 비용 우려 → Epson에서는 시도했지만 안 됨. Brother 모델의 구체 기종은 게시판 문맥에 있다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000048708/SortID=26594232/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "작성자 원문에 직접 첨부한 이미지나 동영상이 보이지 않는다. 본문의 텍스트 조건과 독자가 뒤에 올린 자료는 분리했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000048708/SortID=26594232/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "질문은 제목에 놓이고 원문 마지막은 타 제품 확인 결과다. Brother 공식 도움말은 세 번째 공개 답글에서 인용된다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000048708/SortID=26594232/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "한 기능과 한 선행 실험에 집중하는 짧은 일상 문체.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000048708/SortID=26594232/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 仮面くるみん와 スレ主 배지가 첫 게시물에 보인다. 위 프린터 수리 글과 같은 공개 표시명. 여기서는 Epson을 사용해 확인한 소유자로 말한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000048708/SortID=26594232/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-11-30 (월요일) 16:34 JST. UTC 2026-11-30 07:34. 원문 표기 또는 게시 메타데이터 2026-11-30T16:34+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000048708/SortID=26594232/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 원문 페이지의 답글 4건. 첫 표시 답글 11월 30일 16:55 JST (게시 후 21분). 스레드 작성자의 답글은 보이지 않는다. 첫 답은 자기 Epson 사례로 안 될 것이라 추측했다. 둘째는 Brother 카트리지 장착과 잉크 잔량을 구분했고 셋째는 Brother 문서를 확인했다. 작성자의 결과 업데이트는 보이지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000048708/SortID=26594232/",
+            "https://bbs.kakaku.com/bbs/J0000048708/SortID=26594232/#26594245"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "스캔 제품이 독립 동작하면 물리 장착과 소모품 잔량 조건을 분리해서 표기한다. 어떤 상태에서 기능이 열리는지 독자의 판단을 시험한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000048708/SortID=26594232/"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

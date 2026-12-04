@@ -80,12 +80,105 @@
       "title": "海水に二酸化炭素を溶かすと、水素づくりが1000時間止まらなかった - ナゾロジー",
       "group": "high",
       "format": "외부 원문 북마크 엔트리",
-      "published_at": "2026-12-03",
+      "published_at": "2026-12-03T04:30:00+00:00",
       "observed_on": "2026-12-04",
       "metrics": {
         "bookmarks": 66
       },
-      "notes": "해수 장비가 멈추는 일반 조건과 1000시간 실험을 대조하고 CO₂의 역할을 설명한다. 원 논문에 링크했다."
+      "notes": "해수 장비가 멈추는 일반 조건과 1000시간 실험을 대조하고 CO₂의 역할을 설명한다. 원 논문에 링크했다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "해수에 이산화탄소를 녹인 조작과 1,000시간 실험 결과를 제목에서 결합한다. 수치가 어떤 비교에서 나왔는지는 원문 첫 문단과 그래프에서 설명한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/nazology.kusuguru.co.jp/archives/213556",
+            "https://nazology.kusuguru.co.jp/archives/213556"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "일반 해수 장치는 3시간 전에 멈췄고 이산화탄소가 든 조건은 시험 1,000시간까지 이어졌다는 비교를 먼저 제시한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/nazology.kusuguru.co.jp/archives/213556",
+            "https://nazology.kusuguru.co.jp/archives/213556"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "1페이지에서 병목과 연구를 소개하고, 2페이지에서 전극 주변의 물때·알칼리를 사진과 유지 시간 그래프로 설명한다. 3페이지는 사용 후 물의 처리, 전문 보충, 참고자료와 댓글로 닫는다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/nazology.kusuguru.co.jp/archives/213556",
+            "https://nazology.kusuguru.co.jp/archives/213556",
+            "https://nazology.kusuguru.co.jp/archives/213556/2",
+            "https://nazology.kusuguru.co.jp/archives/213556/3"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "첫 표지는 해안의 석회암 섬 사진이며 실험 사진이라고 하지 않는다. 2페이지에 논문을 바탕으로 재구성한 1,000시간 비교 막대와 논문 그림 일부, 3페이지에 과정 도해와 보충 사진을 배치한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/nazology.kusuguru.co.jp/archives/213556",
+            "https://nazology.kusuguru.co.jp/archives/213556",
+            "https://nazology.kusuguru.co.jp/archives/213556/2",
+            "https://nazology.kusuguru.co.jp/archives/213556/3"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "첫 화면의 연구 발표 문단이 Science Advances DOI를 연결하고 뒤에서도 참고자료로 남긴다. 발행사 댓글 폼은 3페이지에 있으며 별도의 앱·채널 홍보는 사이트 UI로 보인다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/nazology.kusuguru.co.jp/archives/213556",
+            "https://nazology.kusuguru.co.jp/archives/213556",
+            "https://doi.org/10.1126/sciadv.aek1703",
+            "https://nazology.kusuguru.co.jp/archives/213556/3#comments"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "전기 주전자 물때 등 일상 비유를 사용하는 과학 보도체다. 1,000시간 뒤는 시험하지 않았다고 그래프 캡션에 명시한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/nazology.kusuguru.co.jp/archives/213556",
+            "https://nazology.kusuguru.co.jp/archives/213556"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "「川勝康弘」와 「ナゾロジー 編集部」를 각각 작성·편집 카드에 표시한다. 川勝 카드에 부편집장과 연구 경력이 적혀 있다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/nazology.kusuguru.co.jp/archives/213556",
+            "https://nazology.kusuguru.co.jp/archives/213556"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-03 (목요일) 13:30:00 JST. UTC 2026-12-03 04:30:00. 원문 표기 또는 게시 메타데이터 2026-12-03T04:30:00+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다. Hatena 카테고리 엔트리에는 2026-12-03 14:38로 표기되었다. 원문과 카테고리 표기는 따로 기록한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/nazology.kusuguru.co.jp/archives/213556",
+            "https://nazology.kusuguru.co.jp/archives/213556",
+            "https://b.hatena.ne.jp/entrylist/knowledge"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 페이지 댓글 11개 표시, HTML에서 고유 댓글 11개 확인. 인기순 정렬과 구분해 공개 댓글 datePublished를 시간순으로 재정렬했다. 관측 최초는 BUNTEN (오너 표시 없는 계정), 2026-12-03 18:16:41 JST, 게시 후 4시간 46분. 확보한 Hatena 공개 댓글에 오너 표기나 원문 작성자의 답글은 보이지 않는다. Hatena 초기 반응은 전해 공정 해석과 운용 가능성에 대한 질문·인용이었고 이후 매체의 표현 및 출처 신뢰를 걸고 넘어지는 반응이 나왔다. 원문 3페이지에도 표현이 장황하다는 별도 공개 댓글 1개가 있다. 두 집계는 분리한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/nazology.kusuguru.co.jp/archives/213556",
+            "https://b.hatena.ne.jp/entry/4796729260268485506/comment/BUNTEN",
+            "https://b.hatena.ne.jp/entry/4796729260268485506/comment/gogatsu26",
+            "https://b.hatena.ne.jp/entry/4796729260268485506/comment/napsucks",
+            "https://b.hatena.ne.jp/entry/4796729260268485506/comment/kamiokando",
+            "https://nazology.kusuguru.co.jp/archives/213556/3#comments"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "에너지 계측 제품이라면 실험 조건·멈춤 기준·종료 시점과 비교 대조군을 첫 단락에서 고정한다. 원자료와 단위를 그래프 바로 아래에 연결하고 장기 현장 성능은 직접 측정한 범위만 적는다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/nazology.kusuguru.co.jp/archives/213556"
+          ]
+        }
+      }
     },
     {
       "url": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35255570/",
@@ -97,7 +190,95 @@
       "metrics": {
         "bookmarks": 23
       },
-      "notes": "새가 개미를 깃털에 접촉시키는 관찰에서 출발해 기생 곤충 유무를 비교하고 메커니즘을 추정한다. 해석은 보도 요약 범위다."
+      "notes": "새가 개미를 깃털에 접촉시키는 관찰에서 출발해 기생 곤충 유무를 비교하고 메커니즘을 추정한다. 해석은 보도 요약 범위다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "「蟻浴」이라는 생소한 행동과 모기·파리 연구를 연결하고 「効果か」로 질문을 남긴다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35255570/",
+            "https://japan.cnet.com/article/35255570/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "가나자와대·교토공예섬유대의 연구 발표를 링크하며 실험에서 관찰한 현상과 행동의 뜻을 먼저 설명한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35255570/",
+            "https://japan.cnet.com/article/35255570/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "관찰 대상 새와 행동 → 야외 관찰 → 대조 실험에서의 관측 → 다른 곤충에 관한 추가 비교 → 가능성의 한계와 논문 링크 순이다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35255570/",
+            "https://japan.cnet.com/article/35255570/"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "첫 단락 다음에 연구 대상인 クロツグミ를 찍은 신용 표기 사진이 나오며 클릭 시 확대된다는 캡션이 있다. 실험 절차 전체 영상은 없다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35255570/",
+            "https://japan.cnet.com/article/35255570/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "첫 문장의 「発表」가 대학 발표문을 연결하며 기사 마지막 문단은 Scientific Reports 논문에 연결한다. 그 아래의 제휴 광고 및 무료 뉴스레터는 편집 본문 이후다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35255570/",
+            "https://japan.cnet.com/article/35255570/",
+            "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/20261127.pdf",
+            "https://www.nature.com/articles/s41598-026-77236-8_reference.pdf"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "초반은 낯선 행동을 풀어 설명하고 결과 해석은 「可能性」 형태로 유보하는 기사체다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35255570/",
+            "https://japan.cnet.com/article/35255570/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "원문 제목 아래는 「CNET Japan Staff」로 표기한다. 연구자의 이름은 첨부 사진 출처이며 글 작성 표기와 구분된다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35255570/",
+            "https://japan.cnet.com/article/35255570/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-02 (수요일) 15:50:00 JST. UTC 2026-12-02 06:50:00. 원문 표기 또는 게시 메타데이터 2026-12-02T15:50:00+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다. Hatena 카테고리 엔트리에는 2026-12-02 16:04로 표기되었다. 원문과 카테고리 표기는 따로 기록한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35255570/",
+            "https://japan.cnet.com/article/35255570/",
+            "https://b.hatena.ne.jp/entrylist/knowledge"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 페이지 댓글 7개 표시, HTML에서 고유 댓글 7개 확인. 인기순 정렬과 구분해 공개 댓글 datePublished를 시간순으로 재정렬했다. 관측 최초는 kamei_rio (오너 표시 없는 계정), 2026-12-03 06:56:52 JST, 게시 후 15시간 6분. 확보한 Hatena 공개 댓글에 오너 표기나 원문 작성자의 답글은 보이지 않는다. 가장 이른 공개 댓글은 대학 발표 문장을 인용하는 반응이었고 이후 말장난, 이미 알려진 행동과 이번 관찰의 차이에 관한 질문, 가장 흥미로운 장면의 인용이 이어졌다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35255570/",
+            "https://b.hatena.ne.jp/entry/4796685647551128706/comment/kamei_rio",
+            "https://b.hatena.ne.jp/entry/4796685647551128706/comment/sgo2",
+            "https://b.hatena.ne.jp/entry/4796685647551128706/comment/nejipico",
+            "https://b.hatena.ne.jp/entry/4796685647551128706/comment/yondili"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "시민과학 기록 도구라면 친숙한 동물 사진 아래 관찰 항목과 분류 기준을 적고 새로 확인한 부분을 이전 사실과 구분한다. 근거 파일 링크를 첫 설명과 마지막 문단에 배치한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35255570/"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

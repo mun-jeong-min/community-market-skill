@@ -83,7 +83,81 @@
         "video_or_embed": 0,
         "outbound_links": 1
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "첫 줄에 실제 커뮤니티 URL을 두고 혼자 운영한다고 밝힌다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_app/19301194"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "운영 중인 프로젝트를 일반명사로 예고하는 진행형 원문 분류는 자유.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_app/19301194"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "첫 줄에 실제 커뮤니티 URL을 두고 혼자 운영한다고 밝힌다. 프로젝트 이전과 1인 운영 사정을 보여 주고 독자를 초대했다. 글이 아직 적다고 밝히고 실제로 둘러본 불편과 희망 기능을 묻는다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_app/19301194"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "외부 링크 1개.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_app/19301194"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "글이 아직 적다고 밝히고 실제로 둘러본 불편과 희망 기능을 묻는다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_app/19301194"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "혼자 운영하는 상황을 담백한 존댓말로 전달한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_app/19301194"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 문자·숫자 또는 기호가 섞인 표시다. 자신이 혼자 운영하는 제작자 역할을 본문에서 설명한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_app/19301194"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-02 수요일 07:17:57 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_app/19301194"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 8건, 열린 원문에서 읽을 수 있었던 댓글 8건. 시간상 첫 확인 독자 댓글(게시 후 36분 14초, 12월 02일 07:54:11 KST)은 다른 개발자가 출시를 축하. 첫 확인 글쓴이 댓글(게시 후 15시간 52분, 12월 02일 23:10:16 KST)은 감사 인사와 함께 유입 후 사용성 지적에 답한다. 이 화면의 들여쓰기 답글 4건.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_app/19301194",
+            "https://www.clien.net/service/board/cm_app/19301194#comment_152817855",
+            "https://www.clien.net/service/board/cm_app/19301194#comment_152822839"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "작동하는 데모에 바로 들어가 특정 행동 하나를 완료할 수 있게 한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_app/19301194"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.clien.net/service/board/cm_app/19301585",
@@ -103,7 +177,79 @@
         "video_or_embed": 0,
         "outbound_links": 1
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "사진을 좋아해서 만들었다는 짧은 자기소개 뒤 구도 가이드를 소개한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_app/19301585"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "대괄호 앱개발과 아날로그 사진이라는 예고 원문 분류는 자유.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_app/19301585"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "사진을 좋아해서 만들었다는 짧은 자기소개 뒤 구도 가이드를 소개한다. 셀프 촬영 경험에서 출발해 실제 앱과 필터·편집 기능을 풀었다. 두 사례 모두 프로젝트 링크가 있다. 두 번째 유료 앱은 추후 코드를 가져오겠다고 한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_app/19301585"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "외부 링크 1개.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_app/19301585"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "두 번째 유료 앱은 추후 코드를 가져오겠다고 한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_app/19301585"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "취미와 결혼 사진 경험을 일상형 존댓말로 쓴다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_app/19301585"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 한글형다. 사진이 취미인 앱 제작자라고 본문에서 밝힌다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_app/19301585"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-02 수요일 20:29:24 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_app/19301585"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "관측한 화면에 댓글 합계가 0건으로 표시됐고 읽을 본문이 없었다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_app/19301585"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "카메라 앱이면 한 장의 실제 촬영 전후와 한 가지 구도 과업을 중심으로 정리한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_app/19301585"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

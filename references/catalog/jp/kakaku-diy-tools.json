@@ -85,7 +85,82 @@
       "group": "high",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "고압 세척기 본체와 짧은 건 조합을 실제 사용 질문으로 좁힌다. 관측 주제 경로: 高圧洗浄機 > アイリスオーヤマ > SBT-751 [サンドベージュ]"
+      "notes": "고압 세척기 본체와 짧은 건 조합을 실제 사용 질문으로 좁힌다. 관측 주제 경로: 高圧洗浄機 > アイリスオーヤマ > SBT-751 [サンドベージュ]",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "ショートガン이라는 부품 한 종류를 구체 모델 하위 게시판 제목에 놓는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001693768/SortID=26433139/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "타사 호환 모델을 연결해 본 소유자가 있는지 바로 물은 뒤 검색 중 어떤 문구가 없었는지 말한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001693768/SortID=26433139/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "실사용자 질문 → SBT-751 호환을 명시한 상품이 없다는 이유. 자세한 제조사 예제는 첫 자기 답글에 나온다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001693768/SortID=26433139/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "작성자 원문에 직접 첨부한 이미지나 동영상이 보이지 않는다. 본문의 텍스트 조건과 독자가 뒤에 올린 자료는 분리했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001693768/SortID=26433139/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "처음엔 소유자의 의견만 요청한다. 제안 링크와 예제 제조사 주소는 후속 대화에 나타난다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001693768/SortID=26433139/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "정중하고 짧은 호환 문의로, 기기 상위 게시판과 결합해야 모델이 보인다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001693768/SortID=26433139/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 gin44와 スレ主 배지가 첫 게시물에 보인다. SBT-751 호환 부품을 조사 중이며 소속·판매 관계는 쓰지 않았다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001693768/SortID=26433139/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-03-14 (토요일) 21:04 JST. UTC 2026-03-14 12:04. 원문 표기 또는 게시 메타데이터 2026-03-14T21:04+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001693768/SortID=26433139/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 원문 페이지의 답글 4건. 첫 표시 답글 03월 14일 21:47 JST (게시 후 43분). 첫 스레드 작성자 후속 03월 14일 22:55 JST. 첫 답변이 모노타로의 부품을 제안하자 작성자는 구체 제조사 예와 누락된 모델 정보를 설명했다. 다음 독자는 실제 호환은 업체에 확인하고 반품 가능 조건도 보라고 했다. 작성자는 제조사에 문의하겠다고 마무리했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001693768/SortID=26433139/",
+            "https://bbs.kakaku.com/bbs/K0001693768/SortID=26433139/#26433167",
+            "https://bbs.kakaku.com/bbs/K0001693768/SortID=26433139/#26433223"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "액세서리 제품에서 지원 목록이 실제인지 제조사 확인과 연결 치수를 각각 표시한다. 독자가 기존 제품에 맞는 모델을 고를 수 있는지 본다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001693768/SortID=26433139/"
+          ]
+        }
+      }
     },
     {
       "url": "https://bbs.kakaku.com/bbs/K0001092069/SortID=26391606/",
@@ -98,7 +173,80 @@
       "group": "ordinary",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "별도 고압 세척기에서 호스·트리거 간 호환 여부를 묻는 질문이다. 관측 주제 경로: 高圧洗浄機 > ケルヒャー > K2 サイレント"
+      "notes": "별도 고압 세척기에서 호스·트리거 간 호환 여부를 묻는 질문이다. 관측 주제 경로: 高圧洗浄機 > ケルヒャー > K2 サイレント",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "호스와 트리거 둘을 특정하고 互換性이라는 구매 전 확인 목표를 제목에 쓴다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001092069/SortID=26391606/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "고장 난 K2.900을 다음 모델로 바꿀지 고민하는 기존 소유 상황에서 시작한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001092069/SortID=26391606/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "바꾸는 이유 → 기존 급수 호스와 트리거의 새 모델 활용 여부 → 예의 있는 부탁.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001092069/SortID=26391606/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "작성자 원문에 직접 첨부한 이미지나 동영상이 보이지 않는다. 본문의 텍스트 조건과 독자가 뒤에 올린 자료는 분리했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001092069/SortID=26391606/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "서술 끝에서 재사용 가능 여부만 묻고 외부 사이트나 판매 링크를 두지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001092069/SortID=26391606/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "오래 쓴 장비의 증상과 두 부품명만 담은 짧은 정중체.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001092069/SortID=26391606/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 クジケッコ와 スレ主 배지가 첫 게시물에 보인다. 기존 K2.900 소유자이며 새 모델의 구매 검토자라고 밝힌다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001092069/SortID=26391606/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-01-17 (토요일) 22:31 JST. UTC 2026-01-17 13:31. 원문 표기 또는 게시 메타데이터 2026-01-17T22:31+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001092069/SortID=26391606/"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공개 페이지 답글 0건. 나이스 3개는 답변이 아니다. 최초 시각·작성자 후속 설명을 확인할 수 없다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001092069/SortID=26391606/"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "공구 설명은 그냥 호환이라 쓰기보다 구형·신형 각각의 공급 및 출력 연결부 차이를 분리한다. 독자에게 조합을 고르게 하여 오답을 기록한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001092069/SortID=26391606/"
+          ]
+        }
+      }
     },
     {
       "url": "https://bbs.kakaku.com/bbs/K0001695724/SortID=26433655/",
@@ -111,7 +259,83 @@
       "group": "ordinary",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "같은 날의 다른 고압 세척기 사례로 구매 후 청소·취급 방법을 사진과 함께 확인한다. 쇼트건 사례와 나이스는 11건으로 같고 답글은 2건이다."
+      "notes": "같은 날의 다른 고압 세척기 사례로 구매 후 청소·취급 방법을 사진과 함께 확인한다. 쇼트건 사례와 나이스는 11건으로 같고 답글은 2건이다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "기기의 스펙이 아닌 당일 사용 뒤 정리를 묻는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001695724/SortID=26433655/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "세일 구매와 초기 불량·익일 교환을 짧게 말한 뒤 실제 남은 물기 문제로 옮긴다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001695724/SortID=26433655/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "초기 불량과 교환 → 매뉴얼을 따라 압을 뺌 → 남은 호스 물기·건조 또는 수납 → 배터리 보관 상태 질문.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001695724/SortID=26433655/"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "작성자 첫 글의 본문 위에 사진 1장. 닉네임 아바타와 하단 독자 첨부는 제외했다. 사용 후 처리 문의의 장비 사진이다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001695724/SortID=26433655/",
+            "https://bbsimg03.kakaku.k-img.com/images/bbs/004/122/4122352_s.jpg"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "호스 건조 및 배터리 보관 습관을 묻고 외부 구매 링크는 없다. 판매처는 접수 경험의 맥락이다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001695724/SortID=26433655/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "본인의 직접 사용 경험을 길게 써 놓고 실제 사용자에게 관리 습관을 정중히 묻는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001695724/SortID=26433655/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 hicchome와 スレ主 배지가 첫 게시물에 보인다. 신생활 세일의 구매·사용자. 설명서와 제조사 지원 이용 경험을 썼고 제휴 표시는 없다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001695724/SortID=26433655/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-03-15 (일요일) 16:24 JST. UTC 2026-03-15 07:24. 원문 표기 또는 게시 메타데이터 2026-03-15T16:24+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001695724/SortID=26433655/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 원문 페이지의 답글 2건. 첫 표시 답글 03월 15일 16:41 JST (게시 후 17분). 첫 스레드 작성자 후속 03월 15일 17:56 JST. 첫 독자는 배터리를 절반가량 두는 일반 관리 방법을 말했다. 작성자는 실제 이어폰의 충전 예를 들며 풀 충전 보관을 피하겠다고 답했다. 두 글 모두 스냅샷의 공개 순서다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001695724/SortID=26433655/",
+            "https://bbs.kakaku.com/bbs/K0001695724/SortID=26433655/#26433668",
+            "https://bbs.kakaku.com/bbs/K0001695724/SortID=26433655/#26433711"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "도구 브랜드의 자사 도움말에서 사용 뒤 단계와 다음 사용 전 확인을 나눈다. 배수 절차 완료와 부정확한 보관 응답을 확인한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001695724/SortID=26433655/"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

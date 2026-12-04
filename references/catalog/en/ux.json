@@ -116,6 +116,85 @@
           "preformatted block"
         ],
         "has_accepted_answer": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Asks for a method to benchmark product usability. Grammar is informal, yet the deliverable is identifiable.",
+          "urls": [
+            "https://ux.stackexchange.com/questions/155771/method-for-baseline-the-metrics-for-the-product-usability"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "The author discloses being new to UX research and needing a baseline to track the effect of redesigns.",
+          "urls": [
+            "https://ux.stackexchange.com/questions/155771/method-for-baseline-the-metrics-for-the-product-usability"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Names considered test types, then splits the request into test design, metrics, sample size and comparability over time.",
+          "urls": [
+            "https://ux.stackexchange.com/questions/155771/method-for-baseline-the-metrics-for-the-product-usability"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "The question displays four subquestions in a preformatted list. No screenshot, survey, external link or prototype is included.",
+          "urls": [
+            "https://ux.stackexchange.com/questions/155771/method-for-baseline-the-metrics-for-the-product-usability"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Ends with a request for help choosing benchmarking practice. There is no recruitment or product link.",
+          "urls": [
+            "https://ux.stackexchange.com/questions/155771/method-for-baseline-the-metrics-for-the-product-usability"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Humility plus unusually specific decision variables; the author distinguishes ongoing comparisons from discovery.",
+          "urls": [
+            "https://ux.stackexchange.com/questions/155771/method-for-baseline-the-metrics-for-the-product-usability"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “JC_Nicole”. Public composite display name. Self-discloses newcomer role and later specifies B2B SaaS vendor partners.",
+          "urls": [
+            "https://ux.stackexchange.com/questions/155771/method-for-baseline-the-metrics-for-the-product-usability",
+            "https://api.stackexchange.com/2.3/questions/155771?site=ux&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Saturday 2026-11-14 18:59:56 UTC. Earliest accessible question comment at Saturday 2026-11-14 19:42:11 UTC (42m 15s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://ux.stackexchange.com/questions/155771/method-for-baseline-the-metrics-for-the-product-usability",
+            "https://api.stackexchange.com/2.3/questions/155771?site=ux&filter=withbody",
+            "https://ux.stackexchange.com/posts/comments/238028"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Abhishek Jain asked about product type (#238028), then supplied a summative benchmarking answer (#155773). The asker clarified B2B SaaS (#238029). A later answer comment called the response AI generated (#238030); that is a commenter’s allegation, not established authorship.",
+          "urls": [
+            "https://ux.stackexchange.com/questions/155771/method-for-baseline-the-metrics-for-the-product-usability",
+            "https://ux.stackexchange.com/posts/comments/238028",
+            "https://ux.stackexchange.com/questions/155771/method-for-baseline-the-metrics-for-the-product-usability#155773",
+            "https://ux.stackexchange.com/posts/comments/238029",
+            "https://ux.stackexchange.com/posts/comments/238030"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a calendar onboarding benchmark, pre-register a specific shared-event task, agreed success criteria and comparable devices. Ask only methodological questions on the forum, without recruiting or linking to the product.",
+          "urls": [
+            "https://ux.stackexchange.com/questions/155771/method-for-baseline-the-metrics-for-the-product-usability"
+          ]
+        }
       }
     },
     {
@@ -142,6 +221,84 @@
         "origin": "Stack Exchange official API 2.3",
         "body_features": [],
         "has_accepted_answer": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Names the handoff problem and the two groups doing usability and concept testing themselves.",
+          "urls": [
+            "https://ux.stackexchange.com/questions/155785/how-do-i-keep-research-quality-high-when-designers-and-pms-run-usability-and-con"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "The author introduces their early-stage startup, sole research background and actual reason for involving designers and PMs.",
+          "urls": [
+            "https://ux.stackexchange.com/questions/155785/how-do-i-keep-research-quality-high-when-designers-and-pms-run-usability-and-con"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Separates two practices and illustrates failure modes with coached clicks and hypothetical yeses, then asks three specific operational questions.",
+          "urls": [
+            "https://ux.stackexchange.com/questions/155785/how-do-i-keep-research-quality-high-when-designers-and-pms-run-usability-and-con"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "Plain text and a three-item bullet list. No research protocol, screenshots, customer quotations with identity, or external links.",
+          "urls": [
+            "https://ux.stackexchange.com/questions/155785/how-do-i-keep-research-quality-high-when-designers-and-pms-run-usability-and-con"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Closes by asking for handoff rules and templates. Later nudges the respondent for a framework example.",
+          "urls": [
+            "https://ux.stackexchange.com/questions/155785/how-do-i-keep-research-quality-high-when-designers-and-pms-run-usability-and-con"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Collaborative and specific about the risks of declaring a coached task a success.",
+          "urls": [
+            "https://ux.stackexchange.com/questions/155785/how-do-i-keep-research-quality-high-when-designers-and-pms-run-usability-and-con"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Matt_Willey”. Public surname-style display. Says they are the only person at the company with research experience.",
+          "urls": [
+            "https://ux.stackexchange.com/questions/155785/how-do-i-keep-research-quality-high-when-designers-and-pms-run-usability-and-con",
+            "https://api.stackexchange.com/2.3/questions/155785?site=ux&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Monday 2026-11-16 10:17:00 UTC. Earliest accessible answer at Monday 2026-11-16 14:00:23 UTC (3h 43m 23s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://ux.stackexchange.com/questions/155785/how-do-i-keep-research-quality-high-when-designers-and-pms-run-usability-and-con",
+            "https://api.stackexchange.com/2.3/questions/155785?site=ux&filter=withbody",
+            "https://ux.stackexchange.com/questions/155785/how-do-i-keep-research-quality-high-when-designers-and-pms-run-usability-and-con#155786"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Abhishek Jain’s accepted first answer (#155786) describes aligning on criteria before delegation. The author asked for a template (#238032). Later JC_Nicole suggested supporting planning, method and capture (#155810).",
+          "urls": [
+            "https://ux.stackexchange.com/questions/155785/how-do-i-keep-research-quality-high-when-designers-and-pms-run-usability-and-con",
+            "https://ux.stackexchange.com/questions/155785/how-do-i-keep-research-quality-high-when-designers-and-pms-run-usability-and-con#155786",
+            "https://ux.stackexchange.com/posts/comments/238032",
+            "https://ux.stackexchange.com/questions/155785/how-do-i-keep-research-quality-high-when-designers-and-pms-run-usability-and-con#155810"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a small calendar team, give a teammate a shared-plan study script with explicit rescue criteria. Track coached and uncoached completion separately and compare one opening at a time.",
+          "urls": [
+            "https://ux.stackexchange.com/questions/155785/how-do-i-keep-research-quality-high-when-designers-and-pms-run-usability-and-con"
+          ]
+        }
       }
     }
   ],

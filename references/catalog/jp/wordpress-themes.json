@@ -91,7 +91,83 @@
       "group": "high",
       "format": "기술 지원 질문",
       "observed_on": "2026-12-04",
-      "notes": "일부 JSON 키만 반영되는 현상과 스타일 초기화 시 기존 CSS가 지워지는 대가를 설명한다. 설정 예와 선처리 조치가 있다."
+      "notes": "일부 JSON 키만 반영되는 현상과 스타일 초기화 시 기존 CSS가 지워지는 대가를 설명한다. 설정 예와 선처리 조치가 있다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "설정 파일 theme.json에서 일부 값만 적용되지 않는다는 제목으로 선택적 장애라는 단서를 준다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/theme-json%e3%81%ae%e4%b8%80%e9%83%a8%e3%81%8c%e5%8f%8d%e6%98%a0%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Create Block Theme로 테마를 만들며 theme.json을 자주 갱신한다고 사용 맥락을 설명한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/theme-json%e3%81%ae%e4%b8%80%e9%83%a8%e3%81%8c%e5%8f%8d%e6%98%a0%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "defaultFontSizes와 fontSizes·fontFamilies의 차이 → 스타일 리셋은 가능하지만 커스텀 손실 → 캐시·재시작 시도 → 원인 질문 순이다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/theme-json%e3%81%ae%e4%b8%80%e9%83%a8%e3%81%8c%e5%8f%8d%e6%98%a0%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "값 차이는 코드 속성명과 텍스트로 보여 준다. 본문에 이미지나 영상은 확인되지 않는다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/theme-json%e3%81%ae%e4%b8%80%e9%83%a8%e3%81%8c%e5%8f%8d%e6%98%a0%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "캐시 삭제도 효과가 없었다고 한 뒤 원인을 묻고 닫는다. 원글에는 링크가 없다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/theme-json%e3%81%ae%e4%b8%80%e9%83%a8%e3%81%8c%e5%8f%8d%e6%98%a0%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "설정 이름을 정확히 쓰고 리셋의 불편을 설명하는 기술 질문체다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/theme-json%e3%81%ae%e4%b8%80%e9%83%a8%e3%81%8c%e5%8f%8d%e6%98%a0%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "표시 이름 his, 핸들 (@jyake312). Create Block Theme를 사용해 테마를 편집하는 공개 계정이다. WordPress 조직 역할 배지는 없다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/theme-json%e3%81%ae%e4%b8%80%e9%83%a8%e3%81%8c%e5%8f%8d%e6%98%a0%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-09-21 (월요일) 12:05:41 JST. UTC 2026-09-21 03:05:41. 원문 표기 또는 게시 메타데이터 2026-09-21T03:05:41+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다. 포럼 원글의 현지 날짜·시각 팁 09-21 12:05 JST도 UTC 메타데이터의 JST 환산과 일치한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/theme-json%e3%81%ae%e4%b8%80%e9%83%a8%e3%81%8c%e5%8f%8d%e6%98%a0%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 답글 13개. 첫 답글 09-21 16:13 JST (게시 약 4시간 7분 후), 일반 계정. 첫 작성자 답글 09-21 23:50 JST (게시 약 11시간 44분 후). 첫 답글은 사이트 에디터가 DB에 저장한 값이 theme.json보다 우선한다고 설명했다. 작성자가 DB에 값이 있다고 확인했으나 fontSizes는 해결되지 않았다. 이후 calc()·커스텀 속성 제약으로 수동 수정이 곤란하다고 답해 논의가 이어졌다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/theme-json%e3%81%ae%e4%b8%80%e9%83%a8%e3%81%8c%e5%8f%8d%e6%98%a0%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/",
+            "https://ja.wordpress.org/support/topic/theme-json%e3%81%ae%e4%b8%80%e9%83%a8%e3%81%8c%e5%8f%8d%e6%98%a0%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/#post-11694601",
+            "https://ja.wordpress.org/support/topic/theme-json%e3%81%ae%e4%b8%80%e9%83%a8%e3%81%8c%e5%8f%8d%e6%98%a0%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/#post-11694602",
+            "https://ja.wordpress.org/support/topic/theme-json%e3%81%ae%e4%b8%80%e9%83%a8%e3%81%8c%e5%8f%8d%e6%98%a0%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/#post-11694625"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "테마 비교 도구라면 파일의 원본 값, DB 오버라이드, 최종 적용값을 한 줄에 표시한다. 사례의 비교 자산은 실제 읽어 온 필드 예제와 리셋에 따른 영향 목록을 사용한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/theme-json%e3%81%ae%e4%b8%80%e9%83%a8%e3%81%8c%e5%8f%8d%e6%98%a0%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/"
+          ]
+        }
+      }
     },
     {
       "url": "https://ja.wordpress.org/support/topic/%e3%80%8ctwenty-fourteen%e3%80%8d%e3%81%ae%e3%83%86%e3%83%bc%e3%83%9e%e3%81%8c%e6%ad%a3%e3%81%97%e3%81%8f%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/",
@@ -104,7 +180,85 @@
       "group": "ordinary",
       "format": "기술 지원 질문",
       "observed_on": "2026-12-04",
-      "notes": "기본 테마 업데이트 뒤 표시가 깨졌고 플러그인을 끄거나 다른 기기로 봐도 문제가 유지되는 상황을 설명한다."
+      "notes": "기본 테마 업데이트 뒤 표시가 깨졌고 플러그인을 끄거나 다른 기기로 봐도 문제가 유지되는 상황을 설명한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Twenty Fourteen을 제목에 붙이고 새 버전 이후 정상 표시 실패의 증상을 보여 준다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%80%8ctwenty-fourteen%e3%80%8d%e3%81%ae%e3%83%86%e3%83%bc%e3%83%9e%e3%81%8c%e6%ad%a3%e3%81%97%e3%81%8f%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "인사 뒤 WordPress 7.0에서 테마 4.5 업데이트 후 표시가 깨졌다고 버전을 붙인다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%80%8ctwenty-fourteen%e3%80%8d%e3%81%ae%e3%83%86%e3%83%bc%e3%83%9e%e3%81%8c%e6%ad%a3%e3%81%97%e3%81%8f%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "플러그인 전부 중지·테마 교체 → 다른 기기로 캐시 가설 점검 → 해결 방법 요청 → 로그인 필요 도움 사이트 링크 순이다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%80%8ctwenty-fourteen%e3%80%8d%e3%81%ae%e3%83%86%e3%83%bc%e3%83%9e%e3%81%8c%e6%ad%a3%e3%81%97%e3%81%8f%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "원글의 사이트 주소는 로그인 필요 표시이고 공개 스크린샷은 없다. 모더레이터가 올린 첫 답글에 재현 환경의 Imgur 소재가 등장한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%80%8ctwenty-fourteen%e3%80%8d%e3%81%ae%e3%83%86%e3%83%bc%e3%83%9e%e3%81%8c%e6%ad%a3%e3%81%97%e3%81%8f%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/",
+            "https://ja.wordpress.org/support/topic/%e3%80%8ctwenty-fourteen%e3%80%8d%e3%81%ae%e3%83%86%e3%83%bc%e3%83%9e%e3%81%8c%e6%ad%a3%e3%81%97%e3%81%8f%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/#post-11694171",
+            "https://ja.wordpress.org/support/topic/%e3%80%8ctwenty-fourteen%e3%80%8d%e3%81%ae%e3%83%86%e3%83%bc%e3%83%9e%e3%81%8c%e6%ad%a3%e3%81%97%e3%81%8f%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/#post-11694178"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "원글 끝에서 테마를 정상 표시하는 방법을 묻는다. 사이트 링크는 로그인 없이 열리지 않는 별도 UI 필드다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%80%8ctwenty-fourteen%e3%80%8d%e3%81%ae%e3%83%86%e3%83%bc%e3%83%9e%e3%81%8c%e6%ad%a3%e3%81%97%e3%81%8f%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "여러 기기에서 가설을 지운 뒤 「思われます」로 판단을 유보하는 공손한 어조다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%80%8ctwenty-fourteen%e3%80%8d%e3%81%ae%e3%83%86%e3%83%bc%e3%83%9e%e3%81%8c%e6%ad%a3%e3%81%97%e3%81%8f%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "표시 이름 ikuoyosh, 핸들 (@ikuoyosh). 테마를 업데이트한 사이트 사용자다. 공개 계정에서 테마 유지관리자 역할은 드러나지 않는다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%80%8ctwenty-fourteen%e3%80%8d%e3%81%ae%e3%83%86%e3%83%bc%e3%83%9e%e3%81%8c%e6%ad%a3%e3%81%97%e3%81%8f%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-06-03 (수요일) 21:35:31 JST. UTC 2026-06-03 12:35:31. 원문 표기 또는 게시 메타데이터 2026-06-03T12:35:31+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다. 포럼 원글의 현지 날짜·시각 팁 06-03 21:35 JST도 UTC 메타데이터의 JST 환산과 일치한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%80%8ctwenty-fourteen%e3%80%8d%e3%81%ae%e3%83%86%e3%83%bc%e3%83%9e%e3%81%8c%e6%ad%a3%e3%81%97%e3%81%8f%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 답글 3개. 첫 답글 06-04 17:02 JST (게시 약 19시간 26분 후), モデレーター 표시 계정. 첫 작성자 답글 06-05 22:57 JST (게시 약 2일 1시간 21분 후). 모더레이터는 같은 버전의 독립 환경에서 이상을 재현하지 못해 대상 CSS 응답과 파일 권한을 점검했다. 작성자가 권한 설정을 수정하고 정상 표시를 확인했고 모더레이터가 뒤이어 해결을 인정했다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%80%8ctwenty-fourteen%e3%80%8d%e3%81%ae%e3%83%86%e3%83%bc%e3%83%9e%e3%81%8c%e6%ad%a3%e3%81%97%e3%81%8f%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/",
+            "https://ja.wordpress.org/support/topic/%e3%80%8ctwenty-fourteen%e3%80%8d%e3%81%ae%e3%83%86%e3%83%bc%e3%83%9e%e3%81%8c%e6%ad%a3%e3%81%97%e3%81%8f%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/#post-11694171",
+            "https://ja.wordpress.org/support/topic/%e3%80%8ctwenty-fourteen%e3%80%8d%e3%81%ae%e3%83%86%e3%83%bc%e3%83%9e%e3%81%8c%e6%ad%a3%e3%81%97%e3%81%8f%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/#post-11694178",
+            "https://ja.wordpress.org/support/topic/%e3%80%8ctwenty-fourteen%e3%80%8d%e3%81%ae%e3%83%86%e3%83%bc%e3%83%9e%e3%81%8c%e6%ad%a3%e3%81%97%e3%81%8f%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/#post-11694179"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "테마 자가 점검 서비스라면 같은 버전으로 재현한 환경과 사이트의 CSS 응답을 구분해 보여 준다. 사용자 식별 주소가 불필요한 샘플 코드와 확인 결과부터 제공한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%80%8ctwenty-fourteen%e3%80%8d%e3%81%ae%e3%83%86%e3%83%bc%e3%83%9e%e3%81%8c%e6%ad%a3%e3%81%97%e3%81%8f%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/"
+          ]
+        }
+      }
     },
     {
       "url": "https://ja.wordpress.org/support/topic/%e3%82%a8%e3%83%87%e3%82%a3%e3%82%bf%e3%81%ae%e3%83%97%e3%83%ac%e3%83%93%e3%83%a5%e3%83%bc%e8%a6%81%e7%b4%a0%e3%81%ae%e5%9b%b2%e3%81%bf%e3%81%ab%e3%82%af%e3%83%a9%e3%82%b9%e3%82%92%e4%bb%98%e4%b8%8e/",
@@ -117,7 +271,83 @@
       "group": "high",
       "format": "기술 지원 질문",
       "observed_on": "2026-12-04",
-      "notes": "사용 중인 블록 편집기와 WP 6.9, 플러그인 없음, 변경하려는 미리보기 HTML을 코드 형태로 적었다."
+      "notes": "사용 중인 블록 편집기와 WP 6.9, 플러그인 없음, 변경하려는 미리보기 HTML을 코드 형태로 적었다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "에디터 미리보기 래퍼에 클래스를 붙이고 싶다고 목표를 제목에서 지정한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%82%a8%e3%83%87%e3%82%a3%e3%82%bf%e3%81%ae%e3%83%97%e3%83%ac%e3%83%93%e3%83%a5%e3%83%bc%e8%a6%81%e7%b4%a0%e3%81%ae%e5%9b%b2%e3%81%bf%e3%81%ab%e3%82%af%e3%83%a9%e3%82%b9%e3%82%92%e4%bb%98%e4%b8%8e/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "WP 6.9·플러그인 없음·자체 테마 및 Gutenberg를 먼저 열거한 뒤 커스텀 HTML 미리보기로 좁힌다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%82%a8%e3%83%87%e3%82%a3%e3%82%bf%e3%81%ae%e3%83%97%e3%83%ac%e3%83%93%e3%83%a5%e3%83%bc%e8%a6%81%e7%b4%a0%e3%81%ae%e5%9b%b2%e3%81%bf%e3%81%ab%e3%82%af%e3%83%a9%e3%82%b9%e3%82%92%e4%bb%98%e4%b8%8e/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "현 iframe DOM을 텍스트 코드로 표시 → 목표 section/div 모양 → 가능한 구조인지 질문 → 시도한 에디터 JS 로드 코드 순이다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%82%a8%e3%83%87%e3%82%a3%e3%82%bf%e3%81%ae%e3%83%97%e3%83%ac%e3%83%93%e3%83%a5%e3%83%bc%e8%a6%81%e7%b4%a0%e3%81%ae%e5%9b%b2%e3%81%bf%e3%81%ab%e3%82%af%e3%83%a9%e3%82%b9%e3%82%92%e4%bb%98%e4%b8%8e/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "iframe과 enqueue 코드가 자산이다. 화면 캡처나 동영상은 공유하지 않았다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%82%a8%e3%83%87%e3%82%a3%e3%82%bf%e3%81%ae%e3%83%97%e3%83%ac%e3%83%93%e3%83%a5%e3%83%bc%e8%a6%81%e7%b4%a0%e3%81%ae%e5%9b%b2%e3%81%bf%e3%81%ab%e3%82%af%e3%83%a9%e3%82%b9%e3%82%92%e4%bb%98%e4%b8%8e/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "목표 구조 직후 가능 여부를 묻고 사용한 코드를 끝에 붙인다. 판매 링크나 가입 CTA는 없다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%82%a8%e3%83%87%e3%82%a3%e3%82%bf%e3%81%ae%e3%83%97%e3%83%ac%e3%83%93%e3%83%a5%e3%83%bc%e8%a6%81%e7%b4%a0%e3%81%ae%e5%9b%b2%e3%81%bf%e3%81%ab%e3%82%af%e3%83%a9%e3%82%b9%e3%82%92%e4%bb%98%e4%b8%8e/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "환경과 코드 구조가 대부분이며 「可能なのでしょうか」로 실현 가능한지 조심스럽게 묻는다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%82%a8%e3%83%87%e3%82%a3%e3%82%bf%e3%81%ae%e3%83%97%e3%83%ac%e3%83%93%e3%83%a5%e3%83%bc%e8%a6%81%e7%b4%a0%e3%81%ae%e5%9b%b2%e3%81%bf%e3%81%ab%e3%82%af%e3%83%a9%e3%82%b9%e3%82%92%e4%bb%98%e4%b8%8e/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "표시 이름 krgn, 핸들 (@kirig). 별도 플러그인 없이 독자 테마를 제작한다고 직접 적은 계정이다. 포럼 모더레이터 배지는 없다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%82%a8%e3%83%87%e3%82%a3%e3%82%bf%e3%81%ae%e3%83%97%e3%83%ac%e3%83%93%e3%83%a5%e3%83%bc%e8%a6%81%e7%b4%a0%e3%81%ae%e5%9b%b2%e3%81%bf%e3%81%ab%e3%82%af%e3%83%a9%e3%82%b9%e3%82%92%e4%bb%98%e4%b8%8e/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-02-11 (수요일) 22:56:51 JST. UTC 2026-02-11 13:56:51. 원문 표기 또는 게시 메타데이터 2026-02-11T13:56:51+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다. 포럼 원글의 현지 날짜·시각 팁 02-11 22:56 JST도 UTC 메타데이터의 JST 환산과 일치한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%82%a8%e3%83%87%e3%82%a3%e3%82%bf%e3%81%ae%e3%83%97%e3%83%ac%e3%83%93%e3%83%a5%e3%83%bc%e8%a6%81%e7%b4%a0%e3%81%ae%e5%9b%b2%e3%81%bf%e3%81%ab%e3%82%af%e3%83%a9%e3%82%b9%e3%82%92%e4%bb%98%e4%b8%8e/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 답글 9개. 첫 답글 02-14 11:48 JST (게시 약 2일 12시간 51분 후), 일반 계정. 첫 작성자 답글 02-14 19:09 JST (게시 약 2일 20시간 12분 후). 첫 답글은 iframe 안 DOM 자체를 바꾸는 경우로 읽었다. 작성자가 에디터 프리뷰 외부 래퍼임을 정정하고 이후 목표가 기존 CSS를 적용하는 것이라고 추가했다. 작성자는 해결했다고 보고했으나 마지막 공개 모더레이터가 구체 해법을 추가로 요청했다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%82%a8%e3%83%87%e3%82%a3%e3%82%bf%e3%81%ae%e3%83%97%e3%83%ac%e3%83%93%e3%83%a5%e3%83%bc%e8%a6%81%e7%b4%a0%e3%81%ae%e5%9b%b2%e3%81%bf%e3%81%ab%e3%82%af%e3%83%a9%e3%82%b9%e3%82%92%e4%bb%98%e4%b8%8e/",
+            "https://ja.wordpress.org/support/topic/%e3%82%a8%e3%83%87%e3%82%a3%e3%82%bf%e3%81%ae%e3%83%97%e3%83%ac%e3%83%93%e3%83%a5%e3%83%bc%e8%a6%81%e7%b4%a0%e3%81%ae%e5%9b%b2%e3%81%bf%e3%81%ab%e3%82%af%e3%83%a9%e3%82%b9%e3%82%92%e4%bb%98%e4%b8%8e/#post-11693721",
+            "https://ja.wordpress.org/support/topic/%e3%82%a8%e3%83%87%e3%82%a3%e3%82%bf%e3%81%ae%e3%83%97%e3%83%ac%e3%83%93%e3%83%a5%e3%83%bc%e8%a6%81%e7%b4%a0%e3%81%ae%e5%9b%b2%e3%81%bf%e3%81%ab%e3%82%af%e3%83%a9%e3%82%b9%e3%82%92%e4%bb%98%e4%b8%8e/#post-11693722",
+            "https://ja.wordpress.org/support/topic/%e3%82%a8%e3%83%87%e3%82%a3%e3%82%bf%e3%81%ae%e3%83%97%e3%83%ac%e3%83%93%e3%83%a5%e3%83%bc%e8%a6%81%e7%b4%a0%e3%81%ae%e5%9b%b2%e3%81%bf%e3%81%ab%e3%82%af%e3%83%a9%e3%82%b9%e3%82%92%e4%bb%98%e4%b8%8e/#post-11693819"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "에디터 미리보기 제품이라면 실제 페이지·에디터 프리뷰·iframe 내부 중 목표를 표시한 간단한 DOM 다이어그램을 먼저 배치한다. 댓글에서 오해가 생기면 처음의 문제 설명도 바로잡는다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%82%a8%e3%83%87%e3%82%a3%e3%82%bf%e3%81%ae%e3%83%97%e3%83%ac%e3%83%93%e3%83%a5%e3%83%bc%e8%a6%81%e7%b4%a0%e3%81%ae%e5%9b%b2%e3%81%bf%e3%81%ab%e3%82%af%e3%83%a9%e3%82%b9%e3%82%92%e4%bb%98%e4%b8%8e/"
+          ]
+        }
+      }
     },
     {
       "url": "https://ja.wordpress.org/support/topic/%e3%83%8f%e3%83%b3%e3%83%90%e3%83%bc%e3%82%ac%e3%83%bc%e3%83%9c%e3%82%bf%e3%83%b3%e3%82%af%e3%83%aa%e3%83%83%e3%82%af%e5%be%8c%e3%81%ae%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e7%b7%a8%e9%9b%86-twenry-fou/",
@@ -130,7 +360,85 @@
       "group": "ordinary",
       "format": "기술 지원 질문",
       "observed_on": "2026-12-04",
-      "notes": "Twenty Twenty-Four에서 모바일 메뉴를 열고 닫기 버튼 옆 로고와 커스텀 닫기 모양을 추가하는 방법을 버전과 UI 경로로 요청했다."
+      "notes": "Twenty Twenty-Four에서 모바일 메뉴를 열고 닫기 버튼 옆 로고와 커스텀 닫기 모양을 추가하는 방법을 버전과 UI 경로로 요청했다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "모바일 햄버거 버튼을 누른 뒤 편집하는 문제를 제목으로 두며 테마 이름은 본문에서 Twenty Twenty-Four로 명확해진다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%83%8f%e3%83%b3%e3%83%90%e3%83%bc%e3%82%ac%e3%83%bc%e3%83%9c%e3%82%bf%e3%83%b3%e3%82%af%e3%83%aa%e3%83%83%e3%82%af%e5%be%8c%e3%81%ae%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e7%b7%a8%e9%9b%86-twenry-fou/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "참고서로 학습 중이라고 밝히고 외관 → 에디터 → 패턴 → 헤더의 메뉴 경로부터 재현한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%83%8f%e3%83%b3%e3%83%90%e3%83%bc%e3%82%ac%e3%83%bc%e3%83%9c%e3%82%bf%e3%83%b3%e3%82%af%e3%83%aa%e3%83%83%e3%82%af%e5%be%8c%e3%81%ae%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e7%b7%a8%e9%9b%86-twenry-fou/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "모바일 너비 전환 → 닫기 버튼 옆 로고 추가와 닫기 버튼 스타일이라는 두 변경 → WP/PHP 버전 → 화면 캡처가 뜨지 않는 문제 순이다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%83%8f%e3%83%b3%e3%83%90%e3%83%bc%e3%82%ac%e3%83%bc%e3%83%9c%e3%82%bf%e3%83%b3%e3%82%af%e3%83%aa%e3%83%83%e3%82%af%e5%be%8c%e3%81%ae%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e7%b7%a8%e9%9b%86-twenry-fou/"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "처음 본문에 이미지 태그는 있으나 작성자가 Google Drive 캡처가 표시되지 않는다고 밝혔다. 실제로 붙였다고 확인한 Imgur 캡처는 세 번째 순서인 작성자 첫 답글에서 나타난다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%83%8f%e3%83%b3%e3%83%90%e3%83%bc%e3%82%ac%e3%83%bc%e3%83%9c%e3%82%bf%e3%83%b3%e3%82%af%e3%83%aa%e3%83%83%e3%82%af%e5%be%8c%e3%81%ae%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e7%b7%a8%e9%9b%86-twenry-fou/",
+            "https://ja.wordpress.org/support/topic/%e3%83%8f%e3%83%b3%e3%83%90%e3%83%bc%e3%82%ac%e3%83%bc%e3%83%9c%e3%82%bf%e3%83%b3%e3%82%af%e3%83%aa%e3%83%83%e3%82%af%e5%be%8c%e3%81%ae%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e7%b7%a8%e9%9b%86-twenry-fou/#post-11693633",
+            "https://ja.wordpress.org/support/topic/%e3%83%8f%e3%83%b3%e3%83%90%e3%83%bc%e3%82%ac%e3%83%bc%e3%83%9c%e3%82%bf%e3%83%b3%e3%82%af%e3%83%aa%e3%83%83%e3%82%af%e5%be%8c%e3%81%ae%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e7%b7%a8%e9%9b%86-twenry-fou/#post-11693634"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "두 CSS/메뉴 문의와 함께 마지막에 이미지 공유 방법도 묻는다. 공개 원글의 별도 판매·가입 링크는 없다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%83%8f%e3%83%b3%e3%83%90%e3%83%bc%e3%82%ac%e3%83%bc%e3%83%9c%e3%82%bf%e3%83%b3%e3%82%af%e3%83%aa%e3%83%83%e3%82%af%e5%be%8c%e3%81%ae%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e7%b7%a8%e9%9b%86-twenry-fou/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "①·②로 과제를 나누고 「すごく初心者」라고 난이도를 밝히는 공손한 학습자 어조다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%83%8f%e3%83%b3%e3%83%90%e3%83%bc%e3%82%ac%e3%83%bc%e3%83%9c%e3%82%bf%e3%83%b3%e3%82%af%e3%83%aa%e3%83%83%e3%82%af%e5%be%8c%e3%81%ae%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e7%b7%a8%e9%9b%86-twenry-fou/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "표시 이름 uichiro, 핸들 (@uichiro). Twenty Twenty-Four 참고서로 공부하는 초보라고 직접 소개한다. 테마 제작사나 공식 지원자 표시는 없다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%83%8f%e3%83%b3%e3%83%90%e3%83%bc%e3%82%ac%e3%83%bc%e3%83%9c%e3%82%bf%e3%83%b3%e3%82%af%e3%83%aa%e3%83%83%e3%82%af%e5%be%8c%e3%81%ae%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e7%b7%a8%e9%9b%86-twenry-fou/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-01-28 (수요일) 23:35:41 JST. UTC 2026-01-28 14:35:41. 원문 표기 또는 게시 메타데이터 2026-01-28T14:35:41+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다. 포럼 원글의 현지 날짜·시각 팁 01-28 23:35 JST도 UTC 메타데이터의 JST 환산과 일치한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%83%8f%e3%83%b3%e3%83%90%e3%83%bc%e3%82%ac%e3%83%bc%e3%83%9c%e3%82%bf%e3%83%b3%e3%82%af%e3%83%aa%e3%83%83%e3%82%af%e5%be%8c%e3%81%ae%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e7%b7%a8%e9%9b%86-twenry-fou/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 답글 6개. 첫 답글 01-29 07:08 JST (게시 약 7시간 32분 후), モデレーター 표시 계정. 첫 작성자 답글 01-29 10:35 JST (게시 약 10시간 59분 후). 첫 모더레이터는 Imgur 안내를 제공했고 작성자의 첫 답글에 결과 화면이 나타났다. 두 번째 모더레이터는 내비게이션 SVG 필터 코드를 설명했다. 작성자는 시행착오 후 해결됐음을 시사했고 마지막 모더레이터는 구체적인 해결 내용 공유를 요청했다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%83%8f%e3%83%b3%e3%83%90%e3%83%bc%e3%82%ac%e3%83%bc%e3%83%9c%e3%82%bf%e3%83%b3%e3%82%af%e3%83%aa%e3%83%83%e3%82%af%e5%be%8c%e3%81%ae%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e7%b7%a8%e9%9b%86-twenry-fou/",
+            "https://ja.wordpress.org/support/topic/%e3%83%8f%e3%83%b3%e3%83%90%e3%83%bc%e3%82%ac%e3%83%bc%e3%83%9c%e3%82%bf%e3%83%b3%e3%82%af%e3%83%aa%e3%83%83%e3%82%af%e5%be%8c%e3%81%ae%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e7%b7%a8%e9%9b%86-twenry-fou/#post-11693633",
+            "https://ja.wordpress.org/support/topic/%e3%83%8f%e3%83%b3%e3%83%90%e3%83%bc%e3%82%ac%e3%83%bc%e3%83%9c%e3%82%bf%e3%83%b3%e3%82%af%e3%83%aa%e3%83%83%e3%82%af%e5%be%8c%e3%81%ae%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e7%b7%a8%e9%9b%86-twenry-fou/#post-11693634",
+            "https://ja.wordpress.org/support/topic/%e3%83%8f%e3%83%b3%e3%83%90%e3%83%bc%e3%82%ac%e3%83%bc%e3%83%9c%e3%82%bf%e3%83%b3%e3%82%af%e3%83%aa%e3%83%83%e3%82%af%e5%be%8c%e3%81%ae%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e7%b7%a8%e9%9b%86-twenry-fou/#post-11693758"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "모바일 메뉴 편집 제품이라면 이미지 접근부터 확인하고 작은 화면 전/후 정지 프레임에 ① 로고와 ② 닫기 버튼을 각각 표시한다. 도움 글 끝에는 편집 경로와 테스트 브라우저를 제공한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%83%8f%e3%83%b3%e3%83%90%e3%83%bc%e3%82%ac%e3%83%bc%e3%83%9c%e3%82%bf%e3%83%b3%e3%82%af%e3%83%aa%e3%83%83%e3%82%af%e5%be%8c%e3%81%ae%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e7%b7%a8%e9%9b%86-twenry-fou/"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

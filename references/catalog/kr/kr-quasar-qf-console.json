@@ -85,7 +85,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "원문 구조화 시각과 목록 시각 대조"
+      "time_source": "원문 구조화 시각과 목록 시각 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "몇 가지 프레임·가격 예상치를 비교하고 구매에 고민이 있다고 적는다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_console/views/67105"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "GTA6을 기다리기 힘들다는 감정과 중고 대안을 제목에 담는다. 원문 분류는 질문.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_console/views/67105"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "몇 가지 프레임·가격 예상치를 비교하고 구매에 고민이 있다고 적는다. 특정 게임을 위한 중고 기기 가격 차와 나중에 되팔 가능성을 함께 설명했다. 기존 게임 경험과 감수할 프레임을 밝혔다. 선택 조건은 제목에서 제시한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_console/views/67105"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_console/views/67105"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "기존 게임 경험과 감수할 프레임을 밝혔다. 선택 조건은 제목에서 제시한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_console/views/67105"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "게임·기기 약칭과 가격 현실을 섞은 존댓말.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_console/views/67105"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "프로필 아이콘과 공개 닉네임이 보이며 영문형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_console/views/67105"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-20 금요일 15:37:42 KST. 게시물 구조화 시각에서 확인했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_console/views/67105"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 20건, 열린 원문에서 읽을 수 있었던 댓글 21건. 시간상 첫 확인 독자 댓글(게시 후 2분 40초, 11월 20일 15:40:22 KST)은 PC판을 기다리라는 다른 선택. 첫 확인 글쓴이 댓글(게시 후 3분 11초, 11월 20일 15:40:53 KST)은 다른 독점 게임은 기다렸지만 GTA 온라인은 계속 한다고 답변. 이 화면의 들여쓰기 답글 7건.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_console/views/67105",
+            "https://quasarzone.com/bbs/qf_console/views/67105#comment67106best",
+            "https://quasarzone.com/bbs/qf_console/views/67105#comment67107"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "게임 장비 비교는 예상 성능과 실측값을 구분하고 중고가 조건을 명시한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_console/views/67105"
+          ]
+        }
+      }
     },
     {
       "url": "https://quasarzone.com/bbs/qf_console/views/67128",
@@ -105,7 +179,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "원문 구조화 시각과 목록 시각 대조"
+      "time_source": "원문 구조화 시각과 목록 시각 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "기존 FHD 27인치 모니터와 PC의 4K 한계를 밝힌다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_console/views/67128"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "PS5에 맞는 모니터를 요청한다. 원문 분류는 질문.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_console/views/67128"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "기존 FHD 27인치 모니터와 PC의 4K 한계를 밝힌다. PC와 콘솔에서 겸용할 모니터 고민에 GPU와 해상도 제약을 적었다. PC·PS5에서 주로 하는 게임과 사용할 PS5 모델을 알려 준다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_console/views/67128"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_console/views/67128"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "PC·PS5에서 주로 하는 게임과 사용할 PS5 모델을 알려 준다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_console/views/67128"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "모니터 수치와 ㅠ를 섞은 존댓말.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_console/views/67128"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "프로필 아이콘과 공개 닉네임이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_console/views/67128"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-20 금요일 21:46:28 KST. 게시물 구조화 시각에서 확인했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_console/views/67128"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 6건, 열린 원문에서 읽을 수 있었던 댓글 7건. 시간상 첫 확인 독자 댓글(게시 후 1시간 0분, 11월 20일 22:46:32 KST)은 고주사율이 필요 없으면 4K 60Hz를 추천. 첫 확인 글쓴이 댓글(게시 후 15시간 22분, 11월 21일 13:08:36 KST)은 예산 안 듀얼 모드 후보가 어떤지 선택을 좁힘. 이 화면의 들여쓰기 답글 3건.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_console/views/67128",
+            "https://quasarzone.com/bbs/qf_console/views/67128#comment67131",
+            "https://quasarzone.com/bbs/qf_console/views/67128#comment67135"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "주변기기 도구는 같은 모니터를 PC와 콘솔에 다 연결할 때의 조건을 보여 준다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_console/views/67128"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

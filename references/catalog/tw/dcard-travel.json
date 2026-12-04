@@ -98,7 +98,97 @@
         "reactions": 43,
         "comments": 5
       },
-      "notes": "첫 도쿄 일정의 날별 구성과 지출 정보를 함께 제공한다. 사진이 많아 지도·장소 예시를 일상 흐름 속에서 이해하기 쉽다."
+      "notes": "첫 도쿄 일정의 날별 구성과 지출 정보를 함께 제공한다. 사진이 많아 지도·장소 예시를 일상 흐름 속에서 이해하기 쉽다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#國外遊記 第一次東京自由行，6天5夜花多少錢？《🇯🇵旅遊日記》行程分享」. 질문형 어미로 독자 응답을 열어 둔다. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/261986657"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭·질문형로 연다. 초반에 독자가 먼저 알게 되는 것은 실사용 또는 시험이라는 전제, 함께 쓰는 생활 맥락, 동선 또는 시기 범위다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/261986657"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 6개. 첫 도쿄 일정의 날별 구성과 지출 정보를 함께 제공한다. 사진이 많아 지도·장소 예시를 일상 흐름 속에서 이해하기 쉽다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/261986657"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 15개를 확인했다. 도입 4개, 중반 6개, 후반 5개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/261986657"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 4
+            },
+            {
+              "position": "중반",
+              "count": 6
+            },
+            {
+              "position": "후반",
+              "count": 5
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "제목의 질문이 독자 응답을 여는 역할을 한다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/261986657"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/261986657"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자와 라틴 문자의 혼용 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/261986657"
+          ],
+          "display_style": "한자와 라틴 문자의 혼용 별명"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/261986657"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "열람한 원문 범위에 번호와 내용이 함께 보이는 댓글이 없다. 관측 저장된 공개 답글수 5개. 작성자의 응답 여부와 순서를 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/261986657"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "일정 앱이라면 오래 걸린 환승 1개와 오류 전후 일정표를 공개 패널에 제시한다. ‘6天花多少錢？’ 예산 질문과 ‘第一天怎麼不踩雷？’ 이동 질문을 같은 지역·같은 기간 예시에서 비교한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/261986657"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/travel/p/262438828",
@@ -112,7 +202,108 @@
         "reactions": 19,
         "comments": 2
       },
-      "notes": "베이징 여행의 항공, 숙소, 네트워크, 여행자보험 등 항목별 비용과 일정을 제시한다. 도시별 관심도와 동행 차이가 있다."
+      "notes": "베이징 여행의 항공, 숙소, 네트워크, 여행자보험 등 항목별 비용과 일정을 제시한다. 도시별 관심도와 동행 차이가 있다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#國外遊記 北京自由行8天7夜 心得紀錄📝」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262438828"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭·질문형·최근 사건·경험 표시·금액·시간·제품 수치처럼 구체 단위를 붙인 설명로 연다. 초반에 독자가 먼저 알게 되는 것은 동선 또는 시기 범위, 만들게 된 계기다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262438828"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 14개, 그중 눈에 띄는 제목·순서 표지 1개. 베이징 여행의 항공, 숙소, 네트워크, 여행자보험 등 항목별 비용과 일정을 제시한다. 도시별 관심도와 동행 차이가 있다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262438828"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 21개를 확인했다. 도입 7개, 중반 10개, 후반 4개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262438828"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 7
+            },
+            {
+              "position": "중반",
+              "count": 10
+            },
+            {
+              "position": "후반",
+              "count": 4
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262438828"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262438828"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "비라틴 문자와 이모지를 섞은 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262438828"
+          ],
+          "display_style": "비라틴 문자와 이모지를 섞은 별명"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262438828"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 1건 중 가장 낮은 표시 번호 B1 11/12 20:03. 관측 저장된 공개 답글수 2개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262438828"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "11/12 20:03",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ]
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "일정 앱이라면 오래 걸린 환승 1개와 오류 전후 일정표를 공개 패널에 제시한다. ‘6天花多少錢？’ 예산 질문과 ‘第一天怎麼不踩雷？’ 이동 질문을 같은 지역·같은 기간 예시에서 비교한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262438828"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/travel/p/260885709",
@@ -126,7 +317,96 @@
         "reactions": 15,
         "comments": 4
       },
-      "notes": "구체적 비용 목표와 교통카드 결제 제약이 강점이다. 이전 여행기와 출발 기간, 도시를 맞추기 어렵다."
+      "notes": "구체적 비용 목표와 교통카드 결제 제약이 강점이다. 이전 여행기와 출발 기간, 도시를 맞추기 어렵다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#國外遊記 2026韓國首爾自由行行程5天4夜花費❤️挑戰台幣1萬4！氣候同行卡實測與行程分享」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/260885709"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭·최근 사건·경험 표시·금액·시간·제품 수치처럼 구체 단위를 붙인 설명로 연다. 초반에 독자가 먼저 알게 되는 것은 구입·교체의 이유, 실사용 또는 시험이라는 전제, 동선 또는 시기 범위다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/260885709"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 9개. 구체적 비용 목표와 교통카드 결제 제약이 강점이다. 이전 여행기와 출발 기간, 도시를 맞추기 어렵다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/260885709"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 11개를 확인했다. 도입 4개, 중반 7개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/260885709"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 4
+            },
+            {
+              "position": "중반",
+              "count": 7
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 후반에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/260885709"
+          ],
+          "text_request_positions": [
+            "후반"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체, 정중한 부탁 또는 감사다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/260885709"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/260885709"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/260885709"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "열람한 원문 범위에 번호와 내용이 함께 보이는 댓글이 없다. 관측 저장된 공개 답글수 4개. 작성자의 응답 여부와 순서를 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/260885709"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "일정 앱이라면 오래 걸린 환승 1개와 오류 전후 일정표를 공개 패널에 제시한다. ‘6天花多少錢？’ 예산 질문과 ‘第一天怎麼不踩雷？’ 이동 질문을 같은 지역·같은 기간 예시에서 비교한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/260885709"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/travel/p/262469060",
@@ -141,7 +421,92 @@
         "reactions": 3
       },
       "notes": "베이징 여행의 여러 일차와 세부 경로를 나열하고 연재를 한 게시물에서 찾을 수 있게 한다.",
-      "metrics_source_freshness": "today"
+      "metrics_source_freshness": "today",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#國外遊記 2026 北京六日遊 共五篇 遊記分享」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262469060"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "6일 여행 전체 흐름이 제목에 나오며, 복사한 지도 명칭이 간체라는 점을 본문 앞에서 설명한다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262469060"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "일차별 동선과 주요 장소 → 글에 별도 기록한 지난 편 참조 → 추천 장소를 표시하는 인덱스 순서다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262469060"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "각 날짜 소개 옆에 별도 여행기 참조 표식과 맵 데이터 설명을 단다. 원문의 읽힌 영역은 실제 재생이나 링크 대상 검증까지는 포함하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262469060"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262469060"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262469060"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262469060"
+          ],
+          "display_style": "라틴 문자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 11 月 18 日 11:32 (달력 표기 기준 수요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 today.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262469060"
+          ],
+          "published_display": "11 月 18 日 11:32",
+          "utc_offset": null,
+          "calendar_weekday": "수요일"
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "열람한 원문 범위에 번호와 내용이 함께 보이는 댓글이 없다. 작성자의 응답 여부와 순서를 확인할 수 없다. 공개 반응 세 건 규모로 읽을 수 있는 댓글이 없었다. 날짜 인덱스가 개별 기사 방문을 늘렸는지는 파악할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262469060"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "일정 앱이면 도시와 여행 기간을 고정하고 핵심 동선을 카드로 펼친 안과 하루씩 접은 안을 비교한다. 참가자가 바쁜 날의 대체 목적지를 찾은 시간을 잰다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262469060"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/travel/p/262477536",
@@ -157,7 +522,112 @@
         "comments": 1
       },
       "notes": "서울 독여행 마지막 날의 소액 미용과 이동·쇼핑을 한 하루 중심 사진 글로 다룬다. 독자 과업은 여행기이지만 체류 범위가 다르다.",
-      "metrics_source_freshness": "last week"
+      "metrics_source_freshness": "last week",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#國外遊記 首爾獨旅最後一天｜300元剪髮、南山塔、免稅店領禮」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262477536"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "마지막 날 일정을 꽉 채우지 않았다고 말한 뒤 이발·묶음 쇼핑·전망대 세 과업을 공개한다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262477536"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "날짜와 도시 → 장소별 짧은 사건·사진과 비용 → 마지막에 총 비용을 다시 합친다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262477536"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "소제목마다 이발과 장소 여정의 사진이 붙고, 비용표는 글 끝에 온다. 문서가 전체 기간이 아니라 한 날을 다룬다는 구도를 유지한다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262477536"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 3
+            },
+            {
+              "position": "중반",
+              "count": 3
+            },
+            {
+              "position": "후반",
+              "count": 2
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262477536"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262477536"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262477536"
+          ],
+          "display_style": "라틴 문자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 11 月 20 日 07:12 (달력 표기 기준 금요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 last week.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262477536",
+            "https://www.dcard.tw/f/travel/p/262477536/b/1"
+          ],
+          "published_display": "11 月 20 日 07:12",
+          "utc_offset": null,
+          "calendar_weekday": "금요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 1건 중 가장 낮은 표시 번호 B1 11/20 15:53. 관측 저장된 공개 답글수 1개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. B1 11/20 15:53은 사진 속 외관의 세부에 짧게 반응했다. 실제 장소와 일정에 대한 관심을 보여 주는 응답으로 보기는 어렵다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262477536"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "11/20 15:53",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ]
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "여행 도구면 같은 하루에서 비용표를 앞 또는 뒤에 보여 주며, 여정과 필수 비용을 기억하는 정도를 비교한다. 인물 사진은 동의한 자사 소재로 바꾼다.",
+          "urls": [
+            "https://www.dcard.tw/f/travel/p/262477536"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

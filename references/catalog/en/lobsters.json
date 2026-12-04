@@ -106,6 +106,89 @@
           "rust"
         ],
         "metric_source": "detail page snapshot"
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "A DNS resolver in a seven-word technical riddle. The headline makes readers wonder why a palindromic byte pattern matters.",
+          "urls": [
+            "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "There is no separate submitter body on Lobsters. The linked article introduces a test case where an apparently valid resolver is the exception.",
+          "urls": [
+            "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome",
+            "https://cachebag.sh/journal/palindrome/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "A native title link and tags lead to the source. The source develops the NetworkManager resolver setup, contrasts a palindromic IPv4 address with a failing one, documents Rust conversion semantics and explains byte order.",
+          "urls": [
+            "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome",
+            "https://cachebag.sh/journal/palindrome/"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "The Lobsters story has no inline screenshot. Linked article presents terminal/code output and quoted docs at the technical reveal.",
+          "urls": [
+            "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome",
+            "https://cachebag.sh/journal/palindrome/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Click-through is via the original headline. No local install/signup request; the article links technical docs when describing the cause.",
+          "urls": [
+            "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome",
+            "https://cachebag.sh/journal/palindrome/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Compressed headline and a highly informal lower-case source narrative, grounded in a surprising result. A comment branch independently notices the writing style.",
+          "urls": [
+            "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome",
+            "https://cachebag.sh/journal/palindrome/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public “fanf” label is marked as link submitter. The destination carries the separate byline akrm al-hakimi. The submitter replied about byte layout; no evidence the two identities are the same.",
+          "urls": [
+            "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome",
+            "https://cachebag.sh/journal/palindrome/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Thursday 2026-12-03 13:56:27 UTC based on the HTML Unix timestamp. Display shows 07:56:27 with an observed UTC−06:00 offset for this item, zone name unverified. First accessible reply 15:36:04 UTC (+1h39m37s).",
+          "urls": [
+            "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome",
+            "https://lobste.rs/c/ylvvv1"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "icefox first jokes about endianness. fs111 asks about an IPv6 test at 17:11:13 UTC; submitter fanf replies at 17:50:13 UTC that the v4 and v6 paths usually differ, identifying the integer/byte distinction. Another branch digresses into the article’s lowercase style; the readers’ remarks are their own, not author intent evidence.",
+          "urls": [
+            "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome",
+            "https://lobste.rs/c/ylvvv1",
+            "https://lobste.rs/c/dhacas",
+            "https://lobste.rs/c/2w6fhs"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a networking or syncing feature, write an authentic human technical note built around one harmless counterexample and a tiny reproduction. The source should show the expected and actual result before any product mention, subject to local self-promotion limits.",
+          "urls": [
+            "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome",
+            "https://cachebag.sh/journal/palindrome/"
+          ]
+        }
       }
     },
     {
@@ -126,6 +209,88 @@
           "networking"
         ],
         "metric_source": "detail page snapshot"
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Project name plus one surprising browser action makes the basic value proposition clear.",
+          "urls": [
+            "https://lobste.rs/s/zuymji/tabnet_intranet_you_join_by_opening_tab"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "The Lobsters submission is link-only. The linked author starts by setting up a private-network proof of concept that a tab joins temporarily.",
+          "urls": [
+            "https://lobste.rs/s/zuymji/tabnet_intranet_you_join_by_opening_tab",
+            "https://fzakaria.com/2026/11/30/tabnet-an-intranet-you-join-by-opening-a-tab"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Initial premise leads into browser WebAssembly/Tailscale, a two-tab demo, Headscale/WireGuard/DERP details, then limits and potential ephemeral uses.",
+          "urls": [
+            "https://lobste.rs/s/zuymji/tabnet_intranet_you_join_by_opening_tab",
+            "https://fzakaria.com/2026/11/30/tabnet-an-intranet-you-join-by-opening-a-tab"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "A two-tab screencast appears just after explaining the ephemeral sign-in and before relay architecture. It shows a page opening, chat, file transfer and a shared canvas. On Lobsters only the title link is present.",
+          "urls": [
+            "https://lobste.rs/s/zuymji/tabnet_intranet_you_join_by_opening_tab",
+            "https://fzakaria.com/2026/11/30/tabnet-an-intranet-you-join-by-opening-a-tab"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "The native headline takes readers to the article. The original article gives early and late demo links, a source link near the end, then asks people to try the included demos and imagine other uses.",
+          "urls": [
+            "https://lobste.rs/s/zuymji/tabnet_intranet_you_join_by_opening_tab",
+            "https://fzakaria.com/2026/11/30/tabnet-an-intranet-you-join-by-opening-a-tab"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Practical and modest author voice acknowledges limitations and compares the experience to a LAN party. Native title remains a one-line capability.",
+          "urls": [
+            "https://lobste.rs/s/zuymji/tabnet_intranet_you_join_by_opening_tab",
+            "https://fzakaria.com/2026/11/30/tabnet-an-intranet-you-join-by-opening-a-tab"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "“munksgaard” appears as submitter. Farid Zakaria is separately named on the source article. The “fzakaria” handle answers a proxy question in-thread; no reason to treat the submitter as maker.",
+          "urls": [
+            "https://lobste.rs/s/zuymji/tabnet_intranet_you_join_by_opening_tab",
+            "https://fzakaria.com/2026/11/30/tabnet-an-intranet-you-join-by-opening-a-tab"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Thursday 2026-12-03 11:25:04 UTC by HTML Unix timestamp; the page clock is 05:25:04, observed UTC−06:00 offset, zone unverified. First visible reply 20:21:44 UTC (+8h56m40s).",
+          "urls": [
+            "https://lobste.rs/s/zuymji/tabnet_intranet_you_join_by_opening_tab",
+            "https://lobste.rs/c/01edys"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "The only initial comment, from sigmonsez, asks how WebAssembly connects to Tailscale and whether there is a Wisp proxy. User fzakaria replies 22m22s later at 20:44:06 UTC explaining DERP via exe.dev. No submitter reply is visible.",
+          "urls": [
+            "https://lobste.rs/s/zuymji/tabnet_intranet_you_join_by_opening_tab",
+            "https://lobste.rs/c/01edys",
+            "https://lobste.rs/c/jvfkte"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a real paired-device feature with genuine systems novelty, use a side-by-side recording and show the actual setup boundary before technical depth. Any public Lobsters adaptation needs a computing-relevant original article, genuine affiliation, and a human author under its rules.",
+          "urls": [
+            "https://lobste.rs/s/zuymji/tabnet_intranet_you_join_by_opening_tab",
+            "https://fzakaria.com/2026/11/30/tabnet-an-intranet-you-join-by-opening-a-tab"
+          ]
+        }
       }
     }
   ],

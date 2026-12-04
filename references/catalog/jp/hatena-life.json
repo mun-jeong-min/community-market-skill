@@ -80,24 +80,196 @@
       "title": "コーヒーに凝りたくなってしまったらまずエアロプレスを買ってほしい　エスプレッソマシーンより手軽で場所も取らず美味しいコーヒーが飲める",
       "group": "high",
       "format": "외부 원문 북마크 엔트리",
-      "published_at": "2026-12-03",
+      "published_at": "2026-12-03T16:00:00+09:00",
       "observed_on": "2026-12-04",
       "metrics": {
         "bookmarks": 88
       },
-      "notes": "늦은 퇴근 뒤 마실 수 있는 커피를 찾다 디카페인과 간단한 추출구에 이르는 실제 생활 장면을 설명하고 도구 사진과 사용법을 넣었다."
+      "notes": "늦은 퇴근 뒤 마실 수 있는 커피를 찾다 디카페인과 간단한 추출구에 이르는 실제 생활 장면을 설명하고 도구 사진과 사용법을 넣었다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "원문 본문 H1은 커피에 취미를 붙일 때 먼저 AeroPress를 사 달라는 추천이고 Hatena 제목에는 에스프레소 머신보다 작고 편하다는 효익이 길게 더해져 있다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/aeropress_coffee",
+            "https://dailyportalz.jp/kiji/aeropress_coffee"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "3년에 두 번쯤 커피에 빠지고 싶다는 농담을 오토바이 욕구와 비교한 뒤 가벼운 취미층을 위한 제품을 공개한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/aeropress_coffee",
+            "https://dailyportalz.jp/kiji/aeropress_coffee"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "일이 늦게 끝나는 일상 → 저녁용 디카페인 발견 → 좁은 집에서 선택한 추출기 → 기구 조립과 추출 → 찌꺼기 버리는 즐거움 → 다른 편집자의 코멘트 순이다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/aeropress_coffee",
+            "https://dailyportalz.jp/kiji/aeropress_coffee"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "제목 주변의 전체 도구 사진 → 디카페인 컵과 그라인더 → 중간의 물 넣기·필터·압착·추출 단계 사진 → 말미의 찌꺼기 배출 사진을 캡션과 같이 배치한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/aeropress_coffee",
+            "https://dailyportalz.jp/kiji/aeropress_coffee"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "제품·그라인더 구매 링크는 도구를 소개하는 부분에 있고, 말미는 찌꺼기 배출을 직접 해 보라는 사용 행동으로 닫는다. 별도 감상 폼과 Amazon 제휴 안내는 하단에 있다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/aeropress_coffee",
+            "https://dailyportalz.jp/kiji/aeropress_coffee"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "「僕」「やってみてください」와 허풍 섞인 자기 관찰로 도구를 집에서 즐기는 이유를 전달한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/aeropress_coffee",
+            "https://dailyportalz.jp/kiji/aeropress_coffee"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "「安藤昌教（あんどうまさのり）」와 개인 프로필이 보인다. 편집자의 보충 코멘트는 그가 과거 카페를 운영했다고 설명한다. 별도 보충 코멘트의 서명은 石川다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/aeropress_coffee",
+            "https://dailyportalz.jp/kiji/aeropress_coffee"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-03 (목요일) 16:00:00 JST. UTC 2026-12-03 07:00:00. 원문 표기 또는 게시 메타데이터 2026-12-03T16:00:00+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다. Hatena 카테고리 엔트리에는 2026-12-03 16:59로 표기되었다. 원문과 카테고리 표기는 따로 기록한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/aeropress_coffee",
+            "https://dailyportalz.jp/kiji/aeropress_coffee",
+            "https://b.hatena.ne.jp/entrylist/life"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 페이지 댓글 29개 표시, HTML에서 고유 댓글 29개 확인. 인기순 정렬과 구분해 공개 댓글 datePublished를 시간순으로 재정렬했다. 관측 최초는 bolivia (오너 표시 없는 계정), 2026-12-03 16:59:53 JST, 게시 후 59분. 확보한 Hatena 공개 댓글에 오너 표기나 원문 작성자의 답글은 보이지 않는다. 첫 절대 시각 댓글은 저을지 질문했고 이후 공식 레시피·대체 기구·세척 편의가 나왔다. 인기 쪽에는 그라인더 선택과 에스프레소와 비슷한지에 관한 이견이 있다. 가장 이른 메타데이터는 원문 분 단위 표시보다 7초 빠르므로 응답 지연은 산출하지 않았다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/aeropress_coffee",
+            "https://b.hatena.ne.jp/entry/4796733822061603682/comment/bolivia",
+            "https://b.hatena.ne.jp/entry/4796733822061603682/comment/sgo2",
+            "https://b.hatena.ne.jp/entry/4796733822061603682/comment/cinefuk",
+            "https://b.hatena.ne.jp/entry/4796733822061603682/comment/pozzacat",
+            "https://b.hatena.ne.jp/entry/4796733822061603682/comment/youkoseki"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "생활용품이라면 퇴근 후 실제 일과에서 1인 사용 장면 하나를 골라 불편과 결과를 연결한다. 설치 시간이 아니라 세척·정리까지 단계 사진으로 보여 주고 어떤 제품과 결과가 다른지 명확히 적는다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/aeropress_coffee"
+          ]
+        }
+      }
     },
     {
       "url": "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/katteyokatta-202611",
       "title": "読者が選ぶ「買ってよかったもの」一挙紹介します",
       "group": "ordinary",
       "format": "외부 원문 북마크 엔트리",
-      "published_at": "2026-12-02",
+      "published_at": "2026-12-02T16:00:00+09:00",
       "observed_on": "2026-12-04",
       "metrics": {
         "bookmarks": 19
       },
-      "notes": "같은 출판사에서 독자 추천 아이템과 체험을 여러 제품으로 분류했다. 제휴 구매 수익을 공개한 게시물이다."
+      "notes": "같은 출판사에서 독자 추천 아이템과 체험을 여러 제품으로 분류했다. 제휴 구매 수익을 공개한 게시물이다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "「読者が選ぶ」「買ってよかったもの」로 사회적 추천을 제목에 놓는다. 원문은 2026년 11월판이라는 반복 연재 정보도 표시한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/katteyokatta-202611",
+            "https://dailyportalz.jp/kiji/katteyokatta-202611"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "편집부 石川가 구매 자랑과 쇼핑하고 싶은 기분을 농담으로 연결하고, 세일 기간과 사이트에 일부 수익이 돌아간다는 설명을 제품 전에 둔다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/katteyokatta-202611",
+            "https://dailyportalz.jp/kiji/katteyokatta-202611"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "삶에 영향을 준 제품이라는 유형을 소개한 뒤 독자 닉네임과 추천 사연·제품 카드·편집 한 줄 평을 반복한다. 마지막은 독자 투고 폼과 추천 글 모음으로 돌린다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/katteyokatta-202611",
+            "https://dailyportalz.jp/kiji/katteyokatta-202611"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문에서 여러 제품 이미지 카드가 사용 후기를 따라 반복되고, 뒤쪽 알래스카 빙하 얼음에 대한 별도 사진과 캡션도 있다. 한 사용자의 연속 시연 사진 대신 독립 항목의 소재다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/katteyokatta-202611",
+            "https://dailyportalz.jp/kiji/katteyokatta-202611"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "초반에 구매 수익 구조를 공개하고 가운데 각 제품에 Amazon·楽天·Yahoo! 쇼핑 링크를 붙인다. 마지막에는 독자의 「買ってよかったもの投稿フォーム」 링크를 따로 둔다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/katteyokatta-202611",
+            "https://dailyportalz.jp/kiji/katteyokatta-202611"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "「散財」 같은 의도적인 과장과 블랙프라이데이 농담에 각 추천자의 실제 관찰을 짧게 붙이는 큐레이션 문체다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/katteyokatta-202611",
+            "https://dailyportalz.jp/kiji/katteyokatta-202611"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "작성 표기는 매체명 デイリーポータルZ이고 서두의 편집부 石川가 진행자다. 각 구매 후기에 「アイロンぎらい」 같은 별도 독자 닉네임이 붙는다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/katteyokatta-202611",
+            "https://dailyportalz.jp/kiji/katteyokatta-202611"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-02 (수요일) 16:00:00 JST. UTC 2026-12-02 07:00:00. 원문 표기 또는 게시 메타데이터 2026-12-02T16:00:00+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다. Hatena 카테고리 엔트리에는 2026-12-02 16:39로 표기되었다. 원문과 카테고리 표기는 따로 기록한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/katteyokatta-202611",
+            "https://dailyportalz.jp/kiji/katteyokatta-202611",
+            "https://b.hatena.ne.jp/entrylist/life"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 페이지 댓글 3개 표시, HTML에서 고유 댓글 3개 확인. 인기순 정렬과 구분해 공개 댓글 datePublished를 시간순으로 재정렬했다. 관측 최초는 y-pak (오너 표시 없는 계정), 2026-12-03 17:07:01 JST, 게시 후 1일 1시간 7분. 확보한 Hatena 공개 댓글에 오너 표기나 원문 작성자의 답글은 보이지 않는다. 첫 반응은 빨래를 40분 만에 말리는 장면에 관한 공감이었다. 뒤이어 다른 매체와 비교한 평가, 모히토의 맛 묘사에 대한 반박이 나왔다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/katteyokatta-202611",
+            "https://b.hatena.ne.jp/entry/4796686773906528066/comment/y-pak",
+            "https://b.hatena.ne.jp/entry/4796686773906528066/comment/pribetch",
+            "https://b.hatena.ne.jp/entry/4796686773906528066/comment/turanukimaru"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "사용자 후기를 묶는 제품이라면 같은 기능을 세 문장으로 반복하기보다 각 사용자의 환경과 실제 변화 하나를 분리해 보여 준다. 제휴 관계를 시작에 공개하고 실제 독자 후기 제출은 말미에 별도 요청한다.",
+          "urls": [
+            "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/katteyokatta-202611"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

@@ -82,7 +82,80 @@
       "group": "high",
       "format": "기술 구현·경험 기사",
       "observed_on": "2026-12-04",
-      "notes": "팀이 기능 플래그를 유지해야 하는 기간과 방치된 플래그의 비용 사이 문제를 소개하고 정리 자동화 결과를 보여 준다."
+      "notes": "팀이 기능 플래그를 유지해야 하는 기간과 방치된 플래그의 비용 사이 문제를 소개하고 정리 자동화 결과를 보여 준다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "팀이 공유하는 Remote Config를 사람들이 자주 잊는 재고 조사 질문으로 바꾼다.",
+          "urls": [
+            "https://zenn.dev/team_soda/articles/remote-config-toggle-cleanup"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "SODA 달력 2일차를 밝히고 기능 플래그를 켰다 껐다 하며 배포하는 팀의 실제 작업을 설명한다.",
+          "urls": [
+            "https://zenn.dev/team_soda/articles/remote-config-toggle-cleanup"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "플래그를 일정 기간 두는 이유 → 정리 범주와 조건 → Firebase CLI·AI로 확인 → 실제로 지운 것 → 남은 수동 운용.",
+          "urls": [
+            "https://zenn.dev/team_soda/articles/remote-config-toggle-cleanup"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "프로세스 설명 중간 Mermaid 임베드 한 개. 사진이나 일반 마케팅 동영상 대신 일의 판단 경로를 도식으로 보인다.",
+          "urls": [
+            "https://zenn.dev/team_soda/articles/remote-config-toggle-cleanup"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "첫 줄에 팀 Advent Calendar 링크. 후반에는 조사와 정리 결정에 대한 결론이 중심이며 제품 구매 안내는 보이지 않는다.",
+          "urls": [
+            "https://zenn.dev/team_soda/articles/remote-config-toggle-cleanup"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "동료에게 묻는 정중체. 요리 뒤 청소 비유로 매번 뒤로 밀리는 작업이라는 감각을 살린다.",
+          "urls": [
+            "https://zenn.dev/team_soda/articles/remote-config-toggle-cleanup"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "みやジック / @miyasic 및 SODA Engineering Blog Publication. 본문은 SODA의 스니커즈 앱 팀 작업을 설명한다.",
+          "urls": [
+            "https://zenn.dev/team_soda/articles/remote-config-toggle-cleanup"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-02 (수요일) 07:00:05 JST. UTC 2026-12-01 22:00:05. 원문 표기 또는 게시 메타데이터 2026-12-02T07:00:05.219000+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://zenn.dev/team_soda/articles/remote-config-toggle-cleanup"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공개 Discussion과 함께 내려온 댓글 목록 및 댓글 수가 0이다. 첫 발언 시각, 답글·작성자 응답은 없었다.",
+          "urls": [
+            "https://zenn.dev/team_soda/articles/remote-config-toggle-cleanup"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "운영 자동화 제품이면 실제 삭제 가능 사례와 아직 보류한 사례를 한 그림으로 함께 제공한다. 사용자에게 어떤 조건을 바꿔야 하는지 맞히게 한다.",
+          "urls": [
+            "https://zenn.dev/team_soda/articles/remote-config-toggle-cleanup"
+          ]
+        }
+      }
     },
     {
       "url": "https://zenn.dev/sipfernapp/articles/12aef2ebb075a2",
@@ -96,7 +169,80 @@
       "group": "ordinary",
       "format": "기술 구현·경험 기사",
       "observed_on": "2026-12-04",
-      "notes": "물 기록 앱의 동작 로그를 오프라인에 남기고 재생할 때 이미 굳어진 랜덤 결과를 다시 바꾸지 않는 짧은 설계 메모다."
+      "notes": "물 기록 앱의 동작 로그를 오프라인에 남기고 재생할 때 이미 굳어진 랜덤 결과를 다시 바꾸지 않는 짧은 설계 메모다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Flutter와 오프라인이라는 큰 주제에서 재생 한 가지로 기술 범위를 좁힌다.",
+          "urls": [
+            "https://zenn.dev/sipfernapp/articles/12aef2ebb075a2"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "개발 중인 물 기록·식물 성장 앱과 오프라인 동작 동기화 상황을 바로 설명한다.",
+          "urls": [
+            "https://zenn.dev/sipfernapp/articles/12aef2ebb075a2"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "최종 상태 대신 사건 저장 → 무작위 결과를 기록해 다시 뽑지 않기 → 앱 이후 버전에 오래된 데이터 유지 → 아키텍처 결론.",
+          "urls": [
+            "https://zenn.dev/sipfernapp/articles/12aef2ebb075a2"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "텍스트 문단과 짧은 사례만 있고 이미지·코드 블록·임베드가 없다.",
+          "urls": [
+            "https://zenn.dev/sipfernapp/articles/12aef2ebb075a2"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "글 끝 한 줄에 SipFern 소개 주소를 분리해 둔다. 설명 앞에는 앱이 무엇인지만 적고 링크는 배치하지 않았다.",
+          "urls": [
+            "https://zenn.dev/sipfernapp/articles/12aef2ebb075a2"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "사실과 작업 원칙을 짧은 정중체로 설명하는 작은 설계 노트.",
+          "urls": [
+            "https://zenn.dev/sipfernapp/articles/12aef2ebb075a2"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "표시명 SipFern, @sipfernapp이라는 제품 계정. 물 기록 앱을 개발한다고 본문에 밝혔다.",
+          "urls": [
+            "https://zenn.dev/sipfernapp/articles/12aef2ebb075a2"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-03 (목요일) 18:11:28 JST. UTC 2026-12-03 09:11:28. 원문 표기 또는 게시 메타데이터 2026-12-03T18:11:28.308000+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://zenn.dev/sipfernapp/articles/12aef2ebb075a2"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공개 Discussion과 함께 내려온 댓글 목록 및 댓글 수가 0이다. 첫 발언 시각, 답글·작성자 응답은 없었다.",
+          "urls": [
+            "https://zenn.dev/sipfernapp/articles/12aef2ebb075a2"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "오프라인 제품이면 동일 앱을 비행기 모드와 재접속으로 실행한 타임라인을 준비한다. 사용자가 이미 저장한 결과가 유지되는지 비교한다.",
+          "urls": [
+            "https://zenn.dev/sipfernapp/articles/12aef2ebb075a2"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

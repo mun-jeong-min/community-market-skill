@@ -113,7 +113,80 @@
       "metrics": {
         "likes": 427
       },
-      "notes": "한국어를 배울 때 예문에서 가설을 세우고 바로 써 보고 메모하던 방식을 앱으로 바꿨다. 본인이 중국어로 7일간 실험하며 단어를 혼동한 장면과 고치는 과정을 일자별로 기록하고 익명화한 예시를 보여 준다."
+      "notes": "한국어를 배울 때 예문에서 가설을 세우고 바로 써 보고 메모하던 방식을 앱으로 바꿨다. 본인이 중국어로 7일간 실험하며 단어를 혼동한 장면과 고치는 과정을 일자별로 기록하고 익명화한 예시를 보여 준다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "한국어 1년 학습을 앱에 담고 중국어로 다시 검증한다는 전환을 한 제목에 넣어 자신에게 이전 가능한지 궁금하게 한다.",
+          "urls": [
+            "https://note.com/ryoda_/n/n7cc6c42dee93"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "과거 한국어 학습기 링크를 먼저 두고 검색·번역·메모 도구를 오가던 불편을 말한 뒤 중국어 실험과 커피 오역을 예고한다.",
+          "urls": [
+            "https://note.com/ryoda_/n/n7cc6c42dee93"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "예문·교정·메모의 세 방식 → 전철에서 열기라는 실험 조건 → 9일치 숫자 → 1~2일, 3~4일, 5~7일 실패·반복 → 관찰과 설계 과제 → 마지막 데모.",
+          "urls": [
+            "https://note.com/ryoda_/n/n7cc6c42dee93"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문에는 이미지 0장. 초반에 예문 단계의 목록과 시행 조건, 중간에 수정 전후 중국어 예문과 수치를 증거로 배치한다. 페이지의 별도 제목 카드와 본문 소재는 구분했다.",
+          "urls": [
+            "https://note.com/ryoda_/n/n7cc6c42dee93"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "첫 문단 중간에 전편 링크. 체험 URL은 결론 뒤 별도 섹션에 둔다. 비용을 직접 지불한다는 글쓴이의 농담 뒤 시험을 권한다.",
+          "urls": [
+            "https://note.com/ryoda_/n/n7cc6c42dee93"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "과거 경험과 서툰 표현을 숨기지 않는 일인칭 회고. 과감한 제목 아래 구체 실험과 자기 비판으로 내용을 받친다.",
+          "urls": [
+            "https://note.com/ryoda_/n/n7cc6c42dee93"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "히라가나 표시명 りょだ와 본인이 만든 제품이라는 설명. 이 글은 자신을 예전 학습 기록의 당사자이자 앱 제작·테스트 참여자로 소개한다.",
+          "urls": [
+            "https://note.com/ryoda_/n/n7cc6c42dee93"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-11-25 (수요일) 21:53:43 JST. UTC 2026-11-25 12:53:43. 원문 표기 또는 게시 메타데이터 2026-11-25T21:53:43.000+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://note.com/ryoda_/n/n7cc6c42dee93"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "공개 기사 스냅샷에 실제 댓글 스레드와 잠금 조건을 확인할 수 없어 댓글 수를 판정하지 않았다. 스키 427은 댓글이 아니다.",
+          "urls": [
+            "https://note.com/ryoda_/n/n7cc6c42dee93"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "언어 학습 제품에서 실제로 저지른 초기 오류와 교정 과정을 2~3개로 새로 기록하고, 튜토리얼 소개와 같은 버튼으로 비교한다. 첫 1회 회화 완료율과 다음날 접근을 확인한다.",
+          "urls": [
+            "https://note.com/ryoda_/n/n7cc6c42dee93"
+          ]
+        }
+      }
     },
     {
       "url": "https://note.com/dear_allium8656/n/n212bb503afc9",
@@ -125,7 +198,80 @@
       "metrics": {
         "likes": 162
       },
-      "notes": "해외여행 중 호텔과 공항에서 말이 막힐 때를 출발점으로 삼는다. Muse에 일본어로 요청해 만든 영문 음성·말하기 퀴즈의 화면과 복사할 설명, 체험판을 제공한다. 비교는 인기 피드 내 대표적 수준에 한한다."
+      "notes": "해외여행 중 호텔과 공항에서 말이 막힐 때를 출발점으로 삼는다. Muse에 일본어로 요청해 만든 영문 음성·말하기 퀴즈의 화면과 복사할 설명, 체험판을 제공한다. 비교는 인기 피드 내 대표적 수준에 한한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "독자가 못할까 걱정하는 감정과 해외여행 영어 앱을 앱 제작 회고 표지에 함께 둔다.",
+          "urls": [
+            "https://note.com/dear_allium8656/n/n212bb503afc9"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "여행은 가고 싶지만 호텔·식당·공항에서 말이 막힌다는 장면을 세 번 나눠 쓴 다음 AI에 일본어로 부탁했다고 말한다.",
+          "urls": [
+            "https://note.com/dear_allium8656/n/n212bb503afc9"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "사용 장면 → 말하기·듣기 퀴즈와 음성 → 바로 체험 → 제작 지시와 복사 가능한 프롬프트 → 여행 즐거움과 도구 보충 설명.",
+          "urls": [
+            "https://note.com/dear_allium8656/n/n212bb503afc9"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "기능 설명에 실제 스크린샷 2장(표현 및 듣기 문제)을 먼저 제공하고 뒤쪽 설명에 추가 이미지 1장을 넣는다.",
+          "urls": [
+            "https://note.com/dear_allium8656/n/n212bb503afc9"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "기능 데모 다음이 体験版을 여는 중간 링크. 그 뒤 제작 방법과 복사할 지시를 이어 글 끝의 CTA에만 의존하지 않는다.",
+          "urls": [
+            "https://note.com/dear_allium8656/n/n212bb503afc9"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "여행자에게 직접 말을 거는 공감형 문장과 짧은 줄바꿈. UI를 보여 준 뒤 제작 난이도에 대한 체감 설명을 붙인다.",
+          "urls": [
+            "https://note.com/dear_allium8656/n/n212bb503afc9"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "히라가나 표시명 たっくん, 자신의 여행을 위해 일본어로 요청해 만들었다고 쓴다. AI 도구 회사의 직원이라는 증거는 없다.",
+          "urls": [
+            "https://note.com/dear_allium8656/n/n212bb503afc9"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-11-26 (목요일) 20:14:57 JST. UTC 2026-11-26 11:14:57. 원문 표기 또는 게시 메타데이터 2026-11-26T20:14:57.000+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://note.com/dear_allium8656/n/n212bb503afc9"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "공개 기사 HTML에서 대화의 시각과 답글을 확인하지 못했다. 좋아요·추천 매거진을 댓글 증거로 대체하지 않았다.",
+          "urls": [
+            "https://note.com/dear_allium8656/n/n212bb503afc9"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "여행 회화라면 제일 먼저 실패하는 상황 하나만 20초로 체험하게 한다. 헤드라인에 앱 제작 방법을 먼저 두는 안과 장면을 먼저 두는 안에서 같은 체험 완료율을 잰다.",
+          "urls": [
+            "https://note.com/dear_allium8656/n/n212bb503afc9"
+          ]
+        }
+      }
     },
     {
       "url": "https://note.com/lalala7720/n/n0bca2babbf02",
@@ -137,7 +283,80 @@
       "metrics": {
         "likes": 9
       },
-      "notes": "자신이 만든 RPG를 해보고 싶다는 동기와 첫 마을, 캐릭터, 키웠던 고양이를 기사에 넣었다. 캐릭터 이미지뿐 아니라 화면 배율이나 실제 게임 역할을 고민한 진행기다."
+      "notes": "자신이 만든 RPG를 해보고 싶다는 동기와 첫 마을, 캐릭터, 키웠던 고양이를 기사에 넣었다. 캐릭터 이미지뿐 아니라 화면 배율이나 실제 게임 역할을 고민한 진행기다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "자기가 만든 RPG를 하고 싶다는 욕구를 먼저 말하고 두 번째 진행편과 캐릭터·몬스터 공개를 약속한다.",
+          "urls": [
+            "https://note.com/lalala7720/n/n0bca2babbf02"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "수많은 게임을 즐긴 사람에서 스스로 만든 게임을 플레이해보고 싶은 제작자로 옮겨 가는 짧은 이야기다.",
+          "urls": [
+            "https://note.com/lalala7720/n/n0bca2babbf02"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "역할별 제작팀 → 초반 마을의 스케일 → 주인공과 고양이 기사 등 동료 → 몬스터 4종 → 그림에서 실제 구현으로 넘어가는 문제 → 다음 일정과 독자 질문.",
+          "urls": [
+            "https://note.com/lalala7720/n/n0bca2babbf02"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "제목 위 커버 이미지와 본문 곳곳에 마을·조작 크기·캐릭터·몬스터 이미지를 관련 소제목 뒤 순차적으로 배치한다. 하단 추천 콘텐츠 이미지들은 작품 소재에서 뺀다.",
+          "urls": [
+            "https://note.com/lalala7720/n/n0bca2babbf02"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "본문 말미에 독자 관심을 댓글로 알려 달라고 하고 관련 연재와 개인 도메인 연결은 뒤쪽에 둔다. 원문에서 플레이 가능한 빌드를 확인할 수 없다.",
+          "urls": [
+            "https://note.com/lalala7720/n/n0bca2babbf02"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "만든 세계와 사람·동물 이야기를 결합하는 1인칭 진행기. 역할을 나열하되 스스로 최종 결정을 내린다고 밝힌다.",
+          "urls": [
+            "https://note.com/lalala7720/n/n0bca2babbf02"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "영문 표기 LaLaLa. 글에서 총감독·기획·최종 승인 역할을 스스로 맡고 AI에 맡긴 부분을 구분한다.",
+          "urls": [
+            "https://note.com/lalala7720/n/n0bca2babbf02"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-04 (금요일) 11:03:56 JST. UTC 2026-12-04 02:03:56. 원문 표기 또는 게시 메타데이터 2026-12-04T11:03:56.000+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://note.com/lalala7720/n/n0bca2babbf02"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "본문에서 댓글을 요청하지만 공개 스냅샷에 응답 원문·최초 시각이 보이지 않는다. 반응 9는 스키 수다.",
+          "urls": [
+            "https://note.com/lalala7720/n/n0bca2babbf02"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "창작 도구라면 실제 이용자가 만든 장면 하나와 그 사람의 검토 선택을 함께 보여준다. 대표 이미지만 먼저 보이는 안 대비 세부 제작 화면 요청률을 확인한다.",
+          "urls": [
+            "https://note.com/lalala7720/n/n0bca2babbf02"
+          ]
+        }
+      }
     },
     {
       "url": "https://note.com/warasasu/n/n46dae69e255b",
@@ -149,7 +368,80 @@
       "metrics": {
         "likes": 0
       },
-      "notes": "숫자 퍼즐에서 마지막 한 수가 있으면 좋겠다는 문제로 시작했다. 블록 드롭·폭탄을 추가한 결과 게임이 끝나지 않는 설계 실패가 생겼음을 복기하고 웹 데모를 연결했다. 관측까지 1시간 미만일 수 있다."
+      "notes": "숫자 퍼즐에서 마지막 한 수가 있으면 좋겠다는 문제로 시작했다. 블록 드롭·폭탄을 추가한 결과 게임이 끝나지 않는 설계 실패가 생겼음을 복기하고 웹 데모를 연결했다. 관측까지 1시간 미만일 수 있다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "막힘을 없앴더니 끝나지 않았다는 역설이 기능 개선의 실패를 곧바로 드러낸다.",
+          "urls": [
+            "https://note.com/warasasu/n/n46dae69e255b"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "마지막 한 수가 아쉬웠던 장면을 독자에게 묻고 결론부터 이 시제품은 실패였다고 말한다.",
+          "urls": [
+            "https://note.com/warasasu/n/n46dae69e255b"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "원래 퍼즐의 불편 → 드롭·폭탄 변경 → 규칙과 실제 테스트 → 생긴 목표 충돌 및 단조로움 → 배운 점 → 실행 링크 → 제작 과정 부록.",
+          "urls": [
+            "https://note.com/warasasu/n/n46dae69e255b"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 0장. 게임 동작은 규칙 목록과 당시 판단의 전후 관계로 설명하고 플레이 자체는 후반 외부 링크에 맡긴다.",
+          "urls": [
+            "https://note.com/warasasu/n/n46dae69e255b"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "글 끝 가까운 遊んでみたい方へ에서 등록 없는 브라우저 시제품을 제공한다. 그 뒤 제작 방법 부록이 이어진다.",
+          "urls": [
+            "https://note.com/warasasu/n/n46dae69e255b"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "재미있게 말하되 실패의 구체 원인을 독자에게 투명하게 풀어 주는 대화형 정중체.",
+          "urls": [
+            "https://note.com/warasasu/n/n46dae69e255b"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "히라가나 표시명 わらさす. 소개한 시제품을 직접 설계하고 해봤음을 글에서 밝히고 AI에 상담한 지점은 부록으로 둔다.",
+          "urls": [
+            "https://note.com/warasasu/n/n46dae69e255b"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-04 (금요일) 12:14:51 JST. UTC 2026-12-04 03:14:51. 원문 표기 또는 게시 메타데이터 2026-12-04T12:14:51.000+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://note.com/warasasu/n/n46dae69e255b"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "열람한 공개 기사에 댓글 본문·순서·작성 시각이 노출되지 않았다. 신착 목록 스키 0은 댓글 여부의 증거가 아니다.",
+          "urls": [
+            "https://note.com/warasasu/n/n46dae69e255b"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "앱의 첫 설계가 망가진 이유와 재현할 행동을 공개 개발기에서 보여 준다. 사용자 테스트에서 초반 과업만 보고 실험 의도를 정확히 설명했는지 관측한다.",
+          "urls": [
+            "https://note.com/warasasu/n/n46dae69e255b"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

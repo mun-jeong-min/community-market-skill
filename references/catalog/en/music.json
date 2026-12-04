@@ -118,6 +118,83 @@
           "hyperlink"
         ],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Names a single clef and the precise source Piae Cantiones.",
+          "urls": [
+            "https://music.stackexchange.com/questions/145451/what-is-this-clef-symbol-from-piae-cantiones"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Identifies a scan, named tune and page before asking what one symbol represents.",
+          "urls": [
+            "https://music.stackexchange.com/questions/145451/what-is-this-clef-symbol-from-piae-cantiones"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Main clef question then two optional notation queries, ending in the actual staff excerpt.",
+          "urls": [
+            "https://music.stackexchange.com/questions/145451/what-is-this-clef-symbol-from-piae-cantiones"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Opener links IMSLP for full context; a cropped scan at the end lets readers inspect clef, mensuration and end mark.",
+          "urls": [
+            "https://music.stackexchange.com/questions/145451/what-is-this-clef-symbol-from-piae-cantiones"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks for symbol identification and optional related questions. No call to download a product.",
+          "urls": [
+            "https://music.stackexchange.com/questions/145451/what-is-this-clef-symbol-from-piae-cantiones"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Humble and source-specific. Preserves the visual subject for independent examination.",
+          "urls": [
+            "https://music.stackexchange.com/questions/145451/what-is-this-clef-symbol-from-piae-cantiones"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “trw”. Short public handle; self-presents as someone reading historical notation, without claiming publication ownership.",
+          "urls": [
+            "https://music.stackexchange.com/questions/145451/what-is-this-clef-symbol-from-piae-cantiones",
+            "https://api.stackexchange.com/2.3/questions/145451?site=music&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Tuesday 2026-11-03 23:50:49 UTC. Earliest accessible answer at Wednesday 2026-11-04 03:44:23 UTC (3h 53m 34s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://music.stackexchange.com/questions/145451/what-is-this-clef-symbol-from-piae-cantiones",
+            "https://api.stackexchange.com/2.3/questions/145451?site=music&filter=withbody",
+            "https://music.stackexchange.com/questions/145451/what-is-this-clef-symbol-from-piae-cantiones#145453"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "First answer by Elements In Space identified baritone clef and other markings (#145453). phoog then distinguished the mensuration sign from modern cut time (#145454). No OP response appears in records inspected.",
+          "urls": [
+            "https://music.stackexchange.com/questions/145451/what-is-this-clef-symbol-from-piae-cantiones",
+            "https://music.stackexchange.com/questions/145451/what-is-this-clef-symbol-from-piae-cantiones#145453",
+            "https://music.stackexchange.com/questions/145451/what-is-this-clef-symbol-from-piae-cantiones#145454"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a notation tool, show the historical mark with a legal source and explicitly compare accurate classification to a modern approximation. Include the exact leaf and crop in docs.",
+          "urls": [
+            "https://music.stackexchange.com/questions/145451/what-is-this-clef-symbol-from-piae-cantiones"
+          ]
+        }
       }
     },
     {
@@ -147,6 +224,86 @@
           "hyperlink"
         ],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Goal is a label for chord-only charts, using “search term” from the beginning.",
+          "urls": [
+            "https://music.stackexchange.com/questions/145417/search-term-for-chord-progression-only-charts-for-songs"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Leads with best practices for a recognisable jazz chart and reports that two books did not cover it.",
+          "urls": [
+            "https://music.stackexchange.com/questions/145417/search-term-for-chord-progression-only-charts-for-songs"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Defines the unfamiliar format using a screenshot, links similar prior threads, and asks about terminology or literature.",
+          "urls": [
+            "https://music.stackexchange.com/questions/145417/search-term-for-chord-progression-only-charts-for-songs"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "One example chart follows the first paragraph. Two forum cross-links follow the image; no downloadable resource from asker there.",
+          "urls": [
+            "https://music.stackexchange.com/questions/145417/search-term-for-chord-progression-only-charts-for-songs"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Seeks a searchable term and practices. The comments show discussion about the venue’s reference-request scope.",
+          "urls": [
+            "https://music.stackexchange.com/questions/145417/search-term-for-chord-progression-only-charts-for-songs"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Conversational frustration with nomenclature and transparent prior research.",
+          "urls": [
+            "https://music.stackexchange.com/questions/145417/search-term-for-chord-progression-only-charts-for-songs"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Biscuit Taylor”. Two-word public display with first word nickname-like. Describes own research books and iReal Pro use.",
+          "urls": [
+            "https://music.stackexchange.com/questions/145417/search-term-for-chord-progression-only-charts-for-songs",
+            "https://api.stackexchange.com/2.3/questions/145417?site=music&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Tuesday 2026-10-27 05:08:44 UTC. Earliest accessible question comment at Tuesday 2026-10-27 05:26:13 UTC (17m 29s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://music.stackexchange.com/questions/145417/search-term-for-chord-progression-only-charts-for-songs",
+            "https://api.stackexchange.com/2.3/questions/145417?site=music&filter=withbody",
+            "https://music.stackexchange.com/posts/comments/277599"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Aaron first cautioned that an edit asked for off-topic references (#277599); OP clarified and revised (#277600/#277602). After JohnBelzaguy’s guidance the author posted a self-answer referencing iReal search wording (#145440).",
+          "urls": [
+            "https://music.stackexchange.com/questions/145417/search-term-for-chord-progression-only-charts-for-songs",
+            "https://music.stackexchange.com/posts/comments/277599",
+            "https://music.stackexchange.com/posts/comments/277600",
+            "https://music.stackexchange.com/posts/comments/277602",
+            "https://music.stackexchange.com/posts/comments/277618",
+            "https://music.stackexchange.com/questions/145417/search-term-for-chord-progression-only-charts-for-songs#145440"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a musician’s scheduling workflow, test audience-native labels with one dummy rehearsal chart and event. Identify the actual label before naming a product category in public.",
+          "urls": [
+            "https://music.stackexchange.com/questions/145417/search-term-for-chord-progression-only-charts-for-songs"
+          ]
+        }
       }
     }
   ],

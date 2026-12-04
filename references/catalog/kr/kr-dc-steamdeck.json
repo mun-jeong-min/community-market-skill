@@ -85,7 +85,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "직접 분홍색으로 하우징을 바꿨다고 밝힌다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204077"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "색과 기기 별칭으로 개인 하우징을 소개한다. 원문 분류는 일반.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204077"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "직접 분홍색으로 하우징을 바꿨다고 밝힌다. 하우징 색과 실제 완성품 사진으로 관심을 끌고 특정 스티커의 출처를 물었다. 디바 스티커를 어디서 구하는지 묻는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204077"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 2개. 분홍색 하우징 결과 사진이 핵심 증거다. 글의 색상과 같은 것을 보여 준다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204077"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "디바 스티커를 어디서 구하는지 묻는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204077"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "풀 핑크·하우징 같은 취미 어휘와 반말.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204077"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임 및 고정닉 아이콘이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204077"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-03 목요일 23:53:46 KST. 공개 원문의 게시 시각이다. 독자의 시간대와 노출 시점은 별개다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204077"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 11건, 모바일 원문 총수 11, 읽을 수 있었던 댓글과 답글 11건. 시간상 첫 확인 독자 반응(12월 04일 00:20 KST, 게시 약 27분 뒤)은 색과 꾸미기에 대한 호감 표시.시간상 첫 확인 작성자 반응(12월 04일 07:28 KST, 게시 약 7시간 35분 뒤)은 자신도 예쁘다고 호응. 공개 분 단위 시각이며 화면에서 5건이 들여쓰기 답글이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204077",
+            "https://m.dcinside.com/board/steamdeck/204077"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "액세서리는 설치 후 실기기 색과 필요한 부품을 첫 화면에 표시한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204077"
+          ]
+        }
+      }
     },
     {
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204071",
@@ -105,7 +178,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "퀘스트마다 NPC 대사가 달라 계속 말을 건다는 습관을 설명한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204071"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "기기와 게임명을 함께 쓰고 플레이 시간이 길다고 놀란다. 원문 분류는 일반.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204071"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "퀘스트마다 NPC 대사가 달라 계속 말을 건다는 습관을 설명한다. 특정 게임의 대화·서브퀘스트 습관을 밝히며 플레이 시간이 길게 느껴짐을 말한다. 서브퀘스트까지 해서 체감 플레이 시간이 긴지 생각을 남긴다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204071"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204071"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "서브퀘스트까지 해서 체감 플레이 시간이 긴지 생각을 남긴다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204071"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "게임 이름 약식과 감탄형 반말.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204071"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임 및 익명 게시 표시이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204071"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-03 목요일 22:02:39 KST. 공개 원문의 게시 시각이다. 독자의 시간대와 노출 시점은 별개다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204071"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 4건, 모바일 원문 총수 4, 읽을 수 있었던 댓글과 답글 4건. 시간상 첫 확인 독자 반응(12월 03일 23:21 KST, 게시 약 1시간 19분 뒤)은 너무 길어서 게임을 포기했다는 개인 경험. 확인한 항목에서 글쓴이로 표시된 답글은 보이지 않았다. 공개 분 단위 시각이며 화면에서 0건이 들여쓰기 답글이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204071",
+            "https://m.dcinside.com/board/steamdeck/204071"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "휴대 게임 제품은 직접 플레이 방식과 측정 기준을 명시해 이용 시간 해석을 돕는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204071"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

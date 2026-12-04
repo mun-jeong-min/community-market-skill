@@ -102,7 +102,127 @@
       "metrics": {
         "replies": 57
       },
-      "notes": "오래된 건물의 위아래층 증상으로 공사 과정과 시간 소요를 펼치는 회고다."
+      "notes": "오래된 건물의 위아래층 증상으로 공사 과정과 시간 소요를 펼치는 회고다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「快40年的老屋樓上樓下都在漏，修了一年半的心路歷程」. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7299979"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭로 연다. 초반에 독자가 먼저 알게 되는 것은 해결하지 못한 제한, 함께 쓰는 생활 맥락다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7299979"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 98개. 오래된 건물의 위아래층 증상으로 공사 과정과 시간 소요를 펼치는 회고다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7299979"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 15개를 확인했다. 도입 4개, 중반 6개, 후반 5개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7299979"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 4
+            },
+            {
+              "position": "중반",
+              "count": 6
+            },
+            {
+              "position": "후반",
+              "count": 5
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 중반·후반에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7299979"
+          ],
+          "text_request_positions": [
+            "중반",
+            "후반"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체, 정중한 부탁 또는 감사다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7299979"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자·숫자 조합 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7299979"
+          ],
+          "display_style": "라틴 문자·숫자 조합 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-09-15 12:23 (달력 표기 기준 화요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7299979"
+          ],
+          "published_display": "2026-09-15 12:23",
+          "utc_offset": null,
+          "calendar_weekday": "화요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 2건 중 가장 낮은 표시 번호 #2 2026-09-15 13:19. 화면 시계 기준 발행 후 56분이다. 관측 저장된 공개 답글수 57개.  같은 작성자 배지가 확인된 회신 1건을 열람했다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7299979"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-09-15 13:19",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 56,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-09-30 23:42",
+                  "themes": []
+                }
+              ]
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-09-15 13:28",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 65
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "집수리 의뢰 도구라면 ‘漏水又回來，報價單哪欄沒寫？’ 증상부터 시간표에 넣은 안과 업체 견적 비교표를 갖춘 안을 비공개 테스트한다. 독자가 이해한 보증 제외항목 수를 잰다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7299979"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=335&t=7320050",
@@ -115,7 +235,112 @@
       "metrics": {
         "replies": 4
       },
-      "notes": "보증 1년과 10년의 가격 차를 두고 실제로 무엇이 다른지 묻는다. 동일 업체·작업 범위는 통제되지 않았다."
+      "notes": "보증 1년과 10년의 가격 차를 두고 실제로 무엇이 다른지 묻는다. 동일 업체·작업 범위는 통제되지 않았다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「防水報價一家保固一年、一家保十年，價錢差很多，多的錢能買到什麼？」. 질문형 어미로 독자 응답을 열어 둔다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7320050"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭·최근 사건·경험 표시로 연다. 초반에 독자가 먼저 알게 되는 것은 구입·교체의 이유다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7320050"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 5개. 보증 1년과 10년의 가격 차를 두고 실제로 무엇이 다른지 묻는다. 동일 업체·작업 범위는 통제되지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7320050"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 직접 첨부된 이미지 표식이나 외부 미디어 링크를 확인하지 못했다. 댓글과 사이트 프로필 이미지는 세지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7320050"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 후반에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7320050"
+          ],
+          "text_request_positions": [
+            "후반"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7320050"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자·숫자 조합 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7320050"
+          ],
+          "display_style": "라틴 문자·숫자 조합 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-30 16:32 (달력 표기 기준 월요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7320050"
+          ],
+          "published_display": "2026-11-30 16:32",
+          "utc_offset": null,
+          "calendar_weekday": "월요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 2건 중 가장 낮은 표시 번호 #2 2026-11-30 17:26. 화면 시계 기준 발행 후 54분이다. 관측 저장된 공개 답글수 4개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 문제·반례 보고·개인 사용 조건의 사례·대안·다음 행동 제안·비교 조건과 결과다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7320050"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-30 17:26",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "문제·반례 보고",
+                "개인 사용 조건의 사례",
+                "비교 조건과 결과"
+              ],
+              "elapsed_display_minutes": 54
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-30 22:00",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "대안·다음 행동 제안"
+              ],
+              "elapsed_display_minutes": 328
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "집수리 의뢰 도구라면 ‘漏水又回來，報價單哪欄沒寫？’ 증상부터 시간표에 넣은 안과 업체 견적 비교표를 갖춘 안을 비공개 테스트한다. 독자가 이해한 보증 제외항목 수를 잰다. 이 사례의 질문 방식에서 한 가지 조건을 취한다. 같은 과업에서 제목으로 묻는 안과 끝에 묻는 안을 만들어 명확한 답의 비율을 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7320050"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=335&t=7313038",
@@ -130,7 +355,149 @@
       },
       "notes": "구멍 크기와 공사 불가 조건을 수치로 제시해 기존 설비를 살리는 선택지를 요청한다.",
       "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=335&p=2",
-      "metrics_source_freshness": "last week"
+      "metrics_source_freshness": "last week",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「求助：9公分嵌燈，有辦法不挖孔加強照明嗎？」. 질문형 어미로 독자 응답을 열어 둔다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7313038"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "원 와트가 불명확하고 가족이 구멍을 새로 뚫는 공사를 원치 않는다는 제약을 한 문장에 명시한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7313038"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "현재 조도·구멍 지름 → 구할 수 있는 와트 한계 → 손대지 않고 더 밝게 할 수 있는가라는 질문.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7313038"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 1개를 확인했다. 중반 1개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7313038"
+          ],
+          "image_markers": [
+            {
+              "position": "중반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 도입에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7313038"
+          ],
+          "text_request_positions": [
+            "도입"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7313038"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자·숫자 조합 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7313038"
+          ],
+          "display_style": "라틴 문자·숫자 조합 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-03 22:19 (달력 표기 기준 화요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 last week.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7313038",
+            "https://www.mobile01.com/topiclist.php?f=335&p=2"
+          ],
+          "published_display": "2026-11-03 22:19",
+          "utc_offset": null,
+          "calendar_weekday": "화요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 7건 중 가장 낮은 표시 번호 #2 2026-11-03 23:48. 화면 시계 기준 발행 후 1시간 29분이다. 관측 저장된 공개 답글수 18개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 대안·다음 행동 제안·문제·반례 보고·개인 사용 조건의 사례·비교 조건과 결과다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. #2가 조절되는 기구의 사진, #3이 와트와 루멘 차이, #4가 기존 구멍을 가리는 대안을 제시했다. 전기 작업을 복제하기보다 전문가에게 질문할 입력값으로 본다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7313038"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-03 23:48",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "대안·다음 행동 제안"
+              ],
+              "elapsed_display_minutes": 89
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-03 23:57",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "대안·다음 행동 제안"
+              ],
+              "elapsed_display_minutes": 98
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-11-04 0:16",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "개인 사용 조건의 사례"
+              ],
+              "elapsed_display_minutes": 117
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-11-04 7:48",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 569
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-11-04 8:00",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 581
+            },
+            {
+              "display_id": "#7",
+              "site_display_time": "2026-11-04 8:01",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "문제·반례 보고"
+              ],
+              "elapsed_display_minutes": 582
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "조명 저장 제품이면 구멍 지름·현재 루멘·하고 싶지 않은 공사를 프로필 선택지로 둔다. 전문가에게 전달할 정보 누락률로 확인한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7313038"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=335&t=7314015",
@@ -145,7 +512,109 @@
       },
       "notes": "특정 스위치가 점등하지 않는 문제를 브랜드·제품군과 함께 요청한다. 공사의 제한과 원하는 결과 설명이 더 좁다.",
       "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=335&p=2",
-      "metrics_source_freshness": "last week"
+      "metrics_source_freshness": "last week",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「國際牌星光系列雙切開關,什麼原因開關不會亮燈」. 본문의 주제를 제목에서 직접 명시한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7314015"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "브랜드와 부품군의 한 문장 질문으로 시작한다. 불이 안 들어오는 것이 스위치 표시등인지 주변 조명인지 바로 구별하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7314015"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "기기명과 증상 중심의 짧은 본문으로, 상황·문제 발생시점의 정보가 제한적이다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7314015"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 직접 첨부된 이미지 표식이나 외부 미디어 링크를 확인하지 못했다. 댓글과 사이트 프로필 이미지는 세지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7314015"
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7314015"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 독자 응답을 요청하는 의문형다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7314015"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자·숫자 조합 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7314015"
+          ],
+          "display_style": "라틴 문자·숫자 조합 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-07 13:22 (달력 표기 기준 토요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 last week.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7314015",
+            "https://www.mobile01.com/topiclist.php?f=335&p=2"
+          ],
+          "published_display": "2026-11-07 13:22",
+          "utc_offset": null,
+          "calendar_weekday": "토요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 2건 중 가장 낮은 표시 번호 #2 2026-11-07 13:48. 화면 시계 기준 발행 후 26분이다. 관측 저장된 공개 답글수 2개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문·문제·반례 보고다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. #2는 표시등인지 먼저 확인했고 #3은 단순 부품 고장 가능성을 적었다. 실제 배선 상태나 고장이 검증되지는 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7314015"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-07 13:48",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ],
+              "elapsed_display_minutes": 26
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-08 9:14",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "문제·반례 보고"
+              ],
+              "elapsed_display_minutes": 1192
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "수리 요청 서비스면 사용자가 ‘표시등/실제 조명’부터 고르고 출처를 확인한 후 제출하는 폼과 자유 형식 폼의 추가질문 차를 비교한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=335&t=7314015"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

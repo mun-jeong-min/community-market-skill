@@ -85,7 +85,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "원문 구조화 시각과 목록 시각 대조"
+      "time_source": "원문 구조화 시각과 목록 시각 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "대학 진학이라는 생애 변화, 쓰던 태블릿과 폰·이어폰을 소개한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_mobile/views/91193"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "갤럭시 탭에서 iPad로 옮기는 선택을 제목으로 보여 준다. 원문 분류는 질문.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_mobile/views/91193"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "대학 진학이라는 생애 변화, 쓰던 태블릿과 폰·이어폰을 소개한다. 대학 진학, 쓰고 있는 기기, 다른 생태계에 대한 호기심과 추가 비용을 설명했다. 비용·성능·호환성을 함께 고려한 실사용 조언을 부탁한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_mobile/views/91193"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_mobile/views/91193"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "비용·성능·호환성을 함께 고려한 실사용 조언을 부탁한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_mobile/views/91193"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "기기사 이름과 관계된 장비를 엮어 상황을 밝히는 존댓말.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_mobile/views/91193"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "프로필 아이콘과 공개 닉네임이 보이며 user 표기와 숫자 조합다. 본문에서 기존 태블릿과 대학 진학 상황을 밝힌다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_mobile/views/91193"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-15 일요일 15:59:28 KST. 게시물 구조화 시각에서 확인했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_mobile/views/91193"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 13건, 열린 원문에서 읽을 수 있었던 댓글 14건. 시간상 첫 확인 독자 댓글(게시 후 17분 58초, 11월 15일 16:17:26 KST)은 특정 앱의 안드로이드 불편 때문에 iPad를 쓴다고 설명. 첫 확인 글쓴이 댓글(게시 후 24분 17초, 11월 15일 16:23:45 KST)은 어떤 제약이 있었는지와 iPad Air의 실사용 평가 요청. 이 화면의 들여쓰기 답글 8건.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_mobile/views/91193",
+            "https://quasarzone.com/bbs/qf_mobile/views/91193#comment91194",
+            "https://quasarzone.com/bbs/qf_mobile/views/91193#comment91195"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "일정 앱은 기존 휴대폰·태블릿과 공유 일정이 동기화되는 조건부터 확인할 수 있게 설명한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_mobile/views/91193"
+          ]
+        }
+      }
     },
     {
       "url": "https://quasarzone.com/bbs/qf_mobile/views/91192",
@@ -105,7 +179,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "원문 구조화 시각과 목록 시각 대조"
+      "time_source": "원문 구조화 시각과 목록 시각 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "휴대폰 PDF가 작아 눈이 아픈 순간을 설명한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_mobile/views/91192"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "PDF 열람이라는 한 과업과 가성비에 맞는 제품을 묻는다. 원문 분류는 질문.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_mobile/views/91192"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "휴대폰 PDF가 작아 눈이 아픈 순간을 설명한다. 폰 화면이 작다는 문제에서 시작해 저렴한 PDF용 태블릿을 묻는다. 전자책 보기에 부담 없는 가격·기기를 요청한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_mobile/views/91192"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_mobile/views/91192"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "전자책 보기에 부담 없는 가격·기기를 요청한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_mobile/views/91192"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "짧고 정중한 상황 설명과 감사 인사.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_mobile/views/91192"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "프로필 아이콘과 공개 닉네임이 보이며 user 표기와 숫자 조합다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_mobile/views/91192"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-15 일요일 14:41:29 KST. 게시물 구조화 시각에서 확인했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_mobile/views/91192"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 1건, 열린 원문에서 읽을 수 있었던 댓글 1건. 시간상 첫 확인 독자 댓글(게시 후 7일 17시간, 11월 23일 08:12:25 KST)은 화면 크기와 무게를 조건으로 두 가지 저가 태블릿 제안. 열람 범위에서 글쓴이 답글이 확인되지 않았다. 이 화면의 들여쓰기 답글 0건.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_mobile/views/91192",
+            "https://quasarzone.com/bbs/qf_mobile/views/91192#comment91233"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "태블릿 앱은 같은 PDF 페이지가 실제 휴대폰과 태블릿에서 어떻게 보이는지 비교한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_mobile/views/91192"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

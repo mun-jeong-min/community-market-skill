@@ -118,6 +118,85 @@
           "hyperlink"
         ],
         "has_accepted_answer": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Unity API method and specific initialization-order failure form a small technical hook.",
+          "urls": [
+            "https://gamedev.stackexchange.com/questions/217453/what-is-the-execution-order-of-scene-initialization-sceneloaded-calls-in-unity"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Cites official execution-order docs and says the DontDestroyOnLoad interaction is not resolved there.",
+          "urls": [
+            "https://gamedev.stackexchange.com/questions/217453/what-is-the-execution-order-of-scene-initialization-sceneloaded-calls-in-unity"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Links the save-system inspiration, shows code, describes assumed order in a numbered list and ends with competing possible explanations.",
+          "urls": [
+            "https://gamedev.stackexchange.com/questions/217453/what-is-the-execution-order-of-scene-initialization-sceneloaded-calls-in-unity"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Unity docs and a third-party video are linked early. Code examples occur in the central trace and before the order list; no inline video or screenshot.",
+          "urls": [
+            "https://gamedev.stackexchange.com/questions/217453/what-is-the-execution-order-of-scene-initialization-sceneloaded-calls-in-unity"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks when persistent objects become findable, with a proposed execution-order manager disclosed as a tentative workaround.",
+          "urls": [
+            "https://gamedev.stackexchange.com/questions/217453/what-is-the-execution-order-of-scene-initialization-sceneloaded-calls-in-unity"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Technically specific and exploratory. Separates observations, expectations and a proposed heavy fix.",
+          "urls": [
+            "https://gamedev.stackexchange.com/questions/217453/what-is-the-execution-order-of-scene-initialization-sceneloaded-calls-in-unity"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “MrV”. Short public handle and author of the save system; no engine-company claim.",
+          "urls": [
+            "https://gamedev.stackexchange.com/questions/217453/what-is-the-execution-order-of-scene-initialization-sceneloaded-calls-in-unity",
+            "https://api.stackexchange.com/2.3/questions/217453?site=gamedev&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Friday 2026-10-02 20:00:42 UTC. Earliest accessible answer at Saturday 2026-10-03 13:36:09 UTC (17h 35m 27s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://gamedev.stackexchange.com/questions/217453/what-is-the-execution-order-of-scene-initialization-sceneloaded-calls-in-unity",
+            "https://api.stackexchange.com/2.3/questions/217453?site=gamedev&filter=withbody",
+            "https://gamedev.stackexchange.com/questions/217453/what-is-the-execution-order-of-scene-initialization-sceneloaded-calls-in-unity#217454"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "DMGregory’s accepted first answer explains the special persistent scene (#217454). The OP returns with details, including duplicate initialization and a test scenario (#393946/#393948/#393957). The exchange grows beyond the original code.",
+          "urls": [
+            "https://gamedev.stackexchange.com/questions/217453/what-is-the-execution-order-of-scene-initialization-sceneloaded-calls-in-unity",
+            "https://gamedev.stackexchange.com/questions/217453/what-is-the-execution-order-of-scene-initialization-sceneloaded-calls-in-unity#217454",
+            "https://gamedev.stackexchange.com/posts/comments/393946",
+            "https://gamedev.stackexchange.com/posts/comments/393948",
+            "https://gamedev.stackexchange.com/posts/comments/393957"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a state restoration tool, show a minimal lifecycle sequence with timestamps and one missing state. Test whether the timing fix survives a reload in a safe reproduction environment.",
+          "urls": [
+            "https://gamedev.stackexchange.com/questions/217453/what-is-the-execution-order-of-scene-initialization-sceneloaded-calls-in-unity"
+          ]
+        }
       }
     },
     {
@@ -145,6 +224,84 @@
           "hyperlink"
         ],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Broadly frames environmental collisions in fights. It does not name the stuck state until later.",
+          "urls": [
+            "https://gamedev.stackexchange.com/questions/217455/how-to-best-manage-collision-with-the-environment-when-fighting"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Clarifies that the target is not fighter-fighter contact and describes the AI movement approach.",
+          "urls": [
+            "https://gamedev.stackexchange.com/questions/217455/how-to-best-manage-collision-with-the-environment-when-fighting"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "State order list, condition, corner illustration and redefinition of exact immobilized case.",
+          "urls": [
+            "https://gamedev.stackexchange.com/questions/217455/how-to-best-manage-collision-with-the-environment-when-fighting"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "One corner diagram appears after the naive response and before the deadlock explanation. No downloadable project.",
+          "urls": [
+            "https://gamedev.stackexchange.com/questions/217455/how-to-best-manage-collision-with-the-environment-when-fighting"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Requests ideas on managing obstacles during a fight, not a commercial response.",
+          "urls": [
+            "https://gamedev.stackexchange.com/questions/217455/how-to-best-manage-collision-with-the-environment-when-fighting"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Mechanism-heavy and exploratory, with a self-described naive first approach.",
+          "urls": [
+            "https://gamedev.stackexchange.com/questions/217455/how-to-best-manage-collision-with-the-environment-when-fighting"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “philB”. Public handle “philB”. Describes implementing game AI themselves.",
+          "urls": [
+            "https://gamedev.stackexchange.com/questions/217455/how-to-best-manage-collision-with-the-environment-when-fighting",
+            "https://api.stackexchange.com/2.3/questions/217455?site=gamedev&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Monday 2026-10-05 08:02:53 UTC. Earliest accessible question comment at Wednesday 2026-10-07 01:33:58 UTC (41h 31m 5s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://gamedev.stackexchange.com/questions/217455/how-to-best-manage-collision-with-the-environment-when-fighting",
+            "https://api.stackexchange.com/2.3/questions/217455?site=gamedev&filter=withbody",
+            "https://gamedev.stackexchange.com/posts/comments/393956"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "fana first asked why simple schedule/time changes did not work (#393956). OP explained failure of a timing shortcut (#393963), then posted their own answer after identifying the collision-test mistake (#217458).",
+          "urls": [
+            "https://gamedev.stackexchange.com/questions/217455/how-to-best-manage-collision-with-the-environment-when-fighting",
+            "https://gamedev.stackexchange.com/posts/comments/393956",
+            "https://gamedev.stackexchange.com/posts/comments/393963",
+            "https://gamedev.stackexchange.com/questions/217455/how-to-best-manage-collision-with-the-environment-when-fighting#217458"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a drag-and-drop planner, use the same diagram logic to show two overlapping actions stuck in a no-op state. Define the minimal event sequence before revealing the resolution.",
+          "urls": [
+            "https://gamedev.stackexchange.com/questions/217455/how-to-best-manage-collision-with-the-environment-when-fighting"
+          ]
+        }
       }
     }
   ],

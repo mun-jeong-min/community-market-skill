@@ -12,6 +12,7 @@ import cohort
 import oauth
 from catalog import CATALOG, REGIONS, coverage, find_pairs, load_catalog, read_json, require, shortlist
 import providers
+import strategy
 
 
 def parser():
@@ -22,6 +23,7 @@ def parser():
     audit = sub.add_parser("audit", help="audit evidence coverage and catalog structure")
     audit.add_argument("--minimum-per-region", type=int, default=0)
     audit.add_argument("--minimum-pairs-per-region", type=int, default=0)
+    audit.add_argument("--minimum-breakdown-pairs-per-region", type=int, default=0)
     listing = sub.add_parser("list", help="search audience, native vocabulary and topics")
     listing.add_argument("--region", choices=REGIONS, action="append")
     listing.add_argument("--term", action="append", default=[])
@@ -35,6 +37,9 @@ def parser():
         child.add_argument("profile_id")
         if command == "compare":
             child.add_argument("--maximum-days", type=int, default=30)
+    review = sub.add_parser("review-post", help="verify a product-specific post strategy against detailed references")
+    review.add_argument("profile_id")
+    review.add_argument("strategy", type=Path)
     init = sub.add_parser("init", help="initialize a campaign from a product brief")
     init.add_argument("folder", type=Path)
     init.add_argument("brief", type=Path)
@@ -105,15 +110,19 @@ def execute(args):
             profiles[profile_id] = profile
             urls[url] = profile_id
     if command == "audit":
-        require(min(args.minimum_per_region, args.minimum_pairs_per_region) >= 0, "minimums must be nonnegative")
+        require(min(args.minimum_per_region, args.minimum_pairs_per_region, args.minimum_breakdown_pairs_per_region) >= 0,
+                "minimums must be nonnegative")
         result = coverage(profiles)
         failure = any(row["profiles"] < args.minimum_per_region or
-                      row["profiles_with_matched_pair"] < args.minimum_pairs_per_region for row in result.values())
+                      row["profiles_with_matched_pair"] < args.minimum_pairs_per_region or
+                      row["profiles_with_breakdown_pair"] < args.minimum_breakdown_pairs_per_region for row in result.values())
         return {"regions": result, "catalog_issues": issues}, bool(issues) or failure
     require(not issues, "catalog errors found; run audit")
     if command == "list":
         require(args.limit >= 0, "limit must be nonnegative")
         return shortlist(profiles, args.region or REGIONS, args.term, args.limit), False
+    if command == "review-post":
+        return strategy.review(profiles[args.profile_id], read_json(args.strategy)), False
     if command in ("show", "compare", "capabilities"):
         profile = profiles[args.profile_id]
         if command == "show":

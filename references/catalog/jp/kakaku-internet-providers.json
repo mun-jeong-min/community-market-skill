@@ -85,7 +85,82 @@
       "group": "high",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "도코모 광 10기가·OCN과 이미 매립된 5e 케이블이라는 구체 조건으로 기존 배선의 병목을 묻는다. 관측 주제 경로: 光ファイバー"
+      "notes": "도코모 광 10기가·OCN과 이미 매립된 5e 케이블이라는 구체 조건으로 기존 배선의 병목을 묻는다. 관측 주제 경로: 光ファイバー",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "이미 10기가를 계약했는데 케이블은 5e라는 작동 불안과 투자를 한 줄로 대비한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26576636/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "도코모 광 10G 계약과 지금 PC가 연결된 cat5e가 실제 쓰이는지 구체적으로 이야기한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26576636/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "기존 케이블 규격 → 라우터와 PC 거리·교체 어려움 → 실제 1G 수준 및 영상 중단 우려.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26576636/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "작성자 원문에 직접 첨부한 이미지나 동영상이 보이지 않는다. 본문의 텍스트 조건과 독자가 뒤에 올린 자료는 분리했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26576636/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "게시글 끝에서는 병목을 확인하고 싶다고 말하고 외부 링크는 없으며 참조 표는 독자 답글에서 나온다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26576636/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "설치 현장에서 주고받는 구어체로 질문을 거듭하고 집 안 환경을 덧붙인다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26576636/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 terrefor와 スレ主 배지가 첫 게시물에 보인다. 해당 회선을 계약한 노트북 사용자. 비교 답글에서도 같은 핸들이 돌아온다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26576636/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-10-28 (수요일) 19:33 JST. UTC 2026-10-28 10:33. 원문 표기 또는 게시 메타데이터 2026-10-28T19:33+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26576636/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 원문 페이지의 답글 20건. 첫 표시 답글 10월 28일 20:36 JST (게시 후 1시간 3분). 첫 스레드 작성자 후속 10월 29일 16:38 JST. 첫 답은 5e의 일부 멀티기가 이용 가능성을 말했지만 다른 답은 규격과 보장을 구분했다. 그 다음 지금 케이블로 먼저 실측하자는 제안, 작성자의 노트북 병목·요금 질문이 이어졌다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26576636/",
+            "https://bbs.kakaku.com/bbs/-/SortID=26576636/#26576681",
+            "https://bbs.kakaku.com/bbs/-/SortID=26576636/#26577135"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "네트워크 진단 앱이라면 짧은 대조 케이블과 기존 케이블의 상황을 분리해 첫 검사 시나리오를 만든다. 사용자가 정확히 병목 위치를 고르는지 본다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26576636/"
+          ]
+        }
+      }
     },
     {
       "url": "https://bbs.kakaku.com/bbs/-/SortID=26569397/",
@@ -98,7 +173,81 @@
       "group": "ordinary",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "NURO 광에서 도코모 광 10기가로 바꾸는 절차 중심의 신규 계약 질문이다. 관측 주제 경로: 光ファイバー"
+      "notes": "NURO 광에서 도코모 광 10기가로 바꾸는 절차 중심의 신규 계약 질문이다. 관측 주제 경로: 光ファイバー",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "NURO에서 도코모 10기가로 옮기는 큰 작업을 제목에 두며 핵심인 비용 환급은 본문에 나온다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26569397/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "전환 시 캐시백 신청 방법을 물은 뒤 현재 휴대전화 통신사를 덧붙인다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26569397/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "이전 회선 및 신규 회선 → 캐시백 접수 문의 → 도코모 휴대전화라는 조건.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26569397/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "작성자 원문에 직접 첨부한 이미지나 동영상이 보이지 않는다. 본문의 텍스트 조건과 독자가 뒤에 올린 자료는 분리했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26569397/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "신청 경로를 알려 달라는 질문으로 끝나며 정책 링크는 단일 답글에 나타난다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26569397/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "짧은 생활형 질문이며 공적 프로그램명이나 상세 조건을 단정하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26569397/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 terrefor와 スレ主 배지가 첫 게시물에 보인다. 공개 표기로 같은 terrefor가 회선 전환 예정임을 밝혔다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26569397/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-10-15 (목요일) 20:41 JST. UTC 2026-10-15 11:41. 원문 표기 또는 게시 메타데이터 2026-10-15T20:41+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26569397/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 원문 페이지의 답글 1건. 첫 표시 답글 10월 15일 21:58 JST (게시 후 1시간 17분). 스레드 작성자의 답글은 보이지 않는다. 단일 답은 대리점 현금 지급과 도코모 공식 포인트를 나누고 언제 이메일을 확인할지와 공식 캠페인을 안내한다. 작성자의 후속·실제 신청 기록은 없다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26569397/",
+            "https://bbs.kakaku.com/bbs/-/SortID=26569397/#26569449"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "계약 이동 도구라면 이미 신청한 혜택과 앞으로 필요한 절차를 서로 다른 카드로 놓고, 사용자가 실제 신청 경로를 잘 구분하는지 본다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/-/SortID=26569397/"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

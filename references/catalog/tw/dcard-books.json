@@ -100,7 +100,146 @@
         "reactions": 198,
         "comments": 16
       },
-      "notes": "여러 서비스를 책 종류, 예산, 필기 내보내기 등 실제 사용 기준에 따라 구분한다."
+      "notes": "여러 서비스를 책 종류, 예산, 필기 내보내기 등 실제 사용 기준에 따라 구분한다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#書籍相關 生活工具 EP1｜免費仔的各大電子書平台💕愛用分析」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/257923274"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭·질문형·최근 사건·경험 표시·금액·시간·제품 수치처럼 구체 단위를 붙인 설명로 연다. 초반에 독자가 먼저 알게 되는 것은 구입·교체의 이유, 실사용 또는 시험이라는 전제, 해결하지 못한 제한다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/257923274"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 6개, 그중 눈에 띄는 제목·순서 표지 4개. 여러 서비스를 책 종류, 예산, 필기 내보내기 등 실제 사용 기준에 따라 구분한다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/257923274"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 5개를 확인했다. 도입 2개, 중반 2개, 후반 1개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/257923274"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 2
+            },
+            {
+              "position": "중반",
+              "count": 2
+            },
+            {
+              "position": "후반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/257923274"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/257923274"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "비라틴 문자와 이모지를 섞은 별명가 작성자 카드에 표시된다. 본문에서는 구매·사용 중인 사람 또는 정보를 구하는 사람의 시점으로 말한다. 소속·이해관계는 이 표지만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/257923274"
+          ],
+          "display_style": "비라틴 문자와 이모지를 섞은 별명"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/257923274"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 6건 중 가장 낮은 표시 번호 B1 2/7/25 08:38. 관측 저장된 공개 답글수 16개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 공감·감사·외관·사진 인상·가격·비용·추가 설명 질문다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/257923274"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "2/7/25 08:38",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "외관·사진 인상"
+              ]
+            },
+            {
+              "display_id": "B2",
+              "site_display_time": "2/8/25 12:41",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "공감·감사"
+              ]
+            },
+            {
+              "display_id": "B3",
+              "site_display_time": "2/8/25 17:08",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B4",
+              "site_display_time": "2/9/25 02:46",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B5",
+              "site_display_time": "2/10/25 09:06",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "가격·비용",
+                "공감·감사"
+              ]
+            },
+            {
+              "display_id": "B6",
+              "site_display_time": "10/28/25 16:09",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "공감·감사"
+              ]
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "독서 서비스라면 무료 대여, 기기 동기화, 주석 내보내기의 세 가지 검증 작업을 표로 설명한 안과 독서 전환기로 연결한 안을 비교한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/257923274"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/book/p/242321010",
@@ -115,7 +254,92 @@
       },
       "notes": "종이책 사용자가 바뀐 점을 다룬 개별 회고다. 플랫폼 비교 글과 정보량은 다르고 외부 채널 유도 언급도 관찰됐다.",
       "published_site_time": "23/5/21 17:33",
-      "date_source_url": "https://www.dcard.tw/f/book/p/242321010"
+      "date_source_url": "https://www.dcard.tw/f/book/p/242321010",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「紙本書讀者的電子書使用心得」. 본문의 주제를 제목에서 직접 명시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/242321010"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭·질문형·최근 사건·경험 표시로 연다. 초반에 독자가 먼저 알게 되는 것은 구입·교체의 이유, 실사용 또는 시험이라는 전제, 해결하지 못한 제한다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/242321010"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 3개. 종이책 사용자가 바뀐 점을 다룬 개별 회고다. 플랫폼 비교 글과 정보량은 다르고 외부 채널 유도 언급도 관찰됐다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/242321010"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 1개를 확인했다. 도입 1개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/242321010"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/242321010"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/242321010"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "학교·학과 표기가 작성자 카드에 표시된다. 본문에서는 구매·사용 중인 사람 또는 정보를 구하는 사람의 시점으로 말한다. 소속·이해관계는 이 표지만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/242321010"
+          ],
+          "display_style": "학교·학과 표기"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 23/5/21 17:33 (달력 표기 기준 일요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/242321010"
+          ],
+          "published_display": "23/5/21 17:33",
+          "utc_offset": null,
+          "calendar_weekday": "일요일"
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "열람한 원문 범위에 번호와 내용이 함께 보이는 댓글이 없다. 관측 저장된 공개 답글수 15개. 작성자의 응답 여부와 순서를 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/242321010"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "독서 서비스라면 무료 대여, 기기 동기화, 주석 내보내기의 세 가지 검증 작업을 표로 설명한 안과 독서 전환기로 연결한 안을 비교한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/242321010"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/book/p/232929968",
@@ -128,7 +352,154 @@
         "reactions": 579,
         "comments": 24
       },
-      "notes": "반응 수는 크나 오래된 글로 플랫폼 정책과 대여 지원의 현행 근거로 쓰기 어렵다."
+      "notes": "반응 수는 크나 오래된 글로 플랫폼 정책과 대여 지원의 현행 근거로 쓰기 어렵다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#分享 電子書平台Kindle、Kobo、Mooink及閱讀器心得」. 장르 태그로 읽기 목적을 표시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/232929968"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭·금액·시간·제품 수치처럼 구체 단위를 붙인 설명로 연다. 초반에 독자가 먼저 알게 되는 것은 구입·교체의 이유, 실사용 또는 시험이라는 전제, 해결하지 못한 제한다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/232929968"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 5개. 반응 수는 크나 오래된 글로 플랫폼 정책과 대여 지원의 현행 근거로 쓰기 어렵다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/232929968"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 3개를 확인했다. 도입 1개, 중반 1개, 후반 1개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/232929968"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 1
+            },
+            {
+              "position": "중반",
+              "count": 1
+            },
+            {
+              "position": "후반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 후반에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/232929968"
+          ],
+          "text_request_positions": [
+            "후반"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/232929968"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "학교·학과 표기가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/232929968"
+          ],
+          "display_style": "학교·학과 표기"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/232929968"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 22건 중 가장 낮은 표시 번호 B1 1/21/20 16:04. 관측 저장된 공개 답글수 24개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문·가격·비용·공감·감사·문제·반례 보고다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/232929968"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "1/21/20 16:04",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "공감·감사"
+              ]
+            },
+            {
+              "display_id": "B2",
+              "site_display_time": "1/21/20 20:55",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "문제·반례 보고",
+                "공감·감사",
+                "도구·링크·버전"
+              ]
+            },
+            {
+              "display_id": "B3",
+              "site_display_time": "1/22/20 02:15",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "외관·사진 인상"
+              ]
+            },
+            {
+              "display_id": "B4",
+              "site_display_time": "1/22/20 13:57",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "도구·링크·버전"
+              ]
+            },
+            {
+              "display_id": "B5",
+              "site_display_time": "1/22/20 17:47",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B6",
+              "site_display_time": "1/22/20 19:03",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "가격·비용",
+                "추가 설명 질문",
+                "문제·반례 보고"
+              ]
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "독서 서비스라면 무료 대여, 기기 동기화, 주석 내보내기의 세 가지 검증 작업을 표로 설명한 안과 독서 전환기로 연결한 안을 비교한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/232929968"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/book/p/262468929",
@@ -143,7 +514,100 @@
         "reactions": 3
       },
       "notes": "연재 형식으로 읽은 문학 소설들의 간단한 감상과 인상을 기록한다. 연재 이전 화에서의 유입은 확인되지 않았다.",
-      "metrics_source_freshness": "today"
+      "metrics_source_freshness": "today",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#心得 文學小說書籍心得-第六篇✨-」. 장르 태그로 읽기 목적을 표시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/262468929"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "스포일러 안내와 개인 기록이라는 한계를 먼저 붙이고, 유명인 추천 때문에 읽기 순서를 바꾼 소설을 첫 항목으로 둔다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/262468929"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "감상 범위 고지 → 읽은 소설을 연재 번호로 연결 → 제목·작가·추천 경로 → 줄거리에서 느낀 점으로 전개한다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/262468929"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "북카드·외부 판매군을 붙이지 않은 본문 텍스트와 도서 관련 표식이며, 카탈로그의 발행 수치·인용 대상 정보를 검증한 것은 아니다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/262468929"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 1
+            },
+            {
+              "position": "중반",
+              "count": 1
+            },
+            {
+              "position": "후반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/262468929"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/262468929"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/262468929"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 11 月 18 日 11:02 (달력 표기 기준 수요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 today.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/262468929"
+          ],
+          "published_display": "11 月 18 日 11:02",
+          "utc_offset": null,
+          "calendar_weekday": "수요일"
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "열람한 원문 범위에 번호와 내용이 함께 보이는 댓글이 없다. 작성자의 응답 여부와 순서를 확인할 수 없다. 여러 책을 다시 떠올릴 수 있는 글을 기록할 뿐 공개 답글의 형태를 읽을 수 없어 댓글 참여 이유는 확인하지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/262468929"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "독서 일지 도구라면 스포일러 영역을 접는 안과 문장 앞에 직접 고지하는 안을 제공한다. 고지 이후 관심 책으로 이동하는 비율을 패널에서 잰다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/262468929"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/book/p/262487986",
@@ -158,7 +622,89 @@
         "reactions": 2
       },
       "notes": "학창 시절부터 여러 번 다시 읽은 작품의 인물 해석이 어떻게 달라졌는지 이야기한다.",
-      "metrics_source_freshness": "today"
+      "metrics_source_freshness": "today",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#心得 讀後心得－橘子紅了，是好人也是壞人」. 장르 태그로 읽기 목적을 표시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/262487986"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "같은 책을 중학교·고등학교·대학 때 읽었던 시점과 지금의 네 번째 읽기를 대비한다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/262487986"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "학교에서 정답이 있던 해석 → 성인이 되어 다시 읽은 이유 → 인물의 옳고 그름을 혼합해 보는 해석 순서로 전환한다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/262487986"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "읽힌 글은 서술형 독후감으로, 구매 CTA 대신 읽는 시점의 프레임을 잡는다. 작품 이미지·상품 연결은 보이는 본문의 증거 범위에 따로 표시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/262487986"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 중반에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/262487986"
+          ],
+          "text_request_positions": [
+            "중반"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/262487986"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/262487986"
+          ],
+          "display_style": "라틴 문자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 11 月 22 日 15:20 (달력 표기 기준 일요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 today.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/262487986"
+          ],
+          "published_display": "11 月 22 日 15:20",
+          "utc_offset": null,
+          "calendar_weekday": "일요일"
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "열람한 원문 범위에 번호와 내용이 함께 보이는 댓글이 없다. 작성자의 응답 여부와 순서를 확인할 수 없다. 반응 수 두 건과 별개로 읽을 수 있는 댓글이 확인되지 않았다. 생각이 바뀌는 구조의 선호는 이 표본으로 추론하기 어렵다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/262487986"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "독서 기록 도구라면 하나의 책에 대해 시간이 지난 뒤 달라진 한 줄을 저장하는 흐름으로 바꾼다. 리뷰 요약과 과거 메모 비교 이미지의 저장 여부를 비교한다.",
+          "urls": [
+            "https://www.dcard.tw/f/book/p/262487986"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

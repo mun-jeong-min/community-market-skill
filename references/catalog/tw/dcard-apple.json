@@ -97,7 +97,149 @@
         "reactions": 107,
         "comments": 42
       },
-      "notes": "배송 예고와 실제 도착을 대비한 후 포장, 기기 간 색상과 이관 과정을 사진으로 이어간다. 후속 사진 업데이트가 노출을 바꿨을 수 있다."
+      "notes": "배송 예고와 실제 도착을 대비한 후 포장, 기기 간 색상과 이관 과정을 사진으로 이어간다. 후속 사진 업데이트가 노출을 바꿨을 수 있다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#iPhone ［開箱］iPhone 18 Pro，(圖多注意)-10/25更新」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다. 괄호/구분 기호로 보충 조건을 덧붙인다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262274725"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 제목 다음에 본문이 이어진다. 초반에 독자가 먼저 알게 되는 것은 구입·교체의 이유, 실사용 또는 시험이라는 전제, 함께 쓰는 생활 맥락다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262274725"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 24개. 배송 예고와 실제 도착을 대비한 후 포장, 기기 간 색상과 이관 과정을 사진으로 이어간다. 후속 사진 업데이트가 노출을 바꿨을 수 있다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262274725"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 31개를 확인했다. 도입 10개, 중반 12개, 후반 9개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262274725"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 10
+            },
+            {
+              "position": "중반",
+              "count": 12
+            },
+            {
+              "position": "후반",
+              "count": 9
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262274725"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262274725"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262274725"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262274725"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 20건 중 가장 낮은 표시 번호 B1 10/9 21:31. 관측 저장된 공개 답글수 42개.  같은 작성자 배지가 확인된 회신 1건을 열람했다. 확인한 회신에서 나타나는 주제는 개인 사용 조건의 사례·외관·사진 인상·문제·반례 보고·공감·감사다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262274725"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "10/9 21:31",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B2",
+              "site_display_time": "10/9 21:46",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B3",
+              "site_display_time": "10/9 22:06",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "외관·사진 인상"
+              ]
+            },
+            {
+              "display_id": "B4",
+              "site_display_time": "10/9 23:00",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "개인 사용 조건의 사례"
+              ]
+            },
+            {
+              "display_id": "B5",
+              "site_display_time": "10/9 23:03",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B6",
+              "site_display_time": "10/10 00:01",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B21",
+              "site_display_time": "10/23 04:40",
+              "display_role": "글쓴이 표시 확인",
+              "themes": [
+                "외관·사진 인상"
+              ],
+              "pinned_by_author": true
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "기기 이전 도구라면 ‘哪一步最容易漏’로 시작하는 3단계 이전 실패 진단과 기종별 비교 사진을 각각 사용자 패널에 제시한다. 첫 30분 내 재현 성공률과 남은 질문 수를 비교한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262274725"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/apple/p/262210290",
@@ -111,7 +253,121 @@
         "reactions": 20,
         "comments": 5
       },
-      "notes": "구형 기종에서 업그레이드한 개인 맥락과 첫 주 카메라 인상을 짧게 남긴다. 구매국이 달라 재고·배송 관련 비교는 제한적이다."
+      "notes": "구형 기종에서 업그레이드한 개인 맥락과 첫 주 카메라 인상을 짧게 남긴다. 구매국이 달라 재고·배송 관련 비교는 제한적이다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#iPhone 簡單開箱iPhone 18 pro max」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262210290"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 최근 사건·경험 표시로 연다. 초반에 독자가 먼저 알게 되는 것은 실사용 또는 시험이라는 전제다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262210290"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 1개. 구형 기종에서 업그레이드한 개인 맥락과 첫 주 카메라 인상을 짧게 남긴다. 구매국이 달라 재고·배송 관련 비교는 제한적이다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262210290"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 6개를 확인했다. 도입 2개, 중반 2개, 후반 2개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262210290"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 2
+            },
+            {
+              "position": "중반",
+              "count": 2
+            },
+            {
+              "position": "후반",
+              "count": 2
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262210290"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262210290"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262210290"
+          ],
+          "display_style": "라틴 문자 별명"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262210290"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 3건 중 가장 낮은 표시 번호 B1 9/26 15:40. 관측 저장된 공개 답글수 5개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문·비교 조건과 결과다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262210290"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "9/26 15:40",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "비교 조건과 결과"
+              ]
+            },
+            {
+              "display_id": "B2",
+              "site_display_time": "9/26 20:47",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B3",
+              "site_display_time": "9/26 20:55",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "기기 이전 도구라면 ‘哪一步最容易漏’로 시작하는 3단계 이전 실패 진단과 기종별 비교 사진을 각각 사용자 패널에 제시한다. 첫 30분 내 재현 성공률과 남은 질문 수를 비교한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262210290"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/apple/p/262218818",
@@ -125,7 +381,126 @@
         "reactions": 94,
         "comments": 89
       },
-      "notes": "여러 제품의 입고 이상과 반품을 열거한다. 제품 불량이라는 감정 강도와 분류 차이로 개봉기 코호트에서 제외한다."
+      "notes": "여러 제품의 입고 이상과 반품을 열거한다. 제품 불량이라는 감정 강도와 분류 차이로 개봉기 코호트에서 제외한다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#iPhone 18 Pro 首批 6 台全退⋯買首批一律建議官網下單」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262218818"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭·최근 사건·경험 표시로 연다. 초반에 독자가 먼저 알게 되는 것은 구입·교체의 이유, 실사용 또는 시험이라는 전제, 해결하지 못한 제한다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262218818"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 1개. 여러 제품의 입고 이상과 반품을 열거한다. 제품 불량이라는 감정 강도와 분류 차이로 개봉기 코호트에서 제외한다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262218818"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 직접 첨부된 이미지 표식이나 외부 미디어 링크를 확인하지 못했다. 댓글과 사이트 프로필 이미지는 세지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262218818"
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262218818"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 정중한 부탁 또는 감사다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262218818"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "학교·학과 표기가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262218818"
+          ],
+          "display_style": "학교·학과 표기"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262218818"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 29건 중 가장 낮은 표시 번호 B1 9/28 15:32. 관측 저장된 공개 답글수 89개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 문제·반례 보고·추가 설명 질문·개인 사용 조건의 사례·비교 조건과 결과다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262218818"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "9/28 15:32",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B2",
+              "site_display_time": "9/28 15:34",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "문제·반례 보고",
+                "대안·다음 행동 제안",
+                "직무·일정·처우"
+              ]
+            },
+            {
+              "display_id": "B3",
+              "site_display_time": "9/28 16:32",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B4",
+              "site_display_time": "9/28 16:32",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B6",
+              "site_display_time": "9/28 16:38",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B7",
+              "site_display_time": "9/28 17:27",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "기기 이전 도구라면 ‘哪一步最容易漏’로 시작하는 3단계 이전 실패 진단과 기종별 비교 사진을 각각 사용자 패널에 제시한다. 첫 30분 내 재현 성공률과 남은 질문 수를 비교한다. 이 사례처럼 짧은 서술과 과업 단계형 중 한 가지 변수만 바꿔 같은 제품·독자에서 검증한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262218818"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/apple/p/262233722",
@@ -142,7 +517,151 @@
         "comments": 33
       },
       "notes": "기기를 주문하고 실제 필요해진 보호 케이스의 외관, 자석, 구매 후보를 명확히 적어 구체적인 대안을 받았다.",
-      "metrics_source_freshness": "3 days ago"
+      "metrics_source_freshness": "3 days ago",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "기종, 색상, 액세서리 선택을 한 줄에 둔다. 상품 전체 리뷰보다 이미 사야 할 작은 결정에 초점을 둔다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262233722"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "은색 기기 주문은 끝났고 도착 전에 케이스를 하나 고른다는 제약에서 시작한다. 원하는 외관·자석·카메라 주변 감촉도 첫 문단에 둔다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262233722"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "사용 기간과 선호 → 세 케이스별 과거 사용 또는 우려 → 각 후보 이미지 → 실제 사용자의 조언과 착용 사진 요청.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262233722"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "세 후보 설명 사이에 각기 이미지가 한 장씩 나타난다. 글 끝에서 실제 장착 사진을 별도로 요청하므로 원글의 제품 사진과 후속 사용자 증거를 구분한다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262233722"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 1
+            },
+            {
+              "position": "중반",
+              "count": 1
+            },
+            {
+              "position": "후반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "맨 끝에 실제 해당 기종을 보유한 사람에게 사용 조언과 장착 사진을 요청한다. 본문에서 별도 체크아웃·직접 구매 URI는 보이지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262233722"
+          ],
+          "text_request_positions": [
+            "후반"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "일상 사용자의 주관적 기준, 실제 설치의 손맛과 제품을 망가뜨릴 수 있다는 걱정을 대화체로 보여 준다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262233722"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "학교 이름 형식으로 표시되는 Dcard 계정이다. 본문 써 보기 전 구매한 사용자 역할이 보이며, 학교 소속이나 제조사 관계를 표시 텍스트만으로 검증할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262233722"
+          ],
+          "display_style": "학교·학과 표기"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 10 月 1 日 04:35 (달력 표기 기준 목요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 3 days ago.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262233722",
+            "https://www.dcard.tw/f/apple/p/262233722/b/10"
+          ],
+          "published_display": "10 月 1 日 04:35",
+          "utc_offset": null,
+          "calendar_weekday": "목요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 변환 화면에 후속 B17이 먼저 나타났지만, 번호 B1 10/1 13:02는 케이스 밑면 파손 우려를 사용 습관으로 되짚었다. B6 15:48은 카메라 둘레와 내구성 테스트, B12 18:58은 변색·렌즈 높이를 지적했다. 중국어 검색 원글 시계와 댓글 시계의 차이를 검증하지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262233722"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "10/1 13:02",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "외관·사진 인상",
+                "추가 설명 질문"
+              ]
+            },
+            {
+              "display_id": "B2",
+              "site_display_time": "10/1 13:55",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "문제·반례 보고",
+                "개인 사용 조건의 사례"
+              ]
+            },
+            {
+              "display_id": "B3",
+              "site_display_time": "10/1 14:01",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "외관·사진 인상"
+              ]
+            },
+            {
+              "display_id": "B4",
+              "site_display_time": "10/1 14:30",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B5",
+              "site_display_time": "10/1 15:38",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B6",
+              "site_display_time": "10/1 15:48",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "케이스 호환 제품이라면 세 기준과 같은 조건 사진을 먼저 보여 준 뒤 ‘내 것에는 어떤 게 맞을까’ 하나만 묻는다. 모의 사진·정답을 낮은 지연으로 대조하며 모델 등록이나 상업 링크는 붙이지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262233722"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/apple/p/262304967",
@@ -159,7 +678,132 @@
         "comments": 18
       },
       "notes": "주문 후 후면 들뜸이 얼마나 흔한지 묻고 댓글에서 기기·케이스 조건 차이를 모았다. 커뮤니티 답변으로 결함 빈도를 산정할 수 없다.",
-      "metrics_source_freshness": "2 weeks ago"
+      "metrics_source_freshness": "2 weeks ago",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "모델 특정 뒤 ‘다들 뒷판 괜찮은가’라는 사용자 상태 질문으로 확인되지 않은 결함의 범위를 묻는다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262304967"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "공식몰에서 이미 주문했고 실제로 제품을 기다린다는 감정을 보여 준 다음, 반복해서 본 후면 들뜸 이야기를 제기한다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262304967"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "구매 상태 → 온라인에서 본 문제 → 보편적 결과인지 몇 사람의 사례인지 묻는 한 문단이다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262304967"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "not_present",
+          "note": "원글에서 직접 첨부 이미지는 확인되지 않았다. 내부 분해나 사진 자료는 참가자의 설명으로만 등장하며 물리적 결함 증거와 분리한다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262304967"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "본문 마지막에 표본의 대표성만 묻고 구매·가입 링크를 두지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262304967"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "짧은 상황어와 이모지로 걱정이 있음을 표현한다. 확신보다는 읽는 사람에게 실제 사례를 묻는다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262304967"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명 계정으로 보이며 공식몰 구매·미수령 사용자로 자신을 설명한다. 기기 실사용자의 주장과 구분한다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262304967"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 10 月 16 日 00:41 (달력 표기 기준 금요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 2 weeks ago.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262304967"
+          ],
+          "published_display": "10 月 16 日 00:41",
+          "utc_offset": null,
+          "calendar_weekday": "금요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "B1 10/16 09:07의 짧은 응답은 생존자 편향을 지적한다. B2 11:49는 케이스·뒷면 보호 대안을 보탰고 B4 12:17은 분해를 바탕으로 이유를 추정했다. B7은 다른 두 모델의 무증상 경험을 덧붙였다. 제품 결함 빈도 데이터는 아니다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262304967"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "10/16 09:07",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B2",
+              "site_display_time": "10/16 11:49",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B3",
+              "site_display_time": "10/16 11:52",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B4",
+              "site_display_time": "10/16 12:17",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "대안·다음 행동 제안"
+              ]
+            },
+            {
+              "display_id": "B5",
+              "site_display_time": "10/16 14:47",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "문제·반례 보고"
+              ]
+            },
+            {
+              "display_id": "B6",
+              "site_display_time": "10/16 15:04",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "비교 조건과 결과"
+              ]
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "기기 지원 도구면 예방 주장이나 공포 제목 대신 ‘발생 증상/직접 확인/참고 후기’를 세 칸으로 나눈 분기표를 만든다. 실제 필요 여부를 구분하는 성공률로 테스트하고 결함 비율을 기재하려면 별도 자료를 요구한다.",
+          "urls": [
+            "https://www.dcard.tw/f/apple/p/262304967"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

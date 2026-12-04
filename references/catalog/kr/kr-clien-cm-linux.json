@@ -83,7 +83,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "초보라고 밝히고 경로 탐색에서 막히는 지점을 제시한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_linux/19019778"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "탐색 작업과 방법 질문을 구어체로 적는다. 원문 분류는 리눅서수다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_linux/19019778"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "초보라고 밝히고 경로 탐색에서 막히는 지점을 제시한다. 경로 탐색과 파일 이동이라는 초보 작업을 구체적인 예로 묻는 짧은 원문이다. 홈에서 하위 경로를 어떻게 찾는지 경험자의 팁을 요청한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_linux/19019778"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_linux/19019778"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "홈에서 하위 경로를 어떻게 찾는지 경험자의 팁을 요청한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_linux/19019778"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "선배님 호칭과 초짜·꿀팁을 섞은 존댓말.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_linux/19019778"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 영문형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_linux/19019778"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2025-07-08 화요일 13:21:25 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_linux/19019778"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 22건, 열린 원문에서 읽을 수 있었던 댓글 22건. 시간상 첫 확인 독자 댓글(게시 후 23분 8초, 07월 08일 13:44:33 KST)은 pwd로 현재 경로를 복사하는 습관 공유. 첫 확인 글쓴이 댓글(게시 후 21시간 53분, 07월 09일 11:15:16 KST)은 실제 쓸 방법이라며 감사. 이 화면의 들여쓰기 답글 10건.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_linux/19019778",
+            "https://www.clien.net/service/board/cm_linux/19019778#comment_150097629",
+            "https://www.clien.net/service/board/cm_linux/19019778#comment_150102771"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "개발 도구라면 동일한 디렉터리를 실제로 찾는 초보자 과업을 사용한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_linux/19019778"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.clien.net/service/board/cm_linux/19014465",
@@ -102,7 +176,81 @@
         "video_or_embed": 0,
         "outbound_links": 2
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "오래 두었던 듀얼부팅을 새 PC에서 다시 켠 배경과 Chrome 증상을 설명한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_linux/19014465"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "운영체제·브라우저와 한글 입력 문제를 제목에 제시한다. 원문 분류는 리눅서수다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_linux/19014465"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "오래 두었던 듀얼부팅을 새 PC에서 다시 켠 배경과 Chrome 증상을 설명한다. 크롬에서만 재현되는 Ubuntu 입력 오류와 관련 출처 두 곳을 제시한다. 시도한 방법의 재현 조건과 보장할 수 없는 범위를 남긴다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_linux/19014465"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "외부 링크 2개.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_linux/19014465"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "시도한 방법의 재현 조건과 보장할 수 없는 범위를 남긴다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_linux/19014465"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "환경·패키지 이름을 붙인 경험형 존댓말.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_linux/19014465"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_linux/19014465"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2025-06-30 월요일 00:46:12 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_linux/19014465"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 5건, 열린 원문에서 읽을 수 있었던 댓글 5건. 시간상 첫 확인 독자 댓글(게시 후 11시간 45분, 06월 30일 12:31:39 KST)은 다른 배포판에서 ibus와 fcitx를 써 본 결과를 제공. 첫 확인 글쓴이 댓글(게시 후 1일 0시간, 07월 01일 01:08:44 KST)은 우분투에서 기본 설정으로 돌아온 이유와 수용한 차이를 설명. 이 화면의 들여쓰기 답글 2건.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_linux/19014465",
+            "https://www.clien.net/service/board/cm_linux/19014465#comment_150052104",
+            "https://www.clien.net/service/board/cm_linux/19014465#comment_150056305"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "라이브러리 릴리스 글이면 배포판·앱 버전과 실패한 입력 방식을 적는다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_linux/19014465"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

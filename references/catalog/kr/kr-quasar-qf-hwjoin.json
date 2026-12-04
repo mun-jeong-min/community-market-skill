@@ -85,7 +85,81 @@
         "video_or_embed": 1,
         "outbound_links": 0
       },
-      "time_source": "원문 구조화 시각과 목록 시각 대조"
+      "time_source": "원문 구조화 시각과 목록 시각 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "메인보드·GPU·CPU와 여러 번 점검한 부품부터 정리한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563584"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "두 번째 조립이라는 역량 수준과 증상 영상을 제시한다. 원문 분류는 질문.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563584"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "메인보드·GPU·CPU와 여러 번 점검한 부품부터 정리한다. 두 번 조립한 초보자가 교체·점검 이력, 부품 목록과 전원 증상 영상을 남겼다. CMOS 초기화 뒤에도 남은 증상에 대해 해결을 요청한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563584"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "임베드 1개. 전원 증상을 찍은 영상이 있다는 점을 제목에서 먼저 알린다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563584"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "CMOS 초기화 뒤에도 남은 증상에 대해 해결을 요청한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563584"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "컴린이 표현을 쓰되 부품과 조치 순서를 구체화한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563584"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "프로필 아이콘과 공개 닉네임이 보이며 한글형다. 제목에서 직접 하는 조립이 두 번째라고 밝힌다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563584"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-03 목요일 19:19:50 KST. 게시물 구조화 시각에서 확인했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563584"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 13건, 열린 원문에서 읽을 수 있었던 댓글 13건. 시간상 첫 확인 독자 댓글(게시 후 24분 51초, 12월 03일 19:44:41 KST)은 이전 경험을 들어 메모리 상태를 확인했는지 묻는다. 첫 확인 글쓴이 댓글(게시 후 26분 50초, 12월 03일 19:46:40 KST)은 메모리를 뺀 테스트도 같은 결과였다고 후속 증거 제시. 이 화면의 들여쓰기 답글 11건.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563584",
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563584#comment2563601",
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563584#comment2563603"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "진단 도구는 영상과 부품 목록, 이미 수행한 점검을 같은 게시안에 둔다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563584"
+          ]
+        }
+      }
     },
     {
       "url": "https://quasarzone.com/bbs/qf_hwjoin/views/2563594",
@@ -105,7 +179,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "원문 구조화 시각과 목록 시각 대조"
+      "time_source": "원문 구조화 시각과 목록 시각 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "본문은 개선할 부분을 묻는 한 문장이다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563594"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "CPU·GPU 모델과 견적 검토 요청이 제목에 있다. 원문 분류는 질문.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563594"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "본문은 개선할 부분을 묻는 한 문장이다. 견적 이미지와 변경할 부분을 묻는 한 문장이다. 실제 조건과 이미 시도한 과정이 짧다. 작성자가 준 견적에서 수정할 곳을 요청한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563594"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 1개. 견적 이미지가 질문의 실제 대상이다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563594"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "작성자가 준 견적에서 수정할 곳을 요청한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563594"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "모델 번호와 한 줄 경어로 압축한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563594"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "프로필 아이콘과 공개 닉네임이 보이며 영문형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563594"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-03 목요일 19:28:39 KST. 게시물 구조화 시각에서 확인했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563594"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 5건, 열린 원문에서 읽을 수 있었던 댓글 6건. 시간상 첫 확인 독자 댓글(게시 후 5분 13초, 12월 03일 19:33:52 KST)은 여유가 있으면 메인보드를 상향하되 그대로도 된다고 설명. 열람 범위에서 글쓴이 답글이 확인되지 않았다. 이 화면의 들여쓰기 답글 0건.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563594",
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563594#comment2563596"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "견적 제품은 예산·게임·업그레이드 의도 세 값을 제시해 답변 범위를 줄인다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_hwjoin/views/2563594"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

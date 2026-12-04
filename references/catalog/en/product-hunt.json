@@ -120,6 +120,85 @@
         ],
         "same_day_source": "https://www.producthunt.com/leaderboard/daily/2026/12/2",
         "supporting_product_page": "https://www.producthunt.com/products/readywhen"
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "The product name is paired with a channel-and-role tagline: a personal assistant on the phone.",
+          "urls": [
+            "https://www.producthunt.com/products/readywhen/launches/readywhen-5"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "The pinned maker comment introduces the cofounder, then gives an on-the-go scenario with promises to send a proposal or deck slipping between calls.",
+          "urls": [
+            "https://www.producthunt.com/products/readywhen/launches/readywhen-5",
+            "https://www.producthunt.com/products/readywhen"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Short role-led description precedes the gallery. The pinned comment moves from overlooked commitments to calls/messages/voice notes, shows four prompts, states approval before outgoing work and invites people to try it.",
+          "urls": [
+            "https://www.producthunt.com/products/readywhen/launches/readywhen-5",
+            "https://www.producthunt.com/products/readywhen"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Product thumbnail and eight launch gallery assets in the public product view precede the pinned comment. In that comment the whiteboard, meetup, daily checklist and receipt are written scenarios, not attached recordings.",
+          "urls": [
+            "https://www.producthunt.com/products/readywhen/launches/readywhen-5",
+            "https://www.producthunt.com/products/readywhen"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Visit is available beside the title; closing text points to the iPhone link, asks for a first job and missing capabilities, and commits to reading comments.",
+          "urls": [
+            "https://www.producthunt.com/products/readywhen/launches/readywhen-5",
+            "https://www.producthunt.com/products/readywhen"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Conversational founder voice. He uses miniature examples tied to dates and named work contexts in place of an abstract features list.",
+          "urls": [
+            "https://www.producthunt.com/products/readywhen"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Sancar is displayed with a Maker badge and signs as cofounder; his tagged handle is @meandering_sancar. KP appears separately with Hunter badge and says they hunted it previously.",
+          "urls": [
+            "https://www.producthunt.com/products/readywhen"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Wednesday December 2 by Product Hunt leaderboard date. The platform’s documented scheduled launch time is 00:01 Pacific (08:01 UTC in December); no independent per-post clock or seconds shown here.",
+          "urls": [
+            "https://www.producthunt.com/products/readywhen/launches/readywhen-5",
+            "https://www.producthunt.com/leaderboard/daily/2026/12/2",
+            "https://help.producthunt.com/en/articles/17734355-3-set-your-goals-and-pick-your-launch-date"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Pinned maker comment comes with launch format. Visible order is platform-ranked: Anika asks about ingesting Slack/email asks; Marcin asks about model governance and the maker explains use of an external business API and deletion controls; Alex asks Android/languages and gets an answer; Dilmurat asks for differentiation and gets a small-business workflow answer. Page uses relative ages such as 2d/1d without clock precision, so first public reader elapsed time is unverified.",
+          "urls": [
+            "https://www.producthunt.com/products/readywhen"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For an authorized app launch, choose a real missed calendar commitment and show the input, proposed event, and confirmation step in one demo. Ask what readers would try first and answer externally hosted data and permissions precisely.",
+          "urls": [
+            "https://www.producthunt.com/products/readywhen/launches/readywhen-5",
+            "https://www.producthunt.com/products/readywhen"
+          ]
+        }
       }
     },
     {
@@ -142,6 +221,85 @@
         ],
         "same_day_source": "https://www.producthunt.com/leaderboard/daily/2026/12/2",
         "supporting_product_page": "https://www.producthunt.com/products/willow-voice"
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "The launch label announces Android and the tagline states a completed job: voice becomes ready-to-send text inside apps.",
+          "urls": [
+            "https://www.producthunt.com/products/willow-voice/launches/willow-for-android"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Pinned maker comment starts with the Android release news and immediately introduces the floating control and the ability to keep a current keyboard.",
+          "urls": [
+            "https://www.producthunt.com/products/willow-voice/launches/willow-for-android",
+            "https://www.producthunt.com/products/willow-voice"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "The gallery comes before discussion. The maker comment lists three situations (WhatsApp, Gmail and prompts), language/custom dictionary and post-dictation editing, then a price statement and discussion request.",
+          "urls": [
+            "https://www.producthunt.com/products/willow-voice/launches/willow-for-android",
+            "https://www.producthunt.com/products/willow-voice"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "App mark and a six-item launch gallery appear above the maker discussion. The maker opener describes the floating bar in text; the lower discussion includes practical device/keyboard friction.",
+          "urls": [
+            "https://www.producthunt.com/products/willow-voice/launches/willow-for-android",
+            "https://www.producthunt.com/products/willow-voice"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Public product view contains Visit and app-store links. In the last two maker paragraphs, readers are asked to try it in everyday apps and name a phone-writing task they put off.",
+          "urls": [
+            "https://www.producthunt.com/products/willow-voice/launches/willow-for-android",
+            "https://www.producthunt.com/products/willow-voice"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Casual update voice with emoticons and familiar app names. The Android change is understood before the feature list.",
+          "urls": [
+            "https://www.producthunt.com/products/willow-voice"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "The pinned comment displays Sharath Kuruganty, @5harath, with a Willow Voice affiliation and Maker badge; reviewer names have separate unbadged roles.",
+          "urls": [
+            "https://www.producthunt.com/products/willow-voice"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Wednesday December 2 by shared leaderboard date. Product Hunt documents a 00:01 Pacific launch schedule (08:01 UTC in December), with no independently observable per-launch seconds here.",
+          "urls": [
+            "https://www.producthunt.com/products/willow-voice/launches/willow-for-android",
+            "https://www.producthunt.com/leaderboard/daily/2026/12/2",
+            "https://help.producthunt.com/en/articles/17734355-3-set-your-goals-and-pick-your-launch-date"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "In the visible ranking, Sharon raises transcription fidelity, bubble size, missing keyboard entry and Galaxy behavior. Sharath replies distinguishing Dictation and Scribe and acknowledging a roadmap request. Sharon follows up with the exact utterance and mic button, further narrowing the failure. The public display supplies relative ages only; first reader timestamp and elapsed time are unverified.",
+          "urls": [
+            "https://www.producthunt.com/products/willow-voice"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a mobile voice-to-calendar product, show actual speech, the editable inferred event and how to correct one field before saving. Ask a workflow-focused question at the end, and be ready to give steps for the exact input mode a user reports.",
+          "urls": [
+            "https://www.producthunt.com/products/willow-voice/launches/willow-for-android",
+            "https://www.producthunt.com/products/willow-voice"
+          ]
+        }
       }
     }
   ],

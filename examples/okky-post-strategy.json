@@ -1,0 +1,115 @@
+{
+  "profile_id": "kr-okky-feedback",
+  "product": "Loomly Cut (가상 예제)",
+  "post_format": "직접 만든 도구 피드백",
+  "audience": "회의 녹취에서 공유할 구간을 편집하는 한국어 사용자",
+  "references": {
+    "high": "https://cdn.okky.kr/articles/1567962?topic=request-for-comments",
+    "ordinary": "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+  },
+  "community_rule": {
+    "decision": "conditional",
+    "source_url": "https://cdn.okky.kr/articles/1567352?topic=community"
+  },
+  "choices": {
+    "title_hook": {
+      "decision": "[피드백] 회의 녹취에서 공유할 30초를 골라 가리는 브라우저 도구를 만들었습니다",
+      "rationale": "오프라인 도구가 현재의 작업과 환경을 제목에 명시했다. 기능을 한 가지 과업과 묶는다.",
+      "reference_urls": [
+        "https://cdn.okky.kr/articles/1567962?topic=request-for-comments",
+        "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+      ]
+    },
+    "opening": {
+      "decision": "회의 내용을 동료에게 보내기 직전의 상황 A와 30초 클립을 만드는 과정 B를 비교한다.",
+      "rationale": "반복 PCAP 작업의 세부 맥락이 있는 글과 학습 동기로 여는 글에서 각각의 시작 방법을 후보로 뽑았다.",
+      "reference_urls": [
+        "https://cdn.okky.kr/articles/1567962?topic=request-for-comments",
+        "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+      ]
+    },
+    "body_structure": {
+      "decision": "공유 직전의 문제 → 브라우저에서 클립 만들기와 가리기 → 가상 음원의 입력·결과 → 피드백 요청.",
+      "rationale": "PCAP 예처럼 재현 가능한 단계를 먼저 둔다. 저장 위치와 브라우저가 검증되면 사용 조건을 추가한다.",
+      "reference_urls": [
+        "https://cdn.okky.kr/articles/1567962?topic=request-for-comments",
+        "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+      ]
+    },
+    "media": {
+      "decision": "같은 가상 회의 음원으로 시작 상태와 결과 상태, 가린 부분, 결과물 30초를 확인하는 화면 세 장을 준비한다.",
+      "rationale": "기술 도구 글은 공개 재현 입력과 검증으로 신뢰를 얻는다. 실제 회의와 민감한 오디오를 사용하지 않는다.",
+      "reference_urls": [
+        "https://cdn.okky.kr/articles/1567962?topic=request-for-comments",
+        "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+      ]
+    },
+    "cta": {
+      "decision": "가상 음원을 보내기 전에 확인하고 싶은 부분이 있나요?",
+      "rationale": "오프라인 도구의 사용성 질문과 비교 글의 넓은 의견 요청을 보고 한 행동으로 범위를 줄였다.",
+      "reference_urls": [
+        "https://cdn.okky.kr/articles/1567962?topic=request-for-comments",
+        "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+      ]
+    },
+    "tone": {
+      "decision": "혼자 만들고 있는 도구입니다. 가상 회의 음원에서 공유할 부분을 자른 뒤, 공개하기 어려운 구간을 가렸습니다.",
+      "rationale": "두 원문 모두 제작자가 스스로 관계를 밝히고 현재 상태를 존댓말로 쓴다.",
+      "reference_urls": [
+        "https://cdn.okky.kr/articles/1567962?topic=request-for-comments",
+        "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+      ]
+    },
+    "author_presentation": {
+      "decision": "메이커 본인의 승인된 닉네임을 사용하고 본문에서 1인 개발임을 공개한다.",
+      "rationale": "비교한 글은 실명 여부보다 공개 닉네임과 본문에서 설명한 제작 관계로 맥락을 전달했다.",
+      "reference_urls": [
+        "https://cdn.okky.kr/articles/1567962?topic=request-for-comments",
+        "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+      ]
+    },
+    "timing": {
+      "decision": "외부 패널은 같은 진행 시간과 안내문을 사용한다. 게시 검토 시점은 작성자가 답할 수 있는 한국 시간으로 제안하고 운영 규칙을 다시 확인한다.",
+      "rationale": "비교 글이 같은 날 올랐어도 노출 조건이 다르다. 두 게시 시각으로 유리한 시간대를 추정할 근거는 없다.",
+      "reference_urls": [
+        "https://cdn.okky.kr/articles/1567962?topic=request-for-comments",
+        "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+      ]
+    },
+    "comments": {
+      "decision": "브라우저·가림 처리·내보내기 질문은 구체 과업을 확인하고 검증된 지원 범위로 답한다. 답변이 확인되지 않은 기능은 재현 후 후속 답을 남긴다.",
+      "rationale": "상위 예제에서 3건이 표시됐지만 공개 원문에서 댓글 내용을 읽지 못했다. 가상 과업의 실제 패널 답변을 기록한다.",
+      "reference_urls": [
+        "https://cdn.okky.kr/articles/1567962?topic=request-for-comments",
+        "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+      ]
+    },
+    "product_application": {
+      "decision": "공유할 30초와 가릴 구간을 모두 정확히 설명할 수 있는지 패널에서 확인한다.",
+      "rationale": "실행 가능한 범위와 재현 입력을 정한 뒤 독자의 실제 사용 여부를 정책에 맞게 평가한다.",
+      "reference_urls": [
+        "https://cdn.okky.kr/articles/1567962?topic=request-for-comments",
+        "https://cdn.okky.kr/articles/1567958?topic=request-for-comments"
+      ]
+    }
+  },
+  "experiment": {
+    "variable": "opening",
+    "primary_metric": "공유 구간 자르기와 가리기 두 작업을 자기 말로 설명한 비율",
+    "observation_window": "한 버전만 처음 보여 준 직후",
+    "method": "panel",
+    "variants": {
+      "A": "동료가 필요로 하는 회의 30초를 찾았는데, 바로 옆에 공유하면 안 될 내용이 들어 있더라고요.",
+      "B": "회의 녹취에서 필요한 부분을 자르고, 민감한 대화를 가린 다음 공유할 클립을 확인하는 흐름입니다."
+    },
+    "controls": [
+      "제목",
+      "본문 둘째 문장부터",
+      "작성자 표시",
+      "가상 음원",
+      "소재와 배열",
+      "마지막 질문",
+      "패널 진행과 판정 식"
+    ]
+  }
+}

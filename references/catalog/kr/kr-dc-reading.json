@@ -84,7 +84,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "이미 추천받은 여섯 권과 읽기 경험 한계를 밝힌다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859257"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "비문학 난이도에 대해 다독자에게 직접 질문한다. 원문 분류는 일반.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859257"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "이미 추천받은 여섯 권과 읽기 경험 한계를 밝힌다. 후보 목록과 자신의 독서량을 적어 독자가 순서를 고르게 했다. 재미있고 쉬운 책부터 고르도록 경험 순서를 묻는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859257"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859257"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "재미있고 쉬운 책부터 고르도록 경험 순서를 묻는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859257"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "ㄱㅊ음 같은 축약과 반말로 능숙하지 않음을 설명한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859257"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임 및 익명 게시 표시이 보이며 문자·숫자 또는 기호가 섞인 표시다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859257"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-04 금요일 09:04:30 KST. 공개 원문의 게시 시각이다. 독자의 시간대와 노출 시점은 별개다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859257"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 10건, 모바일 원문 총수 10, 읽을 수 있었던 댓글과 답글 10건. 시간상 첫 확인 독자 반응(12월 04일 09:08 KST, 게시 약 4분 뒤)은 추천받은 후보를 모두 읽어 보라는 짧은 의견. 확인한 항목에서 글쓴이로 표시된 답글은 보이지 않았다. 공개 분 단위 시각이며 화면에서 1건이 들여쓰기 답글이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859257",
+            "https://m.dcinside.com/board/reading/859257"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "독서 추천 앱이라면 같은 여섯 권에서 시간·난이도로 첫 선택을 좁히는 데모를 만든다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859257"
+          ]
+        }
+      }
     },
     {
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859262",
@@ -104,7 +177,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "저자의 출간 권수로 평가 근거를 짧게 댄다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859262"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "근대 독일사에서 특정 저자가 두드러진다고 평가한다. 원문 분류는 일반.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859262"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "저자의 출간 권수로 평가 근거를 짧게 댄다. 책 사진과 한 연구자의 저작을 소개했다. 한 가지 의견만 답하라고 한 구조는 없다. 공개 본문에는 특정 질문이나 이용 요청이 보이지 않는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859262"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 1개.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859262"
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "공개 본문에는 특정 질문이나 이용 요청이 보이지 않는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859262"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "외길인생 같은 감상어를 쓴 한 줄 짜리 반말.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859262"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임 및 멤버 아이콘이 보이며 문자·숫자 또는 기호가 섞인 표시다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859262"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-04 금요일 10:13:18 KST. 공개 원문의 게시 시각이다. 독자의 시간대와 노출 시점은 별개다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859262"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 3건, 모바일 원문 총수 3, 읽을 수 있었던 댓글과 답글 3건. 시간상 첫 확인 독자 반응(12월 04일 10:13 KST, 게시와 같은 분)은 저자가 오래 활동하길 바란다는 반응. 확인한 항목에서 글쓴이로 표시된 답글은 보이지 않았다. 공개 분 단위 시각이며 화면에서 0건이 들여쓰기 답글이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859262",
+            "https://m.dcinside.com/board/reading/859262"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "책 데이터 제품은 저자 출간 이력과 읽기 우선순위를 분리해 설명한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859262"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

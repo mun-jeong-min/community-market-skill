@@ -85,7 +85,82 @@
       "group": "high",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "오디오 인터페이스와 함께 쓰려는 장비와 필요한 연결 방법을 적어서 구성을 고르는 질문을 열었다. 관측 주제 경로: オーディオインターフェース > MOTU > MOTU M2"
+      "notes": "오디오 인터페이스와 함께 쓰려는 장비와 필요한 연결 방법을 적어서 구성을 고르는 질문을 열었다. 관측 주제 경로: オーディオインターフェース > MOTU > MOTU M2",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "오디오 인터페이스를 고르는 방법이라는 넓은 제목을 쓰고 기종·조건은 본문으로 넘긴다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26486636/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Windows, CPU, RAM과 기타 방송·녹음·Discord 공유를 게시판 양식 첫 표로 정리한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26486636/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "PC 환경과 사용 → 안정성·조작성·음질 → 5만 엔 → 두 모델 → 초보자 우려와 추천 요청.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26486636/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "작성자 원문에 직접 첨부한 이미지나 동영상이 보이지 않는다. 본문의 텍스트 조건과 독자가 뒤에 올린 자료는 분리했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26486636/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "마지막에 두 기기의 선택이나 다른 추천을 구한다. 첫 비교 사이트 링크는 독자 답글에만 있다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26486636/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "사용 양식과 예의를 갖춘 설명 뒤에 초심자가 이해하기 어려운 조작을 구체화한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26486636/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 地獄マン와 スレ主 배지가 첫 게시물에 보인다. 기타 방송·녹음의 PC 전환을 준비하는 구매자.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26486636/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-06-01 (월요일) 00:53 JST. UTC 2026-05-31 15:53. 원문 표기 또는 게시 메타데이터 2026-06-01T00:53+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26486636/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 원문 페이지의 답글 22건. 첫 표시 답글 06월 01일 14:50 JST (게시 후 13시간 57분). 첫 스레드 작성자 후속 06월 01일 18:35 JST. 비교 자료가 먼저 달렸고 작성자는 레이턴시가 어떤 상황을 말하는지 되물었다. 답변은 직결 모니터와 DAW 경로 차이를 설명했고 작성자가 뒤에서 조작하기 좋을 것으로 보이는 모델 쪽으로 기울었다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26486636/",
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26486636/#26486968",
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26486636/#26487103"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "오디오 도구 문서에서 녹음용·실시간 모니터링 신호 경로를 자신 장비로 선택하게 한다. 올바른 연결을 고른 참여자 수를 비교한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26486636/"
+          ]
+        }
+      }
     },
     {
       "url": "https://bbs.kakaku.com/bbs/K0001214536/SortID=26504650/",
@@ -98,7 +173,81 @@
       "group": "ordinary",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "같은 MOTU M2에서 USB DAC 용도로 쓰려는 경우의 볼륨 조절을 확인한다. 관측 주제 경로: オーディオインターフェース > MOTU > MOTU M2"
+      "notes": "같은 MOTU M2에서 USB DAC 용도로 쓰려는 경우의 볼륨 조절을 확인한다. 관측 주제 경로: オーディオインターフェース > MOTU > MOTU M2",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "제품명은 게시판 맥락에 있고 글 제목은 볼륨 한 기능으로 짧다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26504650/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "USBDAC 용도로 구매할지 보려는 목적을 첫 문장에 둔다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26504650/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "메인과 헤드폰의 아날로그/디지털 → 작은 음량 균형 → 액티브 스피커 연결 시 메인 노브 조정 여부.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26504650/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "작성자 원문에 직접 첨부한 이미지나 동영상이 보이지 않는다. 본문의 텍스트 조건과 독자가 뒤에 올린 자료는 분리했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26504650/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "마지막은 정중한 요청. 원문 링크나 상업 유도는 없다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26504650/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "문제 유형을 렌지와 조작 질문으로 떼어 짧게 쓴다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26504650/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 BONMANATOMO와 スレ主 배지가 첫 게시물에 보인다. USB DAC 위주 사용을 앞둔 방문자이며 제품을 아직 구매하지 않았다고 밝혔다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26504650/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-06-29 (월요일) 11:49 JST. UTC 2026-06-29 02:49. 원문 표기 또는 게시 메타데이터 2026-06-29T11:49+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26504650/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 원문 페이지의 답글 1건. 첫 표시 답글 06월 29일 23:16 JST (게시 후 11시간 27분). 스레드 작성자의 답글은 보이지 않는다. 답변 한 건이 검색 AI 결과를 인용해 디지털 볼륨일 가능성과 메인 출력 조절을 설명했다. 제조사 확인이나 작성자 후속 검증은 없다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26504650/",
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26504650/#26505064"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "오디오 앱의 자체 도움말에는 대상 출력의 음량이 실제 어느 화면에서 바뀌는지 보여주고, 문서 전후 지원 티켓 내용 차이를 확인한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001214536/SortID=26504650/"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

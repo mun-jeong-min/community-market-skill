@@ -99,6 +99,85 @@
         "source": "https://discourse.mozilla.org/t/150326.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Thirty-seven days in a queue is the headline’s evidence of delay; it keeps the extension name out of the hook.",
+          "urls": [
+            "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Gives submission date, Awaiting Review status and the comparison with an earlier extension, then notes an unanswered Developer Reply.",
+          "urls": [
+            "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Timeline and escalation request precede a commercial perspective about review delays. The specific extension ID appears in a later reply.",
+          "urls": [
+            "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No embedded screenshot, queue export or external destination in the opener. Later replies supply concrete identifiers and update status.",
+          "urls": [
+            "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "The original text asks for help and questions whether faster review exists. Not a request to install the extension.",
+          "urls": [
+            "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Frustrated but concrete, using the official status wording and simple elapsed time.",
+          "urls": [
+            "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “Marcin”. Single-name public handle. Says this extension is personal work and that they also own a company.",
+          "urls": [
+            "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326",
+            "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Thursday 2026-11-19 10:57:51.794 UTC. The earliest visible reply was Thursday 2026-11-19 17:49:05.36 UTC (6h 51m 14s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326",
+            "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Another developer reported a delay (#2). mozchris requested both IDs (#3); the OP supplied an ID and target publish state (#6). On November 24, mozchris said both were flagged internally (#9). The public excerpt does not establish later approval.",
+          "urls": [
+            "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326",
+            "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326/2",
+            "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326/3",
+            "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326/6",
+            "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326/9",
+            "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For an add-on release process, keep queue status and date in a factual support request, and disclose an ID only as appropriate. Any public product launch should wait for real store availability.",
+          "urls": [
+            "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326"
+          ]
+        }
       }
     },
     {
@@ -122,6 +201,83 @@
         "source": "https://discourse.mozilla.org/t/150382.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Names the blocked operation and transition between unlisted and publicly listed.",
+          "urls": [
+            "https://discourse.mozilla.org/t/unable-to-change-approved-unlisted-extension-to-publicly-listed/150382"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Direct greeting to the Add-ons Team, developer/extension identification and automated validation date.",
+          "urls": [
+            "https://discourse.mozilla.org/t/unable-to-change-approved-unlisted-extension-to-publicly-listed/150382"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "States extension details, mistaken distribution choice, exact clicks and dashboard checks, then asks how to preserve identity.",
+          "urls": [
+            "https://discourse.mozilla.org/t/unable-to-change-approved-unlisted-extension-to-publicly-listed/150382"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "Text, bullet list and numbered clicks only. No screenshots, store listing or install URL in the opener.",
+          "urls": [
+            "https://discourse.mozilla.org/t/unable-to-change-approved-unlisted-extension-to-publicly-listed/150382"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks for the correct update route, with avoiding duplication or deletion as the explicit desired outcome.",
+          "urls": [
+            "https://discourse.mozilla.org/t/unable-to-change-approved-unlisted-extension-to-publicly-listed/150382"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Polite support voice and a step-by-step description of the observed dashboard behavior.",
+          "urls": [
+            "https://discourse.mozilla.org/t/unable-to-change-approved-unlisted-extension-to-publicly-listed/150382"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “282software”. Organization-styled handle and an explicit claim of being the developer under 282 Software.",
+          "urls": [
+            "https://discourse.mozilla.org/t/unable-to-change-approved-unlisted-extension-to-publicly-listed/150382",
+            "https://discourse.mozilla.org/t/unable-to-change-approved-unlisted-extension-to-publicly-listed/150382.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Sunday 2026-11-22 19:20:22.725 UTC. The earliest visible reply was Monday 2026-11-23 23:19:55.767 UTC (27h 59m 33s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://discourse.mozilla.org/t/unable-to-change-approved-unlisted-extension-to-publicly-listed/150382",
+            "https://discourse.mozilla.org/t/unable-to-change-approved-unlisted-extension-to-publicly-listed/150382.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Johny_Macclen first explained the duplicate-ID message (#2). mozchris confirmed the direct update workflow through the existing version page and pointed to a guide (#3). No OP success confirmation followed in the inspected public sequence.",
+          "urls": [
+            "https://discourse.mozilla.org/t/unable-to-change-approved-unlisted-extension-to-publicly-listed/150382",
+            "https://discourse.mozilla.org/t/unable-to-change-approved-unlisted-extension-to-publicly-listed/150382/2",
+            "https://discourse.mozilla.org/t/unable-to-change-approved-unlisted-extension-to-publicly-listed/150382/3",
+            "https://discourse.mozilla.org/t/unable-to-change-approved-unlisted-extension-to-publicly-listed/150382.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a browser extension with private beta and public release, write a support entry about channel migration and keeping identity. Show dashboard labels before any marketing link so readers can verify state.",
+          "urls": [
+            "https://discourse.mozilla.org/t/unable-to-change-approved-unlisted-extension-to-publicly-listed/150382"
+          ]
+        }
       }
     }
   ],

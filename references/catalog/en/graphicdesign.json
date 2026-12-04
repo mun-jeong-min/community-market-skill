@@ -115,6 +115,82 @@
           "hyperlink"
         ],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "“Combine paths” and InDesign make the title useful in a search, even though the single-outline result is only in the body.",
+          "urls": [
+            "https://graphicdesign.stackexchange.com/questions/171312/how-to-combine-paths-in-indesign"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "States three elements and the desired single exterior white outline.",
+          "urls": [
+            "https://graphicdesign.stackexchange.com/questions/171312/how-to-combine-paths-in-indesign"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Explains visible root line and shape intersection, proposes several operations, then adds an image.",
+          "urls": [
+            "https://graphicdesign.stackexchange.com/questions/171312/how-to-combine-paths-in-indesign"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "One layout image appears after the list of tentative vector/raster approaches. It helps distinguish interior edges from the desired silhouette.",
+          "urls": [
+            "https://graphicdesign.stackexchange.com/questions/171312/how-to-combine-paths-in-indesign"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks for a robust method and offers candidate operations for comparison.",
+          "urls": [
+            "https://graphicdesign.stackexchange.com/questions/171312/how-to-combine-paths-in-indesign"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Specific production vocabulary plus concrete desired visual result.",
+          "urls": [
+            "https://graphicdesign.stackexchange.com/questions/171312/how-to-combine-paths-in-indesign"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Snuffleupagus”. Playful public nickname. Describes working in their own InDesign layout; no vendor role.",
+          "urls": [
+            "https://graphicdesign.stackexchange.com/questions/171312/how-to-combine-paths-in-indesign",
+            "https://api.stackexchange.com/2.3/questions/171312?site=graphicdesign&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Wednesday 2026-11-18 23:43:42 UTC. Earliest accessible answer at Thursday 2026-11-19 09:06:43 UTC (9h 23m 1s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://graphicdesign.stackexchange.com/questions/171312/how-to-combine-paths-in-indesign",
+            "https://api.stackexchange.com/2.3/questions/171312?site=graphicdesign&filter=withbody",
+            "https://graphicdesign.stackexchange.com/questions/171312/how-to-combine-paths-in-indesign#171314"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Scott’s only accessible answer (#171314) suggested vector Pathfinder Add and stated preconditions/limitations. No author follow-up confirms applying it.",
+          "urls": [
+            "https://graphicdesign.stackexchange.com/questions/171312/how-to-combine-paths-in-indesign",
+            "https://graphicdesign.stackexchange.com/questions/171312/how-to-combine-paths-in-indesign#171314"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a creative design tool, show the exact target versus undesired outline with one vector fixture. Test whether the user can choose the effect before revealing advanced variants.",
+          "urls": [
+            "https://graphicdesign.stackexchange.com/questions/171312/how-to-combine-paths-in-indesign"
+          ]
+        }
       }
     },
     {
@@ -139,6 +215,82 @@
         "origin": "Stack Exchange official API 2.3",
         "body_features": [],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Troubleshooting title names the black middle line, PDF spread and export outcome.",
+          "urls": [
+            "https://graphicdesign.stackexchange.com/questions/171302/in-indesign-spreads-black-line-down-center-on-export-to-pdf-how-remove-the"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "States the job of producing one two-page spread image from a multi-spread book.",
+          "urls": [
+            "https://graphicdesign.stackexchange.com/questions/171302/in-indesign-spreads-black-line-down-center-on-export-to-pdf-how-remove-the"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Single paragraph describes crossover artwork and export symptom; no setup or example follows.",
+          "urls": [
+            "https://graphicdesign.stackexchange.com/questions/171302/in-indesign-spreads-black-line-down-center-on-export-to-pdf-how-remove-the"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No source image, exported PDF or screenshot is attached, despite the visual defect.",
+          "urls": [
+            "https://graphicdesign.stackexchange.com/questions/171302/in-indesign-spreads-black-line-down-center-on-export-to-pdf-how-remove-the"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "The title asks how to export without the middle line; body provides only the use case and artifact description.",
+          "urls": [
+            "https://graphicdesign.stackexchange.com/questions/171302/in-indesign-spreads-black-line-down-center-on-export-to-pdf-how-remove-the"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Informal and specific about the visual defect; relatively terse about export configuration.",
+          "urls": [
+            "https://graphicdesign.stackexchange.com/questions/171302/in-indesign-spreads-black-line-down-center-on-export-to-pdf-how-remove-the"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Tim Hubbard”. Personal-name display. Describes their own book and export task.",
+          "urls": [
+            "https://graphicdesign.stackexchange.com/questions/171302/in-indesign-spreads-black-line-down-center-on-export-to-pdf-how-remove-the",
+            "https://api.stackexchange.com/2.3/questions/171302?site=graphicdesign&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Thursday 2026-11-12 17:32:19 UTC. Earliest accessible answer at Friday 2026-11-13 18:04:06 UTC (24h 31m 47s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://graphicdesign.stackexchange.com/questions/171302/in-indesign-spreads-black-line-down-center-on-export-to-pdf-how-remove-the",
+            "https://api.stackexchange.com/2.3/questions/171302?site=graphicdesign&filter=withbody",
+            "https://graphicdesign.stackexchange.com/questions/171302/in-indesign-spreads-black-line-down-center-on-export-to-pdf-how-remove-the#171305"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Yorik’s only visible answer (#171305) suggested a one-page workaround after copying the spread. No OP confirmation and no visible comments.",
+          "urls": [
+            "https://graphicdesign.stackexchange.com/questions/171302/in-indesign-spreads-black-line-down-center-on-export-to-pdf-how-remove-the",
+            "https://graphicdesign.stackexchange.com/questions/171302/in-indesign-spreads-black-line-down-center-on-export-to-pdf-how-remove-the#171305"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a calendar print/export release, show two original panes and the merged PDF alongside. Use a private test to compare whether an exact before/after image improves diagnosis.",
+          "urls": [
+            "https://graphicdesign.stackexchange.com/questions/171302/in-indesign-spreads-black-line-down-center-on-export-to-pdf-how-remove-the"
+          ]
+        }
       }
     }
   ],

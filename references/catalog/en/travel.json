@@ -117,6 +117,82 @@
           "hyperlink"
         ],
         "has_accepted_answer": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Specific authority and travel-jurisdiction group give the title a verifiable answer target.",
+          "urls": [
+            "https://travel.stackexchange.com/questions/205756/does-us-homeland-security-operate-at-the-border-of-the-compact-of-free-associati"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Defines the three island nations and the defense/security relationship under COFA.",
+          "urls": [
+            "https://travel.stackexchange.com/questions/205756/does-us-homeland-security-operate-at-the-border-of-the-compact-of-free-associati"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Background reference, travel companion’s concern and scope narrowing from opinions to which agency operates a border.",
+          "urls": [
+            "https://travel.stackexchange.com/questions/205756/does-us-homeland-security-operate-at-the-border-of-the-compact-of-free-associati"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "One definitional link in the opener; no maps, itineraries or documents attached. The answer cites official port information.",
+          "urls": [
+            "https://travel.stackexchange.com/questions/205756/does-us-homeland-security-operate-at-the-border-of-the-compact-of-free-associati"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks whether a particular authority operates there. No travel booking or acquisition link.",
+          "urls": [
+            "https://travel.stackexchange.com/questions/205756/does-us-homeland-security-operate-at-the-border-of-the-compact-of-free-associati"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Carefully differentiates subjective risk from a factual agency question.",
+          "urls": [
+            "https://travel.stackexchange.com/questions/205756/does-us-homeland-security-operate-at-the-border-of-the-compact-of-free-associati"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Richard Smith”. Personal-name display. Describes a travel companion’s concern, not legal or agency authority.",
+          "urls": [
+            "https://travel.stackexchange.com/questions/205756/does-us-homeland-security-operate-at-the-border-of-the-compact-of-free-associati",
+            "https://api.stackexchange.com/2.3/questions/205756?site=travel&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Saturday 2026-10-24 15:56:49 UTC. Earliest accessible answer at Saturday 2026-10-24 17:32:39 UTC (1h 35m 50s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://travel.stackexchange.com/questions/205756/does-us-homeland-security-operate-at-the-border-of-the-compact-of-free-associati",
+            "https://api.stackexchange.com/2.3/questions/205756?site=travel&filter=withbody",
+            "https://travel.stackexchange.com/questions/205756/does-us-homeland-security-operate-at-the-border-of-the-compact-of-free-associati#205757"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "The only observed response was phoog’s accepted answer (#205757), using the CBP locator and distinguishing cases. No discussion visible. This is an interaction record, not current legal guidance.",
+          "urls": [
+            "https://travel.stackexchange.com/questions/205756/does-us-homeland-security-operate-at-the-border-of-the-compact-of-free-associati",
+            "https://travel.stackexchange.com/questions/205756/does-us-homeland-security-operate-at-the-border-of-the-compact-of-free-associati#205757"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a travel-planning tool, make jurisdiction and source effective date inspectable before route advice. A product test could compare a short port-of-entry label against broader country grouping without making an immigration claim.",
+          "urls": [
+            "https://travel.stackexchange.com/questions/205756/does-us-homeland-security-operate-at-the-border-of-the-compact-of-free-associati"
+          ]
+        }
       }
     },
     {
@@ -143,6 +219,82 @@
         "origin": "Stack Exchange official API 2.3",
         "body_features": [],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Includes nationality, visa class, country and month; the hook actually spans several fees and entry paths.",
+          "urls": [
+            "https://travel.stackexchange.com/questions/204706/indian-citizen-with-us-l1b-visa-traveling-to-belize-in-november-clarification"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Travelling user gives multiple-entry visa status, planned month and reports conflicting research.",
+          "urls": [
+            "https://travel.stackexchange.com/questions/204706/indian-citizen-with-us-l1b-visa-traveling-to-belize-in-november-clarification"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Separates repatriation fee, arrival charges, air and land departures, and route rules, ending with a cash-planning intent.",
+          "urls": [
+            "https://travel.stackexchange.com/questions/204706/indian-citizen-with-us-l1b-visa-traveling-to-belize-in-november-clarification"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No citations, itinerary attachment or border receipt in the opener. Older sources are mentioned but not linked.",
+          "urls": [
+            "https://travel.stackexchange.com/questions/204706/indian-citizen-with-us-l1b-visa-traveling-to-belize-in-november-clarification"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks recent travellers to confirm several fees and requirements. There is no booking CTA.",
+          "urls": [
+            "https://travel.stackexchange.com/questions/204706/indian-citizen-with-us-l1b-visa-traveling-to-belize-in-november-clarification"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Detailed and polite, with uncertainty around possibly stale rates.",
+          "urls": [
+            "https://travel.stackexchange.com/questions/204706/indian-citizen-with-us-l1b-visa-traveling-to-belize-in-november-clarification"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Archit”. Single given-name-style display. Self-reports Indian citizenship and US visa context.",
+          "urls": [
+            "https://travel.stackexchange.com/questions/204706/indian-citizen-with-us-l1b-visa-traveling-to-belize-in-november-clarification",
+            "https://api.stackexchange.com/2.3/questions/204706?site=travel&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Wednesday 2026-10-14 07:47:01 UTC. No accessible reply timestamp in this snapshot. The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://travel.stackexchange.com/questions/204706/indian-citizen-with-us-l1b-visa-traveling-to-belize-in-november-clarification",
+            "https://api.stackexchange.com/2.3/questions/204706?site=travel&filter=withbody"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "No public answers or comments in the sampled question, so timing and user responses cannot be inferred.",
+          "urls": [
+            "https://travel.stackexchange.com/questions/204706/indian-citizen-with-us-l1b-visa-traveling-to-belize-in-november-clarification",
+            "https://api.stackexchange.com/2.3/questions/205756;204706/answers?site=travel&order=asc&sort=creation&pagesize=100&filter=withbody",
+            "https://api.stackexchange.com/2.3/questions/205756;204706/comments?site=travel&order=asc&sort=creation&pagesize=100&filter=withbody"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a trip reminder product, test specific border-stage checklists with effective-date and official-source fields. Keep immigration advice grounded in current authorities, not recirculated rates.",
+          "urls": [
+            "https://travel.stackexchange.com/questions/204706/indian-citizen-with-us-l1b-visa-traveling-to-belize-in-november-clarification"
+          ]
+        }
       }
     }
   ],

@@ -105,6 +105,87 @@
         "source": "https://discuss.python.org/t/110143.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Specific language design distinction: structural compliance while avoiding nominal inheritance.",
+          "urls": [
+            "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Invites feedback on Protocol syntax, says a duplicate search did not find a discussion and offers to read one.",
+          "urls": [
+            "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Explains error attribution and inheritance tradeoffs, then supplies an explicit syntax example, a callable variation and a PEP-level question.",
+          "urls": [
+            "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Two code blocks follow problem paragraphs and a Python typing-spec link. No visual assets or external product page.",
+          "urls": [
+            "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Closes asking if the idea is worth developing into a PEP. Links the official documentation in the inheritance discussion, not for conversion.",
+          "urls": [
+            "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Tentative design-proposal voice. Acknowledges competing syntax and specific tradeoffs.",
+          "urls": [
+            "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “galbiatig”. Separately displayed name “Gianni”. Public handle and separate given name; presents own typing observation and proposal without a standards role claim.",
+          "urls": [
+            "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143",
+            "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Monday 2026-11-16 17:26:57.254 UTC. The earliest visible reply was Monday 2026-11-16 17:37:57.987 UTC (11m 1s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143",
+            "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "randolf-scholz first defended protocol mixins and cited PEP 544 (#2), duncathan suggested alternatives (#3), and the author returned by engaging rather than asserting a fixed proposal (#5/#8). Later comments tested mypy/pyright/ty and variants; tool compatibility remained uneven in the replies.",
+          "urls": [
+            "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143",
+            "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143/2",
+            "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143/3",
+            "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143/5",
+            "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143/8",
+            "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143/17",
+            "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143/19",
+            "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a Python calendar SDK proposal, lead with a type checker reporting the error at the wrong call site, include one small fixture and motivate an SDK-level fix before proposing language changes.",
+          "urls": [
+            "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143"
+          ]
+        }
       }
     },
     {
@@ -129,6 +210,86 @@
         "source": "https://discuss.python.org/t/110095.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Short specialist title names lower bounds and contravariance without describing the underlying library task.",
+          "urls": [
+            "https://discuss.python.org/t/lower-bounds-contravariant-type/110095"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "States the author found no existing thread and immediately introduces a small inheritance example.",
+          "urls": [
+            "https://discuss.python.org/t/lower-bounds-contravariant-type/110095"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Example __mro__, typeshed reference, an argument about type precision, two proposed signatures and a feedback request.",
+          "urls": [
+            "https://discuss.python.org/t/lower-bounds-contravariant-type/110095"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Three code examples are placed around the typeshed link. No attached diagram or repository showpiece included.",
+          "urls": [
+            "https://discuss.python.org/t/lower-bounds-contravariant-type/110095"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks for issues with the early idea and supplies a source link near the first example.",
+          "urls": [
+            "https://discuss.python.org/t/lower-bounds-contravariant-type/110095"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Exploratory phrasing, strongly technical examples and explicit rough-suggestion framing.",
+          "urls": [
+            "https://discuss.python.org/t/lower-bounds-contravariant-type/110095"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “isaacbell”. Separately displayed name “Isaac Bell”. Public personal-name handle and separate display name. Says the need appeared in a library they are writing.",
+          "urls": [
+            "https://discuss.python.org/t/lower-bounds-contravariant-type/110095",
+            "https://discuss.python.org/t/lower-bounds-contravariant-type/110095.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Friday 2026-11-13 12:55:00.177 UTC. The earliest visible reply was Friday 2026-11-13 13:14:28.919 UTC (19m 29s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://discuss.python.org/t/lower-bounds-contravariant-type/110095",
+            "https://discuss.python.org/t/lower-bounds-contravariant-type/110095.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "NeilGirdhar opened with basedpython (#2); the author found its bound-range feature (#3). A reader suggested collecting real motivating cases (#4). Later replies diverged into slack variables, Self, and a documented typeshed change (#5–#9).",
+          "urls": [
+            "https://discuss.python.org/t/lower-bounds-contravariant-type/110095",
+            "https://discuss.python.org/t/lower-bounds-contravariant-type/110095/2",
+            "https://discuss.python.org/t/lower-bounds-contravariant-type/110095/3",
+            "https://discuss.python.org/t/lower-bounds-contravariant-type/110095/4",
+            "https://discuss.python.org/t/lower-bounds-contravariant-type/110095/5",
+            "https://discuss.python.org/t/lower-bounds-contravariant-type/110095/9",
+            "https://discuss.python.org/t/lower-bounds-contravariant-type/110095.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a type-heavy scheduling library, provide the actual consumer failure and checks in multiple currently supported type checkers. A narrowly worded question with verified output will clarify whether the limitation is internal.",
+          "urls": [
+            "https://discuss.python.org/t/lower-bounds-contravariant-type/110095"
+          ]
+        }
       }
     }
   ],

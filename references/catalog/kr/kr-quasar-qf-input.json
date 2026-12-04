@@ -85,7 +85,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "원문 구조화 시각과 목록 시각 대조"
+      "time_source": "원문 구조화 시각과 목록 시각 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "첫 자석축을 고민하며 다른 모델의 품질 이슈와 현재 키보드를 밝힌다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_input/views/425474"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "모델·풀배열·구매 시점을 질문한다. 원문 분류는 질문.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_input/views/425474"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "첫 자석축을 고민하며 다른 모델의 품질 이슈와 현재 키보드를 밝힌다. 사무 비중과 현재 배열, 품질 이슈에 대한 구매 위험을 명시했다. 사무 70% 조건으로 저소음 축과 구매 적기를 묻는다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_input/views/425474"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_input/views/425474"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "사무 70% 조건으로 저소음 축과 구매 적기를 묻는다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_input/views/425474"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "입력장치 약어 아래 실제 직장 조건을 붙인 존댓말.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_input/views/425474"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "프로필 아이콘과 공개 닉네임이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_input/views/425474"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-27 금요일 16:16:15 KST. 게시물 구조화 시각에서 확인했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_input/views/425474"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 8건, 열린 원문에서 읽을 수 있었던 댓글 9건. 시간상 첫 확인 독자 댓글(게시 후 8분 42초, 11월 27일 16:24:57 KST)은 저소음 사용자가 높은 본체와 팜레스트 필요를 지적. 첫 확인 글쓴이 댓글(게시 후 18분 45초, 11월 27일 16:35:00 KST)은 구매할 경우 팜레스트를 함께 검토하겠다고 답함. 이 화면의 들여쓰기 답글 5건.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_input/views/425474",
+            "https://quasarzone.com/bbs/qf_input/views/425474#comment425475cider",
+            "https://quasarzone.com/bbs/qf_input/views/425474#comment425476"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "저소음 키보드는 자리 환경을 고정하고 제품 높이와 녹음 자료를 보여 준다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_input/views/425474"
+          ]
+        }
+      }
     },
     {
       "url": "https://quasarzone.com/bbs/qf_input/views/425469",
@@ -105,7 +179,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "원문 구조화 시각과 목록 시각 대조"
+      "time_source": "원문 구조화 시각과 목록 시각 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "예산과 넘패드 필요, 기존 키의 불편을 차례로 적는다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_input/views/425469"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "통울림 없는 풀배열이라는 요구를 제시한다. 원문 분류는 질문.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_input/views/425469"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "예산과 넘패드 필요, 기존 키의 불편을 차례로 적는다. 풀배열과 가격대를 밝히고 튜닝 뒤 나타난 통울림을 해결하려는 질문이다. 타건감과 작은 소음의 결합을 만족하는 모델을 구한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_input/views/425469"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_input/views/425469"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "타건감과 작은 소음의 결합을 만족하는 모델을 구한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_input/views/425469"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "키보드 이름, 가격과 소음 어휘를 경어로 묶는다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_input/views/425469"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "프로필 아이콘과 공개 닉네임이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_input/views/425469"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-27 금요일 11:16:59 KST. 게시물 구조화 시각에서 확인했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_input/views/425469"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 2건, 열린 원문에서 읽을 수 있었던 댓글 3건. 시간상 첫 확인 독자 댓글(게시 후 2일 12시간, 11월 29일 23:56:40 KST)은 풀알루미늄 추천, 두 모델과 폴링 한계를 제시. 첫 확인 글쓴이 댓글(게시 후 2일 13시간, 11월 30일 00:20:37 KST)은 제안 모델 할인 구매 사실을 알려 줌. 이 화면의 들여쓰기 답글 1건.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_input/views/425469",
+            "https://quasarzone.com/bbs/qf_input/views/425469#comment425523cider",
+            "https://quasarzone.com/bbs/qf_input/views/425469#comment425524"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "장비 추천 도구는 소음·배열·키감·예산으로 첫 추천 이유를 드러낸다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_input/views/425469"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

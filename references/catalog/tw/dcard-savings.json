@@ -98,7 +98,83 @@
         "reactions": 43,
         "comments": 8
       },
-      "notes": "월과 서비스 이름이 명확하고 실행자가 혜택을 곧바로 찾기 쉽다. 현재 유효 코드로 재사용할 수 없다."
+      "notes": "월과 서비스 이름이 명확하고 실행자가 혜택을 곧바로 찾기 쉽다. 현재 유효 코드로 재사용할 수 없다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#情報 熊貓2026 1月優惠碼整理分享」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/260610345"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 금액·시간·제품 수치처럼 구체 단위를 붙인 설명로 연다. 초반에 독자가 먼저 알게 되는 것은 실사용 또는 시험이라는 전제, 해결하지 못한 제한다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/260610345"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 1개. 월과 서비스 이름이 명확하고 실행자가 혜택을 곧바로 찾기 쉽다. 현재 유효 코드로 재사용할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/260610345"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 직접 첨부된 이미지 표식이나 외부 미디어 링크를 확인하지 못했다. 댓글과 사이트 프로필 이미지는 세지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/260610345"
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/260610345"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/260610345"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "학교·학과 표기가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/260610345"
+          ],
+          "display_style": "학교·학과 표기"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/260610345"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "열람한 원문 범위에 번호와 내용이 함께 보이는 댓글이 없다. 관측 저장된 공개 답글수 8개. 작성자의 응답 여부와 순서를 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/260610345"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "대만 소매 혜택 도구라면 타지역 제외·종료 시점이 드러나는 표와 목록형 표현 중, 독자가 실제로 쓸 수 있는 할인행을 고르는 정확도를 비교한다. 위원회 승인·보드 현행 분류 확인 이후에만 게시 경로를 검토한다. 이 사례처럼 짧은 서술과 과업 단계형 중 한 가지 변수만 바꿔 같은 제품·독자에서 검증한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/260610345"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/savemoney/p/254296683",
@@ -113,7 +189,100 @@
       },
       "notes": "연말 편의점·식음료·생활용품 행사를 넓게 묶는다. 날짜와 범위가 달라 동일한 상품 관심군으로 보기 어렵다.",
       "published_site_time": "23/12/31 16:21",
-      "date_source_url": "https://www.dcard.tw/f/savemoney/p/254296683"
+      "date_source_url": "https://www.dcard.tw/f/savemoney/p/254296683",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#情報 新年快樂跨年優惠詳細統整！ 12/31-113/1/1 #小資冬季圖鑑」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254296683"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 금액·시간·제품 수치처럼 구체 단위를 붙인 설명로 연다. 이 확인 범위를 넘어 도입의 효과는 추정하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254296683"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 52개, 그중 눈에 띄는 제목·순서 표지 24개. 연말 편의점·식음료·생활용품 행사를 넓게 묶는다. 날짜와 범위가 달라 동일한 상품 관심군으로 보기 어렵다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254296683"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 49개를 확인했다. 도입 9개, 중반 25개, 후반 15개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254296683"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 9
+            },
+            {
+              "position": "중반",
+              "count": 25
+            },
+            {
+              "position": "후반",
+              "count": 15
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254296683"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체, 정중한 부탁 또는 감사다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254296683"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자와 라틴 문자의 혼용 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254296683"
+          ],
+          "display_style": "한자와 라틴 문자의 혼용 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 23/12/31 16:21 (달력 표기 기준 일요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254296683"
+          ],
+          "published_display": "23/12/31 16:21",
+          "utc_offset": null,
+          "calendar_weekday": "일요일"
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "열람한 원문 범위에 번호와 내용이 함께 보이는 댓글이 없다. 관측 저장된 공개 답글수 1개. 작성자의 응답 여부와 순서를 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254296683"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "대만 소매 혜택 도구라면 타지역 제외·종료 시점이 드러나는 표와 목록형 표현 중, 독자가 실제로 쓸 수 있는 할인행을 고르는 정확도를 비교한다. 위원회 승인·보드 현행 분류 확인 이후에만 게시 경로를 검토한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254296683"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/savemoney/p/254271333",
@@ -129,7 +298,96 @@
         "comments": 4
       },
       "notes": "금요일인 12월 29일이라는 짧은 사용 기간과 연말 마지막 근무일 장면을 제목에 붙이고 매장별 혜택을 사진과 함께 보여 준다.",
-      "metrics_source_freshness": "2 months ago"
+      "metrics_source_freshness": "2 months ago",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#情報 最後上班日-限定買一送一！ 12/29」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254271333"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "마지막 근무일의 하루짜리 행사를 제목에 날짜로 못 박고, 비영리 공유라는 고지와 시행 주체 확인 권유로 연다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254271333"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "기한과 게시 의도 → 편의점·품목별 행사 → 사진과 사용 조건 → 선택적으로 개인 채널을 둘러보라는 요청.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254271333"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "행사 사진은 각 매장·혜택 단락에 붙는다. 끝에 Dcard 개인 계정 또는 Instagram을 찾는 안내가 있었으나 현재 게시판 규칙과는 별개다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254271333"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 3
+            },
+            {
+              "position": "중반",
+              "count": 4
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254271333"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체, 정중한 부탁 또는 감사다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254271333"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "비라틴 문자와 이모지를 섞은 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254271333"
+          ],
+          "display_style": "비라틴 문자와 이모지를 섞은 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 23/12/28 14:05 (달력 표기 기준 목요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 2 months ago.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254271333"
+          ],
+          "published_display": "23/12/28 14:05",
+          "utc_offset": null,
+          "calendar_weekday": "목요일"
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "열람한 원문 범위에 번호와 내용이 함께 보이는 댓글이 없다. 관측 저장된 공개 답글수 4개. 작성자의 응답 여부와 순서를 확인할 수 없다. 관측 집계 댓글 네 건이 있었지만 해당 변환 화면에서 번호와 본문 전체를 확인하지 못해 초기 응답의 시각과 주제를 추정하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254271333"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "할인 검증 도구라면 대만 대상 날짜·매장·대상과 예외를 같은 화면에 배치한다. 하루 한정으로 제목을 좁힌 안과 할인율을 강조한 안에서 유효 할인 선택률을 비교한다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254271333"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/savemoney/p/254155190",
@@ -145,7 +403,105 @@
         "comments": 1
       },
       "notes": "편의점 주말 할인 정보를 사진과 함께 나눈다. 할인 요일과 종류를 빠르게 찾을 수 있으나 제목은 연말 같은 추가 맥락을 설정하지 않는다.",
-      "metrics_source_freshness": "today"
+      "metrics_source_freshness": "today",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#情報 超商週末優惠～～🎊」. 장르 태그로 읽기 목적을 표시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254155190"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "첫 편의점 명과 금요일부터 일요일까지의 기간을 곧바로 제시하고 행사 대상 품목 몇 종류를 나열한다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254155190"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "매장 명 → 주말 할인 기간 → 각 품목 묶음과 사진 → 플랫폼 내 관련 주제 팔로우 요청이 반복된다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254155190"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "자료는 체인별 설명에 붙은 이미지와 관련 행사 표지다. 할인을 시행하는 공식 원천의 현재 유효성은 별도 확인이 필요하다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254155190"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 2
+            },
+            {
+              "position": "중반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254155190"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254155190"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "학교·학과 표기가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254155190"
+          ],
+          "display_style": "학교·학과 표기"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 23/12/15 11:11 (달력 표기 기준 금요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 today.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254155190"
+          ],
+          "published_display": "23/12/15 11:11",
+          "utc_offset": null,
+          "calendar_weekday": "금요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 1건 중 가장 낮은 표시 번호 B1 12/17/23 09:44. 관측 저장된 공개 답글수 1개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. 보이는 B1은 12/17 오전 특정 커피가 쓰지 않고 향이 좋았다고 실사용을 보탰다. 판매 실적이나 쿠폰 적용 여부는 알 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254155190"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "12/17/23 09:44",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "절약 도구면 마지막에 서너 주제 따라가기 대신 조건 한 줄 우선 표시를 시험한다. 기간 만료 후 잘못된 행사 행을 고르는 횟수를 관찰한다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254155190"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/savemoney/p/254307499",
@@ -161,7 +517,96 @@
         "comments": 1
       },
       "notes": "스타벅스와 편의점의 커피 종류 할인 소식을 선택적으로 묶는다. 유통점 프로모션과 유사하지만 음료에 한정된 보조 사례다.",
-      "metrics_source_freshness": "3 months ago"
+      "metrics_source_freshness": "3 months ago",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#情報 星巴克. 超商咖啡優惠整理☕️」. 장르 태그로 읽기 목적을 표시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254307499"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 질문형·최근 사건·경험 표시·금액·시간·제품 수치처럼 구체 단위를 붙인 설명로 연다. 초반에 독자가 먼저 알게 되는 것은 구입·교체의 이유다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254307499"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 4개. 스타벅스와 편의점의 커피 종류 할인 소식을 선택적으로 묶는다. 유통점 프로모션과 유사하지만 음료에 한정된 보조 사례다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254307499"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 3개를 확인했다. 도입 1개, 중반 2개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254307499"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 1
+            },
+            {
+              "position": "중반",
+              "count": 2
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254307499"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254307499"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254307499"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 24/1/2 06:17 (달력 표기 기준 화요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 3 months ago.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254307499"
+          ],
+          "published_display": "24/1/2 06:17",
+          "utc_offset": null,
+          "calendar_weekday": "화요일"
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "열람한 원문 범위에 번호와 내용이 함께 보이는 댓글이 없다. 관측 저장된 공개 답글수 1개. 작성자의 응답 여부와 순서를 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254307499"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "대만 소매 혜택 도구라면 타지역 제외·종료 시점이 드러나는 표와 목록형 표현 중, 독자가 실제로 쓸 수 있는 할인행을 고르는 정확도를 비교한다. 위원회 승인·보드 현행 분류 확인 이후에만 게시 경로를 검토한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/savemoney/p/254307499"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

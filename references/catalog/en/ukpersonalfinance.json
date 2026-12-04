@@ -105,6 +105,81 @@
       "notes": "A narrow cash-access decision with exactly two options, clear purpose for the money and enough contribution context to distinguish emergency savings from investments. Replies debate different assumptions about flexibility and tax treatment.",
       "evidence": {
         "capture": "Public search rendering labelled crawled 3 months before the 2026-12-04 observation."
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "One household finance decision in the title, with the specific purpose of the money and two kinds of account.",
+          "urls": [
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w3mgrt/should_i_put_my_emergency_fund_in_a_cash_isa_or/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Opens with starting work as an FY1 doctor and the portion of savings earmarked for the emergency decision.",
+          "urls": [
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w3mgrt/should_i_put_my_emergency_fund_in_a_cash_isa_or/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Brief allocation context, planned payday deposits and amounts lead to the main recommendations request; parenthetical states an existing regular saver.",
+          "urls": [
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w3mgrt/should_i_put_my_emergency_fund_in_a_cash_isa_or/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "Text-only self post. No spreadsheet, screenshot, referral or link in the opener. A subreddit helper later posts relevant wiki links.",
+          "urls": [
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w3mgrt/should_i_put_my_emergency_fund_in_a_cash_isa_or/",
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w3mgrt.json?sort=old"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "One question at the end asks which account to choose. No product CTA or external link.",
+          "urls": [
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w3mgrt/should_i_put_my_emergency_fund_in_a_cash_isa_or/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Conversational first person and community-native labels such as FY1, S&S ISA and AER, without an introductory lecture.",
+          "urls": [
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w3mgrt/should_i_put_my_emergency_fund_in_a_cash_isa_or/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public pseudonymous label u/No_Tonight3317. The person presents a self-reported job stage in the post, without naming an employer or finance-provider role.",
+          "urls": [
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w3mgrt/should_i_put_my_emergency_fund_in_a_cash_isa_or/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Monday 2026-08-31 18:30:42 UTC (19:30:42 UK BST). First visible bot at 18:30:46 UTC (+4s) and earliest accessible human reply at 18:34:17 UTC (+3m35s); sorted public payload may omit inaccessible nodes.",
+          "urls": [
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w3mgrt/should_i_put_my_emergency_fund_in_a_cash_isa_or/",
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w3mgrt.json?sort=old"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "A subreddit helper came first with emergency-fund/savings wiki links. First visible human reply from Throwmeabone008 raised allowance/flexibility; the OP asked what income the allowance uses, and the commenter clarified. In the ranked render another branch discussed early-career savings and the author gave more context. These are reported commenter statements, not tax guidance.",
+          "urls": [
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w3mgrt/should_i_put_my_emergency_fund_in_a_cash_isa_or/",
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w3mgrt.json?sort=old"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For private research on a budget/reminder app, check whether a monthly-payday persona can separate pending saving decisions from confirmed transfers. Use corroborated reference material for rule explanations. This forum prohibits product promotion.",
+          "urls": [
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w3mgrt/should_i_put_my_emergency_fund_in_a_cash_isa_or/"
+          ]
+        }
       }
     },
     {
@@ -120,6 +195,81 @@
       "notes": "The question starts with a maturing ISA, then combines investment risk, goal-setting and credit-card rewards. Readers first have to separate the concepts before answering the various questions.",
       "evidence": {
         "capture": "Public search rendering labelled crawled 3 months before the 2026-12-04 observation."
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Broad ISA-versus-investment framing sets a savings goal without a deadline or use for the funds.",
+          "urls": [
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w132so/isas_vs_stocks_bonds_best_way_to_grow_my_savings/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Greeting and FAQ acknowledgement precede self-reported location, debt and a maturing account.",
+          "urls": [
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w132so/isas_vs_stocks_bonds_best_way_to_grow_my_savings/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Adds account balance/rate, experience, generic growth goal and possible risk, then opens a second credit-card reward question in the last paragraph.",
+          "urls": [
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w132so/isas_vs_stocks_bonds_best_way_to_grow_my_savings/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "Text-only self post with no assets or outbound links. Readers later point to the wiki and mentioned funds.",
+          "urls": [
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w132so/isas_vs_stocks_bonds_best_way_to_grow_my_savings/",
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w132so.json?sort=old"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks for investing advice, then separately asks about rewards cards. No actual product invitation or link.",
+          "urls": [
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w132so/isas_vs_stocks_bonds_best_way_to_grow_my_savings/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Candid novice language with informal questions and emphasis. Several decisions are bundled together.",
+          "urls": [
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w132so/isas_vs_stocks_bonds_best_way_to_grow_my_savings/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public pseudonymous label u/Chance-Pineapple-615. The author self-describes as a 22-year-old living in England and new to investing, without any finance-provider role.",
+          "urls": [
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w132so/isas_vs_stocks_bonds_best_way_to_grow_my_savings/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Friday 2026-08-28 21:14:58 UTC (22:14:58 UK BST) from public metadata. Earliest accessible reply from CoffeeandaTwix at 21:19:10 UTC (+4m12s).",
+          "urls": [
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w132so/isas_vs_stocks_bonds_best_way_to_grow_my_savings/",
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w132so.json?sort=old"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "CoffeeandaTwix first clarified the difference between a tax wrapper and an investment and suggested the wiki/flowchart. nivlark then asked for the savings purpose. Another branch compared fund tickers; the author replied in the savings-goal branch and AutoModerator appears later. A moderator-removed node is not used as evidence.",
+          "urls": [
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w132so/isas_vs_stocks_bonds_best_way_to_grow_my_savings/",
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w132so.json?sort=old"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a financial planning product, test one goal-first card with a maturing-account reminder. Keep credit rewards separate so participant suggestions map to one decision. Use the thread to learn terminology privately.",
+          "urls": [
+            "https://www.reddit.com/r/UKPersonalFinance/comments/1w132so/isas_vs_stocks_bonds_best_way_to_grow_my_savings/"
+          ]
+        }
       }
     }
   ],

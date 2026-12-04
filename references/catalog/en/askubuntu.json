@@ -115,6 +115,83 @@
         "origin": "Stack Exchange official API 2.3",
         "body_features": [],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Lists OS version, symptom and exact CPU/GPU so a relevant reader can recognize it quickly.",
+          "urls": [
+            "https://askubuntu.com/questions/1570867/intermittent-complete-system-freezes-on-kubuntu-26-10-amd-ryzen-7-7800x3d-rx"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Explicit support request about intermittent full freezes, with earlier log gathering and no known root cause.",
+          "urls": [
+            "https://askubuntu.com/questions/1570867/intermittent-complete-system-freezes-on-kubuntu-26-10-amd-ryzen-7-7800x3d-rx"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Configuration, observed symptoms, kernel A/B and USB troubleshooting sections lead into diagnostic scope.",
+          "urls": [
+            "https://askubuntu.com/questions/1570867/intermittent-complete-system-freezes-on-kubuntu-26-10-amd-ryzen-7-7800x3d-rx"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Structured sections and code/log evidence organize the support request; no product or demo gallery.",
+          "urls": [
+            "https://askubuntu.com/questions/1570867/intermittent-complete-system-freezes-on-kubuntu-26-10-amd-ryzen-7-7800x3d-rx"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "The opening asks which subsystem to investigate. The headings and diagnostics are validation context, not acquisition links.",
+          "urls": [
+            "https://askubuntu.com/questions/1570867/intermittent-complete-system-freezes-on-kubuntu-26-10-amd-ryzen-7-7800x3d-rx"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Formal troubleshooting and notes that a USB event might be unrelated.",
+          "urls": [
+            "https://askubuntu.com/questions/1570867/intermittent-complete-system-freezes-on-kubuntu-26-10-amd-ryzen-7-7800x3d-rx"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Ken Souza”. Public personal-name label. Describes operating/testing their own desktop, without vendor affiliation.",
+          "urls": [
+            "https://askubuntu.com/questions/1570867/intermittent-complete-system-freezes-on-kubuntu-26-10-amd-ryzen-7-7800x3d-rx",
+            "https://api.stackexchange.com/2.3/questions/1570867?site=askubuntu&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Wednesday 2026-11-11 16:36:45 UTC. Earliest accessible question comment at Thursday 2026-11-12 09:34:03 UTC (16h 57m 18s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://askubuntu.com/questions/1570867/intermittent-complete-system-freezes-on-kubuntu-26-10-amd-ryzen-7-7800x3d-rx",
+            "https://api.stackexchange.com/2.3/questions/1570867?site=askubuntu&filter=withbody",
+            "https://askubuntu.com/posts/comments/2771368"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "david first linked a possibly similar Kubuntu forum report (#2771368). The same author later posted recovery after disabling auto login (#1573037), without establishing why that helped.",
+          "urls": [
+            "https://askubuntu.com/questions/1570867/intermittent-complete-system-freezes-on-kubuntu-26-10-amd-ryzen-7-7800x3d-rx",
+            "https://askubuntu.com/posts/comments/2771368",
+            "https://askubuntu.com/questions/1570867/intermittent-complete-system-freezes-on-kubuntu-26-10-amd-ryzen-7-7800x3d-rx#1573037"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For desktop integration support, show symptom, exact environment and before/after steps. Label the confirmed workaround as a reported local result until the underlying cause is reproduced.",
+          "urls": [
+            "https://askubuntu.com/questions/1570867/intermittent-complete-system-freezes-on-kubuntu-26-10-amd-ryzen-7-7800x3d-rx"
+          ]
+        }
       }
     },
     {
@@ -143,6 +220,84 @@
           "preformatted block"
         ],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Leads with an apparent older-kernel success and target Samsung display, with the broken version detailed afterward.",
+          "urls": [
+            "https://askubuntu.com/questions/1570884/ubuntu-24-04-monitor-tv-from-samsung-works-fine-with-kernel-6-x-x-x"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Provides full uname-style version context then quotes the normal-mode “wrong screen resolution” symptom.",
+          "urls": [
+            "https://askubuntu.com/questions/1570884/ubuntu-24-04-monitor-tv-from-samsung-works-fine-with-kernel-6-x-x-x"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Successful recovery mode contrasts with failing normal boot, then monitor XML and graphics diagnostics, ending with an open question.",
+          "urls": [
+            "https://askubuntu.com/questions/1570884/ubuntu-24-04-monitor-tv-from-samsung-works-fine-with-kernel-6-x-x-x"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Two long code blocks expose monitor configuration and graphics info midway and near the end; no screen photo or video.",
+          "urls": [
+            "https://askubuntu.com/questions/1570884/ubuntu-24-04-monitor-tv-from-samsung-works-fine-with-kernel-6-x-x-x"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Ends simply asking for ideas. No install prompt or outbound link in the question.",
+          "urls": [
+            "https://askubuntu.com/questions/1570884/ubuntu-24-04-monitor-tv-from-samsung-works-fine-with-kernel-6-x-x-x"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Informal field report with accurate quoted UI symptom, but interprets the prior runtime without an initial graphics-driver explanation.",
+          "urls": [
+            "https://askubuntu.com/questions/1570884/ubuntu-24-04-monitor-tv-from-samsung-works-fine-with-kernel-6-x-x-x"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “borstelpankow”. Single-token public display. Speaks as the operator of the system.",
+          "urls": [
+            "https://askubuntu.com/questions/1570884/ubuntu-24-04-monitor-tv-from-samsung-works-fine-with-kernel-6-x-x-x",
+            "https://api.stackexchange.com/2.3/questions/1570884?site=askubuntu&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Thursday 2026-11-12 12:24:16 UTC. Earliest accessible question comment at Thursday 2026-11-12 15:15:42 UTC (2h 51m 26s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://askubuntu.com/questions/1570884/ubuntu-24-04-monitor-tv-from-samsung-works-fine-with-kernel-6-x-x-x",
+            "https://api.stackexchange.com/2.3/questions/1570884?site=askubuntu&filter=withbody",
+            "https://askubuntu.com/posts/comments/2771384"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "ChanganAuto first noted the driver was missing in the supplied listing (#2771384). OP reported a firmware downgrade restored operation (#2771385) and clarified the original listing came from recovery mode (#2771386). These are comments, with no public answer.",
+          "urls": [
+            "https://askubuntu.com/questions/1570884/ubuntu-24-04-monitor-tv-from-samsung-works-fine-with-kernel-6-x-x-x",
+            "https://askubuntu.com/posts/comments/2771384",
+            "https://askubuntu.com/posts/comments/2771385",
+            "https://askubuntu.com/posts/comments/2771386"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For screen-dependent calendar exports, record device, rendering mode and expected view, then avoid blending recovery-mode diagnostics with normal-mode observations in one screenshot.",
+          "urls": [
+            "https://askubuntu.com/questions/1570884/ubuntu-24-04-monitor-tv-from-samsung-works-fine-with-kernel-6-x-x-x"
+          ]
+        }
       }
     }
   ],

@@ -82,7 +82,80 @@
       "group": "high",
       "format": "기술 구현·경험 기사",
       "observed_on": "2026-12-04",
-      "notes": "기존 도구를 조합한 프로토타입에서 OSS를 분리한 이유와 어댑터 구조를 설명하고 저장소를 제공한다."
+      "notes": "기존 도구를 조합한 프로토타입에서 OSS를 분리한 이유와 어댑터 구조를 설명하고 저장소를 제공한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "추상 기술명인 오케스트레이터를 프로젝트 이름과 OSS 공개 사실에 연결한다.",
+          "urls": [
+            "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "첫 안내 상자에서 반복 작업 어디를 잇고 어느 판단을 사람에게 보내는지 세 요점과 저장소를 바로 제시한다.",
+          "urls": [
+            "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "작은 팀 도구의 필요 → 기존 프로토타입 → 두 설계 개념 → 어댑터 연결 구조 → 작업 실행과 운영 증거 → 릴리스 범위와 자료.",
+          "urls": [
+            "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "앞쪽 여러 구조 캡처와 Mermaid로 기존·새 흐름을 보여 주고, 뒤에 리포·코드·일부 계약 예를 링크·임베드로 붙인다.",
+          "urls": [
+            "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "첫 요약 바로 다음 GitHub OSS. 후반에는 설치 문서·실환경 기록·마일스톤 등의 링크로 확인할 일을 구분한다.",
+          "urls": [
+            "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "자율화의 목표와 실제 사람이 맡을 예외를 분명히 하는 담담한 엔지니어 평서체.",
+          "urls": [
+            "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 핸들 shimpeiws. 프로필에 OSS 엔지니어, 본문에 공개 프로젝트와 TTBC 도구 제작 관계를 밝혔다.",
+          "urls": [
+            "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-11-30 (월요일) 07:31:55 JST. UTC 2026-11-29 22:31:55. 원문 표기 또는 게시 메타데이터 2026-11-30T07:31:55.494000+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공개 Discussion과 함께 내려온 댓글 목록 및 댓글 수가 0이다. 첫 발언 시각, 답글·작성자 응답은 없었다.",
+          "urls": [
+            "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "업무 자동화 도구라면 사람의 승인이 필요한 곳과 실제 동작 로그를 첫 도식에 표시한다. 샘플 리뷰에서 구분이 맞는지 점검한다.",
+          "urls": [
+            "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46"
+          ]
+        }
+      }
     },
     {
       "url": "https://zenn.dev/hanakos/articles/775c523f8d681b",
@@ -96,7 +169,80 @@
       "group": "ordinary",
       "format": "기술 구현·경험 기사",
       "observed_on": "2026-12-04",
-      "notes": "개인 NAS에 저장한 여러 만화 파일을 읽는 앱을 만든 경위와 WebDAV 읽기·이미지 처리 선택을 설명하며 화면 영상을 연결한다."
+      "notes": "개인 NAS에 저장한 여러 만화 파일을 읽는 앱을 만든 경위와 WebDAV 읽기·이미지 처리 선택을 설명하며 화면 영상을 연결한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Rust·Tauri와 Windows 만화·WebDAV라는 독자의 실제 자리에서 기술과 용도를 동시에 좁힌다.",
+          "urls": [
+            "https://zenn.dev/hanakos/articles/775c523f8d681b"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "PC·NAS에 만화 파일이 쌓인 사용자가 읽으려는 문제와 OS·파일 형식을 소개한다.",
+          "urls": [
+            "https://zenn.dev/hanakos/articles/775c523f8d681b"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "제품·가격 조건 → 기술 스택 → 네 개의 구현 방법(원격 읽기, 일본어 파일명, 표시 품질, 내보내기) → 사용 대상 피드백.",
+          "urls": [
+            "https://zenn.dev/hanakos/articles/775c523f8d681b"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "초반 링크 묶음에서 짧은 영상 안내와 YouTube 임베드가 보인다. 이후 본문 기술 설명은 기능·형식과 텍스트로 뒷받침한다.",
+          "urls": [
+            "https://zenn.dev/hanakos/articles/775c523f8d681b"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "처음 공식 사이트·Microsoft Store·일본어 소개 영상. 말미에 사이트와 스토어를 반복하고 무료 버전을 시도해 달라고 요청한다.",
+          "urls": [
+            "https://zenn.dev/hanakos/articles/775c523f8d681b"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "열 수 있는 형식과 지원 조건을 수치로 구체화하고 독자의 로컬 사용 장면을 설명한다.",
+          "urls": [
+            "https://zenn.dev/hanakos/articles/775c523f8d681b"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "hanakos라는 로마자 핸들. Windows 앱의 개인 제작자임을 직접 밝혔고 유료 버전 조건을 별도로 공개한다.",
+          "urls": [
+            "https://zenn.dev/hanakos/articles/775c523f8d681b"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-01 (화요일) 08:43:06 JST. UTC 2026-11-30 23:43:06. 원문 표기 또는 게시 메타데이터 2026-12-01T08:43:06.414000+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://zenn.dev/hanakos/articles/775c523f8d681b"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공개 Discussion과 함께 내려온 댓글 목록 및 댓글 수가 0이다. 첫 발언 시각, 답글·작성자 응답은 없었다.",
+          "urls": [
+            "https://zenn.dev/hanakos/articles/775c523f8d681b"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "파일 앱이면 본인 데이터가 아닌 공개 예제를 사용해 일부만 가져오는 첫 열기와 전체 다운로드를 비교한다. 파일 열기 성공과 실제 전송량을 확인한다.",
+          "urls": [
+            "https://zenn.dev/hanakos/articles/775c523f8d681b"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

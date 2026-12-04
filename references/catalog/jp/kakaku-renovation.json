@@ -85,7 +85,82 @@
       "group": "high",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "사용 기간이 있는 자동 개폐 변좌에서 장기간 사용한 사람들에게 내구성과 고장 사례를 요청한다. 관측 주제 경로: 温水洗浄便座 > TOTO > アプリコット F4A TCF4744AK"
+      "notes": "사용 기간이 있는 자동 개폐 변좌에서 장기간 사용한 사람들에게 내구성과 고장 사례를 요청한다. 관측 주제 경로: 温水洗浄便座 > TOTO > アプリコット F4A TCF4744AK",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "매일 하는 변좌 개폐가 고장나는지를 직접 묻고 구체 모델은 게시판에서 알 수 있다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000042051/SortID=26558548/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "12년 전에 설치한 모델이 몇 년 지나 개폐부에서 금이 갔다는 실제 경과로 시작한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000042051/SortID=26558548/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "사용 기간과 고장 위치 → 현장과 커뮤니티에서 들은 사례 → 축 부근 추정 → 수리 반복과 후속 기종 개선 여부.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000042051/SortID=26558548/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "작성자 원문에 직접 첨부한 이미지나 동영상이 보이지 않는다. 본문의 텍스트 조건과 독자가 뒤에 올린 자료는 분리했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000042051/SortID=26558548/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "후속 모델에서 개선됐는지 실제 경험을 묻고 구매나 제품 링크 없다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000042051/SortID=26558548/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "연식과 고장 위치를 구체화하지만 강도에 대해서는 추정 어조.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000042051/SortID=26558548/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 カニヘンダックス♂와 スレ主 배지가 첫 게시물에 보인다. 기존 온수 변좌의 장기 사용자이자 자가 수리 경험자로 공개 발언했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000042051/SortID=26558548/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-09-26 (토요일) 08:04 JST. UTC 2026-09-25 23:04. 원문 표기 또는 게시 메타데이터 2026-09-26T08:04+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000042051/SortID=26558548/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 원문 페이지의 답글 16건. 첫 표시 답글 09월 26일 09:55 JST (게시 후 1시간 51분). 첫 스레드 작성자 후속 09월 26일 10:15 JST. 초기 독자가 덮개 사용 여부를 묻자 작성자는 덮개가 없고 어떻게 보강했는지 설명했다. 이어 다른 제조사로 전환할 때 기존 부품을 유지하는 조건과 리모컨 선택을 다뤘다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000042051/SortID=26558548/",
+            "https://bbs.kakaku.com/bbs/J0000042051/SortID=26558548/#26558609",
+            "https://bbs.kakaku.com/bbs/J0000042051/SortID=26558548/#26558616"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "설비 제품의 자사 페이지에 고장 부품과 교체 가능한 범위를 실제 사진으로 그린다. 기존 부품을 유지할 수 있는지 사전 문의에서 정확히 분류한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000042051/SortID=26558548/"
+          ]
+        }
+      }
     },
     {
       "url": "https://bbs.kakaku.com/bbs/J0000048052/SortID=26547733/",
@@ -98,7 +173,82 @@
       "group": "ordinary",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "다른 제품의 순간식 계열을 비교하면서 내구성을 묻는 글이다. 관측 주제 경로: 温水洗浄便座 > TOTO > SS1 TCF6624"
+      "notes": "다른 제품의 순간식 계열을 비교하면서 내구성을 묻는 글이다. 관측 주제 경로: 温水洗浄便座 > TOTO > SS1 TCF6624",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "瞬間式의 수명이라는 일반 질문으로 집에서 실제로 쓰는 이들의 장기 경험을 요청한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000048052/SortID=26547733/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "다른 오디오 게시판에서 도움 받은 인사 후 변좌를 새로 고르는 맥락을 제공한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000048052/SortID=26547733/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "이전 게시판에 대한 인사 → 보유 기기와 새 방식 검토 → 순간식이 오래 가는지 사용자 사례 요청.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000048052/SortID=26547733/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "작성자 원문에 직접 첨부한 이미지나 동영상이 보이지 않는다. 본문의 텍스트 조건과 독자가 뒤에 올린 자료는 분리했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000048052/SortID=26547733/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "실제 수명·사용 빈도 답변을 구하고 제품 이동 링크는 없다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000048052/SortID=26547733/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "게시판 친분을 인사로 언급한 뒤 장비 경험을 예의 있게 묻는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000048052/SortID=26547733/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 軽いカメラが良い와 スレ主 배지가 첫 게시물에 보인다. 다른 취미 분류 경험을 밝히는 구매자이며 판매 업체 소속은 없다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000048052/SortID=26547733/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-09-07 (월요일) 20:59 JST. UTC 2026-09-07 11:59. 원문 표기 또는 게시 메타데이터 2026-09-07T20:59+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000048052/SortID=26547733/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 원문 페이지의 답글 3건. 첫 표시 답글 09월 07일 21:33 JST (게시 후 34분). 첫 스레드 작성자 후속 09월 08일 20:49 JST. 두 이용자가 개별 장비의 장기 사용 사례를 줬다. 작성자가 다음 날 저빈도 사용도 수명에 영향을 줄지 생각하고 답변에 감사를 표했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000048052/SortID=26547733/",
+            "https://bbs.kakaku.com/bbs/J0000048052/SortID=26547733/#26547764",
+            "https://bbs.kakaku.com/bbs/J0000048052/SortID=26547733/#26548261"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "유지보수 앱이라면 소유 기간뿐 아니라 사용 빈도와 부품 교체 기록을 서로 다른 입력으로 받는다. 실제로 어느 원인 분류가 선택되는지 본다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/J0000048052/SortID=26547733/"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

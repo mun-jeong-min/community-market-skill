@@ -85,7 +85,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "원문 구조화 시각과 목록 시각 대조"
+      "time_source": "원문 구조화 시각과 목록 시각 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "설치 직후 사진에서 팬이 빠르게 도는 것과 소음을 지적한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_cool/views/490032"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "쿨러 소음의 문제를 짧은 제목으로 연다. 원문 분류는 질문.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_cool/views/490032"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "설치 직후 사진에서 팬이 빠르게 도는 것과 소음을 지적한다. 팬 소음을 RPM과 헤더 연결, 실제 스크린샷에 연결했다. 조정 뒤에도 남은 문제를 제시한다. 부팅 후 지속 여부와 라디에이터 팬·펌프 연결 포트를 밝혀 원인을 묻는다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_cool/views/490032"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 3개. 화면 사진을 본문에서 참조한다. 팬 속도 증상에 대한 근거로 배치한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_cool/views/490032"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "부팅 후 지속 여부와 라디에이터 팬·펌프 연결 포트를 밝혀 원인을 묻는다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_cool/views/490032"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "설치자 일인칭 경어와 팬 헤더 약어를 사용한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_cool/views/490032"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "프로필 아이콘과 공개 닉네임이 보이며 영문형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_cool/views/490032"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-04 금요일 08:30:10 KST. 게시물 구조화 시각에서 확인했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_cool/views/490032"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 18건, 열린 원문에서 읽을 수 있었던 댓글 18건. 시간상 첫 확인 독자 댓글(게시 후 7분 28초, 12월 04일 08:37:38 KST)은 BIOS에서 팬 설정을 바꾸라는 제안. 첫 확인 글쓴이 댓글(게시 후 14분 16초, 12월 04일 08:44:26 KST)은 현재 BIOS 상태와 해당 값을 어떻게 바꾸는지 되묻는다. 이 화면의 들여쓰기 답글 15건.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_cool/views/490032",
+            "https://quasarzone.com/bbs/qf_cool/views/490032#comment490033",
+            "https://quasarzone.com/bbs/qf_cool/views/490032#comment490035"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "냉각 제품은 연결 도표와 부팅 1분 뒤 소음을 같은 화면에 보여 준다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_cool/views/490032"
+          ]
+        }
+      }
     },
     {
       "url": "https://quasarzone.com/bbs/qf_cool/views/490028",
@@ -105,7 +179,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "원문 구조화 시각과 목록 시각 대조"
+      "time_source": "원문 구조화 시각과 목록 시각 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "아이들 온도와 영상 재생만으로 튀는 수치를 대조한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_cool/views/490028"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "수냉 펌프 고장을 추정하고 경험을 묻는다. 원문 분류는 질문.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_cool/views/490028"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "아이들 온도와 영상 재생만으로 튀는 수치를 대조한다. 유휴·영상·부하 온도와 써멀 재도포 후 상태를 적은 수냉 고장 판별 질문이다. 써멀 재도포·호스 진동 뒤 사용 모델을 알려 준다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_cool/views/490028"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 1개.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_cool/views/490028"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "써멀 재도포·호스 진동 뒤 사용 모델을 알려 준다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_cool/views/490028"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "증상·측정·실험을 순서대로 쓴 존댓말.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_cool/views/490028"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "프로필 아이콘과 공개 닉네임이 보이며 user 표기와 숫자 조합다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_cool/views/490028"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-04 금요일 07:23:28 KST. 게시물 구조화 시각에서 확인했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_cool/views/490028"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 3건, 열린 원문에서 읽을 수 있었던 댓글 4건. 시간상 첫 확인 독자 댓글(게시 후 52분 22초, 12월 04일 08:15:50 KST)은 AS가 끝날 무렵 비슷한 펌프 증상을 겪었다고 답함. 첫 확인 글쓴이 댓글(게시 후 2시간 34분, 12월 04일 09:58:14 KST)은 임시 공랭과 AS 처리 계획을 밝힘. 이 화면의 들여쓰기 답글 2건.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_cool/views/490028",
+            "https://quasarzone.com/bbs/qf_cool/views/490028#comment490031cider",
+            "https://quasarzone.com/bbs/qf_cool/views/490028#comment490055"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "센서 제품은 정상 여부를 판단하는 세 가지 재현 조건을 고정한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_cool/views/490028"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

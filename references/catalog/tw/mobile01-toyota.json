@@ -88,7 +88,144 @@
       "metrics": {
         "replies": 49
       },
-      "notes": "SUV 대신 세단을 다시 고려하게 된 계기를 자신의 시승·구매 관심에 붙여 해석한다."
+      "notes": "SUV 대신 세단을 다시 고려하게 된 계기를 자신의 시승·구매 관심에 붙여 해석한다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「看完CAMRY突然覺得房車才是享受」. 본문의 주제를 제목에서 직접 명시한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=264&t=7313796"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "주변에서 SUV를 선택하는 사람이 많아 처음에는 본인도 그 편이었지만 캠리 시승·관심 뒤 세단의 일상을 떠올렸다고 시작한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=264&t=7313796"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "시장 경향 → 평소 싣는 짐과 운전 시야 → 덜 필요할 수 있는 SUV 조건 → 세단으로 돌아온 운전자 의견.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=264&t=7313796"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 직접 첨부된 이미지 표식이나 외부 미디어 링크를 확인하지 못했다. 댓글과 사이트 프로필 이미지는 세지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=264&t=7313796"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 후반에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=264&t=7313796"
+          ],
+          "text_request_positions": [
+            "후반"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=264&t=7313796"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자와 라틴 문자의 혼용 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=264&t=7313796"
+          ],
+          "display_style": "한자와 라틴 문자의 혼용 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-06 15:53 (달력 표기 기준 금요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=264&t=7313796"
+          ],
+          "published_display": "2026-11-06 15:53",
+          "utc_offset": null,
+          "calendar_weekday": "금요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 8건 중 가장 낮은 표시 번호 #2 2026-11-06 16:13. 화면 시계 기준 발행 후 20분이다. 관측 저장된 공개 답글수 49개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 비교 조건과 결과·외관·사진 인상·추가 설명 질문·개인 사용 조건의 사례다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. #2가 대형 짐 배송을, #3은 대형 세단의 승차감과 주차, #4는 자녀 수에 따른 7인승 필요를 언급했다. 여러 차종을 함께 소유한 사례와 단일 선호를 분리한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=264&t=7313796"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-06 16:13",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "개인 사용 조건의 사례",
+                "대안·다음 행동 제안"
+              ],
+              "elapsed_display_minutes": 20
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-06 16:20",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "비교 조건과 결과"
+              ],
+              "elapsed_display_minutes": 27
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-11-06 17:00",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "비교 조건과 결과"
+              ],
+              "elapsed_display_minutes": 67
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-11-06 17:06",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 73
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-11-06 17:07",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 74
+            },
+            {
+              "display_id": "#7",
+              "site_display_time": "2026-11-06 17:39",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "외관·사진 인상"
+              ],
+              "elapsed_display_minutes": 106
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "차량 비교 제품이면 평소 승차 인원과 짐을 같은 카드에 넣고 SUV·세단 이름을 가린 시나리오로 확인한다. 실제 선택에 미친 조건을 소규모 패널에서 묻는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=264&t=7313796"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=264&t=7317720",
@@ -101,7 +238,160 @@
       "metrics": {
         "replies": 26
       },
-      "notes": "특정 신차의 실차 관찰과 평가를 중심으로 토론을 연다. 광범위 차급 선택의 질문과 범위 차가 있다."
+      "notes": "특정 신차의 실차 관찰과 평가를 중심으로 토론을 연다. 광범위 차급 선택의 질문과 범위 차가 있다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「Crown Sport 實車試乘，真的有帥！」. 본문의 주제를 제목에서 직접 명시한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=264&t=7317720"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "온라인에서 본 외관보다 실제 차량의 낮은 자세가 더 인상적이었다며, 실차를 본 계기부터 설명한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=264&t=7317720"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "사진과 실차 외형 → 탑승·교통 환경 → 실내 공간과 스타일 감상 → 같은 예산의 일반 SUV와 비교 질문.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=264&t=7317720"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 9개를 확인했다. 도입 5개, 중반 3개, 후반 1개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=264&t=7317720"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 5
+            },
+            {
+              "position": "중반",
+              "count": 3
+            },
+            {
+              "position": "후반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 중반에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=264&t=7317720"
+          ],
+          "text_request_positions": [
+            "중반"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=264&t=7317720"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=264&t=7317720"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-21 21:02 (달력 표기 기준 토요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=264&t=7317720"
+          ],
+          "published_display": "2026-11-21 21:02",
+          "utc_offset": null,
+          "calendar_weekday": "토요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 8건 중 가장 낮은 표시 번호 #2 2026-11-21 21:52. 화면 시계 기준 발행 후 50분이다. 관측 저장된 공개 답글수 26개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 외관·사진 인상·가격·비용·추가 설명 질문·개인 사용 조건의 사례다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. 초기 응답은 낮은 뒤태의 인상, 1·2인 출퇴근 쓰임, 차를 볼 때 기분의 가치로 모였다. 7인승 가족 기준과 그대로 비교하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=264&t=7317720"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-21 21:52",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "외관·사진 인상",
+                "개인 사용 조건의 사례",
+                "직무·일정·처우"
+              ],
+              "elapsed_display_minutes": 50
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-21 22:23",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "외관·사진 인상"
+              ],
+              "elapsed_display_minutes": 81
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-11-21 23:41",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 159
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-11-21 23:42",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 160
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-11-21 23:47",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ],
+              "elapsed_display_minutes": 165
+            },
+            {
+              "display_id": "#7",
+              "site_display_time": "2026-11-22 1:20",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "외관·사진 인상",
+                "가격·비용",
+                "공감·감사"
+              ],
+              "elapsed_display_minutes": 258
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "시승 도구면 뒷좌석도 쓰는 상황과 혼자 주로 타는 상황을 먼저 고르게 한다. 한 곳에서 촬영한 두 자사 차량 예시로 공간 적합도를 평가한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=264&t=7317720"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

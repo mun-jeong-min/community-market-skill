@@ -85,7 +85,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "원문 구조화 시각과 목록 시각 대조"
+      "time_source": "원문 구조화 시각과 목록 시각 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "필요 파일은 외장 드라이브로 이동하고 기존 SSD를 재사용할 계획을 밝힌다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_storage/views/408762"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "기존 SSD를 새 PC에서 다시 쓰는 상황을 제목에 풀어 쓴다. 원문 분류는 질문.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_storage/views/408762"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "필요 파일은 외장 드라이브로 이동하고 기존 SSD를 재사용할 계획을 밝힌다. 기존 디스크의 백업·초기화·새 PC 장착 순서를 풀어 누구나 적용할 수 있는 절차를 묻는다. 초기화 후 새 PC로 옮기는 정확한 절차를 요청한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_storage/views/408762"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_storage/views/408762"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "초기화 후 새 PC로 옮기는 정확한 절차를 요청한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_storage/views/408762"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "순서를 꼼꼼하게 따지는 존댓말.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_storage/views/408762"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "프로필 아이콘과 공개 닉네임이 보이며 user 표기와 숫자 조합다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_storage/views/408762"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-30 월요일 02:29:33 KST. 게시물 구조화 시각에서 확인했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_storage/views/408762"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 16건, 열린 원문에서 읽을 수 있었던 댓글 17건. 시간상 첫 확인 독자 댓글(게시 후 39분 57초, 11월 30일 03:09:30 KST)은 초기화 후에도 사용 이력을 통한 마모가 남는다고 언급. 첫 확인 글쓴이 댓글(게시 후 10시간 1분, 11월 30일 12:30:34 KST)은 이전 PC와 새 PC에서 할 단계를 나눠도 되는지 질문. 이 화면의 들여쓰기 답글 11건.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_storage/views/408762",
+            "https://quasarzone.com/bbs/qf_storage/views/408762#comment408763",
+            "https://quasarzone.com/bbs/qf_storage/views/408762#comment408773"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "백업 제품은 실제 디스크 변경 없이 테스트 데이터 복구와 검증을 시연한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_storage/views/408762"
+          ]
+        }
+      }
     },
     {
       "url": "https://quasarzone.com/bbs/qf_storage/views/408830",
@@ -105,7 +179,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "원문 구조화 시각과 목록 시각 대조"
+      "time_source": "원문 구조화 시각과 목록 시각 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "업데이트 뒤 장치 이름과 속도가 바뀐 증상을 설명한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_storage/views/408830"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "보증이 지난 외장 SSD의 유상 수리를 묻는다. 원문 분류는 질문.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_storage/views/408830"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "업데이트 뒤 장치 이름과 속도가 바뀐 증상을 설명한다. 펌웨어 후 장치명과 속도가 달라진 특정 외장 SSD의 유상 지원 가능성을 묻는다. 같은 펌웨어를 복구하거나 유상 지원받을 수 있는지 구한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_storage/views/408830"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_storage/views/408830"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "같은 펌웨어를 복구하거나 유상 지원받을 수 있는지 구한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_storage/views/408830"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "서비스 가능성에 아쉬움을 표현하며 기술 이름을 쓴다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_storage/views/408830"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "프로필 아이콘과 공개 닉네임이 보이며 문자·숫자 또는 기호가 섞인 표시다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_storage/views/408830"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-01 화요일 20:59:54 KST. 게시물 구조화 시각에서 확인했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_storage/views/408830"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 4건, 열린 원문에서 읽을 수 있었던 댓글 5건. 시간상 첫 확인 독자 댓글(게시 후 36분 56초, 12월 01일 21:36:50 KST)은 보증이 지난 모델은 조치가 어렵다는 개인 경험. 열람 범위에서 글쓴이 답글이 확인되지 않았다. 이 화면의 들여쓰기 답글 0건.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_storage/views/408830",
+            "https://quasarzone.com/bbs/qf_storage/views/408830#comment408831"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "스토리지 제품은 공식 지원 경로, 펌웨어 버전과 재현 증상을 같은 카드에서 확인할 수 있게 한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_storage/views/408830"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

@@ -104,7 +104,142 @@
         "reactions": 78,
         "comments": 21
       },
-      "notes": "부모와 첫 도쿄 여행이라는 목적을 표지에서 드러내며 사진과 일정으로 보강한다."
+      "notes": "부모와 첫 도쿄 여행이라는 목적을 표지에서 드러내며 사진과 일정으로 보강한다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「第一次帶爸媽的東京自由行🇯🇵」. 본문의 주제를 제목에서 직접 명시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/260622765"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭·질문형·최근 사건·경험 표시로 연다. 초반에 독자가 먼저 알게 되는 것은 실사용 또는 시험이라는 전제, 함께 쓰는 생활 맥락, 동선 또는 시기 범위다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/260622765"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 5개. 부모와 첫 도쿄 여행이라는 목적을 표지에서 드러내며 사진과 일정으로 보강한다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/260622765"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 12개를 확인했다. 도입 4개, 중반 5개, 후반 3개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/260622765"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 4
+            },
+            {
+              "position": "중반",
+              "count": 5
+            },
+            {
+              "position": "후반",
+              "count": 3
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/260622765"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/260622765"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "학교·학과 표기가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/260622765"
+          ],
+          "display_style": "학교·학과 표기"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/260622765"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 12건 중 가장 낮은 표시 번호 B1 1/7 13:27. 관측 저장된 공개 답글수 21개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문·외관·사진 인상·가격·비용·개인 사용 조건의 사례다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/260622765"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "1/7 13:27",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "외관·사진 인상"
+              ]
+            },
+            {
+              "display_id": "B2",
+              "site_display_time": "1/7 14:17",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B3",
+              "site_display_time": "1/7 16:03",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B4",
+              "site_display_time": "1/7 16:20",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ]
+            },
+            {
+              "display_id": "B5",
+              "site_display_time": "1/7 17:54",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B6",
+              "site_display_time": "1/7 18:12",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ]
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "여행 플래너라면 ‘帶爸媽也能不趕車’ 조건의 동일 도쿄 동선에서 휴식 장소가 표시된 안과 단순 위치 순서안을 비교한다. 패널의 예상 보행거리·시간 계획 오류를 잰다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/260622765"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/japan_travel/p/262036386",
@@ -116,7 +251,119 @@
       "metrics": {
         "views_lower_bound": 10000
       },
-      "notes": "도쿄 인근 목적지와 어머니의 만족도를 여행 흐름에 넣는다. 읽을 수 있었던 화면에서는 조회 구간 외의 집계가 확인되지 않았다."
+      "notes": "도쿄 인근 목적지와 어머니의 만족도를 여행 흐름에 넣는다. 읽을 수 있었던 화면에서는 조회 구간 외의 집계가 확인되지 않았다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「行程分享 東京周邊自由行（長輩篇）」. 괄호/구분 기호로 보충 조건을 덧붙인다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/262036386"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 제목 다음에 본문이 이어진다. 초반에 독자가 먼저 알게 되는 것은 실사용 또는 시험이라는 전제, 함께 쓰는 생활 맥락, 동선 또는 시기 범위다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/262036386"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 77개, 그중 눈에 띄는 제목·순서 표지 1개. 도쿄 인근 목적지와 어머니의 만족도를 여행 흐름에 넣는다. 읽을 수 있었던 화면에서는 조회 구간 외의 집계가 확인되지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/262036386"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 48개를 확인했다. 도입 8개, 중반 20개, 후반 20개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/262036386"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 8
+            },
+            {
+              "position": "중반",
+              "count": 20
+            },
+            {
+              "position": "후반",
+              "count": 20
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 도입·중반에 보인다. 관찰한 본문 외부 링크 표시 1개 호스트가 도입에 있다(megapx-assets.dcard.tw). 구매·가입 등의 최종 역할은 링크 실제 대상 별도 확인이 필요하다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/262036386"
+          ],
+          "text_request_positions": [
+            "도입",
+            "중반"
+          ],
+          "external_domains": [
+            {
+              "domain": "megapx-assets.dcard.tw",
+              "position": "도입"
+            }
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체, 정중한 부탁 또는 감사다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/262036386"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "학교·학과 표기가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/262036386"
+          ],
+          "display_style": "학교·학과 표기"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/262036386"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 1건 중 가장 낮은 표시 번호 B1 8/27 18:20.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문·공감·감사다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/262036386"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "8/27 18:20",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "공감·감사"
+              ]
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "여행 플래너라면 ‘帶爸媽也能不趕車’ 조건의 동일 도쿄 동선에서 휴식 장소가 표시된 안과 단순 위치 순서안을 비교한다. 패널의 예상 보행거리·시간 계획 오류를 잰다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/262036386"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/japan_travel/p/255196673",
@@ -132,7 +379,153 @@
         "comments": 20
       },
       "notes": "친척들과 이동한 도쿄 여행을 동행 관계와 이동 중 해결한 상황의 사진으로 이야기한다.",
-      "metrics_source_freshness": "6 days ago"
+      "metrics_source_freshness": "6 days ago",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「2024/3東京之想不開帶阿姨們出門」. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/255196673"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "혼자 갔던 도쿄 여행에서 가족이 합류한 계기와 함께 데려가게 된 5일의 사정을 말한다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/255196673"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "동행이 결정된 가족 이야기 → 일자별 교통·맛집·풍경 → 예상과 다른 일정 → 휴식·식사·화장실을 포함한 가족 여행 교훈으로 닫는다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/255196673"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "직접 여행 중 촬영했다고 서술한 사진이 장소·이동 순서와 같이 나온다. 댓글에서 교통편 촬영 예절과 제3자 얼굴을 문제 삼았다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/255196673"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 20
+            },
+            {
+              "position": "중반",
+              "count": 28
+            },
+            {
+              "position": "후반",
+              "count": 23
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 후반에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/255196673"
+          ],
+          "text_request_positions": [
+            "후반"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체, 정중한 부탁 또는 감사다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/255196673"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/255196673"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 24/4/7 14:59 (달력 표기 기준 일요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 6 days ago.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/255196673"
+          ],
+          "published_display": "24/4/7 14:59",
+          "utc_offset": null,
+          "calendar_weekday": "일요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 8건 중 가장 낮은 표시 번호 B1 4/7/24 22:47. 관측 저장된 공개 답글수 20개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문·가격·비용·문제·반례 보고·개인 사용 조건의 사례다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. B1은 4/7 22:47에 열차 내부 촬영과 타인 프라이버시를 지적했다. B2는 풍경, B3는 동행 가족의 세부를 물었다. 원글 작성자와 동일한 표기를 명확히 확인한 댓글만 OP로 분류한다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/255196673"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "4/7/24 22:47",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "문제·반례 보고"
+              ]
+            },
+            {
+              "display_id": "B2",
+              "site_display_time": "4/9/24 05:45",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "개인 사용 조건의 사례"
+              ]
+            },
+            {
+              "display_id": "B3",
+              "site_display_time": "4/9/24 23:42",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ]
+            },
+            {
+              "display_id": "B4",
+              "site_display_time": "4/10/24 09:52",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B5",
+              "site_display_time": "4/10/24 11:09",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ]
+            },
+            {
+              "display_id": "B6",
+              "site_display_time": "4/10/24 15:29",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ]
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "여행 일정 제품이면 가족 연령 대신 보행거리, 좌석, 정기 식사처럼 필요를 표현한다. 허가된 자체 여행 이미지와 쉬어 갈 시점을 표시한 지도 초안의 계획 오류 수를 비교한다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/255196673"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/japan_travel/p/254992892",
@@ -148,7 +541,114 @@
         "comments": 8
       },
       "notes": "가족 여행의 도쿄와 가와구치코 이동, 일정 및 준비 사항을 나누어 주는 계획 회고다.",
-      "metrics_source_freshness": "yesterday"
+      "metrics_source_freshness": "yesterday",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「東京＆河口湖過年自由行分享（行程簡述&行前準備）」. 괄호/구분 기호로 보충 조건을 덧붙인다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/254992892"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "오랫동안 출국하지 못했고 부모님이 도쿄에 처음 간다는 이유로 설날 목적지를 결정했다고 시작한다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/254992892"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "여행지 선정 → 항공·숙소·일정 → 여행 전 놓치기 쉬운 사항 → 날씨·환승·결제 앱 목록을 만든다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/254992892"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "공개 사진과 일자별 일정을 같이 제공한다. 특정 앱 설명은 당시의 실제 방문 정보를 안내하는 것이므로 지금도 지원되는지 별도 확인해야 한다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/254992892"
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/254992892"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/254992892"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "학교·학과 표기가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/254992892"
+          ],
+          "display_style": "학교·학과 표기"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 24/3/17 02:50 (달력 표기 기준 일요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 yesterday.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/254992892",
+            "https://www.dcard.tw/f/japan_travel/p/254992892/b/3"
+          ],
+          "published_display": "24/3/17 02:50",
+          "utc_offset": null,
+          "calendar_weekday": "일요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 3건 중 가장 낮은 표시 번호 B1 3/17/24 12:07. 관측 저장된 공개 답글수 8개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 가격·비용·추가 설명 질문·대안·다음 행동 제안다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. B1은 모바일 결제 적용처, B2는 일본 입국 양식, B3는 명절 항공료를 묻거나 반박했다. 원글 날짜와 댓글의 시간대가 달라질 수 있어 분 단위 경과는 계산하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/254992892"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "3/17/24 12:07",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "대안·다음 행동 제안"
+              ]
+            },
+            {
+              "display_id": "B2",
+              "site_display_time": "3/17/24 20:58",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ]
+            },
+            {
+              "display_id": "B3",
+              "site_display_time": "3/18/24 01:43",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "가격·비용"
+              ]
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "여행 플래너의 가족 안내에는 해당 지역의 결제·입국 규정·교통 정보를 확인일과 함께 넣는다. 유효한 안내를 선택하는지를 패널에서 테스트한다.",
+          "urls": [
+            "https://www.dcard.tw/f/japan_travel/p/254992892"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

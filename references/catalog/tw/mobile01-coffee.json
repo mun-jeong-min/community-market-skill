@@ -102,7 +102,143 @@
       "metrics": {
         "replies": 20
       },
-      "notes": "칼날 크기와 저렴한 가격으로 독자 선택점이 분명하다. 최종 반응의 출판 유지 기간은 다른 샘플보다 길다."
+      "notes": "칼날 크기와 저렴한 가격으로 독자 선택점이 분명하다. 최종 반응의 출판 유지 기간은 다른 샘플보다 길다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「[開箱] MOKA 98 Ultra 丁U 98mm大刀盤磨豆機開箱 2999交個朋友」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다. 괄호/구분 기호로 보충 조건을 덧붙인다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7301228"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 질문형로 연다. 이 확인 범위를 넘어 도입의 효과는 추정하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7301228"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 42개, 그중 눈에 띄는 제목·순서 표지 5개. 칼날 크기와 저렴한 가격으로 독자 선택점이 분명하다. 최종 반응의 출판 유지 기간은 다른 샘플보다 길다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7301228"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 18개를 확인했다. 도입 5개, 중반 9개, 후반 4개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7301228"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 5
+            },
+            {
+              "position": "중반",
+              "count": 9
+            },
+            {
+              "position": "후반",
+              "count": 4
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7301228"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 항목을 구분한 설명체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7301228"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7301228"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-09-19 23:19 (달력 표기 기준 토요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7301228"
+          ],
+          "published_display": "2026-09-19 23:19",
+          "utc_offset": null,
+          "calendar_weekday": "토요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 4건 중 가장 낮은 표시 번호 #2 2026-09-20 1:17. 화면 시계 기준 발행 후 1시간 58분이다. 관측 저장된 공개 답글수 20개.  같은 작성자 배지가 확인된 회신 2건을 열람했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문·대안·다음 행동 제안·비교 조건과 결과다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7301228"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-09-20 1:17",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ],
+              "elapsed_display_minutes": 118,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-09-20 12:51",
+                  "themes": []
+                }
+              ]
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-09-20 12:04",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "비교 조건과 결과"
+              ],
+              "elapsed_display_minutes": 765
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-09-20 12:53",
+              "display_role": "글쓴이 표시 확인",
+              "themes": [
+                "대안·다음 행동 제안"
+              ],
+              "elapsed_display_minutes": 814
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-09-22 11:16",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 3597
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "홈카페 제품이면 ‘同一包豆，磨兩次差在哪？’라는 과업을 동일 세팅으로 구성한다. 한 컷 세척 경과 영상과 분쇄 조건 표가 구매 고유 질문에 답하는 정도를 비교한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7301228"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=640&t=7320075",
@@ -115,7 +251,154 @@
       "metrics": {
         "replies": 6
       },
-      "notes": "신형 손 그라인더의 개봉과 기기 설명이다. 본문 사진에서 도구의 실제 크기와 휴대성에 대한 실험 아이디어를 얻을 수 있다."
+      "notes": "신형 손 그라인더의 개봉과 기기 설명이다. 본문 사진에서 도구의 실제 크기와 휴대성에 대한 실험 아이디어를 얻을 수 있다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「[開箱]1zpresso新品The X 手磨」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다. 괄호/구분 기호로 보충 조건을 덧붙인다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7320075"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 제목 다음에 본문이 이어진다. 이 확인 범위를 넘어 도입의 효과는 추정하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7320075"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 18개. 신형 손 그라인더의 개봉과 기기 설명이다. 본문 사진에서 도구의 실제 크기와 휴대성에 대한 실험 아이디어를 얻을 수 있다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7320075"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 6개를 확인했다. 도입 2개, 중반 3개, 후반 1개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7320075"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 2
+            },
+            {
+              "position": "중반",
+              "count": 3
+            },
+            {
+              "position": "후반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7320075"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7320075"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자·숫자 조합 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7320075"
+          ],
+          "display_style": "라틴 문자·숫자 조합 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-30 18:25 (달력 표기 기준 월요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7320075"
+          ],
+          "published_display": "2026-11-30 18:25",
+          "utc_offset": null,
+          "calendar_weekday": "월요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 6건 중 가장 낮은 표시 번호 #2 2026-11-30 19:15. 화면 시계 기준 발행 후 50분이다. 관측 저장된 공개 답글수 6개.  같은 작성자 배지가 확인된 회신 2건을 열람했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문·외관·사진 인상·가격·비용다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7320075"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-30 19:15",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 50
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-12-01 14:39",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "외관·사진 인상"
+              ],
+              "elapsed_display_minutes": 1214
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-12-01 15:30",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "가격·비용",
+                "추가 설명 질문"
+              ],
+              "elapsed_display_minutes": 1265
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-12-02 9:05",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ],
+              "elapsed_display_minutes": 2320
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-12-02 17:12",
+              "display_role": "글쓴이 표시 확인",
+              "themes": [],
+              "elapsed_display_minutes": 2807
+            },
+            {
+              "display_id": "#7",
+              "site_display_time": "2026-12-02 17:13",
+              "display_role": "글쓴이 표시 확인",
+              "themes": [
+                "추가 설명 질문"
+              ],
+              "elapsed_display_minutes": 2808
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "홈카페 제품이면 ‘同一包豆，磨兩次差在哪？’라는 과업을 동일 세팅으로 구성한다. 한 컷 세척 경과 영상과 분쇄 조건 표가 구매 고유 질문에 답하는 정도를 비교한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7320075"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=640&t=7306110",
@@ -130,7 +413,152 @@
       },
       "notes": "한 달 사용 후 가격·청소·간단한 조리 경로를 여러 가족 구성원이 쓴 상황과 묶어 판단한다.",
       "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=640&p=2",
-      "metrics_source_freshness": "3 days ago"
+      "metrics_source_freshness": "3 days ago",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「[開箱] 飛利浦雲朵拿鐵旗艦機EP8557 + 使用心得分享」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다. 괄호/구분 기호로 보충 조건을 덧붙인다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7306110"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "다섯 가족이 커피를 마시며 이전 기기가 열 추출 위주라 얼음을 따로 넣었다고 밝힌다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7306110"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "구 기기 사용 → 신형 냉침·아이스 우유 선택 → 설치·메뉴와 실사용 → 가족 기준 사용빈도와 구입비 회수 추정 → 누구에게 적합한지 정리.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7306110"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 7개를 확인했다. 도입 3개, 중반 2개, 후반 2개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7306110"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 3
+            },
+            {
+              "position": "중반",
+              "count": 2
+            },
+            {
+              "position": "후반",
+              "count": 2
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7306110"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7306110"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7306110"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-10-08 11:36 (달력 표기 기준 목요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 3 days ago.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7306110",
+            "https://www.mobile01.com/topiclist.php?f=640&p=2"
+          ],
+          "published_display": "2026-10-08 11:36",
+          "utc_offset": null,
+          "calendar_weekday": "목요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 5건 중 가장 낮은 표시 번호 #2 2026-10-08 12:20. 화면 시계 기준 발행 후 44분이다. 관측 저장된 공개 답글수 9개.  같은 작성자 배지가 확인된 회신 1건을 열람했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문·개인 사용 조건의 사례다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. #2는 청소하던 우유관의 냄새와 번거로움에 반응했다. #3은 가격 회수 계산의 낙관성을 질문했고 #4는 여러 원두에 맞는 안내 기능을 언급했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7306110"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-10-08 12:20",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "개인 사용 조건의 사례"
+              ],
+              "elapsed_display_minutes": 44
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-10-08 13:08",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ],
+              "elapsed_display_minutes": 92,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-10-08 19:06",
+                  "themes": [
+                    "문제·반례 보고",
+                    "대안·다음 행동 제안"
+                  ]
+                }
+              ]
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-10-08 13:45",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 129
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-10-08 14:46",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 190
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-10-08 17:48",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 372
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "커피 도구면 냉·온 겸용 모듈을 설명하되 회수 기간은 가정의 실제 컵 수와 소모비를 분리해 제시한다. 사용자가 계산 조건을 기억하는 비율을 검증한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7306110"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=640&t=7303916",
@@ -145,7 +573,111 @@
       },
       "notes": "분리되는 추출 모듈과 원터치·음성 제어 실용성을 개봉기에서 질문한다. 기계 구입 조건과 사용 기간이 다르다.",
       "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=640&p=2",
-      "metrics_source_freshness": "3 days ago"
+      "metrics_source_freshness": "3 days ago",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「〖小宅開箱〗Mdovia 2026 全新 X9 Elmore 聲控義式全自動咖啡機開箱：沖煮核心可拆、一鍵出杯到底實不實用？」. 질문형 어미로 독자 응답을 열어 둔다. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7303916"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "채널 인사 후 매일 커피가 필요한 사람이 음성 제어 신형 전자동 기계를 개봉한다고 명시한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7303916"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "브랜드·모델과 기능 → 꺼내 본 부품 설명 → 추출·분리·제어 확인 → 채널 소개 및 공식 사이트 주소 순서다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7303916"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 44개를 확인했다. 도입 7개, 중반 22개, 후반 15개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7303916"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 7
+            },
+            {
+              "position": "중반",
+              "count": 22
+            },
+            {
+              "position": "후반",
+              "count": 15
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 도입·후반에 보인다. 관찰한 본문 외부 링크 표시 1개 호스트가 후반에 있다(nav.cx). 구매·가입 등의 최종 역할은 링크 실제 대상 별도 확인이 필요하다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7303916"
+          ],
+          "text_request_positions": [
+            "도입",
+            "후반"
+          ],
+          "external_domains": [
+            {
+              "domain": "nav.cx",
+              "position": "후반"
+            }
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체, 항목을 구분한 설명체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7303916"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자와 라틴 문자의 혼용 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7303916"
+          ],
+          "display_style": "한자와 라틴 문자의 혼용 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-09-30 22:16 (달력 표기 기준 수요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 3 days ago.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7303916",
+            "https://www.mobile01.com/topiclist.php?f=640&p=2"
+          ],
+          "published_display": "2026-09-30 22:16",
+          "utc_offset": null,
+          "calendar_weekday": "수요일"
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "게시판 공개 집계 답글 0건. 원문 화면에서 읽을 수 있는 번호 붙은 댓글이 확인되지 않았다. 별도 노출 또는 이후 답글은 이 화면으로 검증하지 못한다. 첫 페이지 가시 답글 0건이다. 음성 제어 소개나 채널 링크가 실사용 질문 또는 전환을 만들었다는 자료는 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7303916"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "자동 머신 제품이면 분리 세정 실험을 개봉·음성 제어와 함께 묶지 않는다. 같은 기기의 10초 세척 컷과 음성 명령 컷을 보여 주고 구매 전 가장 남는 질문을 비교한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=640&t=7303916"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

@@ -85,7 +85,80 @@
         "opinions": 2,
         "popular_list_rank": 2
       },
-      "notes": "일기에 적은 사건을 RPG 한 장면으로 바꾸고 회고와 성장을 연결한다. 의견 2건, 홈 Popular Products 위치 2."
+      "notes": "일기에 적은 사건을 RPG 한 장면으로 바꾸고 회고와 성장을 연결한다. 의견 2건, 홈 Popular Products 위치 2.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "영문 앱명 뒤에 일기가 RPG 그림이 된다는 변환 결과를 넣는다.",
+          "urls": [
+            "https://izanami.dev/post/f8c2a328-1b29-433c-a10b-832bb37d601d"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "짧은 소개는 평범한 하루를 적어도 자기 캐릭터가 모험하는 그림으로 돌아온다는 결과를 즉시 제시한다.",
+          "urls": [
+            "https://izanami.dev/post/f8c2a328-1b29-433c-a10b-832bb37d601d"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "제품 한 줄 → 무엇·고집한 요소·시험해볼 작업 → 기록으로 쌓이는 기술이나 친구 관계 → 무료·인앱 결제 조건과 행동 요청을 확인할 수 있다.",
+          "urls": [
+            "https://izanami.dev/post/f8c2a328-1b29-433c-a10b-832bb37d601d"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "제품의 시각적 증거로 카드 아이콘과 본문에서 묘사한 한 장면을 구분한다. 공개 본문의 인라인 시연 영상은 확인되지 않았다.",
+          "urls": [
+            "https://izanami.dev/post/f8c2a328-1b29-433c-a10b-832bb37d601d"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "상단 Visit Product가 본문 이전에 붙고 리뷰 버튼이 나란히 보인다. 본문에서는 오늘 일을 2~3줄 적어 보라는 체험 행동을 명시한다.",
+          "urls": [
+            "https://izanami.dev/post/f8c2a328-1b29-433c-a10b-832bb37d601d"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "제품 설명체 속에서 퇴근 후 동료와 라멘을 먹는 수준의 평범한 일을 예로 든다.",
+          "urls": [
+            "https://izanami.dev/post/f8c2a328-1b29-433c-a10b-832bb37d601d"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "제품 메타데이터의 표시명 Diaquest와 제품 게시 형식을 사용한다. 본문이 제작 선택을 설명하나 개인 실명이나 회사 소속은 확인되지 않았다.",
+          "urls": [
+            "https://izanami.dev/post/f8c2a328-1b29-433c-a10b-832bb37d601d"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-11-26 (목요일) 23:06:14 JST. UTC 2026-11-26 14:06:14. 원문 표기 또는 게시 메타데이터 2026-11-26T14:06:14.042335+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://izanami.dev/post/f8c2a328-1b29-433c-a10b-832bb37d601d"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "공개 페이지에는 의견 2건과 그중 콘셉트·가치 제안 분류 1건이 표시된다. 익명 세션에서 발언 원문과 시각·답글 순서를 확인하지 못했다.",
+          "urls": [
+            "https://izanami.dev/post/f8c2a328-1b29-433c-a10b-832bb37d601d"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "작은 기록 앱이라면 기능 설명 첫 문단 옆에 예시 입력 한 줄과 실제 결과 그림을 배치한다. 스토어까지 이동한 비율과 샘플 일기 등록률을 나누어 관측한다.",
+          "urls": [
+            "https://izanami.dev/post/f8c2a328-1b29-433c-a10b-832bb37d601d"
+          ]
+        }
+      }
     },
     {
       "url": "https://izanami.dev/post/c3b38635-0800-4882-b7e0-714485fcc322",
@@ -98,7 +171,80 @@
         "opinions": 1,
         "popular_list_rank": 7
       },
-      "notes": "일기를 오래 못 쓰는 사람에게 네 명의 상대 중 한 명과 대화하는 입력 방식을 소개한다. 보관과 AI 이용 범위를 설명한다. 의견 1건, 같은 목록 위치 7."
+      "notes": "일기를 오래 못 쓰는 사람에게 네 명의 상대 중 한 명과 대화하는 입력 방식을 소개한다. 보관과 AI 이용 범위를 설명한다. 의견 1건, 같은 목록 위치 7.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "제품명만 제목에 두고 하단 한 줄 설명으로 일기가 꾸준하지 않던 사용자를 불러온다.",
+          "urls": [
+            "https://izanami.dev/post/c3b38635-0800-4882-b7e0-714485fcc322"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "짧은 요약은 작성 대신 네 명 중 한 명과 대화하면 일기가 남는다고 말하면서 보관 위치와 AI로 전송되는 범위를 함께 밝힌다.",
+          "urls": [
+            "https://izanami.dev/post/c3b38635-0800-4882-b7e0-714485fcc322"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "무엇을 하는지 → 대화 상대 선택과 그날 말하기 → 기록 보관 → 주간 회고 → 개인정보·가격·배포 정보의 순서로 설명한다.",
+          "urls": [
+            "https://izanami.dev/post/c3b38635-0800-4882-b7e0-714485fcc322"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "페이지 상단 로고와 역할 표기는 보이지만 본문의 별도 이미지 갤러리나 영상은 확인되지 않았다. 사용 방법은 단계 목록으로 전달한다.",
+          "urls": [
+            "https://izanami.dev/post/c3b38635-0800-4882-b7e0-714485fcc322"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "소개 바로 아래 Visit Product와 리뷰를 분리한다. 본문에서 사용 행동을 단계별로 알려 주며 앱 링크는 상단의 한 곳이 주요 진입점이다.",
+          "urls": [
+            "https://izanami.dev/post/c3b38635-0800-4882-b7e0-714485fcc322"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "일기를 유지하지 못한 사람에게 한 문장만 적어도 괜찮다고 말하는 배려형 정중체.",
+          "urls": [
+            "https://izanami.dev/post/c3b38635-0800-4882-b7e0-714485fcc322"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "글 메타데이터 공개 표기는 support kataria. 역할형 지원 계정 형태이며 글에서 직접 제작 목적을 설명한다. 개인 신원은 공개 근거로 주장하지 않는다.",
+          "urls": [
+            "https://izanami.dev/post/c3b38635-0800-4882-b7e0-714485fcc322"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-02 (수요일) 19:37:37 JST. UTC 2026-12-02 10:37:37. 원문 표기 또는 게시 메타데이터 2026-12-02T10:37:37.977166+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://izanami.dev/post/c3b38635-0800-4882-b7e0-714485fcc322"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "공개 의견 합계 1건과 콘셉트·가치 제안 분류 1건만 보인다. 최초 시각, 스레드 관계, 작성자 답변은 확인되지 않았다.",
+          "urls": [
+            "https://izanami.dev/post/c3b38635-0800-4882-b7e0-714485fcc322"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "음성 메모 앱이라면 무엇이 로컬이고 어느 처리에서 외부로 나가는지를 첫 체험 이전에 밝혀 실제 동의 이탈과 첫 녹음 완료를 비교한다.",
+          "urls": [
+            "https://izanami.dev/post/c3b38635-0800-4882-b7e0-714485fcc322"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

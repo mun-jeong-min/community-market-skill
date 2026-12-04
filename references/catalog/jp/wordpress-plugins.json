@@ -81,7 +81,83 @@
       "group": "high",
       "format": "기술 지원 질문",
       "observed_on": "2026-12-04",
-      "notes": "같은 폼 플러그인의 특정 버전으로 올릴 때 사이트가 안 보이는 문제를 적고 실패 뒤 복구와 업데이트 지연의 불안을 설명한다."
+      "notes": "같은 폼 플러그인의 특정 버전으로 올릴 때 사이트가 안 보이는 문제를 적고 실패 뒤 복구와 업데이트 지연의 불안을 설명한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Contact Form 7과 6.1.7 → 6.2를 제목에서 고정해 일반 장애 대신 버전 전환을 호출한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/contact-form-7-%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3-6-1-7-%e3%81%8b%e3%82%896-2%e3%81%b8/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "업데이트 직후 중대한 오류로 웹사이트 전체가 보이지 않았고 플러그인을 원인 후보로 좁혔다고 설명한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/contact-form-7-%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3-6-1-7-%e3%81%8b%e3%82%896-2%e3%81%b8/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "업데이트 및 서비스 중단 → 업데이트 불안을 동반한 도움 요청 → 자동 복원 메시지 인용 → 공식 플러그인 링크 순이다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/contact-form-7-%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3-6-1-7-%e3%81%8b%e3%82%896-2%e3%81%b8/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "원글의 증거는 업데이트 오류 인용과 버전이며 스크린샷이나 영상 첨부는 확인되지 않는다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/contact-form-7-%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3-6-1-7-%e3%81%8b%e3%82%896-2%e3%81%b8/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "오류 인용 직전에 해결법을 요청하고 끝에 공식 저장소의 플러그인 링크를 놓는다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/contact-form-7-%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3-6-1-7-%e3%81%8b%e3%82%896-2%e3%81%b8/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "「お世話になります」로 시작하고 걱정을 드러내되 구체적인 버전 표기와 원문 오류를 유지한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/contact-form-7-%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3-6-1-7-%e3%81%8b%e3%82%896-2%e3%81%b8/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "표시 이름 kuwab, 핸들 (@kuwab). 공개 계정은 사이트 업데이트 당사자다. Contact Form 7 유지관리자나 WordPress 모더레이터 표시는 없다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/contact-form-7-%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3-6-1-7-%e3%81%8b%e3%82%896-2%e3%81%b8/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-10-07 (수요일) 14:49:16 JST. UTC 2026-10-07 05:49:16. 원문 표기 또는 게시 메타데이터 2026-10-07T05:49:16+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다. 포럼 원글의 현지 날짜·시각 팁 10-07 14:49 JST도 UTC 메타데이터의 JST 환산과 일치한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/contact-form-7-%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3-6-1-7-%e3%81%8b%e3%82%896-2%e3%81%b8/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 답글 8개. 첫 답글 10-08 10:58 JST (게시 약 20시간 9분 후), 일반 계정. 첫 작성자 답글 10-08 17:14 JST (게시 약 1일 2시간 25분 후). 첫 답글은 새 요구 버전을 추정 원인으로 제시했다. 모더레이터가 사이트 헬스에서 버전을 찾는 방법을 추가했고, 작성자가 17:14에 최소 요건을 충족하는 자료를 올려 가설 범위를 좁혔다. 이튿날 08:34에 정상 복구를 확인했다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/contact-form-7-%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3-6-1-7-%e3%81%8b%e3%82%896-2%e3%81%b8/",
+            "https://ja.wordpress.org/support/topic/contact-form-7-%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3-6-1-7-%e3%81%8b%e3%82%896-2%e3%81%b8/#post-11694649",
+            "https://ja.wordpress.org/support/topic/contact-form-7-%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3-6-1-7-%e3%81%8b%e3%82%896-2%e3%81%b8/#post-11694652",
+            "https://ja.wordpress.org/support/topic/contact-form-7-%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3-6-1-7-%e3%81%8b%e3%82%896-2%e3%81%b8/#post-11694659"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "플러그인 업데이트 제품이라면 버전 정책 확인과 실제 런타임 검사 결과를 함께 보여 준다. 장애를 해결하는 게시 답변에는 제품 링크 대신 오류 근거와 재현 환경을 남긴다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/contact-form-7-%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3-6-1-7-%e3%81%8b%e3%82%896-2%e3%81%b8/"
+          ]
+        }
+      }
     },
     {
       "url": "https://ja.wordpress.org/support/topic/contact-form-7%e3%81%a8search-everything%e3%82%92%e4%bd%b5%e7%94%a8%e3%81%99%e3%82%8b%e3%81%a8%e3%82%b3%e3%83%b3%e3%82%bf%e3%82%af%e3%83%88%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%e3%81%ae%e8%a8%ad/",
@@ -94,7 +170,82 @@
       "group": "ordinary",
       "format": "기술 지원 질문",
       "observed_on": "2026-12-04",
-      "notes": "같은 폼 플러그인과 오래된 검색 도구를 같이 쓰면 관리자 화면에서 폼 항목만 사라지며 검색 도구를 끄면 복구된다고 설명한다."
+      "notes": "같은 폼 플러그인과 오래된 검색 도구를 같이 쓰면 관리자 화면에서 폼 항목만 사라지며 검색 도구를 끄면 복구된다고 설명한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "두 플러그인의 조합과 설정 화면에서만 폼을 볼 수 없다는 결과를 제목에서 구체화한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/contact-form-7%e3%81%a8search-everything%e3%82%92%e4%bd%b5%e7%94%a8%e3%81%99%e3%82%8b%e3%81%a8%e3%82%b3%e3%83%b3%e3%82%bf%e3%82%af%e3%83%88%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%e3%81%ae%e8%a8%ad/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "같이 활성화할 때 홍보 문구 없이 「項目は見つかりませんでした」가 나온다고 바로 적는다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/contact-form-7%e3%81%a8search-everything%e3%82%92%e4%bd%b5%e7%94%a8%e3%81%99%e3%82%8b%e3%81%a8%e3%82%b3%e3%83%b3%e3%82%bf%e3%82%af%e3%83%88%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%e3%81%ae%e8%a8%ad/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "화면 증상 → 기존 폼의 실제 제출은 작동 → 오래된 플러그인일 가능성 → OFF 해결 → PHP 8용 자체 변경이라는 조건 순이다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/contact-form-7%e3%81%a8search-everything%e3%82%92%e4%bd%b5%e7%94%a8%e3%81%99%e3%82%8b%e3%81%a8%e3%82%b3%e3%83%b3%e3%82%bf%e3%82%af%e3%83%88%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%e3%81%ae%e8%a8%ad/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "원글은 관리자 메시지와 활성화 토글을 텍스트로 설명한다. 공개 이미지나 영상은 없다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/contact-form-7%e3%81%a8search-everything%e3%82%92%e4%bd%b5%e7%94%a8%e3%81%99%e3%82%8b%e3%81%a8%e3%82%b3%e3%83%b3%e3%82%bf%e3%82%af%e3%83%88%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%e3%81%ae%e8%a8%ad/"
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "질문이나 제품 링크보다 같은 상황의 이용자를 위해 기록한다고 밝힌다. 본문 끝은 사적 PHP 수정 조건이다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/contact-form-7%e3%81%a8search-everything%e3%82%92%e4%bd%b5%e7%94%a8%e3%81%99%e3%82%8b%e3%81%a8%e3%82%b3%e3%83%b3%e3%82%bf%e3%82%af%e3%83%88%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%e3%81%ae%e8%a8%ad/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "「問題とは言えません」으로 상대 플러그인에 원인을 단정하지 않고 확인된 현상만 남긴다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/contact-form-7%e3%81%a8search-everything%e3%82%92%e4%bd%b5%e7%94%a8%e3%81%99%e3%82%8b%e3%81%a8%e3%82%b3%e3%83%b3%e3%82%bf%e3%82%af%e3%83%88%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%e3%81%ae%e8%a8%ad/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "표시 이름 yoshida7, 핸들 (@yoshida7). Search Everything을 PHP 8에서 동작하게 일부 수정했다고 직접 밝힌다. 공식 플러그인 소속 표시는 없다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/contact-form-7%e3%81%a8search-everything%e3%82%92%e4%bd%b5%e7%94%a8%e3%81%99%e3%82%8b%e3%81%a8%e3%82%b3%e3%83%b3%e3%82%bf%e3%82%af%e3%83%88%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%e3%81%ae%e8%a8%ad/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-10-21 (수요일) 14:00:02 JST. UTC 2026-10-21 05:00:02. 원문 표기 또는 게시 메타데이터 2026-10-21T05:00:02+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다. 포럼 원글의 현지 날짜·시각 팁 10-21 14:00 JST도 UTC 메타데이터의 JST 환산과 일치한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/contact-form-7%e3%81%a8search-everything%e3%82%92%e4%bd%b5%e7%94%a8%e3%81%99%e3%82%8b%e3%81%a8%e3%82%b3%e3%83%b3%e3%82%bf%e3%82%af%e3%83%88%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%e3%81%ae%e8%a8%ad/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 답글 2개. 첫 답글 10-22 00:17 JST (게시 약 10시간 17분 후), 일반 계정. 첫 작성자 답글 10-22 11:33 JST (게시 약 21시간 33분 후). 첫 외부 답글은 Search Everything의 유지보수 중단과 대안을 안내했다. 작성자는 다음 날 대체 플러그인 제안을 받아들여 감사를 표했다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/contact-form-7%e3%81%a8search-everything%e3%82%92%e4%bd%b5%e7%94%a8%e3%81%99%e3%82%8b%e3%81%a8%e3%82%b3%e3%83%b3%e3%82%bf%e3%82%af%e3%83%88%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%e3%81%ae%e8%a8%ad/",
+            "https://ja.wordpress.org/support/topic/contact-form-7%e3%81%a8search-everything%e3%82%92%e4%bd%b5%e7%94%a8%e3%81%99%e3%82%8b%e3%81%a8%e3%82%b3%e3%83%b3%e3%82%bf%e3%82%af%e3%83%88%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%e3%81%ae%e8%a8%ad/#post-11694669",
+            "https://ja.wordpress.org/support/topic/contact-form-7%e3%81%a8search-everything%e3%82%92%e4%bd%b5%e7%94%a8%e3%81%99%e3%82%8b%e3%81%a8%e3%82%b3%e3%83%b3%e3%82%bf%e3%82%af%e3%83%88%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%e3%81%ae%e8%a8%ad/#post-11694672"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "호환성 모니터라면 관리자 목록 표시와 공개 폼 실제 동작을 각각 확인한다. 결과 공개 시 테스트에 사용한 자체 패치가 있는지 덧붙여 커뮤니티에서 재현 가정을 공유한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/contact-form-7%e3%81%a8search-everything%e3%82%92%e4%bd%b5%e7%94%a8%e3%81%99%e3%82%8b%e3%81%a8%e3%82%b3%e3%83%b3%e3%82%bf%e3%82%af%e3%83%88%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%e3%81%ae%e8%a8%ad/"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

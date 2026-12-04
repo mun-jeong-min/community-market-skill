@@ -111,6 +111,82 @@
         "origin": "Stack Exchange official API 2.3",
         "body_features": [],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Repeats Google Meet and asks one binary access-policy question: anyone with the meeting link.",
+          "urls": [
+            "https://webapps.stackexchange.com/questions/182654/when-i-am-in-a-google-meet-how-can-i-allow-anyone-to-join-the-google-meet-meeti"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "The opening is the same one-sentence request as the title, framed as an in-call host workflow.",
+          "urls": [
+            "https://webapps.stackexchange.com/questions/182654/when-i-am-in-a-google-meet-how-can-i-allow-anyone-to-join-the-google-meet-meeti"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "One paragraph defines the desired access condition. The author later posts the two-step interface answer separately.",
+          "urls": [
+            "https://webapps.stackexchange.com/questions/182654/when-i-am-in-a-google-meet-how-can-i-allow-anyone-to-join-the-google-meet-meeti"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "Question is text only. The author’s answer separately shows the lower-right control and “Open” option with screenshots.",
+          "urls": [
+            "https://webapps.stackexchange.com/questions/182654/when-i-am-in-a-google-meet-how-can-i-allow-anyone-to-join-the-google-meet-meeti"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Functionally asks where to enable link-only entry. No external link or product invitation in the question.",
+          "urls": [
+            "https://webapps.stackexchange.com/questions/182654/when-i-am-in-a-google-meet-how-can-i-allow-anyone-to-join-the-google-meet-meeti"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Direct how-to phrasing and no background beyond the in-call context.",
+          "urls": [
+            "https://webapps.stackexchange.com/questions/182654/when-i-am-in-a-google-meet-how-can-i-allow-anyone-to-join-the-google-meet-meeti"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Franck Dernoncourt”. Personal-name public display. The question describes the user’s own Meet session; the same account posts the answer.",
+          "urls": [
+            "https://webapps.stackexchange.com/questions/182654/when-i-am-in-a-google-meet-how-can-i-allow-anyone-to-join-the-google-meet-meeti",
+            "https://api.stackexchange.com/2.3/questions/182654?site=webapps&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Wednesday 2026-10-14 19:56:03 UTC. Earliest accessible answer at Wednesday 2026-10-14 22:42:09 UTC (2h 46m 6s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://webapps.stackexchange.com/questions/182654/when-i-am-in-a-google-meet-how-can-i-allow-anyone-to-join-the-google-meet-meeti",
+            "https://api.stackexchange.com/2.3/questions/182654?site=webapps&filter=withbody",
+            "https://webapps.stackexchange.com/questions/182654/when-i-am-in-a-google-meet-how-can-i-allow-anyone-to-join-the-google-meet-meeti#182655"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "The sole accessible interaction was the author’s own answer (#182655), which uses the bottom-right control and Open. There were no third-party comments or answers in the returned public records.",
+          "urls": [
+            "https://webapps.stackexchange.com/questions/182654/when-i-am-in-a-google-meet-how-can-i-allow-anyone-to-join-the-google-meet-meeti",
+            "https://webapps.stackexchange.com/questions/182654/when-i-am-in-a-google-meet-how-can-i-allow-anyone-to-join-the-google-meet-meeti#182655"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a calendar integration help page, make the native host-control task the heading and show only the exact two relevant steps. Use a redacted UI capture to distinguish an invitation link from the actual admission setting.",
+          "urls": [
+            "https://webapps.stackexchange.com/questions/182654/when-i-am-in-a-google-meet-how-can-i-allow-anyone-to-join-the-google-meet-meeti"
+          ]
+        }
       }
     },
     {
@@ -133,6 +209,82 @@
         "origin": "Stack Exchange official API 2.3",
         "body_features": [],
         "has_accepted_answer": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Specifies two different roles, the non-host who admits and the external guest being admitted.",
+          "urls": [
+            "https://webapps.stackexchange.com/questions/182630/how-to-allow-non-host-participants-to-admit-external-guests-from-the-google-meet"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "The author states the desired standard-participant permission and repeats the title question.",
+          "urls": [
+            "https://webapps.stackexchange.com/questions/182630/how-to-allow-non-host-participants-to-admit-external-guests-from-the-google-meet"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Question is a single paragraph. The accepted self-answer later uses Google Calendar’s video-call settings to switch Trusted to Open and reports a guest test.",
+          "urls": [
+            "https://webapps.stackexchange.com/questions/182630/how-to-allow-non-host-participants-to-admit-external-guests-from-the-google-meet"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No question-body media. The answer supplies interface paths and a conditional external-guest example.",
+          "urls": [
+            "https://webapps.stackexchange.com/questions/182630/how-to-allow-non-host-participants-to-admit-external-guests-from-the-google-meet"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks for a working permission-setting path. No install request or link in the opener.",
+          "urls": [
+            "https://webapps.stackexchange.com/questions/182630/how-to-allow-non-host-participants-to-admit-external-guests-from-the-google-meet"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Practical access-control language and a narrow testable outcome.",
+          "urls": [
+            "https://webapps.stackexchange.com/questions/182630/how-to-allow-non-host-participants-to-admit-external-guests-from-the-google-meet"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Franck Dernoncourt”. Same personal-name display and real questioner role in the paired post; the author supplies the accepted answer.",
+          "urls": [
+            "https://webapps.stackexchange.com/questions/182630/how-to-allow-non-host-participants-to-admit-external-guests-from-the-google-meet",
+            "https://api.stackexchange.com/2.3/questions/182630?site=webapps&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Friday 2026-10-02 23:59:38 UTC. Earliest accessible answer at Saturday 2026-10-03 00:51:27 UTC (51m 49s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://webapps.stackexchange.com/questions/182630/how-to-allow-non-host-participants-to-admit-external-guests-from-the-google-meet",
+            "https://api.stackexchange.com/2.3/questions/182630?site=webapps&filter=withbody",
+            "https://webapps.stackexchange.com/questions/182630/how-to-allow-non-host-participants-to-admit-external-guests-from-the-google-meet#182631"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "The sole visible event was the original author’s accepted answer (#182631). It gives the Google Calendar gear path, then a configuration and guest-admission example. No third-party discussion was returned.",
+          "urls": [
+            "https://webapps.stackexchange.com/questions/182630/how-to-allow-non-host-participants-to-admit-external-guests-from-the-google-meet",
+            "https://webapps.stackexchange.com/questions/182630/how-to-allow-non-host-participants-to-admit-external-guests-from-the-google-meet#182631"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a shared-calendar invite, test a role-based help example with two legitimate test accounts. Show whether the invitee can change the event or only view it; the network setting belongs in documentation.",
+          "urls": [
+            "https://webapps.stackexchange.com/questions/182630/how-to-allow-non-host-participants-to-admit-external-guests-from-the-google-meet"
+          ]
+        }
       }
     }
   ],

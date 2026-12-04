@@ -89,7 +89,83 @@
       "group": "high",
       "format": "기술 지원 질문",
       "observed_on": "2026-12-04",
-      "notes": "결제 플러그인→WooCommerce→WordPress 순서로 상호 의존이 막힌 걸 설명한다. 최소 버전과 호스팅 환경을 곁들였다."
+      "notes": "결제 플러그인→WooCommerce→WordPress 순서로 상호 의존이 막힌 걸 설명한다. 최소 버전과 호스팅 환경을 곁들였다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "최신 버전으로 업데이트할 수 없다는 모순을 제목으로 삼는다. 동기는 Stripe지만 문의 범위는 업데이트 버튼에 맞춘다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e6%9c%80%e6%96%b0%e3%81%aewp%e3%81%b8%e3%81%ae%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "「背景」에서 Stripe 설치와 WooCommerce 최소 버전 요구를 출발점으로 제시한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e6%9c%80%e6%96%b0%e3%81%aewp%e3%81%b8%e3%81%ae%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Stripe → WooCommerce 최소 버전 → WordPress 업데이트 버튼 없음 → 「情報」의 WP·PHP·호스팅·테마 버전 → 「質問」의 외주 제작 및 업데이트 제약 순이다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e6%9c%80%e6%96%b0%e3%81%aewp%e3%81%b8%e3%81%ae%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "본문은 버전 텍스트와 화살표를 활용한다. 첫 글에 스크린샷이나 영상이 없다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e6%9c%80%e6%96%b0%e3%81%aewp%e3%81%b8%e3%81%ae%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "뒤쪽 「質問」에서 새 사이트를 만들지 않고 기존 사이트를 업데이트하는 접근을 구한다. 첫 글에 클릭할 상업 링크가 없다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e6%9c%80%e6%96%b0%e3%81%aewp%e3%81%b8%e3%81%ae%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "「⇒」로 의존관계를 쌓고 업데이트 금지 안내를 받은 상황을 설명하는 도움 요청체다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e6%9c%80%e6%96%b0%e3%81%aewp%e3%81%b8%e3%81%ae%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "표시 이름 dmx21, 핸들 (@dmx21). 외주 제작 사이트를 운영하며 업데이트 모듈을 관리한다는 관계를 직접 밝힌다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e6%9c%80%e6%96%b0%e3%81%aewp%e3%81%b8%e3%81%ae%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-07-09 (목요일) 16:39:35 JST. UTC 2026-07-09 07:39:35. 원문 표기 또는 게시 메타데이터 2026-07-09T07:39:35+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다. 포럼 원글의 현지 날짜·시각 팁 07-09 16:39 JST도 UTC 메타데이터의 JST 환산과 일치한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e6%9c%80%e6%96%b0%e3%81%aewp%e3%81%b8%e3%81%ae%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 답글 7개. 첫 답글 07-09 18:21 JST (게시 약 1시간 41분 후), モデレーター 표시 계정. 첫 작성자 답글 07-10 04:25 JST (게시 약 11시간 45분 후). 모더레이터가 제작사 문의 여부와 잘못된 최신 표기를 물은 후 18:33에 과거 권한 주제를 덧붙인다. 작성자는 제작사 지원 불가로 설명했다. 마지막에는 미해결 시 전문가 상담을 고려하겠다고 답했다. 주제의 解決済 표시만으로 업데이트 완료를 확정할 수 없다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e6%9c%80%e6%96%b0%e3%81%aewp%e3%81%b8%e3%81%ae%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/",
+            "https://ja.wordpress.org/support/topic/%e6%9c%80%e6%96%b0%e3%81%aewp%e3%81%b8%e3%81%ae%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/#post-11694285",
+            "https://ja.wordpress.org/support/topic/%e6%9c%80%e6%96%b0%e3%81%aewp%e3%81%b8%e3%81%ae%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/#post-11694289",
+            "https://ja.wordpress.org/support/topic/%e6%9c%80%e6%96%b0%e3%81%aewp%e3%81%b8%e3%81%ae%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/#post-11694359"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "업데이트 사전 점검 도구라면 Stripe → WooCommerce → WordPress → PHP 및 제한의 순서도를 오류 본문 위에 제공한다. 결과물에는 고객 사이트에서 확인한 값과 재현 환경을 명시한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e6%9c%80%e6%96%b0%e3%81%aewp%e3%81%b8%e3%81%ae%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        }
+      }
     },
     {
       "url": "https://ja.wordpress.org/support/topic/wordpress%e3%81%ae%e6%9b%b4%e6%96%b0%e3%82%a8%e3%83%a9%e3%83%bc/",
@@ -102,7 +178,82 @@
       "group": "ordinary",
       "format": "기술 지원 질문",
       "observed_on": "2026-12-04",
-      "notes": "WP 업데이트가 실패하는 서버 버전을 보여 주고 PHP 모듈이 없어 권장 사항에 표시되는 현상을 적는다."
+      "notes": "WP 업데이트가 실패하는 서버 버전을 보여 주고 PHP 모듈이 없어 권장 사항에 표시되는 현상을 적는다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "「WordPressの更新エラー」라는 고장 범주를 짧게 적고 호스팅과 버전은 본문으로 미룬다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ae%e6%9b%b4%e6%96%b0%e3%82%a8%e3%83%a9%e3%83%bc/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "특정 조건에서 업데이트 오류가 난다며 가능한 원인을 바로 묻고 호스팅사를 밝힌다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ae%e6%9b%b4%e6%96%b0%e3%82%a8%e3%83%a9%e3%83%bc/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "목표 버전과 PHP/MySQL → サイトヘルス 권장 모듈 경고 → 대시보드 업데이트 관련 세부 내용 순서로 제시한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ae%e6%9b%b4%e6%96%b0%e3%82%a8%e3%83%a9%e3%83%bc/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "사이트 헬스의 exif·imagick 경고를 인용문으로 제시한다. 원글에서 이미지나 영상이 확인되지 않는다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ae%e6%9b%b4%e6%96%b0%e3%82%a8%e3%83%a9%e3%83%bc/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "첫 두 문장에 원인 가설 요청이 있다. 원글의 인용문에 새 탭 문구는 있으나 클릭할 링크는 확인되지 않는다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ae%e6%9b%b4%e6%96%b0%e3%82%a8%e3%83%a9%e3%83%bc/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "숫자와 오류 문구가 중심이며 원인에 대해서는 짧은 존중형 질문을 사용한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ae%e6%9b%b4%e6%96%b0%e3%82%a8%e3%83%a9%e3%83%bc/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "표시 이름 ishoji, 핸들 (@ishoji). 지정된 호스팅 환경에서 업데이트하는 사용자다. 첫 게시글에서 PHP 변경 권한이 없다는 사실까지 설명하지는 않는다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ae%e6%9b%b4%e6%96%b0%e3%82%a8%e3%83%a9%e3%83%bc/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-03-12 (목요일) 12:16:59 JST. UTC 2026-03-12 03:16:59. 원문 표기 또는 게시 메타데이터 2026-03-12T03:16:59+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다. 포럼 원글의 현지 날짜·시각 팁 03-12 12:16 JST도 UTC 메타데이터의 JST 환산과 일치한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ae%e6%9b%b4%e6%96%b0%e3%82%a8%e3%83%a9%e3%83%bc/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 답글 2개. 첫 답글 03-12 15:03 JST (게시 약 2시간 46분 후), モデレーター 표시 계정. 첫 작성자 답글 03-12 15:08 JST (게시 약 2시간 51분 후). 첫 모더레이터는 해당 호스트 경험이 없어 빗나갈 수 있다고 밝히고 유사 오류의 Qiita 게시물을 남겼다. 작성자는 약 5분 후 PHP를 바꿀 권한이 없어 호스팅사에 문의했다고 답했다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ae%e6%9b%b4%e6%96%b0%e3%82%a8%e3%83%a9%e3%83%bc/",
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ae%e6%9b%b4%e6%96%b0%e3%82%a8%e3%83%a9%e3%83%bc/#post-11693865",
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ae%e6%9b%b4%e6%96%b0%e3%82%a8%e3%83%a9%e3%83%bc/#post-11693866"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "호스팅용 업데이트 지원 제품이라면 실제 차단 오류와 권장 모듈 경고를 서로 다른 상태로 표시한다. 변경 권한이 없는 결과에서는 호스팅사 티켓에 붙일 버전 요약문을 제시한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ae%e6%9b%b4%e6%96%b0%e3%82%a8%e3%83%a9%e3%83%bc/"
+          ]
+        }
+      }
     },
     {
       "url": "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/",
@@ -115,7 +266,85 @@
       "group": "high",
       "format": "기술 지원 질문",
       "observed_on": "2026-12-04",
-      "notes": "같은 배포 버전 6.9.4가 나왔지만 일본어 다운로드 페이지에서 이전 판만 받게 된다는 구체적 시점과 예상 URL을 설명했다."
+      "notes": "같은 배포 버전 6.9.4가 나왔지만 일본어 다운로드 페이지에서 이전 판만 받게 된다는 구체적 시점과 예상 URL을 설명했다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "정확한 6.9.4 버전과 日本語版을 제목에 넣어 시간에 민감한 패키지 장애임을 알린다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "첫 인사 뒤 일본어 릴리스 페이지는 있으나 다운로드 화면은 여전히 6.9.3이라고 차이를 설명한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "릴리스·다운로드의 불일치 → Release not found 진단 → 자동 패키징에 대한 추정 → 문의 및 기대 다운로드·릴리스 링크 순이다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "원글의 작은 Gravatar는 수정 표시의 아바타다. 게시 이미지 증거는 첫 모더레이터 답글의 Imgur 안내로 이어진다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/",
+            "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/#post-11693864",
+            "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/#post-11693868"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "끝쪽에 일본어판 입수 방법을 묻고 기대 ZIP과 공식 릴리스 링크를 붙인다. 로그인해야 보이는 별도 도움 링크의 주소는 판정할 수 없다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "배포 작업 중일 가능성을 인정하고 시스템 동작에 대한 기억은 가설로 적는 공손한 어조다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "표시 이름 miya, 핸들 (@presents111). 공개 계정에서 일본어판을 찾는 사용자로 드러난다. WordPress 릴리스 조직 소속이라는 표시는 확인되지 않는다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-03-12 (목요일) 11:07:44 JST. UTC 2026-03-12 02:07:44. 원문 표기 또는 게시 메타데이터 2026-03-12T02:07:44+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다. 포럼 원글의 현지 날짜·시각 팁 03-12 11:07 JST도 UTC 메타데이터의 JST 환산과 일치한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 답글 4개. 첫 답글 03-12 14:48 JST (게시 약 3시간 40분 후), モデレーター 표시 계정. 첫 작성자 답글 03-12 18:20 JST (게시 약 7시간 12분 후). 모더레이터가 릴리스 카드의 다운로드를 Imgur와 같이 가리켰다. 작성자는 영문판임을 확인해 이전 일본어판으로 시작하는 경로를 언급했고, 이튿날 이후 일본어판 제공을 재확인했다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/",
+            "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/#post-11693864",
+            "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/#post-11693868",
+            "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/#post-11693874"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "로컬라이즈된 배포 서비스라면 릴리스 날짜 아래 로케일별 아티팩트 상태를 명시한다. 일본어판 지연 때 대체 설치 경로와 실제 출처 URL을 본문 끝에 나란히 두는 안내를 시험한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        }
+      }
     },
     {
       "url": "https://ja.wordpress.org/support/topic/wp5-8-7%e2%86%926-9-4%ef%bc%88php5-6-40%e2%86%927-4-26%ef%bc%89%e5%be%8c%e3%81%abcurl-error-59%e3%81%a7%e6%9b%b4%e6%96%b0%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/",
@@ -128,7 +357,81 @@
       "group": "ordinary",
       "format": "기술 지원 질문",
       "observed_on": "2026-12-04",
-      "notes": "동일 WP 6.9.4 대상으로 필요한 PHP를 갱신한 뒤에도 cURL 오류로 파일을 내려받지 못하는 환경을 기술했다. 오류 원문과 버전을 밝혔다."
+      "notes": "동일 WP 6.9.4 대상으로 필요한 PHP를 갱신한 뒤에도 cURL 오류로 파일을 내려받지 못하는 환경을 기술했다. 오류 원문과 버전을 밝혔다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "WordPress·PHP 변경 전후 버전과 cURL 59를 제목에 모두 보여 줘 검색에서 같은 로그를 찾기 쉽다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wp5-8-7%e2%86%926-9-4%ef%bc%88php5-6-40%e2%86%927-4-26%ef%bc%89%e5%be%8c%e3%81%abcurl-error-59%e3%81%a7%e6%9b%b4%e6%96%b0%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "PHP가 오래되어 업데이트 불가였고 대시보드 요구대로 PHP를 먼저 올렸다고 설명한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wp5-8-7%e2%86%926-9-4%ef%bc%88php5-6-40%e2%86%927-4-26%ef%bc%89%e5%be%8c%e3%81%abcurl-error-59%e3%81%a7%e6%9b%b4%e6%96%b0%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "다음 WordPress 다운로드의 실제 오류 → 환경과 cURL 구성 및 테스트 시도 → 추가로 조사할 항목 요청 순이다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wp5-8-7%e2%86%926-9-4%ef%bc%88php5-6-40%e2%86%927-4-26%ef%bc%89%e5%be%8c%e3%81%abcurl-error-59%e3%81%a7%e6%9b%b4%e6%96%b0%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "원글 증거는 오류와 명령·설정 텍스트다. 공개 스크린샷이나 영상은 없다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wp5-8-7%e2%86%926-9-4%ef%bc%88php5-6-40%e2%86%927-4-26%ef%bc%89%e5%be%8c%e3%81%abcurl-error-59%e3%81%a7%e6%9b%b4%e6%96%b0%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "마지막 문단에서 다음 진단을 부탁한다. 중간의 HTTP WordPress 배포 URL은 오류 맥락이며 제품 체험 링크가 아니다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wp5-8-7%e2%86%926-9-4%ef%bc%88php5-6-40%e2%86%927-4-26%ef%bc%89%e5%be%8c%e3%81%abcurl-error-59%e3%81%a7%e6%9b%b4%e6%96%b0%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "복잡한 환경 정보를 그대로 적고 막힌 부분을 「煮詰まって」라고 표현하는 솔직한 경험담이다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wp5-8-7%e2%86%926-9-4%ef%bc%88php5-6-40%e2%86%927-4-26%ef%bc%89%e5%be%8c%e3%81%abcurl-error-59%e3%81%a7%e6%9b%b4%e6%96%b0%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "표시 이름 air-apj, 핸들 (@air-apj). 서버·PHP 설정과 컴파일을 직접 다루는 작성자로 보이며 제품 업체 소속이나 전문 자격을 밝히지는 않는다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wp5-8-7%e2%86%926-9-4%ef%bc%88php5-6-40%e2%86%927-4-26%ef%bc%89%e5%be%8c%e3%81%abcurl-error-59%e3%81%a7%e6%9b%b4%e6%96%b0%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-03-13 (금요일) 17:22:27 JST. UTC 2026-03-13 08:22:27. 원문 표기 또는 게시 메타데이터 2026-03-13T08:22:27+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다. 포럼 원글의 현지 날짜·시각 팁 03-13 17:22 JST도 UTC 메타데이터의 JST 환산과 일치한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wp5-8-7%e2%86%926-9-4%ef%bc%88php5-6-40%e2%86%927-4-26%ef%bc%89%e5%be%8c%e3%81%abcurl-error-59%e3%81%a7%e6%9b%b4%e6%96%b0%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 답글 1개. 첫 답글 03-13 19:59 JST (게시 약 2시간 37분 후), 작성자 본인. 유일한 답글은 작성자의 自己解決 보고다. curl -V가 예상한 OpenSSL을 참조하지 않는 것을 발견하고 관련 환경을 쌓아 다시 맞췄다고 적었다. 독립 사용자 반응은 관측 0건이다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wp5-8-7%e2%86%926-9-4%ef%bc%88php5-6-40%e2%86%927-4-26%ef%bc%89%e5%be%8c%e3%81%abcurl-error-59%e3%81%a7%e6%9b%b4%e6%96%b0%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/",
+            "https://ja.wordpress.org/support/topic/wp5-8-7%e2%86%926-9-4%ef%bc%88php5-6-40%e2%86%927-4-26%ef%bc%89%e5%be%8c%e3%81%abcurl-error-59%e3%81%a7%e6%9b%b4%e6%96%b0%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/#post-11693882"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "업데이트 신뢰성 도구라면 런타임이 실제 로드한 TLS 라이브러리와 설치되어 있는 버전을 두 열로 구분하는 점검 결과를 만든다. 사용자 질문이 해결되면 재현한 조건과 확인 결과를 한 답글에 남긴다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wp5-8-7%e2%86%926-9-4%ef%bc%88php5-6-40%e2%86%927-4-26%ef%bc%89%e5%be%8c%e3%81%abcurl-error-59%e3%81%a7%e6%9b%b4%e6%96%b0%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

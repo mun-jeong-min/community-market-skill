@@ -106,6 +106,83 @@
         "source": "https://blenderartists.org/t/1659269.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Pairs Japanese style with wellness, letting the visual scene carry the detailed concept.",
+          "urls": [
+            "https://blenderartists.org/t/japanese-style-wellness/1659269"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Two very short sentences announce a completed architectural visualization and invite the viewer to picture themselves relaxing there.",
+          "urls": [
+            "https://blenderartists.org/t/japanese-style-wellness/1659269"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "One project statement and one feeling-oriented question, then four finished views without a workflow explanation.",
+          "urls": [
+            "https://blenderartists.org/t/japanese-style-wellness/1659269"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Four 2000×1125 landscape renders appear back-to-back immediately after the question, beginning with sai view 1. No clay view, video or exterior link in the opener.",
+          "urls": [
+            "https://blenderartists.org/t/japanese-style-wellness/1659269"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks “Would you like to relax there?” before the gallery; no purchase, file download or critique subtopic.",
+          "urls": [
+            "https://blenderartists.org/t/japanese-style-wellness/1659269"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Compact, immersive art-showcase wording. The finished work is the dominant content.",
+          "urls": [
+            "https://blenderartists.org/t/japanese-style-wellness/1659269"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “JoeCharon”. Separately displayed name “Jozef Prievoznik”. JoeCharon with separately displayed personal name; says they just finished the visualization without claiming project ownership beyond the work.",
+          "urls": [
+            "https://blenderartists.org/t/japanese-style-wellness/1659269",
+            "https://blenderartists.org/t/japanese-style-wellness/1659269.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Wednesday 2026-12-02 11:23:08.918 UTC. The earliest visible reply was Wednesday 2026-12-02 11:46:52.078 UTC (23m 43s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://blenderartists.org/t/japanese-style-wellness/1659269",
+            "https://blenderartists.org/t/japanese-style-wellness/1659269.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Almond780 first called out photorealism in people and lighting (#2); rorsdors followed with a playful impression of expense and realism (#3). No OP response in the sampled stream.",
+          "urls": [
+            "https://blenderartists.org/t/japanese-style-wellness/1659269",
+            "https://blenderartists.org/t/japanese-style-wellness/1659269/2",
+            "https://blenderartists.org/t/japanese-style-wellness/1659269/3",
+            "https://blenderartists.org/t/japanese-style-wellness/1659269.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a rendering tool or visual feature, choose four genuine outputs from a single set and open with one user feeling. On a non-promotional art forum, the attributed artwork itself should serve the discussion.",
+          "urls": [
+            "https://blenderartists.org/t/japanese-style-wellness/1659269"
+          ]
+        }
       }
     },
     {
@@ -130,6 +207,83 @@
         "source": "https://blenderartists.org/t/1659281.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "“Cloud Bakery” is a compact project name with fantasy connotations and no feature inventory.",
+          "urls": [
+            "https://blenderartists.org/t/cloud-bakery/1659281"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "One whimsical sentence tells the story of a ghost baker and a sleepy croissant before discussing the design.",
+          "urls": [
+            "https://blenderartists.org/t/cloud-bakery/1659281"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Moves through warm/cool intention, lighting/camera/build animation notes, asset-origin disclosure, then render version and targeted feedback.",
+          "urls": [
+            "https://blenderartists.org/t/cloud-bakery/1659281"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Vertical hero and matching clay images appear at the end after four prose blocks and the lighting question; the animation is described, with no inline recording in this snapshot.",
+          "urls": [
+            "https://blenderartists.org/t/cloud-bakery/1659281"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Specifically asks for feedback on lighting before the two images. No external download or acquisition link.",
+          "urls": [
+            "https://blenderartists.org/t/cloud-bakery/1659281"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Playful story lead with technically precise process notes. Credits generated base meshes and states who did scene assembly.",
+          "urls": [
+            "https://blenderartists.org/t/cloud-bakery/1659281"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “opusgeo”. Separately displayed name “Burak Gök”. opusgeo with separate display name. First-person artist discloses AI-generated base meshes and their own camera, lighting and animation ownership.",
+          "urls": [
+            "https://blenderartists.org/t/cloud-bakery/1659281",
+            "https://blenderartists.org/t/cloud-bakery/1659281.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Wednesday 2026-12-02 14:14:45.489 UTC. The earliest visible reply was Wednesday 2026-12-02 14:22:56.778 UTC (8m 11s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://blenderartists.org/t/cloud-bakery/1659281",
+            "https://blenderartists.org/t/cloud-bakery/1659281.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "alf0 replied with a character/story reaction (#2); the author thanked them (#3). The accessible reply did not supply the lighting feedback explicitly requested in the opener.",
+          "urls": [
+            "https://blenderartists.org/t/cloud-bakery/1659281",
+            "https://blenderartists.org/t/cloud-bakery/1659281/2",
+            "https://blenderartists.org/t/cloud-bakery/1659281/3",
+            "https://blenderartists.org/t/cloud-bakery/1659281.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For visual tooling, place the finished hero asset before detailed methodology and state every material contribution honestly. In a panel, compare art-first and process-first using identical hero/clay files.",
+          "urls": [
+            "https://blenderartists.org/t/cloud-bakery/1659281"
+          ]
+        }
       }
     }
   ],

@@ -83,7 +83,81 @@
         "video_or_embed": 0,
         "outbound_links": 1
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "블로그 링크와 책 제목을 먼저 두고 구직 횟수 예를 인용한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_book/18301405"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "책 이름과 입사지원서 100개라는 역설적 질문 원문 분류는 독서카드.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_book/18301405"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "블로그 링크와 책 제목을 먼저 두고 구직 횟수 예를 인용한다. 책의 논지를 취업 지원과 면접 경험에 대입하고 제목부터 반문한다. 독서에서 건진 자산 조언과 자신의 투자 태도를 이야기한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_book/18301405"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "외부 링크 1개.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_book/18301405"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독서에서 건진 자산 조언과 자신의 투자 태도를 이야기한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_book/18301405"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "인용문 중심, 구직과 자산을 일인칭 성찰로 연결한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_book/18301405"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_book/18301405"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2023-09-13 수요일 09:24:45 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_book/18301405"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 6건, 열린 원문에서 읽을 수 있었던 댓글 6건. 시간상 첫 확인 독자 댓글(게시 후 20분 48초, 09월 13일 09:45:33 KST)은 자산가의 자산 근원을 알아두라는 보조 근거. 첫 확인 글쓴이 댓글(게시 후 5시간 57분, 09월 13일 15:21:48 KST)은 정보에 감사한다. 이 화면의 들여쓰기 답글 4건.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_book/18301405",
+            "https://www.clien.net/service/board/cm_book/18301405#comment_144332664",
+            "https://www.clien.net/service/board/cm_book/18301405#comment_144340167"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "독서 도구는 책의 한 구절을 실제 판단에 사용한 과정을 요약한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_book/18301405"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.clien.net/service/board/cm_book/18303917",
@@ -103,7 +177,79 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "스스로 부자가 되려면 멀었다는 느낌과 인물이 준 자극부터 쓴다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_book/18303917"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "추천자의 이름과 노르웨이 라면왕이라는 인물 소개 원문 분류는 독서카드.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_book/18303917"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "스스로 부자가 되려면 멀었다는 느낌과 인물이 준 자극부터 쓴다. 한 인물의 태도와 책 이야기를 이미지 네 장으로 설명하고 개인 감상을 이어 간다. 짧은 교훈과 함께 읽어 줘서 고맙다는 인사로 마무리한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_book/18303917"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 4개.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_book/18303917"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "짧은 교훈과 함께 읽어 줘서 고맙다는 인사로 마무리한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_book/18303917"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "짧은 일인칭 감상과 독자에게 건네는 존댓말을 섞는다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_book/18303917"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_book/18303917"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2023-09-14 목요일 12:05:38 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_book/18303917"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "관측한 화면에 댓글 합계가 0건으로 표시됐고 읽을 본문이 없었다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_book/18303917"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "읽기 서비스는 서평 전체보다 책 한 줄 작성과 이후 다시 찾기를 보여 준다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_book/18303917"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

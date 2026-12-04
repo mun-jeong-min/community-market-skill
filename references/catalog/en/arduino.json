@@ -100,6 +100,87 @@
         "source": "https://forum.arduino.cc/t/1469802.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Title is a bare “How can this work?” curiosity question; the precise hardware object only appears in the body.",
+          "urls": [
+            "https://forum.arduino.cc/t/how-can-this-work/1469802"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Introduces a failed toe-warmer teardown, a candidate transistor and a bubbled coating, framing the post as a puzzle.",
+          "urls": [
+            "https://forum.arduino.cc/t/how-can-this-work/1469802"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Walks through annotated connections and measurements, separates a missing current measurement from guesses, then asks peers to reconcile the circuit. Ends with two images.",
+          "urls": [
+            "https://forum.arduino.cc/t/how-can-this-work/1469802"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Component data-sheet link in the opening paragraph. Two close-up images arrive after the last question and scope note, serving as inspection evidence.",
+          "urls": [
+            "https://forum.arduino.cc/t/how-can-this-work/1469802"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "The bottom of the text asks how the circuit works and whether the proposed explanation makes sense. No commercial or reproduction request in the opener.",
+          "urls": [
+            "https://forum.arduino.cc/t/how-can-this-work/1469802"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Curious bench-note style with exact measured figures and candid caveats.",
+          "urls": [
+            "https://forum.arduino.cc/t/how-can-this-work/1469802"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “DaveEvans”. Personal-name-style public handle and self-described circuit investigator. Says the example is not Arduino-related.",
+          "urls": [
+            "https://forum.arduino.cc/t/how-can-this-work/1469802",
+            "https://forum.arduino.cc/t/how-can-this-work/1469802.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Tuesday 2026-12-01 05:41:02.052 UTC. The earliest visible reply was Tuesday 2026-12-01 06:05:17.123 UTC (24m 15s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://forum.arduino.cc/t/how-can-this-work/1469802",
+            "https://forum.arduino.cc/t/how-can-this-work/1469802.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "PerryBebbington echoed the puzzle (#2), Pogo proposed a different explanation (#3), and the OP clarified the observed hardware (#4/#9). dannyli77 cited the component’s operating behavior (#10); the OP said it seemed likely (#16). Later photographs and interpretations are discussion evidence rather than a validated build recipe.",
+          "urls": [
+            "https://forum.arduino.cc/t/how-can-this-work/1469802",
+            "https://forum.arduino.cc/t/how-can-this-work/1469802/2",
+            "https://forum.arduino.cc/t/how-can-this-work/1469802/3",
+            "https://forum.arduino.cc/t/how-can-this-work/1469802/4",
+            "https://forum.arduino.cc/t/how-can-this-work/1469802/9",
+            "https://forum.arduino.cc/t/how-can-this-work/1469802/10",
+            "https://forum.arduino.cc/t/how-can-this-work/1469802/16",
+            "https://forum.arduino.cc/t/how-can-this-work/1469802.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For an electronics troubleshooting product, frame one safe instrument-reading surprise and include a small annotated photo. Focus the request on what evidence would distinguish the possible explanations.",
+          "urls": [
+            "https://forum.arduino.cc/t/how-can-this-work/1469802"
+          ]
+        }
       }
     },
     {
@@ -124,6 +205,87 @@
         "source": "https://forum.arduino.cc/t/1469907.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Specific “Arduino nano to a lone ATMEGA328P” translation task promises a concrete mapping.",
+          "urls": [
+            "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Introduces a console modification context, the harvested part and a failed direct hookup; links the referenced project early.",
+          "urls": [
+            "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "States constraints and history before asking for the relationship between two schematics, then shows both diagrams.",
+          "urls": [
+            "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Two pinout images come at the end after the mapping request. Subsequent participants contribute diagrams and the OP brings a mock-up for review.",
+          "urls": [
+            "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks readers to map the two pinouts and thanks them. An early link identifies the underlying project rather than soliciting purchase.",
+          "urls": [
+            "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Apprentice troubleshooting voice with a narrow parts inventory and clear openness to advice.",
+          "urls": [
+            "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “mediocrevegetable1”. Separately displayed name “Mediocrevegetable1”. Playful indexed nickname. Self-presents as a builder with a salvaged chip and previous programming attempt.",
+          "urls": [
+            "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907",
+            "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Tuesday 2026-12-01 14:27:10.994 UTC. The earliest visible reply was Tuesday 2026-12-01 14:37:58.219 UTC (10m 47s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907",
+            "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Deva_Rishi answered about package mapping and clock dependence (#2). The OP followed up on oscillator reliability (#3), asked about voltage (#6), then brought a revised drawing (#8). Later readers clarified package and platform variations; no completed build shown in the public replies.",
+          "urls": [
+            "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907",
+            "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907/2",
+            "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907/3",
+            "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907/6",
+            "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907/8",
+            "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907/11",
+            "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907/17",
+            "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a compatibility guide, show both old and new labels on one annotated asset and ask where mapping is ambiguous. Test it on a harmless supported example before publishing.",
+          "urls": [
+            "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907"
+          ]
+        }
       }
     }
   ],

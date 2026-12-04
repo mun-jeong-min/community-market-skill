@@ -100,6 +100,84 @@
         "source": "https://forum.godotengine.org/t/147957.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Names a property-edit task and generated buttons, which narrows the support problem without a guess about the cause.",
+          "urls": [
+            "https://forum.godotengine.org/t/how-to-change-properties-of-buttons-generated-via-script/147957"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "The Godot Version heading comes first; the question introduces dynamically created buttons and a pressed callback.",
+          "urls": [
+            "https://forum.godotengine.org/t/how-to-change-properties-of-buttons-generated-via-script/147957"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Two short paragraphs explain the missing object receiver for .text. Replies, not the opener, provide working code.",
+          "urls": [
+            "https://forum.godotengine.org/t/how-to-change-properties-of-buttons-generated-via-script/147957"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No full code block, attachments or screenshots in the question. The only code-like cue is inline .text.",
+          "urls": [
+            "https://forum.godotengine.org/t/how-to-change-properties-of-buttons-generated-via-script/147957"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks how to access and change the pressed button from inside the callback.",
+          "urls": [
+            "https://forum.godotengine.org/t/how-to-change-properties-of-buttons-generated-via-script/147957"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Beginner voice with one tightly scoped conceptual blocker.",
+          "urls": [
+            "https://forum.godotengine.org/t/how-to-change-properties-of-buttons-generated-via-script/147957"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “random5”. Separately displayed name “Giuliano Folini”. Public handle and separately displayed name; describes authoring the script, without claiming engine affiliation.",
+          "urls": [
+            "https://forum.godotengine.org/t/how-to-change-properties-of-buttons-generated-via-script/147957",
+            "https://forum.godotengine.org/t/how-to-change-properties-of-buttons-generated-via-script/147957.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Tuesday 2026-12-01 15:41:32.77 UTC. The earliest visible reply was Tuesday 2026-12-01 16:35:07.812 UTC (53m 35s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://forum.godotengine.org/t/how-to-change-properties-of-buttons-generated-via-script/147957",
+            "https://forum.godotengine.org/t/how-to-change-properties-of-buttons-generated-via-script/147957.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "tibaverus explained keeping a button reference (#2). struhy_xd showed binding each button to its handler (#3). The author confirmed bind() solved it (#4).",
+          "urls": [
+            "https://forum.godotengine.org/t/how-to-change-properties-of-buttons-generated-via-script/147957",
+            "https://forum.godotengine.org/t/how-to-change-properties-of-buttons-generated-via-script/147957/2",
+            "https://forum.godotengine.org/t/how-to-change-properties-of-buttons-generated-via-script/147957/3",
+            "https://forum.godotengine.org/t/how-to-change-properties-of-buttons-generated-via-script/147957/4",
+            "https://forum.godotengine.org/t/how-to-change-properties-of-buttons-generated-via-script/147957.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For scheduling-UI component documentation, show which object is passed into the event callback. Run the same tiny two-button demo with a contextual label and measure whether developers can reproduce one change.",
+          "urls": [
+            "https://forum.godotengine.org/t/how-to-change-properties-of-buttons-generated-via-script/147957"
+          ]
+        }
       }
     },
     {
@@ -125,6 +203,83 @@
         "source": "https://forum.godotengine.org/t/147960.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "The headline states a centering symptom in an instantiated 2D projectile rather than implying a known cause.",
+          "urls": [
+            "https://forum.godotengine.org/t/im-having-a-hard-time-centering-an-instantiated-2d-projectile-and-i-dont-understand-why/147960"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Version and top-down shooter context precede the fact that the starting position prints 0,0. The author wants the cause, not a compensating offset.",
+          "urls": [
+            "https://forum.godotengine.org/t/im-having-a-hard-time-centering-an-instantiated-2d-projectile-and-i-dont-understand-why/147960"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Shows player-side creation, screenshots, the projectile script, attempted Marker2D fix and rotation/offset observations.",
+          "urls": [
+            "https://forum.godotengine.org/t/im-having-a-hard-time-centering-an-instantiated-2d-projectile-and-i-dont-understand-why/147960"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Several screenshots appear after the player creation code. More screenshots follow the projectile definition and the section about rotation-dependent offset.",
+          "urls": [
+            "https://forum.godotengine.org/t/im-having-a-hard-time-centering-an-instantiated-2d-projectile-and-i-dont-understand-why/147960"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "No installation link. The question requests the reason for the apparent misalignment.",
+          "urls": [
+            "https://forum.godotengine.org/t/im-having-a-hard-time-centering-an-instantiated-2d-projectile-and-i-dont-understand-why/147960"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Learning-oriented and evidence-rich, but several simultaneous details give respondents multiple suspected causes.",
+          "urls": [
+            "https://forum.godotengine.org/t/im-having-a-hard-time-centering-an-instantiated-2d-projectile-and-i-dont-understand-why/147960"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “fierro”. Separately displayed name “Cristian Marturet”. Public handle and separately displayed name. Says they are building a small shooter to learn.",
+          "urls": [
+            "https://forum.godotengine.org/t/im-having-a-hard-time-centering-an-instantiated-2d-projectile-and-i-dont-understand-why/147960",
+            "https://forum.godotengine.org/t/im-having-a-hard-time-centering-an-instantiated-2d-projectile-and-i-dont-understand-why/147960.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Tuesday 2026-12-01 15:42:04.182 UTC. The earliest visible reply was Tuesday 2026-12-01 21:51:22.246 UTC (6h 9m 18s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://forum.godotengine.org/t/im-having-a-hard-time-centering-an-instantiated-2d-projectile-and-i-dont-understand-why/147960",
+            "https://forum.godotengine.org/t/im-having-a-hard-time-centering-an-instantiated-2d-projectile-and-i-dont-understand-why/147960.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "eddie first suggested assigning global_position after add_child() (#2). Atrak_Karta reported partial recreation when the angle was unset and asked about direction calculation (#4). No OP confirmation in the accessible stream.",
+          "urls": [
+            "https://forum.godotengine.org/t/im-having-a-hard-time-centering-an-instantiated-2d-projectile-and-i-dont-understand-why/147960",
+            "https://forum.godotengine.org/t/im-having-a-hard-time-centering-an-instantiated-2d-projectile-and-i-dont-understand-why/147960/2",
+            "https://forum.godotengine.org/t/im-having-a-hard-time-centering-an-instantiated-2d-projectile-and-i-dont-understand-why/147960/4",
+            "https://forum.godotengine.org/t/im-having-a-hard-time-centering-an-instantiated-2d-projectile-and-i-dont-understand-why/147960.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For an interactive planning canvas with a dragged item offset, supply a video and minimal fixture showing position before/after attachment. Ask reviewers to isolate the parent transform, not troubleshoot the entire app.",
+          "urls": [
+            "https://forum.godotengine.org/t/im-having-a-hard-time-centering-an-instantiated-2d-projectile-and-i-dont-understand-why/147960"
+          ]
+        }
       }
     }
   ],

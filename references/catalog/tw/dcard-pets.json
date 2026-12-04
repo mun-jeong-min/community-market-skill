@@ -101,7 +101,92 @@
         "reactions": 268,
         "comments": 152
       },
-      "notes": "낯선 행동으로 고민하는 입양자 이야기와 사진이 있다. 경험과 의료 판단을 분리해 읽는다."
+      "notes": "낯선 행동으로 고민하는 입양자 이야기와 사진이 있다. 경험과 의료 판단을 분리해 읽는다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「領養了不理人的成貓」. 본문의 주제를 제목에서 직접 명시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/258413185"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭·질문형로 연다. 초반에 독자가 먼저 알게 되는 것은 해결하지 못한 제한다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/258413185"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 1개. 낯선 행동으로 고민하는 입양자 이야기와 사진이 있다. 경험과 의료 판단을 분리해 읽는다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/258413185"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 1개를 확인했다. 중반 1개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/258413185"
+          ],
+          "image_markers": [
+            {
+              "position": "중반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 도입에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/258413185"
+          ],
+          "text_request_positions": [
+            "도입"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/258413185"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "학교·학과 표기가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/258413185"
+          ],
+          "display_style": "학교·학과 표기"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/258413185"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "열람한 원문 범위에 번호와 내용이 함께 보이는 댓글이 없다. 관측 저장된 공개 답글수 152개. 작성자의 응답 여부와 순서를 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/258413185"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "반려동물 일지 제품이라면 입양 후 적응의 시간대별 환경 체크와 집사 공감 스케치 중 무엇이 초보 보호자가 관찰 항목을 완성하도록 돕는지 비공개 패널에서 확인한다. 이 사례의 첫 미디어가 중반에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/258413185"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/pet/p/259290577",
@@ -114,7 +199,152 @@
         "reactions": 60,
         "comments": 6
       },
-      "notes": "이전 글의 흐름을 이어 적응을 설명한다. 후속 글 자체 노출이 첫 글과 동등하지 않다."
+      "notes": "이전 글의 흐름을 이어 적응을 설명한다. 후속 글 자체 노출이 첫 글과 동등하지 않다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「更新近況」. 본문의 주제를 제목에서 직접 명시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/259290577"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭·질문형·최근 사건·경험 표시로 연다. 이 확인 범위를 넘어 도입의 효과는 추정하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/259290577"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 4개, 그중 눈에 띄는 제목·순서 표지 1개. 이전 글의 흐름을 이어 적응을 설명한다. 후속 글 자체 노출이 첫 글과 동등하지 않다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/259290577"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 2개를 확인했다. 후반 2개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/259290577"
+          ],
+          "image_markers": [
+            {
+              "position": "후반",
+              "count": 2
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 후반에 보인다. 관찰한 본문 외부 링크 표시 1개 호스트가 도입·중반·후반에 있다(megapx-assets.dcard.tw). 구매·가입 등의 최종 역할은 링크 실제 대상 별도 확인이 필요하다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/259290577"
+          ],
+          "text_request_positions": [
+            "후반"
+          ],
+          "external_domains": [
+            {
+              "domain": "megapx-assets.dcard.tw",
+              "position": "도입"
+            },
+            {
+              "domain": "megapx-assets.dcard.tw",
+              "position": "중반"
+            }
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체, 정중한 부탁 또는 감사다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/259290577"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/259290577"
+          ],
+          "display_style": "라틴 문자 별명"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/259290577"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 6건 중 가장 낮은 표시 번호 B1 7/11/25 15:19. 관측 저장된 공개 답글수 6개.  같은 작성자 배지가 확인된 회신 1건을 열람했다. 확인한 회신에서 나타나는 주제는 공감·감사·반려동물 돌봄 경험다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/259290577"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "7/11/25 15:19",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "공감·감사"
+              ]
+            },
+            {
+              "display_id": "B2",
+              "site_display_time": "7/11/25 16:38",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "공감·감사"
+              ]
+            },
+            {
+              "display_id": "B3",
+              "site_display_time": "7/11/25 16:48",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B4",
+              "site_display_time": "7/11/25 23:20",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "공감·감사"
+              ]
+            },
+            {
+              "display_id": "B5",
+              "site_display_time": "7/12/25 04:06",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "공감·감사",
+                "반려동물 돌봄 경험"
+              ]
+            },
+            {
+              "display_id": "B6",
+              "site_display_time": "7/12/25 11:06",
+              "display_role": "글쓴이 표시 확인",
+              "themes": [
+                "반려동물 돌봄 경험"
+              ]
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "반려동물 일지 제품이라면 입양 후 적응의 시간대별 환경 체크와 집사 공감 스케치 중 무엇이 초보 보호자가 관찰 항목을 완성하도록 돕는지 비공개 패널에서 확인한다. 이 사례의 첫 미디어가 후반에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/259290577"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/pet/p/256990878",
@@ -127,7 +357,89 @@
         "reactions": 392,
         "comments": 103
       },
-      "notes": "장난스러운 공감 질문과 후속 사진으로 입양 조언과 다른 반응 구조를 만들었다."
+      "notes": "장난스러운 공감 질문과 후속 사진으로 입양 조언과 다른 반응 구조를 만들었다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「養貓後遺症」. 본문의 주제를 제목에서 직접 명시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/256990878"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭·질문형·최근 사건·경험 표시·금액·시간·제품 수치처럼 구체 단위를 붙인 설명로 연다. 초반에 독자가 먼저 알게 되는 것은 해결하지 못한 제한, 함께 쓰는 생활 맥락, 이전과 지금의 대비다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/256990878"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 2개. 장난스러운 공감 질문과 후속 사진으로 입양 조언과 다른 반응 구조를 만들었다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/256990878"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 1개를 확인했다. 후반 1개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/256990878"
+          ],
+          "image_markers": [
+            {
+              "position": "후반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/256990878"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체, 정중한 부탁 또는 감사다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/256990878"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "비라틴 문자와 이모지를 섞은 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/256990878"
+          ],
+          "display_style": "비라틴 문자와 이모지를 섞은 별명"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/256990878"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "열람한 원문 범위에 번호와 내용이 함께 보이는 댓글이 없다. 관측 저장된 공개 답글수 103개. 작성자의 응답 여부와 순서를 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/256990878"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "반려동물 일지 제품이라면 입양 후 적응의 시간대별 환경 체크와 집사 공감 스케치 중 무엇이 초보 보호자가 관찰 항목을 완성하도록 돕는지 비공개 패널에서 확인한다. 이 사례의 첫 미디어가 후반에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/256990878"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/pet/p/262500507",
@@ -144,7 +456,154 @@
         "comments": 79
       },
       "notes": "두 번째 고양이 입양 후 기존 고양이와의 소통이 바뀐 장면을 사진과 수정글로 보여 주고 비슷한 경험을 묻는다.",
-      "metrics_source_freshness": "5 days ago"
+      "metrics_source_freshness": "5 days ago",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「養了第二隻貓後，原本的貓不開心😭」. 본문의 주제를 제목에서 직접 명시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/262500507"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "현재 화면의 맨 앞은 예전보다 가까이 다가왔다는 후속 업데이트다. 아래로 내려가면 두 번째 입양 후 두 달간 기존 고양이가 멀어졌다는 원래 문제를 읽을 수 있다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/262500507"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "나아진 후속 결과 → 조언에 감사하고 진행 업데이트 → 원래 행동 변화 및 시도 → 비슷한 경험 요청의 역순이다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/262500507"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "현재 배치에서 반려묘 사진과 업데이트 뒤의 행동 설명을 따로 볼 수 있다. 초기 게시부터 배열이 같았다고 확정하기 어렵다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/262500507"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 1
+            },
+            {
+              "position": "중반",
+              "count": 1
+            },
+            {
+              "position": "후반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 중반에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/262500507"
+          ],
+          "text_request_positions": [
+            "중반"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체, 정중한 부탁 또는 감사다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/262500507"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "학교·학과 표기가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/262500507"
+          ],
+          "display_style": "학교·학과 표기"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 11 月 25 日 05:12 (달력 표기 기준 수요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 5 days ago.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/262500507",
+            "https://www.dcard.tw/f/pet/p/262500507/b/8"
+          ],
+          "published_display": "11 月 25 日 05:12",
+          "utc_offset": null,
+          "calendar_weekday": "수요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 30건 중 가장 낮은 표시 번호 B1 11/25 13:31. 관측 저장된 공개 답글수 79개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 반려동물 돌봄 경험·추가 설명 질문·개인 사용 조건의 사례·비교 조건과 결과다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. B1 13:31은 질투라는 해석, B2 13:53은 가족이 추가된 뒤 시간을 둔 경험, B3 14:00은 제품 조언을 했다. 원글의 답기록 대신 본문 재수정은 관찰되며 제품 효능의 근거는 아니다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/262500507"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "11/25 13:31",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ]
+            },
+            {
+              "display_id": "B2",
+              "site_display_time": "11/25 13:53",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "대안·다음 행동 제안",
+                "비교 조건과 결과",
+                "반려동물 돌봄 경험"
+              ]
+            },
+            {
+              "display_id": "B3",
+              "site_display_time": "11/25 14:00",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B4",
+              "site_display_time": "11/25 14:29",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "반려동물 돌봄 경험"
+              ]
+            },
+            {
+              "display_id": "B5",
+              "site_display_time": "11/25 14:56",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B6",
+              "site_display_time": "11/25 15:03",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "개인 사용 조건의 사례",
+                "반려동물 돌봄 경험"
+              ]
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "돌봄 기록 앱이면 두 동물이 가까워진 실제 조건을 날짜와 함께 짧게 제시한다. 과장 광고가 되지 않도록 재현 자료에는 가족 상황 대신 시간·공간 배치와 행동 변화를 기록한다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/262500507"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/pet/p/262469740",
@@ -160,7 +619,124 @@
         "comments": 4
       },
       "notes": "첫 고양이 입양 후 일주일 동안 숨어 있다가 나오는 행동과 준비한 공간을 묘사하며 적응 방법을 요청한다.",
-      "metrics_source_freshness": "today"
+      "metrics_source_freshness": "today",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#請益 如何跟貓咪變熟」. 장르 태그로 읽기 목적을 표시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/262469740"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "입양 전에 찾아봤지만 집에 온 지 일주일 동안 아직 숨어 지낸다는 조건을 이야기한다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/262469740"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "입양 직전 준비 → 새 고양이의 먹기·화장실·숨기 행동 → 마련한 공간 → 관계 형성의 방법 질문.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/262469740"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "생활 장면의 묘사가 중요한 본문이다. 이미지가 보여도 적응 또는 보건 판단의 근거로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/262469740"
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/262469740"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/262469740"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "학교·학과 표기가 작성자 카드에 표시된다. 본문에서는 구매·사용 중인 사람 또는 정보를 구하는 사람의 시점으로 말한다. 소속·이해관계는 이 표지만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/262469740"
+          ],
+          "display_style": "학교·학과 표기"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 11 月 18 日 13:55 (달력 표기 기준 수요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 today.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/262469740"
+          ],
+          "published_display": "11 月 18 日 13:55",
+          "utc_offset": null,
+          "calendar_weekday": "수요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 4건 중 가장 낮은 표시 번호 B1 11/18 22:48. 관측 저장된 공개 답글수 4개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 반려동물 돌봄 경험·비교 조건과 결과·추가 설명 질문·개인 사용 조건의 사례다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. B1은 적응 시간과 먹이·배변을 먼저 볼 것을, B2는 자발적으로 접근할 때의 보상, B3는 한 방씩 노출 범위를 넓힌 경험을 적었다. 조언의 실제 효과는 확인되지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/262469740"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "11/18 22:48",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ]
+            },
+            {
+              "display_id": "B2",
+              "site_display_time": "11/19 00:37",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "비교 조건과 결과",
+                "반려동물 돌봄 경험"
+              ]
+            },
+            {
+              "display_id": "B3",
+              "site_display_time": "11/19 10:23",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "개인 사용 조건의 사례",
+                "반려동물 돌봄 경험"
+              ]
+            },
+            {
+              "display_id": "B4",
+              "site_display_time": "11/19 17:39",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "비교 조건과 결과",
+                "반려동물 돌봄 경험"
+              ]
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "초보 보호자 도구면 첫 주 관찰 기록만 받는 한 화면과 조언 모음을 패널 비교한다. 부담 없이 기본 항목을 채우는 비율을 측정한다.",
+          "urls": [
+            "https://www.dcard.tw/f/pet/p/262469740"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

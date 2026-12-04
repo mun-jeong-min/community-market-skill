@@ -91,7 +91,80 @@
       "metrics": {
         "cheers": 2
       },
-      "notes": "일본 공휴일과 영업일, 六曜를 같은 무료 브라우저 도구로 계산한다는 작업을 태그라인에 적었다. 홈의 주간 응원 2 및 상세의 총량 2를 확인했다."
+      "notes": "일본 공휴일과 영업일, 六曜를 같은 무료 브라우저 도구로 계산한다는 작업을 태그라인에 적었다. 홈의 주간 응원 2 및 상세의 총량 2를 확인했다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "브랜드 뒤에 日数・営業日・六曜 세 검색 요소를 열거해 일본 달력과 맞는 수요를 찍는다.",
+          "urls": [
+            "https://www.solomaker.dev/products/205da92b-3e7d-426d-821a-5a6438aa1917"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "제목 아래 태그라인이 포함·제외 계산과 연도별 일본 공휴일을 한 도구에서 처리를 약속한다.",
+          "urls": [
+            "https://www.solomaker.dev/products/205da92b-3e7d-426d-821a-5a6438aa1917"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공식 버전 태그 → 기능 목록에 양끝 포함 방식·영업일·휴일·길일 → 등록 불필요와 실제 마감·행사 예 → 갤러리와 토론 순서.",
+          "urls": [
+            "https://www.solomaker.dev/products/205da92b-3e7d-426d-821a-5a6438aa1917"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "상단에 랭킹 배지와 앱 이름이 보이고 설명 아래 도구 스크린샷 1장의 캐러셀이 있다. 랭킹 배지는 제품 시연 자료와 분리된다.",
+          "urls": [
+            "https://www.solomaker.dev/products/205da92b-3e7d-426d-821a-5a6438aa1917"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "제목과 설명 사이 공식 사이트·공유·응원, 하단 고정 바에도 반복된다. 소개 말미에 계약 기한·개발 일정 같은 사용하는 상황을 밝힌다.",
+          "urls": [
+            "https://www.solomaker.dev/products/205da92b-3e7d-426d-821a-5a6438aa1917"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "구체적인 달력 제약을 목록으로 쓰고 친근한 정중체로 실무 사용 상황을 잇는다.",
+          "urls": [
+            "https://www.solomaker.dev/products/205da92b-3e7d-426d-821a-5a6438aa1917"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "제품 메타데이터와 메이커 표기는 개인 제작자 Jing Zhang / jingzhang_tools. 작성자 카드에 다른 공식 직책은 확인되지 않았다.",
+          "urls": [
+            "https://www.solomaker.dev/products/205da92b-3e7d-426d-821a-5a6438aa1917"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-11-30 (월요일) 14:52:23 JST. UTC 2026-11-30 05:52:23. 원문 표기 또는 게시 메타데이터 2026-11-30T05:52:23.017161+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://www.solomaker.dev/products/205da92b-3e7d-426d-821a-5a6438aa1917"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "공개 HTML에 ディスカッション 컨테이너는 있으나 로딩 상태만 보이며 댓글 본문, 수, 시각, 답글 순서를 판정할 수 없다. 확인된 응원 2건은 토론 수가 아니다.",
+          "urls": [
+            "https://www.solomaker.dev/products/205da92b-3e7d-426d-821a-5a6438aa1917"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "기한 계산 도구로 일본 휴일을 정확히 구현했으면 연도와 실제 마감일까지의 예를 첫 스크린샷에 붙인다. 입력 한 건 성공과 해당 국가 휴일 선택 오류를 비교한다.",
+          "urls": [
+            "https://www.solomaker.dev/products/205da92b-3e7d-426d-821a-5a6438aa1917"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.solomaker.dev/products/2c12a3c9-e37c-4e97-ba1d-0e586fdce08f",
@@ -103,7 +176,80 @@
       "metrics": {
         "cheers": 0
       },
-      "notes": "시공관리 직군과 50대, 연봉·잔업·휴가를 지정해 실질 시급과 65세까지의 수입을 계산하는 무료 도구. 상세 총량은 0이다."
+      "notes": "시공관리 직군과 50대, 연봉·잔업·휴가를 지정해 실질 시급과 65세까지의 수입을 계산하는 무료 도구. 상세 총량은 0이다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "50대·시공관리라는 대상과 65세라는 구간을 제품명에서 직접 좁힌다.",
+          "urls": [
+            "https://www.solomaker.dev/products/2c12a3c9-e37c-4e97-ba1d-0e586fdce08f"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "첫 태그라인에서 잔업·휴일을 반영한 실제 시급과 재고용·이직 시나리오 평가를 짧은 무료 작업으로 제안한다.",
+          "urls": [
+            "https://www.solomaker.dev/products/2c12a3c9-e37c-4e97-ba1d-0e586fdce08f"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "요약에서 구체 대상·시간을 먼저 밝히고 본문에서 업계 조사 수치 → 연봉 단독 비교의 문제 → 직접 넣는 입력 3가지 → 무료·가입 불필요를 적는다.",
+          "urls": [
+            "https://www.solomaker.dev/products/2c12a3c9-e37c-4e97-ba1d-0e586fdce08f"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "제목 왼쪽에 일반 노트북 기호가 보인다. 이 상품 카드 설명 직후에는 작품 화면이나 영상 갤러리가 없다.",
+          "urls": [
+            "https://www.solomaker.dev/products/2c12a3c9-e37c-4e97-ba1d-0e586fdce08f"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "태그라인 바로 뒤에 公式サイト（無料シミュレーター） 링크와 공유·응원. 아래 고정 바로 동일 행동을 반복한다.",
+          "urls": [
+            "https://www.solomaker.dev/products/2c12a3c9-e37c-4e97-ba1d-0e586fdce08f"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "직군과 상황을 숫자로 좁힌 뒤 계측 대상과 한계를 설명하는 정중체. 인용한 업계 수치의 사실 여부는 원문과 구분한다.",
+          "urls": [
+            "https://www.solomaker.dev/products/2c12a3c9-e37c-4e97-ba1d-0e586fdce08f"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "시공관리50代라는 직군·연령대형 표시명, @sekokan50 형식의 제작자 메타데이터. 제품 페이지 표기만 확인했으며 숫자를 개인 정보 증명으로 해석하지 않았다.",
+          "urls": [
+            "https://www.solomaker.dev/products/2c12a3c9-e37c-4e97-ba1d-0e586fdce08f"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-04 (금요일) 08:04:09 JST. UTC 2026-12-03 23:04:09. 원문 표기 또는 게시 메타데이터 2026-12-03T23:04:09.337615+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://www.solomaker.dev/products/2c12a3c9-e37c-4e97-ba1d-0e586fdce08f"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "토론의 초기 HTML에는 제목과 로딩용 UI만 보인다. 공개 댓글·답변·시각은 확인되지 않았다.",
+          "urls": [
+            "https://www.solomaker.dev/products/2c12a3c9-e37c-4e97-ba1d-0e586fdce08f"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "특화 업무 계산 도구라면 먼저 실제 입력 항목을 두세 개만 보여준다. 넓은 유틸리티 문구와 역할별 비용 안내를 같은 데모로 비교하여 계산 시작과 완료를 확인한다.",
+          "urls": [
+            "https://www.solomaker.dev/products/2c12a3c9-e37c-4e97-ba1d-0e586fdce08f"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

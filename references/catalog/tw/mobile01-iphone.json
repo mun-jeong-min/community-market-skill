@@ -103,7 +103,110 @@
       "metrics": {
         "replies": 70
       },
-      "notes": "여러 날 사용 후 폴더블 기기 비교까지 덧붙이는 구조로 독자가 토론 중 질문을 이어갈 여지를 준다."
+      "notes": "여러 날 사용 후 폴더블 기기 비교까지 덧붙이는 구조로 독자가 토론 중 질문을 이어갈 여지를 준다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「用了iPhone duo五天心得（第六頁跟第七頁更新對比fold8心得）」. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다. 괄호/구분 기호로 보충 조건을 덧붙인다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7315205"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 제목 다음에 본문이 이어진다. 이 확인 범위를 넘어 도입의 효과는 추정하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7315205"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 78개. 여러 날 사용 후 폴더블 기기 비교까지 덧붙이는 구조로 독자가 토론 중 질문을 이어갈 여지를 준다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7315205"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 7개를 확인했다. 도입 1개, 중반 6개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7315205"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 1
+            },
+            {
+              "position": "중반",
+              "count": 6
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7315205"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체, 정중한 부탁 또는 감사다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7315205"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7315205"
+          ],
+          "display_style": "라틴 문자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-12 6:18 (달력 표기 기준 목요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7315205"
+          ],
+          "published_display": "2026-11-12 6:18",
+          "utc_offset": null,
+          "calendar_weekday": "목요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 1건 중 가장 낮은 표시 번호 #2 2026-11-12 7:41. 화면 시계 기준 발행 후 1시간 23분이다. 관측 저장된 공개 답글수 70개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 외관·사진 인상·가격·비용·추가 설명 질문·문제·반례 보고다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7315205"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-12 7:41",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "외관·사진 인상",
+                "가격·비용",
+                "추가 설명 질문"
+              ],
+              "elapsed_display_minutes": 83
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "iPhone용 제품이라면 실제 2개의 기기·2개의 손 동작을 고정 ‘手機摺起來後，這一步還能用嗎？’를 이용 상황 중심 안과 모델 호환표 중심 안으로 검증한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7315205"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=383&t=7317680",
@@ -116,7 +219,131 @@
       "metrics": {
         "replies": 5
       },
-      "notes": "내부 화면 필름이라는 좁은 사용 경험과 체감에 집중한다. 테스트 소재로 쓸 때 기기 비교 글과 유입 목적을 통일한다."
+      "notes": "내부 화면 필름이라는 좁은 사용 경험과 체감에 집중한다. 테스트 소재로 쓸 때 기기 비교 글과 유입 목적을 통일한다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「iphone duo內螢幕貼亮面膜的感想」. 본문의 주제를 제목에서 직접 명시한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7317680"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 질문형로 연다. 이 확인 범위를 넘어 도입의 효과는 추정하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7317680"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 7개, 그중 눈에 띄는 제목·순서 표지 4개. 내부 화면 필름이라는 좁은 사용 경험과 체감에 집중한다. 테스트 소재로 쓸 때 기기 비교 글과 유입 목적을 통일한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7317680"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 직접 첨부된 이미지 표식이나 외부 미디어 링크를 확인하지 못했다. 댓글과 사이트 프로필 이미지는 세지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7317680"
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7317680"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 항목을 구분한 설명체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7317680"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자·숫자 조합 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7317680"
+          ],
+          "display_style": "라틴 문자·숫자 조합 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-21 18:11 (달력 표기 기준 토요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7317680"
+          ],
+          "published_display": "2026-11-21 18:11",
+          "utc_offset": null,
+          "calendar_weekday": "토요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 5건 중 가장 낮은 표시 번호 #2 2026-11-21 21:07. 화면 시계 기준 발행 후 2시간 56분이다. 관측 저장된 공개 답글수 5개.  같은 작성자 배지가 확인된 회신 2건을 열람했다. 확인한 회신에서 나타나는 주제는 외관·사진 인상·추가 설명 질문·대안·다음 행동 제안·비교 조건과 결과다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7317680"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-21 21:07",
+              "display_role": "글쓴이 표시 확인",
+              "themes": [],
+              "elapsed_display_minutes": 176
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-21 22:46",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 275
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-11-21 23:39",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "대안·다음 행동 제안"
+              ],
+              "elapsed_display_minutes": 328
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-11-22 7:33",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "외관·사진 인상",
+                "추가 설명 질문"
+              ],
+              "elapsed_display_minutes": 802
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-11-25 11:17",
+              "display_role": "글쓴이 표시 확인",
+              "themes": [
+                "비교 조건과 결과"
+              ],
+              "elapsed_display_minutes": 5346
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "iPhone용 제품이라면 실제 2개의 기기·2개의 손 동작을 고정 ‘手機摺起來後，這一步還能用嗎？’를 이용 상황 중심 안과 모델 호환표 중심 안으로 검증한다. 이 사례처럼 짧은 서술과 과업 단계형 중 한 가지 변수만 바꿔 같은 제품·독자에서 검증한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7317680"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=383&t=7319313",
@@ -129,7 +356,153 @@
       "metrics": {
         "replies": 25
       },
-      "notes": "Duo 사용자에게 이미 회자되는 문제와 연결된 개인 사례를 게시했다. 글의 긴급성과 댓글 대화에 영향을 준 하드웨어 유형을 분리한다."
+      "notes": "Duo 사용자에게 이미 회자되는 문제와 연결된 개인 사례를 게시했다. 글의 긴급성과 댓글 대화에 영향을 준 하드웨어 유형을 분리한다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「我的IPHONE DUO也中槍了」. 본문의 주제를 제목에서 직접 명시한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7319313"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "본인의 기기에도 문제가 있었다는 경쟁 사례를 제목에 연결하고, 공개 글들과 다르게 화면 가장자리에서 보이는 현상을 먼저 알린다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7319313"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "개인 기기의 문제 요약 → 사진 → 다른 목격 사례와 무엇이 다른지 독자의 질문으로 확장한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7319313"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 3개를 확인했다. 중반 3개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7319313"
+          ],
+          "image_markers": [
+            {
+              "position": "중반",
+              "count": 3
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7319313"
+          ]
+        },
+        "tone": {
+          "status": "not_visible",
+          "note": "본문의 말끝·자기 소개·감탄·독자 호출을 특정할 만큼 충분한 문장이 공개 화면에 남아 있지 않다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7319313"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7319313"
+          ],
+          "display_style": "라틴 문자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-27 11:03 (달력 표기 기준 금요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7319313"
+          ],
+          "published_display": "2026-11-27 11:03",
+          "utc_offset": null,
+          "calendar_weekday": "금요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 9건 중 가장 낮은 표시 번호 #2 2026-11-27 11:14. 화면 시계 기준 발행 후 11분이다. 관측 저장된 공개 답글수 25개.  같은 작성자 배지가 확인된 회신 1건을 열람했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문·문제·반례 보고·도구·링크·버전·적용 지점·할인 조건다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. #2·#3은 충격·농담, #4는 영향을 받은 화면 전체를 볼 수 있는 사진을 요청했다. 회신량은 결함 표본 수가 아니다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7319313"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-27 11:14",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 11
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-27 11:20",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 17
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-11-27 11:24",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ],
+              "elapsed_display_minutes": 21
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-11-27 14:26",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 203
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-11-27 16:06",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "문제·반례 보고"
+              ],
+              "elapsed_display_minutes": 303
+            },
+            {
+              "display_id": "#7",
+              "site_display_time": "2026-11-27 18:18",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "적용 지점·할인 조건"
+              ],
+              "elapsed_display_minutes": 435
+            },
+            {
+              "display_id": "#9",
+              "site_display_time": "2026-11-27 20:10",
+              "display_role": "글쓴이 표시 확인",
+              "themes": [
+                "추가 설명 질문"
+              ],
+              "elapsed_display_minutes": 547
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "기기 지원 제품이면 문제 발생 위치와 안전하게 볼 수 있는 각도 두 개가 있는 사례 카드와 텍스트 설명을 비교한다. 위험한 물리 재현은 하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7319313"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=383&t=7318152",
@@ -142,7 +515,137 @@
       "metrics": {
         "replies": 6
       },
-      "notes": "한 달 사용 이후 초점과 QR 코드 인식 문제를 설명한다. 후속 댓글은 실제 스캔 환경과 비교 기종을 보탠다."
+      "notes": "한 달 사용 이후 초점과 QR 코드 인식 문제를 설명한다. 후속 댓글은 실제 스캔 환경과 비교 기종을 보탠다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「用了一個多月I18對焦跟QR辨識真的有問題」. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7318152"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "통신 청구서, 메신저 친구 QR, 화면 재촬영 세 가지로 같은 기기의 초점·인식 실패를 설명한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7318152"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "실패가 잦은 과업 → 거리와 배율에 따른 인식 실패 → 이전 기기 경험과 주변 사례 → 원인에 대한 질문.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7318152"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 직접 첨부된 이미지 표식이나 외부 미디어 링크를 확인하지 못했다. 댓글과 사이트 프로필 이미지는 세지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7318152"
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7318152"
+          ]
+        },
+        "tone": {
+          "status": "not_visible",
+          "note": "본문의 말끝·자기 소개·감탄·독자 호출을 특정할 만큼 충분한 문장이 공개 화면에 남아 있지 않다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7318152"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7318152"
+          ],
+          "display_style": "라틴 문자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-23 15:36 (달력 표기 기준 월요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7318152"
+          ],
+          "published_display": "2026-11-23 15:36",
+          "utc_offset": null,
+          "calendar_weekday": "월요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 5건 중 가장 낮은 표시 번호 #2 2026-11-23 16:40. 화면 시계 기준 발행 후 1시간 4분이다. 관측 저장된 공개 답글수 6개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 문제·반례 보고·추가 설명 질문·대안·다음 행동 제안·도구·링크·버전다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. #2가 우선 명확한 기종을 물었고 #3은 가능성이 있는 설정을, #4는 점검을 권했다. 독자가 기종과 절차를 확인할 수 있는 제목이 필요한 관찰이다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7318152"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-23 16:40",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "문제·반례 보고",
+                "대안·다음 행동 제안"
+              ],
+              "elapsed_display_minutes": 64
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-24 20:12",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "대안·다음 행동 제안",
+                "비교 조건과 결과"
+              ],
+              "elapsed_display_minutes": 1716
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-11-25 8:44",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 2468
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-11-27 11:21",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "문제·반례 보고"
+              ],
+              "elapsed_display_minutes": 5505
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-11-27 13:29",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "문제·반례 보고",
+                "도구·링크·버전"
+              ],
+              "elapsed_display_minutes": 5633
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "스캔 도구라면 실제 청구서 대신 동의된 테스트 QR을 써서 기종·거리·밝기 조건을 함께 제시한다. 실패 진단의 정확성과 한 번에 스캔 성공 여부를 비교한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=383&t=7318152"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

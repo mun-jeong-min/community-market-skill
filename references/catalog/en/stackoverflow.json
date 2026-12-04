@@ -118,6 +118,84 @@
           "preformatted block"
         ],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Query predicate, disallowed comparator and exact database version make the question searchable.",
+          "urls": [
+            "https://stackoverflow.com/questions/80018588/why-does-array-length-reject-greater-than-comparisons-in-milvus-2-3-3"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Sets the Milvus/PyMilvus versions and string-array schema, then contrasts a working equality query with the desired greater-than query.",
+          "urls": [
+            "https://stackoverflow.com/questions/80018588/why-does-array-length-reject-greater-than-comparisons-in-milvus-2-3-3"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Small field definition and two queries isolate the operator. Literal exception and unchanged expectations precede the final compatibility question.",
+          "urls": [
+            "https://stackoverflow.com/questions/80018588/why-does-array-length-reject-greater-than-comparisons-in-milvus-2-3-3"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Four code/preformatted blocks are staggered through the body. No image or link in the asker’s own post; the early issue link is a commenter’s.",
+          "urls": [
+            "https://stackoverflow.com/questions/80018588/why-does-array-length-reject-greater-than-comparisons-in-milvus-2-3-3"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Ends asking whether it is a version limitation or expressible other way. There is no product prompt.",
+          "urls": [
+            "https://stackoverflow.com/questions/80018588/why-does-array-length-reject-greater-than-comparisons-in-milvus-2-3-3"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Minimal-reproduction style and careful version labels.",
+          "urls": [
+            "https://stackoverflow.com/questions/80018588/why-does-array-length-reject-greater-than-comparisons-in-milvus-2-3-3"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Cubkm Ewaybk”. Two-word public display name. Says they are using the standalone setup, without implying Milvus staff status.",
+          "urls": [
+            "https://stackoverflow.com/questions/80018588/why-does-array-length-reject-greater-than-comparisons-in-milvus-2-3-3",
+            "https://api.stackexchange.com/2.3/questions/80018588?site=stackoverflow&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Wednesday 2026-11-25 06:24:53 UTC. Earliest accessible question comment at Wednesday 2026-11-25 07:59:41 UTC (1h 34m 48s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://stackoverflow.com/questions/80018588/why-does-array-length-reject-greater-than-comparisons-in-milvus-2-3-3",
+            "https://api.stackexchange.com/2.3/questions/80018588?site=stackoverflow&filter=withbody",
+            "https://stackoverflow.com/posts/comments/141214560"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Olivier first linked a closed upstream issue (#141214560). A second comment proposed a compatibility workaround (#141216135). Brendan Mitchell later answered about documentation mismatch and support in later versions (#80019759). No OP reply was found.",
+          "urls": [
+            "https://stackoverflow.com/questions/80018588/why-does-array-length-reject-greater-than-comparisons-in-milvus-2-3-3",
+            "https://stackoverflow.com/posts/comments/141214560",
+            "https://stackoverflow.com/posts/comments/141216135",
+            "https://stackoverflow.com/questions/80018588/why-does-array-length-reject-greater-than-comparisons-in-milvus-2-3-3#80019759"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a scheduling API, build a fixture where one exact recurrence condition works and a neighbouring condition fails. Document the expected/actual output and link a real issue in your own help materials.",
+          "urls": [
+            "https://stackoverflow.com/questions/80018588/why-does-array-length-reject-greater-than-comparisons-in-milvus-2-3-3"
+          ]
+        }
       }
     },
     {
@@ -146,6 +224,85 @@
           "block quote"
         ],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Version transition and schema restriction are both in the title, oriented around a regression.",
+          "urls": [
+            "https://stackoverflow.com/questions/80018747/why-does-milvus-2-4-4-reject-a-scalar-only-collection-that-worked-in-2-4-1"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Defines a concrete metadata-only schema and says an unchanged request succeeded on 2.4.1 but failed on 2.4.4.",
+          "urls": [
+            "https://stackoverflow.com/questions/80018747/why-does-milvus-2-4-4-reject-a-scalar-only-collection-that-worked-in-2-4-1"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Schema rationale, one client snippet, literal error quote, attempted dynamic-field flag, expected operation and two compatibility questions.",
+          "urls": [
+            "https://stackoverflow.com/questions/80018747/why-does-milvus-2-4-4-reject-a-scalar-only-collection-that-worked-in-2-4-1"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "One branch-free code reproduction sits after the version contrast; one blockquote displays the error. No images or links authored in question.",
+          "urls": [
+            "https://stackoverflow.com/questions/80018747/why-does-milvus-2-4-4-reject-a-scalar-only-collection-that-worked-in-2-4-1"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Closing asks whether the requirement changed and how to safely use a scalar-only collection.",
+          "urls": [
+            "https://stackoverflow.com/questions/80018747/why-does-milvus-2-4-4-reject-a-scalar-only-collection-that-worked-in-2-4-1"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Diagnostic-style explanation with an explicit constraint: no need for vector search.",
+          "urls": [
+            "https://stackoverflow.com/questions/80018747/why-does-milvus-2-4-4-reject-a-scalar-only-collection-that-worked-in-2-4-1"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Civic Fiction”. Two-word public display label reads like a pseudonym. The text presents a user working on document metadata, without a vendor role.",
+          "urls": [
+            "https://stackoverflow.com/questions/80018747/why-does-milvus-2-4-4-reject-a-scalar-only-collection-that-worked-in-2-4-1",
+            "https://api.stackexchange.com/2.3/questions/80018747?site=stackoverflow&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Thursday 2026-11-26 03:44:59 UTC. Earliest accessible question comment at Thursday 2026-11-26 07:49:39 UTC (4h 4m 40s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://stackoverflow.com/questions/80018747/why-does-milvus-2-4-4-reject-a-scalar-only-collection-that-worked-in-2-4-1",
+            "https://api.stackexchange.com/2.3/questions/80018747?site=stackoverflow&filter=withbody",
+            "https://stackoverflow.com/posts/comments/141214987"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Olivier first linked the upstream issue and noted nullable vectors in a later release (#141214987/#141214990). Little Fish explained the 2.4.4 vector requirement and that enable_dynamic_field does something else (#141215055/#141215056). No public answer or OP reply in the API snapshot.",
+          "urls": [
+            "https://stackoverflow.com/questions/80018747/why-does-milvus-2-4-4-reject-a-scalar-only-collection-that-worked-in-2-4-1",
+            "https://stackoverflow.com/posts/comments/141214987",
+            "https://stackoverflow.com/posts/comments/141214990",
+            "https://stackoverflow.com/posts/comments/141215055",
+            "https://stackoverflow.com/posts/comments/141215056"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a calendar export regression, use the same smallest event fixture across two versions and show the precise field that switched from eligible to rejected. Collect version-specific evidence before proposing a migration step.",
+          "urls": [
+            "https://stackoverflow.com/questions/80018747/why-does-milvus-2-4-4-reject-a-scalar-only-collection-that-worked-in-2-4-1"
+          ]
+        }
       }
     }
   ],

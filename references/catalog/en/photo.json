@@ -114,6 +114,85 @@
         "origin": "Stack Exchange official API 2.3",
         "body_features": [],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "One actionable phrase, “digital contact sheet,” for a known archival workflow.",
+          "urls": [
+            "https://photo.stackexchange.com/questions/138639/how-to-create-a-digital-contact-sheet"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "A family event and image requests create a plausible need for a panel of thumbnails instead of many full attachments.",
+          "urls": [
+            "https://photo.stackexchange.com/questions/138639/how-to-create-a-digital-contact-sheet"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Single story-led question. The author’s implementation and examples only appear in the answer and later replies.",
+          "urls": [
+            "https://photo.stackexchange.com/questions/138639/how-to-create-a-digital-contact-sheet"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No screenshots or assets in the original question. The same author later supplies source links and an ImageMagick example in an answer.",
+          "urls": [
+            "https://photo.stackexchange.com/questions/138639/how-to-create-a-digital-contact-sheet"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks how to create the thumbnail contact sheet. No CTA beyond the question.",
+          "urls": [
+            "https://photo.stackexchange.com/questions/138639/how-to-create-a-digital-contact-sheet"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Everyday need explained without jargon beyond the standard photographic workflow name.",
+          "urls": [
+            "https://photo.stackexchange.com/questions/138639/how-to-create-a-digital-contact-sheet"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “dmkonlinux”. Lowercase handle. Presents themself as the family-event photographer and later answers their own question.",
+          "urls": [
+            "https://photo.stackexchange.com/questions/138639/how-to-create-a-digital-contact-sheet",
+            "https://api.stackexchange.com/2.3/questions/138639?site=photo&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Saturday 2026-09-19 14:31:02 UTC. Earliest accessible answer at Saturday 2026-09-19 14:31:02 UTC (0s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://photo.stackexchange.com/questions/138639/how-to-create-a-digital-contact-sheet",
+            "https://api.stackexchange.com/2.3/questions/138639?site=photo&filter=withbody",
+            "https://photo.stackexchange.com/questions/138639/how-to-create-a-digital-contact-sheet#138640"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "OP posted the first accessible answer with ImageMagick sources (#138640) and discussed code behavior in comments (#266044). Later distinct answers cover dedicated layout tools (#138671) and a Lightroom workflow (#138676).",
+          "urls": [
+            "https://photo.stackexchange.com/questions/138639/how-to-create-a-digital-contact-sheet",
+            "https://photo.stackexchange.com/questions/138639/how-to-create-a-digital-contact-sheet#138640",
+            "https://photo.stackexchange.com/posts/comments/266044",
+            "https://photo.stackexchange.com/questions/138639/how-to-create-a-digital-contact-sheet#138671",
+            "https://photo.stackexchange.com/questions/138639/how-to-create-a-digital-contact-sheet#138676"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a media-sharing product, show the contact sheet made from synthetic event photographs and invite viewers to pick two images. Keep the input-to-output validation independent of any buy link.",
+          "urls": [
+            "https://photo.stackexchange.com/questions/138639/how-to-create-a-digital-contact-sheet"
+          ]
+        }
       }
     },
     {
@@ -139,6 +218,84 @@
           "hyperlink"
         ],
         "has_accepted_answer": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Names Lightroom 5 and metadata merge, carrying the version dependency in the title.",
+          "urls": [
+            "https://photo.stackexchange.com/questions/138632/how-to-merge-metadata-changes-in-lightroom-5"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Describes older scanned negatives with metadata from software that is no longer available.",
+          "urls": [
+            "https://photo.stackexchange.com/questions/138632/how-to-merge-metadata-changes-in-lightroom-5"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Existing workflow, fields Lightroom cannot edit, catalog-versus-file conflict, linked comparison, a manual workaround and alternative with risks.",
+          "urls": [
+            "https://photo.stackexchange.com/questions/138632/how-to-merge-metadata-changes-in-lightroom-5"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "No photo examples. An internal link supporting the metadata conflict appears mid-body and a step list supplies the workaround.",
+          "urls": [
+            "https://photo.stackexchange.com/questions/138632/how-to-merge-metadata-changes-in-lightroom-5"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Ends asking for a better method that preserves the catalog and avoids sidecars.",
+          "urls": [
+            "https://photo.stackexchange.com/questions/138632/how-to-merge-metadata-changes-in-lightroom-5"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Detailed preservation-oriented explanation with a qualified warning about lossy alternative steps.",
+          "urls": [
+            "https://photo.stackexchange.com/questions/138632/how-to-merge-metadata-changes-in-lightroom-5"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “U. Windl”. Initial-and-surname-style public display. Describes own archive maintenance and scripting.",
+          "urls": [
+            "https://photo.stackexchange.com/questions/138632/how-to-merge-metadata-changes-in-lightroom-5",
+            "https://api.stackexchange.com/2.3/questions/138632?site=photo&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Monday 2026-09-14 22:41:38 UTC. Earliest accessible answer at Saturday 2026-10-10 11:39:36 UTC (612h 57m 58s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://photo.stackexchange.com/questions/138632/how-to-merge-metadata-changes-in-lightroom-5",
+            "https://api.stackexchange.com/2.3/questions/138632?site=photo&filter=withbody",
+            "https://photo.stackexchange.com/questions/138632/how-to-merge-metadata-changes-in-lightroom-5#138657"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Dominik first offered a sync explanation and was accepted (#138657). Oliver Williams later suggested direct metadata reading (#138677); the OP pointed out Lightroom 5 replacement behavior in response (#266108).",
+          "urls": [
+            "https://photo.stackexchange.com/questions/138632/how-to-merge-metadata-changes-in-lightroom-5",
+            "https://photo.stackexchange.com/questions/138632/how-to-merge-metadata-changes-in-lightroom-5#138657",
+            "https://photo.stackexchange.com/questions/138632/how-to-merge-metadata-changes-in-lightroom-5#138677",
+            "https://photo.stackexchange.com/posts/comments/266108"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For media or event import, make the dataset version and preserve/overwrite behavior explicit. Test one dummy record with conflicts in both directions and show how to audit the result.",
+          "urls": [
+            "https://photo.stackexchange.com/questions/138632/how-to-merge-metadata-changes-in-lightroom-5"
+          ]
+        }
       }
     }
   ],

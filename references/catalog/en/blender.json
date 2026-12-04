@@ -119,6 +119,86 @@
           "hyperlink"
         ],
         "has_accepted_answer": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Names the goal, complicated vertices into one face, without guessing the topology cause.",
+          "urls": [
+            "https://blender.stackexchange.com/questions/349896/how-to-fill-complex-vertices-into-a-single-face"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Discloses being new and describes fill jumping between outside edges.",
+          "urls": [
+            "https://blender.stackexchange.com/questions/349896/how-to-fill-complex-vertices-into-a-single-face"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Short question then one Blend Exchange file badge and three screenshots. The file and extra screenshots were requested in comments and visible in the current body.",
+          "urls": [
+            "https://blender.stackexchange.com/questions/349896/how-to-fill-complex-vertices-into-a-single-face"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Badge and three images follow the repair question. The source file offers reproducibility that screenshots alone cannot provide.",
+          "urls": [
+            "https://blender.stackexchange.com/questions/349896/how-to-fill-complex-vertices-into-a-single-face"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks for a fix before the file/screenshot cluster. No product route.",
+          "urls": [
+            "https://blender.stackexchange.com/questions/349896/how-to-fill-complex-vertices-into-a-single-face"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Beginner directness, followed by comments that ask how to add evidence.",
+          "urls": [
+            "https://blender.stackexchange.com/questions/349896/how-to-fill-complex-vertices-into-a-single-face"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Cwstan20”. Compact alphanumeric handle; self-described Blender and site newcomer.",
+          "urls": [
+            "https://blender.stackexchange.com/questions/349896/how-to-fill-complex-vertices-into-a-single-face",
+            "https://api.stackexchange.com/2.3/questions/349896?site=blender&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Monday 2026-11-23 11:55:16 UTC. Earliest accessible question comment at Monday 2026-11-23 12:03:09 UTC (7m 53s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://blender.stackexchange.com/questions/349896/how-to-fill-complex-vertices-into-a-single-face",
+            "https://api.stackexchange.com/2.3/questions/349896?site=blender&filter=withbody",
+            "https://blender.stackexchange.com/posts/comments/614259"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "moonboots first requested Alt+F details and source (#614259). Author reported Alt+F worse and requested upload help (#614262/#614263). Chris Paton supplied accepted diagnosis of open vertices (#349899); OP thanked people (#614292).",
+          "urls": [
+            "https://blender.stackexchange.com/questions/349896/how-to-fill-complex-vertices-into-a-single-face",
+            "https://blender.stackexchange.com/posts/comments/614259",
+            "https://blender.stackexchange.com/posts/comments/614262",
+            "https://blender.stackexchange.com/posts/comments/614263",
+            "https://blender.stackexchange.com/questions/349896/how-to-fill-complex-vertices-into-a-single-face#349899",
+            "https://blender.stackexchange.com/posts/comments/614292"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a mesh workflow product, put a minimal file immediately below one displayed defect. Measure how quickly a user locates the exact open gap with and without the topology view.",
+          "urls": [
+            "https://blender.stackexchange.com/questions/349896/how-to-fill-complex-vertices-into-a-single-face"
+          ]
+        }
       }
     },
     {
@@ -146,6 +226,84 @@
           "hyperlink"
         ],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Problem-first “pinchy” shading with a particular affected armrest, in the asker’s own words.",
+          "urls": [
+            "https://blender.stackexchange.com/questions/349904/the-shading-of-my-arm-rest-is-strange-and-pinchy"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Introduces a Blender newcomer modelling a sofa and names attempted corrections.",
+          "urls": [
+            "https://blender.stackexchange.com/questions/349904/the-shading-of-my-arm-rest-is-strange-and-pinchy"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "One descriptive paragraph and a single image. The question supplies a symptom view but no wireframe or downloadable mesh.",
+          "urls": [
+            "https://blender.stackexchange.com/questions/349904/the-shading-of-my-arm-rest-is-strange-and-pinchy"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "The render screenshot follows the initial description. Topology/file assets are proposed by a commenter and are not present in the source inspected.",
+          "urls": [
+            "https://blender.stackexchange.com/questions/349904/the-shading-of-my-arm-rest-is-strange-and-pinchy"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Implicitly asks peers to diagnose the shading. No commercial link or asset download.",
+          "urls": [
+            "https://blender.stackexchange.com/questions/349904/the-shading-of-my-arm-rest-is-strange-and-pinchy"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Practical learner voice rather than a claimed solution.",
+          "urls": [
+            "https://blender.stackexchange.com/questions/349904/the-shading-of-my-arm-rest-is-strange-and-pinchy"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Dreithel”. One-word public handle. Self-described beginner and maker of the pictured sofa.",
+          "urls": [
+            "https://blender.stackexchange.com/questions/349904/the-shading-of-my-arm-rest-is-strange-and-pinchy",
+            "https://api.stackexchange.com/2.3/questions/349904?site=blender&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Tuesday 2026-11-24 12:33:20 UTC. Earliest accessible question comment at Tuesday 2026-11-24 14:24:21 UTC (1h 51m 1s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://blender.stackexchange.com/questions/349904/the-shading-of-my-arm-rest-is-strange-and-pinchy",
+            "https://api.stackexchange.com/2.3/questions/349904?site=blender&filter=withbody",
+            "https://blender.stackexchange.com/posts/comments/615294"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "John Eason asked for edit-mode topology and file (#615294). Gordon Brinkmann qualified a suggestion because the mesh could not be inspected (#349906); another answer argued topology was likely (#349925). No OP fix confirmation in public records.",
+          "urls": [
+            "https://blender.stackexchange.com/questions/349904/the-shading-of-my-arm-rest-is-strange-and-pinchy",
+            "https://blender.stackexchange.com/posts/comments/615294",
+            "https://blender.stackexchange.com/questions/349904/the-shading-of-my-arm-rest-is-strange-and-pinchy#349906",
+            "https://blender.stackexchange.com/questions/349904/the-shading-of-my-arm-rest-is-strange-and-pinchy#349925"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a 3D tooling case study, reveal the raw wireframe next to the result. Compare diagnosis quality with/without that asset using the same “pinch” example.",
+          "urls": [
+            "https://blender.stackexchange.com/questions/349904/the-shading-of-my-arm-rest-is-strange-and-pinchy"
+          ]
+        }
       }
     }
   ],

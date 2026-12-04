@@ -82,7 +82,81 @@
         "stocks": 31,
         "comments": 0
       },
-      "notes": "일정조율 문구에 요일을 넣으라는 수정이 다음 채팅에서 사라지는 장면으로 시작하고 이를 누적해 재사용하는 실험을 설명했다."
+      "notes": "일정조율 문구에 요일을 넣으라는 수정이 다음 채팅에서 사라지는 장면으로 시작하고 이를 누적해 재사용하는 실험을 설명했다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "제품명과 다소 가벼운 ダメ出し를 사용해 반복 교정 내용을 다음 작업에서 살린다는 결과를 건다.",
+          "urls": [
+            "https://qiita.com/yuyanz/items/157311f02ee40910fc22"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "요일을 넣어달라는 수정이 다른 Copilot 채팅에서 사라지는 반복 장면을 대화 순서로 제시한다.",
+          "urls": [
+            "https://qiita.com/yuyanz/items/157311f02ee40910fc22"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Lists 준비 → 교정 내용 쌓기 → 묶어 확인하고 규칙으로 나누기 → 업무 스킬에서 재사용 → 정식 기능이 안 되는 환경의 대안 → 참고.",
+          "urls": [
+            "https://qiita.com/yuyanz/items/157311f02ee40910fc22"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "업무 성격을 갖춘 단계를 설명한 뒤 중간 3개 지점에 캡처를 배치한다. 스크린샷은 첫 문제를 설명하기 전에는 나오지 않는다.",
+          "urls": [
+            "https://qiita.com/yuyanz/items/157311f02ee40910fc22"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "초반에 검증한 다른 사람의 X 게시를 출처로 다룬다. 하단에 관련 Qiita와 Microsoft Learn을 링크하며 구매할 서비스가 따로 나오지 않는다.",
+          "urls": [
+            "https://qiita.com/yuyanz/items/157311f02ee40910fc22"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "친근한 질문과 화살표로 구성한 반복 업무 장면 뒤에 단계별 기술체로 전환한다.",
+          "urls": [
+            "https://qiita.com/yuyanz/items/157311f02ee40910fc22"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "표시명 yuya와 @yuyanz. 검증한 원안 작성자와 자신의 실험을 구분한다.",
+          "urls": [
+            "https://qiita.com/yuyanz/items/157311f02ee40910fc22"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-02 (수요일) 23:39:27 JST. UTC 2026-12-02 14:39:27. 원문 표기 또는 게시 메타데이터 2026-12-02T23:39:27+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://qiita.com/yuyanz/items/157311f02ee40910fc22"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공식 API 관측 기록에서 댓글이 0건이며 공개 글에 발언 본문이 없었다. 최초 댓글, 답글 순서·작성자 응답 시각은 확인되지 않는다.",
+          "urls": [
+            "https://qiita.com/yuyanz/items/157311f02ee40910fc22",
+            "https://qiita.com/api/v2/items?page=1&per_page=35&query=tag%3AAI+created%3A%3E%3D2026-11-19+created%3A%3C%3D2026-12-02"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "업무 지원 앱이면 회의 노트에서 자주 재요청하는 형식을 먼저 보여주고 그 수정이 다음 문서에 재사용되는 기록을 붙인다. 다시 똑같이 수정해야 한 횟수를 비교한다.",
+          "urls": [
+            "https://qiita.com/yuyanz/items/157311f02ee40910fc22"
+          ]
+        }
+      }
     },
     {
       "url": "https://qiita.com/ryuji_kokawa_otori-eng/items/f0eee3a7a85ee573a9c3",
@@ -96,7 +170,81 @@
         "stocks": 0,
         "comments": 0
       },
-      "notes": "기업 리뷰에서 자동 리라이트 기능을 시제품까지 만들고 폐기한 이유를 밝히는 제작 회고다."
+      "notes": "기업 리뷰에서 자동 리라이트 기능을 시제품까지 만들고 폐기한 이유를 밝히는 제작 회고다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "기능을 완성했지만 버렸다는 모순으로 기술적 선택의 이유를 알아보게 한다.",
+          "urls": [
+            "https://qiita.com/ryuji_kokawa_otori-eng/items/f0eee3a7a85ee573a9c3"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "note 교차 게재를 열고 사업체와 자기가 운영하는 리뷰 제품을 밝힌 뒤 지적 기능만 남겼다는 결정을 예고한다.",
+          "urls": [
+            "https://qiita.com/ryuji_kokawa_otori-eng/items/f0eee3a7a85ee573a9c3"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "초기 자동 다시쓰기 → 외부 전문가의 판단 의뢰 → 결과와 위험 → 고치지 않는 제품 결정 → 지적 기능의 한계 → 더 볼 자료.",
+          "urls": [
+            "https://qiita.com/ryuji_kokawa_otori-eng/items/f0eee3a7a85ee573a9c3"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "인라인 이미지나 데모 없이 텍스트, 강조, 목록을 사용해 의사 결정 근거를 순서대로 드러낸다.",
+          "urls": [
+            "https://qiita.com/ryuji_kokawa_otori-eng/items/f0eee3a7a85ee573a9c3"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "목차 전에 원 note 및 제품을 링크. 끝에 서비스 링크와 운영 마가진을 다시 제안한다. 안내를 일반 법률 결론으로 읽지 않는다.",
+          "urls": [
+            "https://qiita.com/ryuji_kokawa_otori-eng/items/f0eee3a7a85ee573a9c3"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "폐기 결정을 담백한 회고체로 쓰며 반대 사례와 남은 문제까지 함께 진술한다.",
+          "urls": [
+            "https://qiita.com/ryuji_kokawa_otori-eng/items/f0eee3a7a85ee573a9c3"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "프로필 표기와 별개로 본문에 鳳エンジニアリング과 TrustScope의 개인 개발·운영 관계를 명시한다.",
+          "urls": [
+            "https://qiita.com/ryuji_kokawa_otori-eng/items/f0eee3a7a85ee573a9c3"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-02 (수요일) 19:12:53 JST. UTC 2026-12-02 10:12:53. 원문 표기 또는 게시 메타데이터 2026-12-02T19:12:53+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://qiita.com/ryuji_kokawa_otori-eng/items/f0eee3a7a85ee573a9c3"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공식 API 관측 기록에서 댓글이 0건이며 공개 글에 발언 본문이 없었다. 최초 댓글, 답글 순서·작성자 응답 시각은 확인되지 않는다.",
+          "urls": [
+            "https://qiita.com/ryuji_kokawa_otori-eng/items/f0eee3a7a85ee573a9c3",
+            "https://qiita.com/api/v2/items?page=1&per_page=35&query=tag%3AAI+created%3A%3E%3D2026-11-19+created%3A%3C%3D2026-12-02"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "사용자 문장을 교정하는 도구라면 실제로 끈 기능과 유지한 제안 기능을 분리해 보여 준다. 검증된 문장으로 사용자 검토와 거절 선택이 식별되는지 테스트한다.",
+          "urls": [
+            "https://qiita.com/ryuji_kokawa_otori-eng/items/f0eee3a7a85ee573a9c3"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

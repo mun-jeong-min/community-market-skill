@@ -79,29 +79,176 @@
       "title": "GraceForsaken",
       "group": "high",
       "format": "자가 작품 공개 카드",
-      "published_at": "2026-10-31",
+      "published_at": "2026-10-31T02:40:37.631438+00:00",
       "observed_on": "2026-12-04",
       "metrics": {
         "likes": 7
       },
-      "notes": "4대4와 6칸 전장의 구체적인 규칙, 배치에 따른 공격 사거리, 베타 테스터 요청을 담았다."
+      "notes": "4대4와 6칸 전장의 구체적인 규칙, 배치에 따른 공격 사거리, 베타 테스터 요청을 담았다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "고유명에는 규칙이 없고 바로 이어지는 태그라인이 4대4·6칸·턴제를 수치로 설명한다.",
+          "urls": [
+            "https://okiba-dev.com/apps/141"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "제목 아래 웹·베타·피드백 모집 표기와 한 문장 규칙이 먼저 나온다. 본문 첫 두 문장은 배치와 사거리가 바뀌는 방식을 설명한다.",
+          "urls": [
+            "https://okiba-dev.com/apps/141"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "상단에서 참여 조건·작성자 확인 → 실행·반응 버튼 → 배치와 스킬 → 캐릭터 이야기 → 작성자 카드 → 두 판의 업데이트 → 실제 의견 순으로 흐른다.",
+          "urls": [
+            "https://okiba-dev.com/apps/141"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "상단 작품 이미지/아이콘 뒤 소개 텍스트가 나온다. 텍스트로 전열 역할과 캐릭터를 설명하고 업데이트에도 인터페이스와 일러스트 변경을 적었다. 텍스트만으로 이미지 내용은 단정하지 않는다.",
+          "urls": [
+            "https://okiba-dev.com/apps/141"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "상단 アプリを開く, 반응 종류에 테스트 및 버그 의견. 하단 작성자 직접 연락과 로그인 후 공개 댓글이라는 다른 경로도 표시한다.",
+          "urls": [
+            "https://okiba-dev.com/apps/141"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "수치와 전열 역할을 간결한 평서체로 알려 주고 댓글에서는 가능한 방향과 어려운 세로 화면을 나눈다.",
+          "urls": [
+            "https://okiba-dev.com/apps/141"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "사이트의 作者確認済み 표시가 URL 소유를 확인한다. 영문·숫자형 user_3b8e3980 계정은 댓글에서도 開発者로 직접 표시돼 제작자 응답을 판별할 수 있다.",
+          "urls": [
+            "https://okiba-dev.com/apps/141"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-10-31 (토요일) 11:40:37 JST. UTC 2026-10-31 02:40:37. 원문 표기 또는 게시 메타데이터 2026-10-31T02:40:37.631438+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다. 공개 SoftwareApplication JSON-LD의 datePublished 필드를 확인했다.",
+          "urls": [
+            "https://okiba-dev.com/apps/141"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 댓글 2건. nannkatanaka의 感想이 2026-10-31 13:18:47 JST에 올라왔다. 게시 후 약 1시간 38분 10초에 작품 디자인을 칭찬하고 모바일 세로·스크롤 문제를 PC 사용과 구분했다. 표시된 開発者 user_3b8e3980은 같은 댓글의 하위 답글에서 2026-11-14 16:30:36 JST에 가로 UI를 고쳤고 세로는 어렵다고 보고했다. 개발자 답글은 게시 약 14일 4시간 50분 후다.",
+          "urls": [
+            "https://okiba-dev.com/apps/141",
+            "https://okiba-dev.com/apps/141#comments"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "모바일 게임 베타에서 기기·화면 방향 한 가지를 공개 피드백 질문으로 고정한다. 공개로 들어온 문제에 답하고 릴리스 후 동일 기기에서 돌아온 재시험 의견과 첫 실행을 확인한다.",
+          "urls": [
+            "https://okiba-dev.com/apps/141"
+          ]
+        }
+      }
     },
     {
       "url": "https://okiba-dev.com/apps/263",
       "title": "じゃんけん王国",
       "group": "ordinary",
       "format": "자가 작품 공개 카드",
-      "published_at": "2026-11-27",
+      "published_at": "2026-11-27T03:52:15.087808+00:00",
       "observed_on": "2026-12-04",
       "metrics": {
         "likes": 3
       },
-      "notes": "가위바위보라는 익숙한 행동에 선언 후 카드 바꿔치기를 추가한 심리전 게임이다. iOS·Android와 웹 연결, 의견 요청을 남겼다."
+      "notes": "가위바위보라는 익숙한 행동에 선언 후 카드 바꿔치기를 추가한 심리전 게임이다. iOS·Android와 웹 연결, 의견 요청을 남겼다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "じゃんけん과 왕국 조합은 익숙한 규칙에 세계관을 붙이고, 태그라인이 먼저 선언하는 심리전임을 밝힌다.",
+          "urls": [
+            "https://okiba-dev.com/apps/263"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "게시 상태와 지원 기기 다음에 손패에서 카드 한 장을 골라 공개 선언하는 행동으로 시작한다. 선언 뒤 바꿀 수 있다는 반전을 바로 놓는다.",
+          "urls": [
+            "https://okiba-dev.com/apps/263"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "기본 행동과 속임수 → 데미지, 승리 조건과 캐릭터 → 스토리·CPU·랭크·룸 모드 → 개인 메시지를 받지 않는다는 작성자 설정 → 공개 댓글.",
+          "urls": [
+            "https://okiba-dev.com/apps/263"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "상단 작품을 보여 준 뒤 규칙·모드 설명을 이어간다. 렌더링에서 직접 재생되는 플레이 동영상은 확인되지 않았다.",
+          "urls": [
+            "https://okiba-dev.com/apps/263"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "본문 위에서 웹, App Store, Google Play 선택이 가능하다. 하단에는 개인 메시지 대신 공개 댓글에 감상·불편을 남겨 달라는 플랫폼 문구가 보인다.",
+          "urls": [
+            "https://okiba-dev.com/apps/263"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "신뢰할지 의심할지를 짧게 대조하고 뒤에서는 규칙을 항목으로 차분히 정리한다.",
+          "urls": [
+            "https://okiba-dev.com/apps/263"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "user_5d6d3b10 형식의 공개 표시명과 作者確認済み 상태. 직접 연락을 받지 않도록 설정됐다.",
+          "urls": [
+            "https://okiba-dev.com/apps/263"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-11-27 (금요일) 12:52:15 JST. UTC 2026-11-27 03:52:15. 원문 표기 또는 게시 메타데이터 2026-11-27T03:52:15.087808+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다. 공개 SoftwareApplication JSON-LD의 datePublished 필드를 확인했다.",
+          "urls": [
+            "https://okiba-dev.com/apps/263"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공개 댓글 헤더 0건과 빈 상태가 확인된다. 최초 시각이나 작성자의 답글이 없다.",
+          "urls": [
+            "https://okiba-dev.com/apps/263"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "짧은 게임이면 아는 규칙에서 무엇이 달라졌는지를 태그라인에서 한 가지로 제시한다. 터치 한 번으로 실행하는 랜딩과 첫 플레이 완료율을 기준으로 검증한다.",
+          "urls": [
+            "https://okiba-dev.com/apps/263"
+          ]
+        }
+      }
     }
   ],
   "analysis": {
     "performance": "둘 다 바로 이해되는 게임 규칙을 제시한다. 6칸 전장과 테스트 부탁이 명확한 쪽이 더 오래 노출됐고 실제 좋아요도 많았다. 첫날·한 달 조회수나 게임 장르를 통제한 비교가 없다.",
-    "timing": "표본 게시 시각 또는 날짜는 2026-10-31 및 2026-11-27. 한국과 같은 UTC+9 현지 시간을 실험 기록에 사용할 수 있으나 요일 또는 시각 우열은 확인하지 못했다.",
+    "timing": "공개 SoftwareApplication 발행 메타데이터 두 건은 2026-10-31 11:40:37 JST 및 2026-11-27 12:52:15 JST이다. 첫 사례는 게시 약 1시간 38분 뒤 공개 의견이 달렸다. 두 사례로 적합한 요일이나 시각은 판정하지 않는다.",
     "test": "브라우저 게임이면 리스트 첫 줄을 회고형 제작 사연과, 첫 턴에 실제 할 수 있는 선택을 명시한 소개로 만들어 사전 테스트한다. 첫 게임 세션 시작률과 규칙 이해도를 보고 정한 한 안을 올린다.",
     "limitations": "게시자만 보는 조회 지표를 공개 좋아요로 대체할 수 없다. 실험은 동일 관측 창 및 유입 장부를 별도로 갖춘다.",
     "draft_examples": {

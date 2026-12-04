@@ -101,6 +101,84 @@
         "source": "https://community.smartthings.com/t/314249.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Names the SmartThings Edge context, particular hardware and missing fade effect. The outcome is the last phrase.",
+          "urls": [
+            "https://community.smartthings.com/t/st-edge-zigbee-light-plain-dimmable-zigbee-bulbs-shown-as-a-light-so-routines-get-the-fade-effect/314249"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "The maker encountered generic Zigbee Dimmer classification. The opener identifies missing fade and explains that a Light profile exposes it.",
+          "urls": [
+            "https://community.smartthings.com/t/st-edge-zigbee-light-plain-dimmable-zigbee-bulbs-shown-as-a-light-so-routines-get-the-fade-effect/314249"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "The short driver comes after the symptom. “What it does” and “Fingerprints” isolate behavior and eligible hardware, then invite/install steps, diagnostic feedback and the MIT code.",
+          "urls": [
+            "https://community.smartthings.com/t/st-edge-zigbee-light-plain-dimmable-zigbee-bulbs-shown-as-a-light-so-routines-get-the-fade-effect/314249"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Original post is structured text and lists with one channel-invite link and one GitHub source link. Screenshots are supplied later by a reader, not embedded by the author.",
+          "urls": [
+            "https://community.smartthings.com/t/st-edge-zigbee-light-plain-dimmable-zigbee-bulbs-shown-as-a-light-so-routines-get-the-fade-effect/314249"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Channel enrollment and driver switch steps appear in Install. Before the final code link, the author explicitly requests manufacturer and model from affected users.",
+          "urls": [
+            "https://community.smartthings.com/t/st-edge-zigbee-light-plain-dimmable-zigbee-bulbs-shown-as-a-light-so-routines-get-the-fade-effect/314249"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Practitioner troubleshooting voice with precise profile terms, no broad compatibility promise.",
+          "urls": [
+            "https://community.smartthings.com/t/st-edge-zigbee-light-plain-dimmable-zigbee-bulbs-shown-as-a-light-so-routines-get-the-fade-effect/314249"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “Stoeckie”. Same first-person developer as the comparison and same-named source owner. Public handle serves as the project label.",
+          "urls": [
+            "https://community.smartthings.com/t/st-edge-zigbee-light-plain-dimmable-zigbee-bulbs-shown-as-a-light-so-routines-get-the-fade-effect/314249",
+            "https://community.smartthings.com/t/st-edge-zigbee-light-plain-dimmable-zigbee-bulbs-shown-as-a-light-so-routines-get-the-fade-effect/314249.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Monday 2026-11-30 23:22:41.514 UTC. The earliest visible reply was Tuesday 2026-12-01 08:26:03.305 UTC (9h 3m 22s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://community.smartthings.com/t/st-edge-zigbee-light-plain-dimmable-zigbee-bulbs-shown-as-a-light-so-routines-get-the-fade-effect/314249",
+            "https://community.smartthings.com/t/st-edge-zigbee-light-plain-dimmable-zigbee-bulbs-shown-as-a-light-so-routines-get-the-fade-effect/314249.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "TapioX pointed to Edge Device Builder as an alternative (#2). The author explained the fingerprint design and asked about the stock driver (#3). TapioX then confirmed an October test and supplied two screenshots (#4).",
+          "urls": [
+            "https://community.smartthings.com/t/st-edge-zigbee-light-plain-dimmable-zigbee-bulbs-shown-as-a-light-so-routines-get-the-fade-effect/314249",
+            "https://community.smartthings.com/t/st-edge-zigbee-light-plain-dimmable-zigbee-bulbs-shown-as-a-light-so-routines-get-the-fade-effect/314249/2",
+            "https://community.smartthings.com/t/st-edge-zigbee-light-plain-dimmable-zigbee-bulbs-shown-as-a-light-so-routines-get-the-fade-effect/314249/3",
+            "https://community.smartthings.com/t/st-edge-zigbee-light-plain-dimmable-zigbee-bulbs-shown-as-a-light-so-routines-get-the-fade-effect/314249/4",
+            "https://community.smartthings.com/t/st-edge-zigbee-light-plain-dimmable-zigbee-bulbs-shown-as-a-light-so-routines-get-the-fade-effect/314249.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a SmartThings scheduling bridge, reproduce one observable missing trigger or action. State the exact device/workflow and request model information only from users seeing that same behavior.",
+          "urls": [
+            "https://community.smartthings.com/t/st-edge-zigbee-light-plain-dimmable-zigbee-bulbs-shown-as-a-light-so-routines-get-the-fade-effect/314249"
+          ]
+        }
       }
     },
     {
@@ -124,6 +202,82 @@
         "source": "https://community.smartthings.com/t/314250.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Names two features, four inputs and the small bridge. Broader than the paired headline and still retains the Edge tag.",
+          "urls": [
+            "https://community.smartthings.com/t/st-edge-heat-plan-and-weather-boost-a-pick-list-your-calendar-and-the-frost-forecast-steer-one-thermostat-small-bridge/314250"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Links the pre-existing Stoeckie Bridge before explaining why thermostats need context they cannot sense.",
+          "urls": [
+            "https://community.smartthings.com/t/st-edge-heat-plan-and-weather-boost-a-pick-list-your-calendar-and-the-frost-forecast-steer-one-thermostat-small-bridge/314250"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "A fireplace example explains a thermostat pick list and calendar trigger. The frost forecast section gives thresholds and override behavior; the bottom states bridge versions, settings and README.",
+          "urls": [
+            "https://community.smartthings.com/t/st-edge-heat-plan-and-weather-boost-a-pick-list-your-calendar-and-the-frost-forecast-steer-one-thermostat-small-bridge/314250"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "The opener has an embedded related-topic link and a GitHub README link. No device photograph, heat chart or inline clip is shown.",
+          "urls": [
+            "https://community.smartthings.com/t/st-edge-heat-plan-and-weather-boost-a-pick-list-your-calendar-and-the-frost-forecast-steer-one-thermostat-small-bridge/314250"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Version and setup details lead to the README near the end; the final one-line request welcomes feedback on the new household trial.",
+          "urls": [
+            "https://community.smartthings.com/t/st-edge-heat-plan-and-weather-boost-a-pick-list-your-calendar-and-the-frost-forecast-steer-one-thermostat-small-bridge/314250"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Personal fireplace and cold floor examples are followed by precise hourly and degree ranges. The maker limits exposure to a few days in one home.",
+          "urls": [
+            "https://community.smartthings.com/t/st-edge-heat-plan-and-weather-boost-a-pick-list-your-calendar-and-the-frost-forecast-steer-one-thermostat-small-bridge/314250"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “Stoeckie”. Same public handle and first-person bridge maker as the higher comparison, making identity and title cadence naturally matched.",
+          "urls": [
+            "https://community.smartthings.com/t/st-edge-heat-plan-and-weather-boost-a-pick-list-your-calendar-and-the-frost-forecast-steer-one-thermostat-small-bridge/314250",
+            "https://community.smartthings.com/t/st-edge-heat-plan-and-weather-boost-a-pick-list-your-calendar-and-the-frost-forecast-steer-one-thermostat-small-bridge/314250.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Monday 2026-11-30 23:24:24.014 UTC. No visible reply clock in the sampled public stream. The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://community.smartthings.com/t/st-edge-heat-plan-and-weather-boost-a-pick-list-your-calendar-and-the-frost-forecast-steer-one-thermostat-small-bridge/314250",
+            "https://community.smartthings.com/t/st-edge-heat-plan-and-weather-boost-a-pick-list-your-calendar-and-the-frost-forecast-steer-one-thermostat-small-bridge/314250.json"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "A reply marker is public, but the forum replaced its text with a flagged/temporarily hidden placeholder (#2). No public topical response or OP callback was visible. Do not use the hidden marker as quality evidence.",
+          "urls": [
+            "https://community.smartthings.com/t/st-edge-heat-plan-and-weather-boost-a-pick-list-your-calendar-and-the-frost-forecast-steer-one-thermostat-small-bridge/314250",
+            "https://community.smartthings.com/t/st-edge-heat-plan-and-weather-boost-a-pick-list-your-calendar-and-the-frost-forecast-steer-one-thermostat-small-bridge/314250/2",
+            "https://community.smartthings.com/t/st-edge-heat-plan-and-weather-boost-a-pick-list-your-calendar-and-the-frost-forecast-steer-one-thermostat-small-bridge/314250.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a real heating or household schedule feature, draw only one calendar-to-thermostat transition and include manual override. Compare a short single outcome against an equivalent feature-summary explanation in an authorized surface.",
+          "urls": [
+            "https://community.smartthings.com/t/st-edge-heat-plan-and-weather-boost-a-pick-list-your-calendar-and-the-frost-forecast-steer-one-thermostat-small-bridge/314250"
+          ]
+        }
       }
     }
   ],

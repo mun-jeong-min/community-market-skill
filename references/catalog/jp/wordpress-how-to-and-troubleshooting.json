@@ -80,7 +80,87 @@
       "group": "high",
       "format": "기술 지원 질문",
       "observed_on": "2026-12-04",
-      "notes": "권한 오류로 관리자 화면에 접근하지 못한 상황에서 쿠키, 플러그인, 테마 등 이미 해 본 조치와 OS·브라우저를 분리했다."
+      "notes": "권한 오류로 관리자 화면에 접근하지 못한 상황에서 쿠키, 플러그인, 테마 등 이미 해 본 조치와 OS·브라우저를 분리했다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "WordPress 로그인 직후 오류를 제목에서 그대로 보여 준다. 일반 로그인 실패와 달리 인증 화면이 뜨고 다음 단계에서 권한 오류가 나는 경우를 바로 찾게 해 준다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "첫 인사 뒤 현재 운영 중인 사이트의 권한 오류를 인용하고 최근 업데이트를 원인 후보로 제시한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "【試みたこと】의 쿠키·플러그인·테마·로그인 파일 시도 → 【使用環境】의 Windows·Chrome 및 미확인 서버 버전 → 【状況】에서 로그인 직후 오류를 구분한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "원글은 오류 텍스트와 항목 목록으로 입증한다. 본문에서 공개 스크린샷이나 동영상은 확인되지 않는다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "본문 끝에서 가능한 원인과 구체적인 조사·복구 순서를 요청한다. 원글에서 서비스 URL이나 가입 유도는 확인되지 않는다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "「ほぼ初心者」라고 밝혀 조언의 난이도를 낮추고, 확인한 사실과 원인 추정을 구분하는 인사형 경어체다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "표시 이름 lalala0378, 핸들 (@lauda0378). 사이트를 운영 중이며 초보에 가깝다고 스스로 밝힌다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-11-10 (화요일) 10:44:17 JST. UTC 2026-11-10 01:44:17. 원문 표기 또는 게시 메타데이터 2026-11-10T01:44:17+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다. 포럼 원글의 현지 날짜·시각 팁 11-10 10:44 JST도 UTC 메타데이터의 JST 환산과 일치한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 답글 23개. 첫 답글 11-10 11:00 JST (게시 약 16분 후), モデレーター 표시 계정. 첫 작성자 답글 11-10 15:19 JST (게시 약 4시간 35분 후). 처음 모더레이터가 운영자 수와 최근 서버 변경을 질문하고 작성자가 단독 운영과 확인 상황을 답한다. 2페이지에서 백업 이름이 가려졌고 호스팅사 HTTPS 설정 위치를 찾아낸 뒤 11월 27일 16:33 작성자가 로그인 및 화면 복구를 확인했다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/",
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/#post-11694729",
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/#post-11694730",
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/#post-11694781",
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/page/2/#post-11694785",
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/page/2/#post-11694789",
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/page/2/#post-11694790",
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/page/2/#post-11694794"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "업데이트 진단 제품이라면 오류가 인증 전·후 중 어느 단계인지와 바뀐 구성 요소를 한 화면에서 내보내는 비식별 체크리스트를 구현한다. 실제 지원 요청에서는 텍스트 재현과 되돌리기 절차를 먼저 제공하고, 이 보드에서 제품 홍보를 요청하지 않는다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/"
+          ]
+        }
+      }
     },
     {
       "url": "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/",
@@ -93,7 +173,84 @@
       "group": "ordinary",
       "format": "기술 지원 질문",
       "observed_on": "2026-12-04",
-      "notes": "중대한 오류가 뜬다는 점과 관리자 메일을 확인하라는 원문만 간단히 전달한다."
+      "notes": "중대한 오류가 뜬다는 점과 관리자 메일을 확인하라는 원문만 간단히 전달한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "「ログインできない」만으로 범위를 넓게 잡는다. 어떤 단계에서 실패하는지는 제목에서 드러나지 않는다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "로그인을 시도할 때 보이는 메시지가 있다는 한 문장으로 시작한 뒤 치명적 오류를 붙인다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "로그인 시도 → 치명적 오류 메시지 → 관리자 이메일과 지원 포럼을 안내하는 기본 오류 문구 순이다. 사이트 버전과 시도한 해결법은 원글에 없다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "원글에 이미지가 없다. 11월 18일 작성자 답글은 표시 화면을 보여 주겠다고 말하며 편집 기록이 있으므로 원글 소재와 구분한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/",
+            "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/#post-11694745"
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "본문의 단일 링크는 인용된 오류 문구의 공식 지원 포럼 링크다. 따로 적은 명시적 질문이나 가입 요청은 없다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "경어체로 짧게 설명하고 대부분의 공간을 사이트 오류 원문에 준다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "표시 이름 tw8898pc, 핸들 (@tw8898pc). 공개 계정 표기 외 사이트 운영 업무나 전문 자격은 원글에서 확인되지 않는다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-11-16 (월요일) 13:21:56 JST. UTC 2026-11-16 04:21:56. 원문 표기 또는 게시 메타데이터 2026-11-16T04:21:56+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다. 포럼 원글의 현지 날짜·시각 팁 11-16 13:21 JST도 UTC 메타데이터의 JST 환산과 일치한다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 답글 3개. 첫 답글 11-16 16:11 JST (게시 약 2시간 49분 후), モデレーター 표시 계정. 첫 작성자 답글 11-18 14:02 JST (게시 약 2일 40분 후). 첫 모더레이터가 등록 관리자에게 메일이 도착했는지 묻는다. 작성자는 도착하지 않았다며 화면을 추가하고 다른 사용자가 공식 로그인 문제 문서를 안내했다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/",
+            "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/#post-11694736",
+            "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/#post-11694745",
+            "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/#post-11694748"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "로그인 복구 도구라면 관리자 메일 수신 여부와 오류 단계 두 입력을 먼저 받는 도움 문서 변형을 시험한다. 공식 지원 링크는 케이스 분류 바로 뒤에 둔다.",
+          "urls": [
+            "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

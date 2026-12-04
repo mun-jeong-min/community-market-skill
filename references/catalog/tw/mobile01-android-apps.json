@@ -108,7 +108,116 @@
       "metrics": {
         "replies": 1
       },
-      "notes": "냉장고 깊숙한 재료를 남기는 장면을 온보딩보다 먼저 제시한다. 바코드와 영수증, 알림, 유·무료 경계를 설명하고 대만 영수증 유형 피드백을 요청한다."
+      "notes": "냉장고 깊숙한 재료를 남기는 장면을 온보딩보다 먼저 제시한다. 바코드와 영수증, 알림, 유·무료 경계를 설명하고 대만 영수증 유형 피드백을 요청한다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「〖自製App分享〗Wonder Fridge：掃條碼＋到期提醒的冰箱食材管理（Android、iOS 都有）」. 장르 태그로 읽기 목적을 표시한다. 괄호/구분 기호로 보충 조건을 덧붙인다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7316404"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭·최근 사건·경험 표시로 연다. 초반에 독자가 먼저 알게 되는 것은 만들게 된 계기다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7316404"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 27개. 냉장고 깊숙한 재료를 남기는 장면을 온보딩보다 먼저 제시한다. 바코드와 영수증, 알림, 유·무료 경계를 설명하고 대만 영수증 유형 피드백을 요청한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7316404"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 직접 첨부된 이미지 표식이나 외부 미디어 링크를 확인하지 못했다. 댓글과 사이트 프로필 이미지는 세지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7316404"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 후반에 보인다. 관찰한 본문 외부 링크 표시 3개 호스트가 후반에 있다(play.google.com, apps.apple.com, wonderplecorp.com). 구매·가입 등의 최종 역할은 링크 실제 대상 별도 확인이 필요하다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7316404"
+          ],
+          "text_request_positions": [
+            "후반"
+          ],
+          "external_domains": [
+            {
+              "domain": "play.google.com",
+              "position": "후반"
+            },
+            {
+              "domain": "apps.apple.com",
+              "position": "후반"
+            },
+            {
+              "domain": "wonderplecorp.com",
+              "position": "후반"
+            }
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7316404"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7316404"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-17 9:02 (달력 표기 기준 화요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7316404"
+          ],
+          "published_display": "2026-11-17 9:02",
+          "utc_offset": null,
+          "calendar_weekday": "화요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 1건 중 가장 낮은 표시 번호 #2 2026-11-18 12:22. 화면 시계 기준 발행 후 27시간 20분이다. 관측 저장된 공개 답글수 1개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문·공감·감사다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7316404"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-18 12:22",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "공감·감사"
+              ],
+              "elapsed_display_minutes": 1640
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "앱이라면 ‘買菜前忘了家裡有沒有’처럼 한 순간으로 열고, 공통 스토리의 2종 데모로 핵심 작업 성공률을 비교한다. 지역 재료와 영수증 예시는 실제 지원 여부를 검증한다. 이 사례의 질문 방식에서 한 가지 조건을 취한다. 같은 과업에서 제목으로 묻는 안과 끝에 묻는 안을 만들어 명확한 답의 비율을 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7316404"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=423&t=7319321",
@@ -121,7 +230,95 @@
       "metrics": {
         "replies": 0
       },
-      "notes": "여러 기록 화면을 한 곳에 모으는 문제를 제시한다. 건강 결과의 변화나 서비스 우월성은 댓글 수로 검증할 수 없다."
+      "notes": "여러 기록 화면을 한 곳에 모으는 문제를 제시한다. 건강 결과의 변화나 서비스 우월성은 댓글 수로 검증할 수 없다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「〖分享〗健康紀錄散在手錶、手機、筆記本？我們做了個放在一起的 App，上架了」. 질문형 어미로 독자 응답을 열어 둔다. 장르 태그로 읽기 목적을 표시한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7319321"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭로 연다. 이 확인 범위를 넘어 도입의 효과는 추정하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7319321"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 11개. 여러 기록 화면을 한 곳에 모으는 문제를 제시한다. 건강 결과의 변화나 서비스 우월성은 댓글 수로 검증할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7319321"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 2개를 확인했다. 중반 2개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7319321"
+          ],
+          "image_markers": [
+            {
+              "position": "중반",
+              "count": 2
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 중반에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7319321"
+          ],
+          "text_request_positions": [
+            "중반"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7319321"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7319321"
+          ],
+          "display_style": "라틴 문자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-27 11:27 (달력 표기 기준 금요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7319321"
+          ],
+          "published_display": "2026-11-27 11:27",
+          "utc_offset": null,
+          "calendar_weekday": "금요일"
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "게시판 공개 집계 답글 0건. 원문 화면에서 읽을 수 있는 번호 붙은 댓글이 확인되지 않았다. 별도 노출 또는 이후 답글은 이 화면으로 검증하지 못한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7319321"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "앱이라면 ‘買菜前忘了家裡有沒有’처럼 한 순간으로 열고, 공통 스토리의 2종 데모로 핵심 작업 성공률을 비교한다. 지역 재료와 영수증 예시는 실제 지원 여부를 검증한다. 이 사례의 첫 미디어가 중반에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7319321"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=423&t=7229956",
@@ -136,7 +333,160 @@
       },
       "notes": "쓰지 않는 기기를 음성 기상과 시계로 전환한 활용이 첫눈에 보이고 GPS·달력·번인 방지 등 기능을 실제 환경과 연결한다.",
       "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=423&p=3",
-      "metrics_source_freshness": "3 months ago"
+      "metrics_source_freshness": "3 months ago",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "폐기할 뻔한 구형 휴대폰이 다시 쓸모 있어진다는 결과를 앞에 두고, GPS·음성·번인 방지까지 괄호로 구체화한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7229956"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "서랍에서 먼지를 쌓는 휴대폰과 낮은 중고 가치의 공감 질문 뒤에 POCO 단말의 두 번째 용도를 밝힌다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7229956"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "은퇴 폰이라는 사정 → AI와 반복 개선 → 여섯 기능 → 화면 → 브라우저 실행 방법 → 의견 요청 → 사진·제목 작성 메모가 순서대로 보인다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7229956"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "세 가지 화면 첨부가 기능 설명 직후, 데모보다 앞에 있다. 추가 사진은 게시 메모 아래, OP가 환경 차를 설명하는 사진은 #4 회신에 나왔다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7229956"
+          ],
+          "image_markers": [
+            {
+              "position": "중반",
+              "count": 3
+            },
+            {
+              "position": "후반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "기능을 읽고 이미지에서 결과를 본 사람에게 후반 GitHub Pages 체험 URL을 제시한다. 테스트를 열 때 첫 탭과 옵션 위치를 설명한 뒤 게시판 댓글에 개선 제안을 요청한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7229956"
+          ],
+          "text_request_positions": [
+            "중반",
+            "후반"
+          ],
+          "external_domains": [
+            {
+              "domain": "250750eric.github.io",
+              "position": "중반"
+            }
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "설명은 번호 섹션과 구체 고지로 구성되지만, 서랍 속 기기를 되살리는 화두로 가볍게 시작한다. 본문 말미에 작성 메모가 그대로 남아 AI 작성에 대한 논평도 받았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7229956"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자 별명으로 보이는 회원 카드가 있고, 본문은 AI와 여러 번 수정한 도구 제작자의 1인칭이다. 소유 장비와 테스트는 사용자 주장 범위로 기록한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7229956"
+          ],
+          "display_style": "라틴 문자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-02-28 20:53 (달력 표기 기준 토요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 3 months ago.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7229956",
+            "https://www.mobile01.com/topiclist.php?f=423&p=3"
+          ],
+          "published_display": "2026-02-28 20:53",
+          "utc_offset": null,
+          "calendar_weekday": "토요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 시계상 #2 2/28 21:44 (발행 후 51분)에서 위치가 부정확하다는 첫 반례가 나왔다. #2 아래 OP가 21:45에 짧게 반응했다. #3 22:16의 두 번째 실행·기본선택 질문에 OP가 #4에서 사진과 설명을 보강했고, 별도 회신은 AI 문장 재사용을 비판했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7229956"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-02-28 21:44",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 51,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-02-28 21:45",
+                  "themes": [
+                    "공감·감사"
+                  ]
+                }
+              ]
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-02-28 22:16",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "문제·반례 보고"
+              ],
+              "elapsed_display_minutes": 83,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-03-01 0:04",
+                  "themes": []
+                }
+              ]
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-03-01 0:01",
+              "display_role": "글쓴이 표시 확인",
+              "themes": [
+                "외관·사진 인상"
+              ],
+              "elapsed_display_minutes": 188
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-03-01 20:48",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "비교 조건과 결과"
+              ],
+              "elapsed_display_minutes": 1435
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "오래된 기기를 전용 기능 한 가지로 되살리는 도구라면 직접 찍은 기기 전후 화면을 제시한다. 같은 기기와 기능을 두고 완성 화면 카드와 브라우저 설정 애니메이션의 첫 실행 성공률을 비교한다. 위치 설정이 첫 댓글 쟁점이어서 실패 후 안내까지 테스트한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7229956"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=423&t=7235476",
@@ -151,7 +501,106 @@
       },
       "notes": "위치 기반 동네 교류 문제를 지도 형태로 소개한다. 일회성 도구 대 지속적인 지역 네트워크라는 쓰임새 차이가 있다.",
       "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=423&p=3",
-      "metrics_source_freshness": "3 months ago"
+      "metrics_source_freshness": "3 months ago",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "지도 화면에 동네 도움을 묶는다는 범주를 제목에 표시하고 위치 핀으로 모바일 지도임을 알린다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7235476"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "이웃이 쓰는 기존 소셜 피드에서 위치 정보가 묻히는 장면을 먼저 질문한다. 이어 물건·푸드트럭·도움이라는 세 쓰임새를 잡는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7235476"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "지역 피드에서의 탐색 불편 → 지도 핀으로 보는 범주별 기능 → 지역 필요를 발견하는 목적 → 직접 설치·의견 요청으로 끝난다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7235476"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "앱이 해결하는 상황 및 지도 기능을 설명하는 구간에 이미지 표식이 나타난다. 실제 위치·앱 유효성은 검증한 바 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7235476"
+          ],
+          "image_markers": [
+            {
+              "position": "후반",
+              "count": 4
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "맨 끝 설치 문구 바로 아래 Google Play 주소와 개발 제안 요청을 붙인다. 이 게시판의 현재 일반 광고 금지 때문에 캠페인 초안에 다운로드 요구를 그대로 쓰지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7235476"
+          ],
+          "text_request_positions": [
+            "후반"
+          ],
+          "external_domains": [
+            {
+              "domain": "play.google.com",
+              "position": "도입"
+            },
+            {
+              "domain": "play.google.com",
+              "position": "후반"
+            }
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "소셜 피드의 불편을 먼저 가족·이웃에게 말하듯 시작했다가 기능을 목록으로 소개한다. 말미는 제품 소개와 직접 설치 권유로 바뀐다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7235476"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자 별명 계정 아래 글이 개발 공유를 표방하며 마지막에 자신이 의견에 응답하겠다고 밝힌다. 계정이 기업에 소속되는지는 확인하지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7235476"
+          ],
+          "display_style": "라틴 문자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-03-15 21:43 (달력 표기 기준 일요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 3 months ago.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7235476",
+            "https://www.mobile01.com/topiclist.php?f=423&p=3"
+          ],
+          "published_display": "2026-03-15 21:43",
+          "utc_offset": null,
+          "calendar_weekday": "일요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록에서 공개 회신 0건이었다. 원문에서 번호 붙은 댓글·작성자 답기록은 확인되지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7235476"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "지역 탐색 앱이라면 같은 1개 가상 장소에서 ‘중고 구해요’ 질문으로 연 지도형과 세 쓰임새 묶음형을 보여 준다. 회원 가입을 요구하지 않는 사내 테스트에서 목표 핀 찾기 시간과 잘못된 결과를 잰다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=423&t=7235476"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

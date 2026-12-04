@@ -99,6 +99,87 @@
         "source": "https://forum.kicad.info/t/72552.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Outcome-led title asks for fabrication and assembly documentation without leading with a project name.",
+          "urls": [
+            "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "A cross-tool practitioner explains the missing equivalent of Altium Draftsman and states that they used AI to build their own.",
+          "urls": [
+            "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Short path from parallel tool use to the gap, a description of integrated capabilities, a single GitHub project link, and a personal sign-off.",
+          "urls": [
+            "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "The authored post has no inline fabrication preview, gallery or code block. The GitHub artifact link immediately follows the motivation paragraph.",
+          "urls": [
+            "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Only link goes to kdraft. “Maybe some of you will find it interesting” is a low-pressure invitation, without an install CTA in the opening.",
+          "urls": [
+            "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Practitioner comparison is plain and candid about AI use and the existence of KiCad workarounds.",
+          "urls": [
+            "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “Gandi”. Handle has no separate name field in the source. The post is signed “Martin”; the author discloses using both EDA tools and building kdraft.",
+          "urls": [
+            "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552",
+            "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Thursday 2026-11-26 08:28:26.786 UTC. The earliest visible reply was Wednesday 2026-12-02 04:04:03.502 UTC (139h 35m 37s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552",
+            "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "First reader complimented the project (#2); second asked for compiled binaries (#3). The author responded with a release build (#4) and then an ODB++/net-colour update (#5). Subsequent replies discussed factory deliverables and ODB++ compatibility (#7/#9).",
+          "urls": [
+            "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552",
+            "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552/2",
+            "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552/3",
+            "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552/4",
+            "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552/5",
+            "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552/7",
+            "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552/9",
+            "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For hardware-production tool marketing, show one redacted finished drawing and give a verified no-build download if it exists. Phrase the prompt around factory deliverable gaps rather than asking for broad installation.",
+          "urls": [
+            "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552"
+          ]
+        }
       }
     },
     {
@@ -124,6 +205,83 @@
         "source": "https://forum.kicad.info/t/72562.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Two project names lead into a long title containing the hosted-repository-to-browser operation and embedding use-case.",
+          "urls": [
+            "https://forum.kicad.info/t/kicad-online-and-kicad-webview-open-your-github-gitlab-hosted-projects-in-the-browser-locally-or-host-kicad-files-in-webpages/72562"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Uses a reader question about opening a hosted project without downloading, then discloses creating the two tools and links the extension and library early.",
+          "urls": [
+            "https://forum.kicad.info/t/kicad-online-and-kicad-webview-open-your-github-gitlab-hosted-projects-in-the-browser-locally-or-host-kicad-files-in-webpages/72562"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Launch links and browser compatibility precede version claims, project screenshots, instructions, an overview video, then current focus and an interactive HTML attachment.",
+          "urls": [
+            "https://forum.kicad.info/t/kicad-online-and-kicad-webview-open-your-github-gitlab-hosted-projects-in-the-browser-locally-or-host-kicad-files-in-webpages/72562"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Two inline screenshots appear after the supported-version and project-format discussion. The YouTube overview and HTML attachment are lower, after usage caveats.",
+          "urls": [
+            "https://forum.kicad.info/t/kicad-online-and-kicad-webview-open-your-github-gitlab-hosted-projects-in-the-browser-locally-or-host-kicad-files-in-webpages/72562"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Install links for Chrome and Firefox appear in the first full paragraph. Later install/use instructions and separate attachment give multiple endpoints. An excluded feature is offered if readers want it.",
+          "urls": [
+            "https://forum.kicad.info/t/kicad-online-and-kicad-webview-open-your-github-gitlab-hosted-projects-in-the-browser-locally-or-host-kicad-files-in-webpages/72562"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Conversational and exploratory. Uses several parentheticals and concrete implementation notes, admitting an unfinished comments workflow.",
+          "urls": [
+            "https://forum.kicad.info/t/kicad-online-and-kicad-webview-open-your-github-gitlab-hosted-projects-in-the-browser-locally-or-host-kicad-files-in-webpages/72562"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “gil-ber”. Separately displayed name “wayri”. First-person builder with public handle and separately displayed name; the linked project pages use that public display name.",
+          "urls": [
+            "https://forum.kicad.info/t/kicad-online-and-kicad-webview-open-your-github-gitlab-hosted-projects-in-the-browser-locally-or-host-kicad-files-in-webpages/72562",
+            "https://forum.kicad.info/t/kicad-online-and-kicad-webview-open-your-github-gitlab-hosted-projects-in-the-browser-locally-or-host-kicad-files-in-webpages/72562.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Friday 2026-11-27 07:36:53.582 UTC. The earliest visible reply was Friday 2026-11-27 08:46:50.131 UTC (1h 9m 57s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://forum.kicad.info/t/kicad-online-and-kicad-webview-open-your-github-gitlab-hosted-projects-in-the-browser-locally-or-host-kicad-files-in-webpages/72562",
+            "https://forum.kicad.info/t/kicad-online-and-kicad-webview-open-your-github-gitlab-hosted-projects-in-the-browser-locally-or-host-kicad-files-in-webpages/72562.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "The first reply requested less text and specificity versus KiCanvas (#2). The author replied that they would fix the site and explained embedding and hosted-project origins (#3). No evidence of a later edit follows in the inspected stream.",
+          "urls": [
+            "https://forum.kicad.info/t/kicad-online-and-kicad-webview-open-your-github-gitlab-hosted-projects-in-the-browser-locally-or-host-kicad-files-in-webpages/72562",
+            "https://forum.kicad.info/t/kicad-online-and-kicad-webview-open-your-github-gitlab-hosted-projects-in-the-browser-locally-or-host-kicad-files-in-webpages/72562/2",
+            "https://forum.kicad.info/t/kicad-online-and-kicad-webview-open-your-github-gitlab-hosted-projects-in-the-browser-locally-or-host-kicad-files-in-webpages/72562/3",
+            "https://forum.kicad.info/t/kicad-online-and-kicad-webview-open-your-github-gitlab-hosted-projects-in-the-browser-locally-or-host-kicad-files-in-webpages/72562.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a browser-based review product, demonstrate one redacted hosted-project change in the opener and move advanced embeddings down. Measure whether a named comparison prevents confusion before a reader opens an install link.",
+          "urls": [
+            "https://forum.kicad.info/t/kicad-online-and-kicad-webview-open-your-github-gitlab-hosted-projects-in-the-browser-locally-or-host-kicad-files-in-webpages/72562"
+          ]
+        }
       }
     }
   ],

@@ -115,6 +115,82 @@
         "origin": "Stack Exchange official API 2.3",
         "body_features": [],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Four-word rescue question conveys urgency and names the plant without adding complications.",
+          "urls": [
+            "https://gardening.stackexchange.com/questions/72019/can-i-save-my-willow"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Single paragraph describes a large willow splitting toward a house and major cutting work under consideration.",
+          "urls": [
+            "https://gardening.stackexchange.com/questions/72019/can-i-save-my-willow"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Plant and physical symptom lead to the recovery question in the same text block.",
+          "urls": [
+            "https://gardening.stackexchange.com/questions/72019/can-i-save-my-willow"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No image, trunk measurements, site report or link accompanies the text.",
+          "urls": [
+            "https://gardening.stackexchange.com/questions/72019/can-i-save-my-willow"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks whether the tree can regrow. No sales or action link.",
+          "urls": [
+            "https://gardening.stackexchange.com/questions/72019/can-i-save-my-willow"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Urgent first-person wording focused on a yes/no possibility rather than a technique.",
+          "urls": [
+            "https://gardening.stackexchange.com/questions/72019/can-i-save-my-willow"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Tayla Norris”. Personal-name public display. Describes the tree as near their house, without arborist qualifications.",
+          "urls": [
+            "https://gardening.stackexchange.com/questions/72019/can-i-save-my-willow",
+            "https://api.stackexchange.com/2.3/questions/72019?site=gardening&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Sunday 2026-10-18 20:04:10 UTC. Earliest accessible answer at Sunday 2026-10-18 21:14:40 UTC (1h 10m 30s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://gardening.stackexchange.com/questions/72019/can-i-save-my-willow",
+            "https://api.stackexchange.com/2.3/questions/72019?site=gardening&filter=withbody",
+            "https://gardening.stackexchange.com/questions/72019/can-i-save-my-willow#72020"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Only visible answer from Stephie discusses willow regrowth in the context of coppicing or pollarding (#72020). No OP reply, site inspection or verified safety outcome is visible.",
+          "urls": [
+            "https://gardening.stackexchange.com/questions/72019/can-i-save-my-willow",
+            "https://gardening.stackexchange.com/questions/72019/can-i-save-my-willow#72020"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a gardening diagnostic product, collect a visual and species before suggesting growth recovery. A safety-related tree issue requires an independent professional assessment.",
+          "urls": [
+            "https://gardening.stackexchange.com/questions/72019/can-i-save-my-willow"
+          ]
+        }
       }
     },
     {
@@ -142,6 +218,85 @@
           "hyperlink"
         ],
         "has_accepted_answer": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Names a diagnostic question first, keeping plant age visible and treatment open.",
+          "urls": [
+            "https://gardening.stackexchange.com/questions/72022/what-type-of-damage-is-this-on-a-young-tree"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Identifies a two-year maple and the side of damage, comparing it with observations about sun scald.",
+          "urls": [
+            "https://gardening.stackexchange.com/questions/72022/what-type-of-damage-is-this-on-a-young-tree"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Gives the orientation and an earlier example link, then asks about paint or wrap and attaches a photo.",
+          "urls": [
+            "https://gardening.stackexchange.com/questions/72022/what-type-of-damage-is-this-on-a-young-tree"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "A prior discussion is linked in the first paragraph, with a close-up damage image at the end after the treatment question.",
+          "urls": [
+            "https://gardening.stackexchange.com/questions/72022/what-type-of-damage-is-this-on-a-young-tree"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks for identification and which of two care choices is appropriate. Reference link is a contextual comparison.",
+          "urls": [
+            "https://gardening.stackexchange.com/questions/72022/what-type-of-damage-is-this-on-a-young-tree"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Observation-led and technically curious about location and prior treatments.",
+          "urls": [
+            "https://gardening.stackexchange.com/questions/72022/what-type-of-damage-is-this-on-a-young-tree"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “kevinskio”. Public compact nickname; describes the tree in their backyard and later mentions nursery planting.",
+          "urls": [
+            "https://gardening.stackexchange.com/questions/72022/what-type-of-damage-is-this-on-a-young-tree",
+            "https://api.stackexchange.com/2.3/questions/72022?site=gardening&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Monday 2026-10-19 10:51:04 UTC. Earliest accessible question comment at Monday 2026-10-19 13:26:26 UTC (2h 35m 22s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://gardening.stackexchange.com/questions/72022/what-type-of-damage-is-this-on-a-young-tree",
+            "https://api.stackexchange.com/2.3/questions/72022?site=gardening&filter=withbody",
+            "https://gardening.stackexchange.com/posts/comments/93733"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Ecnerwal first asked about protection (#93733), and Jurp’s accepted answer suggested canker (#72023). The OP confirmed a wrap and clarified nursery history (#93734/#93735). Diagnosis is a reported answer rather than independently verified.",
+          "urls": [
+            "https://gardening.stackexchange.com/questions/72022/what-type-of-damage-is-this-on-a-young-tree",
+            "https://gardening.stackexchange.com/posts/comments/93733",
+            "https://gardening.stackexchange.com/questions/72022/what-type-of-damage-is-this-on-a-young-tree#72023",
+            "https://gardening.stackexchange.com/posts/comments/93734",
+            "https://gardening.stackexchange.com/posts/comments/93735"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a plant-care app panel, show both one labelled image and the tree’s planting/protection history. Measure whether users capture context before acting on an image suggestion.",
+          "urls": [
+            "https://gardening.stackexchange.com/questions/72022/what-type-of-damage-is-this-on-a-young-tree"
+          ]
+        }
       }
     }
   ],

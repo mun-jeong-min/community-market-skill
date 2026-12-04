@@ -85,7 +85,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "원문 구조화 시각과 목록 시각 대조"
+      "time_source": "원문 구조화 시각과 목록 시각 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "보증 기간이 지난 모델에서 팬을 바꾸고 오래 썼던 기록을 꺼낸다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_power/views/324889"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "개인 장비 중 최장 사용 기간을 질문한다. 원문 분류는 질문.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_power/views/324889"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "보증 기간이 지난 모델에서 팬을 바꾸고 오래 썼던 기록을 꺼낸다. 여러 모델의 사용 연도와 교체 사유를 풀고 각자 가장 오래 쓴 기간을 묻는다. 차기 구매를 미루다 10년을 채울 것 같다는 농담으로 닫는다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_power/views/324889"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_power/views/324889"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "차기 구매를 미루다 10년을 채울 것 같다는 농담으로 닫는다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_power/views/324889"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "모델·보증 연수와 생활 말투 웃음 표시를 섞는다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_power/views/324889"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "프로필 아이콘과 공개 닉네임이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_power/views/324889"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-29 일요일 22:44:12 KST. 게시물 구조화 시각에서 확인했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_power/views/324889"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 34건, 열린 원문에서 읽을 수 있었던 댓글 34건. 시간상 첫 확인 독자 댓글(게시 후 10분 25초, 11월 29일 22:54:37 KST)은 10년 이상 된 구형 500W 파워가 아직 동작한다고 답변. 첫 확인 글쓴이 댓글(게시 후 12분 24초, 11월 29일 22:56:36 KST)은 팬 고장 없이 썼는지 다시 물음. 이 화면의 들여쓰기 답글 19건.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_power/views/324889",
+            "https://quasarzone.com/bbs/qf_power/views/324889#comment324891",
+            "https://quasarzone.com/bbs/qf_power/views/324889#comment324892"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "내구성 제품은 계측 기간과 고장 원인, 수리 이력을 표로 기록한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_power/views/324889"
+          ]
+        }
+      }
     },
     {
       "url": "https://quasarzone.com/bbs/qf_power/views/324927",
@@ -105,7 +179,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "원문 구조화 시각과 목록 시각 대조"
+      "time_source": "원문 구조화 시각과 목록 시각 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "조립 2주, 어제까지 정상, 오늘 3초 후 전원 종료를 차례로 적는다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_power/views/324927"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "갑자기 전원이 꺼지는 증상에 초점을 둔다. 원문 분류는 질문.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_power/views/324927"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "조립 2주, 어제까지 정상, 오늘 3초 후 전원 종료를 차례로 적는다. 새로 조립 후 실패한 전원 시퀀스와 체크 순서를 묻는 단일 사례다. 재현 영상 링크를 붙여 진단을 요청한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_power/views/324927"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다. 마지막 줄에 전원 중단 재현 영상의 외부 링크를 붙인다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_power/views/324927"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "재현 영상 링크를 붙여 진단을 요청한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_power/views/324927"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "경과 시간과 증상을 먼저 주는 경어.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_power/views/324927"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "프로필 아이콘과 공개 닉네임이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_power/views/324927"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-30 월요일 13:55:20 KST. 게시물 구조화 시각에서 확인했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_power/views/324927"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 8건, 열린 원문에서 읽을 수 있었던 댓글 9건. 시간상 첫 확인 독자 댓글(게시 후 37분 0초, 11월 30일 14:32:20 KST)은 자가 조립은 교차 점검, 업체 조립은 서비스 접수 제안. 첫 확인 글쓴이 댓글(게시 후 1시간 32분, 11월 30일 15:27:56 KST)은 직접 조립했음을 확인. 이 화면의 들여쓰기 답글 3건.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_power/views/324927",
+            "https://quasarzone.com/bbs/qf_power/views/324927#comment324930",
+            "https://quasarzone.com/bbs/qf_power/views/324927#comment324933"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "진단 제품은 장비를 안전하게 확인하는 절차와 재현 시간을 구분한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_power/views/324927"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

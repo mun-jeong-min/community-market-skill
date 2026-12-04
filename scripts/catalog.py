@@ -11,6 +11,9 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 CATALOG = Path(__file__).resolve().parents[1] / "references" / "catalog"
 REGIONS = ("kr", "tw", "jp", "en")
 PROMOTION = ("allowed", "conditional", "prohibited", "unknown")
+POST_ELEMENTS = ("title_hook", "opening", "body_structure", "media", "cta", "tone",
+                 "author_presentation", "timing", "comments", "product_application")
+EVIDENCE_STATES = ("observed", "not_visible", "not_present", "inferred")
 
 
 def read_json(path):
@@ -55,6 +58,19 @@ def observed_date(value):
 def published_date(value):
     normalized = re.sub(r"\.(\d+)", lambda match: "." + match[1][:6].ljust(6, "0"), value, count=1)
     return datetime.fromisoformat(normalized.replace("Z", "+00:00"))
+
+
+def verify_breakdown(breakdown):
+    require(isinstance(breakdown, dict), "breakdown must be an object")
+    for element in POST_ELEMENTS:
+        item = breakdown.get(element)
+        require(isinstance(item, dict), f"breakdown is missing {element}")
+        require(item.get("status") in EVIDENCE_STATES, f"invalid {element} evidence status")
+        text_fields(item, "note")
+        urls = item.get("urls")
+        require(isinstance(urls, list) and bool(urls) and all(map(https_url, urls)),
+                f"{element} needs source URLs")
+    require(breakdown["product_application"]["status"] == "inferred", "product application is a hypothesis")
 
 
 def verify_profile(profile, path):
@@ -102,6 +118,11 @@ def verify_profile(profile, path):
         require(isinstance(sample["metrics"], dict), "metrics must be an object")
         require(all(nonempty(key) and metric_value(key, value) for key, value in sample["metrics"].items()),
                 "metrics must be integer counts or signed vote scores")
+        if "breakdown" in sample:
+            try:
+                verify_breakdown(sample["breakdown"])
+            except ValueError as error:
+                raise ValueError(f"{sample['url']}: {error}") from error
 
 
 def load_catalog(root=CATALOG):
@@ -161,6 +182,11 @@ def coverage(profiles):
     result = {}
     for region in REGIONS:
         current = [profile for profile in profiles.values() if profile["region"] == region]
+        evidence = [sample["breakdown"] for profile in current for sample in profile["samples"] if "breakdown" in sample]
+        profiles_with_breakdown_pair = 0
+        for profile in current:
+            annotated = {sample["url"] for sample in profile["samples"] if "breakdown" in sample}
+            profiles_with_breakdown_pair += any({pair["high"], pair["ordinary"]} <= annotated for pair in find_pairs(profile))
         result[region] = {
             "profiles": len(current),
             "platforms": dict(Counter(profile["platform"] for profile in current)),
@@ -168,6 +194,11 @@ def coverage(profiles):
             "profiles_with_samples": sum(bool(profile["samples"]) for profile in current),
             "profiles_with_matched_pair": sum(bool(find_pairs(profile)) for profile in current),
             "samples": sum(len(profile["samples"]) for profile in current),
+            "samples_with_breakdown": len(evidence),
+            "profiles_with_breakdown_pair": profiles_with_breakdown_pair,
+            "breakdown_status_by_element": {
+                key: dict(Counter(record[key]["status"] for record in evidence)) for key in POST_ELEMENTS
+            },
         }
     return result
 

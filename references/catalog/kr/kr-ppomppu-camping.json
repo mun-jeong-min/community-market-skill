@@ -81,7 +81,79 @@
         "댓글": 12
       },
       "notes": "가격이 바뀔 때 다시 확인하는 불편에서 출발해 장비 가격 비교 실물 화면을 여럿 보였다. 피드백 요청이 붙었다.",
-      "observed_on": "2026-12-04"
+      "observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "알리에서 캠핑용품 가격을 비교하는 사이트를 직접 만든 사실을 짧은 제목에 쓴다.",
+          "urls": [
+            "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291952&page=2"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "캠핑용품을 살 때마다 가격이 자주 바뀐다는 불편을 본문 첫 단락에 둔다.",
+          "urls": [
+            "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291952&page=2"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "글 위 링크·이미지 → 가격 탐색 불편 → 사이트 제작 동기 → 텐트·의자·테이블·랜턴 → 사용 후 피드백 → 링크 재표시.",
+          "urls": [
+            "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291952&page=2"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "상단에 검색 결과와 대상 상품 이미지 등 첨부 이미지 3장을 표시한다. 파일 이름에서 몽가2 예시를 확인할 수 있다.",
+          "urls": [
+            "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291952&page=2"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "제품 링크를 글 위와 아래에 두고, 사용 후 불편한 점을 댓글로 알려 달라고 한다.",
+          "urls": [
+            "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291952&page=2"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "처음 만든 이유를 짧은 줄과 존댓말로 밝히고 가볍게 봐달라며 강도를 낮춘다.",
+          "urls": [
+            "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291952&page=2"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "두 음절 한글 닉네임에서 개인형으로 보이며 본문에서 사이트 제작자임을 직접 밝힌다.",
+          "urls": [
+            "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291952&page=2"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "원문 표시 2026-07-02 목요일 14:48 KST. 화면 표시 정밀도는 분 단위다.",
+          "urls": [
+            "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291952&page=2"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "공개 화면은 댓글 총 12건을 표시한다. 확인한 화면에 본문이 로드되지 않아 첫 댓글·작성자 답글은 확인할 수 없다.",
+          "urls": [
+            "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291952&page=2"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "장비 가격 추적 제품은 동일 스토어에서 동일 모델의 실제 변동과 배송 조건을 화면에 보이고 외부 패널에서 이해도를 검증한다.",
+          "urls": [
+            "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291952&page=2"
+          ]
+        }
+      }
     },
     {
       "url": "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291963&page=4",
@@ -94,7 +166,79 @@
         "댓글": 9
       },
       "notes": "구매 품목과 당시 가격, 제품을 실제 캠핑에 활용할 만한 상황을 사진과 함께 설명했다.",
-      "observed_on": "2026-12-04"
+      "observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "원문 검색 결과 제목은 홈플러스 마감 세일에서 괜찮은 물건을 건졌는지 묻는 질문이다.",
+          "urls": [
+            "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291963&page=4"
+          ]
+        },
+        "opening": {
+          "status": "not_visible",
+          "note": "본문 첫 문장에서 어떤 구매를 제시하는지 원문 화면에서 확인되지 않았다. 검색본에서 할인 구매 가격과 사용 품목의 일부를 읽었다.",
+          "urls": [
+            "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291963&page=4"
+          ]
+        },
+        "body_structure": {
+          "status": "not_visible",
+          "note": "색인 본문에서 접이식 폴딩 카트와 세일 버너 등을 구매 가격과 함께 확인했다. 최초와 마지막 문단 순서는 직접 열람하지 못했다.",
+          "urls": [
+            "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291963&page=4"
+          ]
+        },
+        "media": {
+          "status": "not_visible",
+          "note": "기존 수집 노트는 구매 사진을 기록했다. 다시 확인한 색인에서 이미지 수·배치·첫 장은 검증하지 못했다.",
+          "urls": [
+            "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291963&page=4"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "제목에서 홈플러스 세일에서 무엇을 건졌는지 경험을 묻는다. 본문의 최종 행동 요청은 확인하지 못했다.",
+          "urls": [
+            "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291963&page=4"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "색인에 나타난 본문은 가격을 ‘9천원대’, ‘2.7만’으로 줄여 실제 구매어를 쓴다.",
+          "urls": [
+            "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291963&page=4"
+          ]
+        },
+        "author_presentation": {
+          "status": "not_visible",
+          "note": "다시 열어 본 검색 색인에서 원문 작성자의 공개 표시와 계정 유형을 확인할 수 없었다.",
+          "urls": [
+            "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291963&page=4"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "색인에 공개 시각 2026-07-10 금요일 22:47 KST가 표시되며 분 단위까지 확인했다.",
+          "urls": [
+            "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291963&page=4"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "당시 목록 9건. 본문 재열람이 제한되어 개별 댓글의 내용, 시각, 답글 분기는 확인하지 못했다.",
+          "urls": [
+            "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291963&page=4"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "장비 할인 비교 앱은 물건 종류별 실결제가를 표로 보여 주고 매장과 시기에 따라 달라지는 조건을 표시한다.",
+          "urls": [
+            "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291963&page=4"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

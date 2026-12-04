@@ -83,7 +83,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "업무시간 절반과 자동화 성공담을 나열한 뒤 기여의 경계를 묻는다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_ai/19297188"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "AI가 한 일을 직접 묻는 반론형 원문 분류는 담소.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_ai/19297188"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "업무시간 절반과 자동화 성공담을 나열한 뒤 기여의 경계를 묻는다. 도입 성과의 실제 기여를 되묻는 글은 이미지 한 장과 의견 질문을 제시했다. 기존 통계 모델과 생성 AI가 기여하는 구간을 나눠 독자의 판단 기준을 묻는다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_ai/19297188"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 1개. 사례 설명에 이미지 한 장을 더한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_ai/19297188"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "기존 통계 모델과 생성 AI가 기여하는 구간을 나눠 독자의 판단 기준을 묻는다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_ai/19297188"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "존댓말 해설에 컨설팅 경험과 구어체 자조를 섞는다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_ai/19297188"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 한글형다. 본문에서 AX 컨설팅과 과거 SAS 사용 경험을 공개한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_ai/19297188"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-23 월요일 10:55:29 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_ai/19297188"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 8건, 열린 원문에서 읽을 수 있었던 댓글 8건. 시간상 첫 확인 독자 댓글(게시 후 19분 9초, 11월 23일 11:14:38 KST)은 기존 방법과 자연어 요청을 어떻게 나눌지 공감과 질문. 첫 확인 글쓴이 댓글(게시 후 3시간 15분, 11월 23일 14:10:57 KST)은 직장 신입에게 맡길 일을 비유로 설명하고 구체 문의 분류 사례를 추가. 이 화면의 들여쓰기 답글 4건.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_ai/19297188",
+            "https://www.clien.net/service/board/cm_ai/19297188#comment_152772880",
+            "https://www.clien.net/service/board/cm_ai/19297188#comment_152774393"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "업무 AI의 자연어 분류와 규칙 자동화 기여를 한 사례에서 분해해 보여 준다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_ai/19297188"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.clien.net/service/board/cm_ai/19297159",
@@ -103,7 +177,79 @@
         "video_or_embed": 0,
         "outbound_links": 1
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "연구자와 제안 날짜, 다음 토큰 예측의 의미를 먼저 설명한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_ai/19297159"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "기관과 제안된 비교 지표를 제목에 둔다. 원문 분류는 담소.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_ai/19297159"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "연구자와 제안 날짜, 다음 토큰 예측의 의미를 먼저 설명한다. 비교 지표 제안을 설명하고 원 출처를 연결했다. 개념 이해에는 충분하지만 쟁점이 작성자 밖의 연구 제안에 있다. 원문 연구 링크를 끝에 붙여 용어와 논거를 확인하게 한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_ai/19297159"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "외부 링크 1개.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_ai/19297159"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "원문 연구 링크를 끝에 붙여 용어와 논거를 확인하게 한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_ai/19297159"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "제삼자 존댓말 해설과 짧은 비판적 평가를 붙인다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_ai/19297159"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_ai/19297159"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-23 월요일 10:18:13 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_ai/19297159"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "관측한 화면에 댓글 합계가 0건으로 표시됐고 읽을 본문이 없었다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_ai/19297159"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "복잡한 기능 지표를 설명해야 할 때 결과의 단위와 실패 조건을 포함한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_ai/19297159"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

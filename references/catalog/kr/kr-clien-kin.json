@@ -82,7 +82,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "방 구조 때문에 환기가 어렵다는 조건을 즉시 제시한다.",
+          "urls": [
+            "https://www.clien.net/service/board/kin/19301371"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "실내 공기와 수면의 관계를 자신의 방 문제로 묻는다. 원문 분류는 일반.",
+          "urls": [
+            "https://www.clien.net/service/board/kin/19301371"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "방 구조 때문에 환기가 어렵다는 조건을 즉시 제시한다. 환기가 어려운 방에서 수면 질이 걱정된다는 흔한 상황과 이미 써본 장비를 제시했다. 공기청정기를 처분했다는 선택으로 끝난다. 질문은 처음에 한 건이다.",
+          "urls": [
+            "https://www.clien.net/service/board/kin/19301371"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://www.clien.net/service/board/kin/19301371"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "공기청정기를 처분했다는 선택으로 끝난다. 질문은 처음에 한 건이다.",
+          "urls": [
+            "https://www.clien.net/service/board/kin/19301371"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "개인 판단을 짧은 존댓말 구어로 공유한다.",
+          "urls": [
+            "https://www.clien.net/service/board/kin/19301371"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 영문형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://www.clien.net/service/board/kin/19301371"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-02 수요일 13:04:41 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/kin/19301371"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 25건, 열린 원문에서 읽을 수 있었던 댓글 25건. 시간상 첫 확인 독자 댓글(게시 후 4분 27초, 12월 02일 13:09:08 KST)은 정화기를 끄면 목이 불편했던 경험. 첫 확인 글쓴이 댓글(게시 후 6분 0초, 12월 02일 13:10:41 KST)은 환기를 더 신경 쓰겠다고 답변. 이 화면의 들여쓰기 답글 14건.",
+          "urls": [
+            "https://www.clien.net/service/board/kin/19301371",
+            "https://www.clien.net/service/board/kin/19301371#comment_152819845",
+            "https://www.clien.net/service/board/kin/19301371#comment_152819852"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "실내 센서라면 환기 한 번의 전후 자료를 같은 측정 조건으로 보여 준다.",
+          "urls": [
+            "https://www.clien.net/service/board/kin/19301371"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.clien.net/service/board/kin/19301133",
@@ -101,7 +175,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "기존 건축 시공 영상에서 떠올린 방 전체 단열 장면을 설명한다.",
+          "urls": [
+            "https://www.clien.net/service/board/kin/19301133"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "3D 프린팅과 인테리어 단열의 조합을 질문형 제목에 둔다. 원문 분류는 일반.",
+          "urls": [
+            "https://www.clien.net/service/board/kin/19301133"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "기존 건축 시공 영상에서 떠올린 방 전체 단열 장면을 설명한다. 3D 시공 사례를 단열에 적용할 수 있을지 구체화했다. 답할 수 있는 전문 독자 범위가 좁다. 해당 방식을 시험하는 업체나 연구 자료가 있는지 묻는다.",
+          "urls": [
+            "https://www.clien.net/service/board/kin/19301133"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://www.clien.net/service/board/kin/19301133"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "해당 방식을 시험하는 업체나 연구 자료가 있는지 묻는다.",
+          "urls": [
+            "https://www.clien.net/service/board/kin/19301133"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "상상한 동작을 길게 풀고 원큐 같은 구어를 쓴다.",
+          "urls": [
+            "https://www.clien.net/service/board/kin/19301133"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 영문형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://www.clien.net/service/board/kin/19301133"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-01 화요일 23:13:55 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/kin/19301133"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 6건, 열린 원문에서 읽을 수 있었던 댓글 6건. 시간상 첫 확인 독자 댓글(게시 후 3분 53초, 12월 01일 23:17:48 KST)은 기존 우레탄폼 시공을 가장 가까운 사례로 제시. 첫 확인 글쓴이 댓글(게시 후 10분 56초, 12월 01일 23:24:51 KST)은 단열재의 실제 대체 여부로 질문을 좁힘. 이 화면의 들여쓰기 답글 3건.",
+          "urls": [
+            "https://www.clien.net/service/board/kin/19301133",
+            "https://www.clien.net/service/board/kin/19301133#comment_152817109",
+            "https://www.clien.net/service/board/kin/19301133#comment_152817141"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "시공 기술 제품은 가상의 단열 방식과 검증된 현장 조건을 명확히 표시한다.",
+          "urls": [
+            "https://www.clien.net/service/board/kin/19301133"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

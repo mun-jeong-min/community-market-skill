@@ -85,7 +85,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "상·하판 조합과 F12·카드 리더기 사진 또는 디자인을 연결한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748561"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "키보드 부품의 불만을 제목 한 문장에 담는다. 원문 분류는 일반.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748561"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "상·하판 조합과 F12·카드 리더기 사진 또는 디자인을 연결한다. 버전별 상판·하판 조합에 관한 평가와 이미지 여섯 장이 있다. 마지막에 디자인을 계속 보면 괜찮을 수 있다고 정정한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748561"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 6개.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748561"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "마지막에 디자인을 계속 보면 괜찮을 수 있다고 정정한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748561"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "약어와 GOAT 같은 취향 어휘를 쓰는 구어체.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748561"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임 및 고정닉 아이콘이 보이며 영문형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748561"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-04 금요일 10:48:51 KST. 공개 원문의 게시 시각이다. 독자의 시간대와 노출 시점은 별개다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748561"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 38건, 모바일 원문 총수 38, 읽을 수 있었던 댓글과 답글 38건. 시간상 첫 확인 독자 반응(12월 04일 10:49 KST, 게시 약 1분 뒤)은 계속 보면 디자인에 매력이 있다는 감상.시간상 첫 확인 작성자 반응(12월 04일 10:50 KST, 게시 약 2분 뒤)은 갈수록 매력적이라며 호응. 공개 분 단위 시각이며 화면에서 21건이 들여쓰기 답글이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748561",
+            "https://m.dcinside.com/board/mechanicalkeyboard/2748561"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "키보드 제품은 동일한 배경·각도에서 실제 배열과 하우징 비교를 보여 준다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748561"
+          ]
+        }
+      }
     },
     {
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748556",
@@ -105,7 +178,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "게임에서 세게 눌렀을 때 아래쪽에서 긁히는 소음을 설명한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748556"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "모델과 포론 가스켓 방식의 질문을 밝힌다. 원문 분류는 일반.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748556"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "게임에서 세게 눌렀을 때 아래쪽에서 긁히는 소음을 설명한다. 세게 눌렀을 때 긁히는 소리를 마운트와 압력 상황까지 밝혀 질문한다. 실리콘으로 바꾼 결과를 덧붙이고 다른 사람도 같은 강도에서 경험하는지 묻는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748556"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748556"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "실리콘으로 바꾼 결과를 덧붙이고 다른 사람도 같은 강도에서 경험하는지 묻는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748556"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "타건 장르 약어·사용 조건·반말이 섞인다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748556"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임 및 익명 게시 표시이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748556"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-04 금요일 10:39:51 KST. 공개 원문의 게시 시각이다. 독자의 시간대와 노출 시점은 별개다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748556"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 4건, 모바일 원문 총수 4, 읽을 수 있었던 댓글과 답글 4건. 시간상 첫 확인 독자 반응(12월 04일 10:43 KST, 게시 약 4분 뒤)은 포론과 포지셔닝 실리콘을 함께 써도 소음이 나는지 확인.시간상 첫 확인 작성자 반응(12월 04일 10:50 KST, 게시 약 11분 뒤)은 지정한 조합에서 키를 강하게 누를 때 기판과 하우징 사이에서 소리가 난다고 답변. 공개 분 단위 시각이며 화면에서 2건이 들여쓰기 답글이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748556",
+            "https://m.dcinside.com/board/mechanicalkeyboard/2748556"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "키보드 소재는 같은 키와 압력에서 녹음하고 기존 조합과 비교한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2748556"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

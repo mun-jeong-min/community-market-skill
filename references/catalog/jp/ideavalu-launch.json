@@ -87,7 +87,81 @@
         "boosts": 5,
         "comments": 1
       },
-      "notes": "도착한 뒤 무엇을 먹고 어디 갈지 모르는 장면을 짚고 지금 기분에 따라 갈 곳을 고르는 무료 iOS 사용을 소개한다."
+      "notes": "도착한 뒤 무엇을 먹고 어디 갈지 모르는 장면을 짚고 지금 기분에 따라 갈 곳을 고르는 무료 iOS 사용을 소개한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "제품명은 한 단어인데 그 아래 태그라인이 현재 기분과 목적지 발견을 바로 연결한다.",
+          "urls": [
+            "https://www.ideavalu.com/p/moodgo"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "소개 본문은 도착했지만 무엇을 먹을지 모르고 검색어도 떠오르지 않는 독자 질문 두 개로 시작한다.",
+          "urls": [
+            "https://www.ideavalu.com/p/moodgo"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "검색어가 없는 순간 → 기분 버튼과 사진 추천 → 이용자 유형 → 가게용 정보 갱신·분석·쿠폰 기능으로 확장한다. 팀과 댓글은 설명 밖 각각의 섹션이다.",
+          "urls": [
+            "https://www.ideavalu.com/p/moodgo"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "제품 로고와 제작자 아바타는 보인다. 설명에서 사진 추천을 언급하지만 공개 상세 본문에 별도의 사용 화면 갤러리나 영상은 확인되지 않았다.",
+          "urls": [
+            "https://www.ideavalu.com/p/moodgo"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "태그라인 바로 아래 プロダクトを開く, Boost, 공유를 두고 본문에는 가게의 무료 등록을 문장으로 제시한다. 댓글 창의 참여 조건은 플랫폼 표시다.",
+          "urls": [
+            "https://www.ideavalu.com/p/moodgo"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "독자의 내적 독백을 질문으로 쓴 뒤 이모지 소제목으로 유저와 점포의 기능을 분리한다.",
+          "urls": [
+            "https://www.ideavalu.com/p/moodgo"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "상단 론치 게시자와 メイカー 카드에 제품 브랜드명 MoodGo가 반복된다. 개인 이름을 따로 공개하지 않고 글은 제품의 기능과 가게 역할을 설명한다.",
+          "urls": [
+            "https://www.ideavalu.com/p/moodgo"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-01 (화요일) 17:51:10 JST. UTC 2026-12-01 08:51:10. 원문 표기 또는 게시 메타데이터 2026-12-01T08:51:10.709000+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://www.ideavalu.com/p/moodgo"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 댓글 1건. 다른 도구의 제작자로 표기된 댓글이 먼저 목적지 미정 검색의 불편과 기분 버튼을 짚고 가게 입점 동기를 평가한다. 게시판 표시는 1日前로 반올림돼 시분·정확 경과를 확인할 수 없다. 작성자 답글은 공개 스레드에 없다.",
+          "urls": [
+            "https://www.ideavalu.com/p/moodgo",
+            "https://www.ideavalu.com/p/moodgo#discussion"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "여행 서비스라면 동선을 제안하는 기능명 이전에 목적지가 정해지지 않아 검색어가 없는 장면을 제시한다. 동일 스토어 링크로 첫 장소 선택률을 비교한다.",
+          "urls": [
+            "https://www.ideavalu.com/p/moodgo"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.ideavalu.com/p/planit",
@@ -100,7 +174,81 @@
         "boosts": 2,
         "comments": 1
       },
-      "notes": "지도와 메모 사이를 왕복하는 여행 계획을 지도 위에 장소 놓기로 바꾼다. 거리·이동 시간 계산을 첫 결과로 약속한다."
+      "notes": "지도와 메모 사이를 왕복하는 여행 계획을 지도 위에 장소 놓기로 바꾼다. 거리·이동 시간 계산을 첫 결과로 약속한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Planit 바로 아래에 지도에서 위치를 놓는 입력과 이동 시간·거리라는 결과가 나타나는 긴 설명형 태그라인.",
+          "urls": [
+            "https://www.ideavalu.com/p/planit"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "지도에서 장소를 찾은 뒤 메모·LINE에 베끼고 도로 지도로 돌아가는 작업 순서를 첫 문제로 적는다.",
+          "urls": [
+            "https://www.ideavalu.com/p/planit"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "작업 왕복의 문제 → 지도에 장소 놓고 구간 계산 → 계정 없이 시작·링크로 협업 → 날씨·경비·일정 내보내기 → 제작 동기와 불편 의견 요청이다.",
+          "urls": [
+            "https://www.ideavalu.com/p/planit"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "대표 영역에 글자 P 아이콘이 보인다. 설명에 결과 화면은 문자로 적히지만 별도의 스크린샷·영상이 이 공개 상세에는 확인되지 않았다.",
+          "urls": [
+            "https://www.ideavalu.com/p/planit"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "첫 화면 버튼은 제품 실행이다. 본문 끝은 부족한 기능을 댓글로 알려 달라는 요청이고, 별도 메이커 노트는 하루 일정만 지도에 놓아보라고 한다.",
+          "urls": [
+            "https://www.ideavalu.com/p/planit"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "일인칭 작업 회고에 구체 작업의 단계를 붙이고 끝에서 정중하게 피드백을 부탁한다.",
+          "urls": [
+            "https://www.ideavalu.com/p/planit"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "작성자와 메이커에 해시형 기본 user_… 표시가 보인다. 본문과 메이커 노트에서 본인이 여행 계획 문제 때문에 만들었다고 밝힌다.",
+          "urls": [
+            "https://www.ideavalu.com/p/planit"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-03 (목요일) 15:21:40 JST. UTC 2026-12-03 06:21:40. 원문 표기 또는 게시 메타데이터 2026-12-03T06:21:40.942000+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://www.ideavalu.com/p/planit"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "댓글 1건의 계정이 메이커 카드와 일치하며 메이커 노트를 반복한다. 공개 UI에서 게시물과 댓글 모두 22時間前로 표기되어 정확한 지연은 알 수 없다. 외부 독자 반응이나 중첩 답글은 보이지 않는다.",
+          "urls": [
+            "https://www.ideavalu.com/p/planit",
+            "https://www.ideavalu.com/p/planit#discussion"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "일정표 앱이라면 시연을 할 수 있는 하루짜리 장소 예를 사이트에 고정한다. 체험 CTA의 문구만 일반 서비스 열기와 첫 장소 추가로 바꿔 첫 생성 성공률을 비교한다.",
+          "urls": [
+            "https://www.ideavalu.com/p/planit"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

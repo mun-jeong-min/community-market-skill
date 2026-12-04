@@ -105,6 +105,87 @@
         "source": "https://users.rust-lang.org/t/144029.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Familiar from_fn construct and a specific costly behavior, with the recursive dependency implied.",
+          "urls": [
+            "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Opens with a suspected unnecessary clone and a compact minimum working example.",
+          "urls": [
+            "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Presents current behavior, an alternative with empty allocations, and the question about incremental arrays. Separately discloses a generated unsafe idea and its unstated dependency.",
+          "urls": [
+            "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Three code blocks break up the explanation. No graphs or benchmarks in the opener.",
+          "urls": [
+            "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks if a helper exists and whether the clone is needed. No acquisition CTA or source promotion.",
+          "urls": [
+            "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Direct discussion of performance and readability. Explicitly calls out that a proposed generated approach depends on an undocumented contract.",
+          "urls": [
+            "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “yolhan83”. Separately displayed name “yolhan mannes”. Public handle plus separately displayed name. Describes their code and a generated alternative as distinct sources.",
+          "urls": [
+            "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029",
+            "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Saturday 2026-11-28 22:38:27.123 UTC. The earliest visible reply was Saturday 2026-11-28 22:55:56.554 UTC (17m 29s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029",
+            "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "ProgramCrafter first explained ownership of the last value (#2); OP clarified the variable is dispensable (#3). Later the thread explored iterator and safe-array patterns (#10/#14). The author said they would try one and explained the true large-object cost (#13/#17).",
+          "urls": [
+            "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029",
+            "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029/2",
+            "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029/3",
+            "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029/10",
+            "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029/13",
+            "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029/14",
+            "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029/17",
+            "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For runtime-performance marketing, create a harmless benchmark with one controlled copy cost and publish compiler version, fixture size and constrained result. Do not turn the thread’s unverified alternative into a feature claim.",
+          "urls": [
+            "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029"
+          ]
+        }
       }
     },
     {
@@ -128,6 +209,83 @@
         "source": "https://users.rust-lang.org/t/144032.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "The title foregrounds two implementations with different observable lifetime behavior.",
+          "urls": [
+            "https://users.rust-lang.org/t/different-lifetimes-in-struct-impl-and-trait-impl/144032"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Defines a tiny Lexer before explaining why std::ops::Index was introduced.",
+          "urls": [
+            "https://users.rust-lang.org/t/different-lifetimes-in-struct-impl-and-trait-impl/144032"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Struct, trait impl, failing caller and explicit compiler message precede the successful custom method and question.",
+          "urls": [
+            "https://users.rust-lang.org/t/different-lifetimes-in-struct-impl-and-trait-impl/144032"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Four code blocks show the mechanism. Compiler diagnostics appear immediately after the failing example and before the working version.",
+          "urls": [
+            "https://users.rust-lang.org/t/different-lifetimes-in-struct-impl-and-trait-impl/144032"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Ends asking why functions that look equivalent behave differently, with no link or acquisition request.",
+          "urls": [
+            "https://users.rust-lang.org/t/different-lifetimes-in-struct-impl-and-trait-impl/144032"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Thorough and teachable, openly distinguishes known requirements from the point of confusion.",
+          "urls": [
+            "https://users.rust-lang.org/t/different-lifetimes-in-struct-impl-and-trait-impl/144032"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “dawit”. Short single-token handle; describes implementing a local lexer without an organization claim.",
+          "urls": [
+            "https://users.rust-lang.org/t/different-lifetimes-in-struct-impl-and-trait-impl/144032",
+            "https://users.rust-lang.org/t/different-lifetimes-in-struct-impl-and-trait-impl/144032.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Sunday 2026-11-29 02:17:23.159 UTC. The earliest visible reply was Sunday 2026-11-29 02:45:16.106 UTC (27m 53s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://users.rust-lang.org/t/different-lifetimes-in-struct-impl-and-trait-impl/144032",
+            "https://users.rust-lang.org/t/different-lifetimes-in-struct-impl-and-trait-impl/144032.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "kpreid first expanded the trait signature and separated self’s borrow lifetime (#2). The author restated the distinction and thanked them (#3); these two posts are the complete accessible exchange.",
+          "urls": [
+            "https://users.rust-lang.org/t/different-lifetimes-in-struct-impl-and-trait-impl/144032",
+            "https://users.rust-lang.org/t/different-lifetimes-in-struct-impl-and-trait-impl/144032/2",
+            "https://users.rust-lang.org/t/different-lifetimes-in-struct-impl-and-trait-impl/144032/3",
+            "https://users.rust-lang.org/t/different-lifetimes-in-struct-impl-and-trait-impl/144032.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For typed calendar SDK docs, introduce the smallest failing and successful pair next to each other. Ask test readers to identify the governing borrow or ownership rule before exposing the full API.",
+          "urls": [
+            "https://users.rust-lang.org/t/different-lifetimes-in-struct-impl-and-trait-impl/144032"
+          ]
+        }
       }
     }
   ],

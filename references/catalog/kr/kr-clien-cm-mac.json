@@ -84,7 +84,81 @@
         "video_or_embed": 1,
         "outbound_links": 2
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "제작자가 영상 파일을 넣어 대상을 지정하는 동작부터 소개한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_mac/19301055"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "움직이는 대상에 붙는 스티커의 결과와 나눔을 함께 노출한다. 원문 분류는 맥당이야기.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_mac/19301055"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "제작자가 영상 파일을 넣어 대상을 지정하는 동작부터 소개한다. 영상 추적 도구를 운동·제품 영상 예로 보여주고 이용권 이벤트를 붙였다. 유인이 댓글을 부풀릴 수 있다. Mac App Store, 지원 버전과 나눔 신청 행동을 명시한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_mac/19301055"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 1개, 영상 태그 1개, 외부 링크 2개. 첫머리에 링크가 있고 대상 추적 동작이 소재의 중심이다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_mac/19301055"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Mac App Store, 지원 버전과 나눔 신청 행동을 명시한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_mac/19301055"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "인사로 시작해 편집 동작을 순차적으로 알려 주는 존댓말.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_mac/19301055"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 한글형다. 본문에서 앱을 만든 개발자라고 밝힌다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_mac/19301055"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-01 화요일 20:22:25 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_mac/19301055"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 18건, 열린 원문에서 읽을 수 있었던 댓글 18건. 시간상 첫 확인 독자 댓글(게시 후 19분 0초, 12월 01일 20:41:25 KST)은 평생 이용권 신청. 첫 확인 글쓴이 댓글(게시 후 1일 14시간, 12월 03일 10:43:58 KST)은 쪽지를 보냈다고 회신. 이 화면의 들여쓰기 답글 9건.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_mac/19301055",
+            "https://www.clien.net/service/board/cm_mac/19301055#comment_152816316",
+            "https://www.clien.net/service/board/cm_mac/19301055#comment_152824660"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "영상 앱은 움직이는 장면과 지원되는 환경을 공개한다. 댓글은 이벤트 응모 여부를 별도 집계한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_mac/19301055"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.clien.net/service/board/cm_mac/19301068",
@@ -104,7 +178,81 @@
         "video_or_embed": 0,
         "outbound_links": 2
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "인사와 달력 날짜 뒤 버전 업데이트와 익숙한 파일 도구를 비교한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_mac/19301068"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "무료·버전·macOS 호환이라는 릴리스형 원문 분류는 맥당이야기.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_mac/19301068"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "인사와 달력 날짜 뒤 버전 업데이트와 익숙한 파일 도구를 비교한다. 파일 관리 앱의 호환성 변경과 테스트하지 못한 버전을 밝혔다. 이쪽 조회가 더 높다. 다운로드 경로와 지원 내용을 알리고 맥 이용을 즐기라는 인사로 닫는다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_mac/19301068"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 1개, 외부 링크 2개.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_mac/19301068"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "다운로드 경로와 지원 내용을 알리고 맥 이용을 즐기라는 인사로 닫는다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_mac/19301068"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "오래된 파일 관리자 이름을 쓰는 친근한 존댓말.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_mac/19301068"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 한글형다. 프로그램 업데이트를 공개하고 댓글에서 직접 재현을 맡겠다고 밝힌다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_mac/19301068"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-01 화요일 20:57:39 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_mac/19301068"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 6건, 열린 원문에서 읽을 수 있었던 댓글 6건. 시간상 첫 확인 독자 댓글(게시 후 13시간 24분, 12월 02일 10:22:11 KST)은 macOS 15.7.7에서 권한 승인 뒤 첫 실행 종료를 보고. 첫 확인 글쓴이 댓글(게시 후 13시간 41분, 12월 02일 10:38:54 KST)은 같은 OS 환경에서 재현하고 업데이트하겠다고 답함. 이 화면의 들여쓰기 답글 4건.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_mac/19301068",
+            "https://www.clien.net/service/board/cm_mac/19301068#comment_152818646",
+            "https://www.clien.net/service/board/cm_mac/19301068#comment_152818774"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "파일 도구는 설치 직후 권한과 OS 버전별 정상·오류 예를 보여 준다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_mac/19301068"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

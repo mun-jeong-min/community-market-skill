@@ -85,7 +85,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "거래 날짜, 거래 채널, 사양과 가격을 연달아 적는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726433"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "중고 거래 분쟁의 사건 자체를 제시한다. 원문 분류는 질문/ 질문/추천.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726433"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "거래 날짜, 거래 채널, 사양과 가격을 연달아 적는다. 금액과 거래 순서, 상태 자료를 다룬 긴 거래 분쟁이다. 분쟁 반응을 제품 관심으로 읽을 수 없다. 반품 요청과 분쟁 신고 뒤 예상 결과에 대한 의견을 구한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726433"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 13개.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726433"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "반품 요청과 분쟁 신고 뒤 예상 결과에 대한 의견을 구한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726433"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "사건 순서와 숫자를 주는 짧은 반말 보고체.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726433"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임 및 익명 게시 표시이 보이며 문자·숫자 또는 기호가 섞인 표시다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726433"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-04 금요일 07:42:01 KST. 공개 원문의 게시 시각이다. 독자의 시간대와 노출 시점은 별개다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726433"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 15건, 모바일 원문 총수 15, 읽을 수 있었던 댓글과 답글 15건. 시간상 첫 확인 독자 반응(12월 04일 07:50 KST, 게시 약 8분 뒤)은 게임용 고성능 노트북의 소음을 모르고 샀을 가능성을 언급. 확인한 항목에서 글쓴이로 표시된 답글은 보이지 않았다. 공개 분 단위 시각이며 화면에서 6건이 들여쓰기 답글이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726433",
+            "https://m.dcinside.com/board/laptop/2726433"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "거래 제품은 개인 정보를 가린 조건표로 구매자의 사유와 기기 사양을 분리한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726433"
+          ]
+        }
+      }
     },
     {
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726446",
@@ -105,7 +178,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "롤과 영상 컷편집이라는 두 사용 과업을 밝힌다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726446"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "CPU와 그래픽 조합 두 개를 제목에서 대결시킨다. 원문 분류는 질문/ 질문/추천.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726446"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "롤과 영상 컷편집이라는 두 사용 과업을 밝힌다. 게임과 영상 컷편집이라는 작업 두 개를 두 CPU·GPU 조합에 연결한 짧은 질문이다. 둘 중 어느 사양이 나은지 묻는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726446"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726446"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "둘 중 어느 사양이 나은지 묻는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726446"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "간단한 반말과 CPU·GPU 조합을 쓴다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726446"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임 및 익명 게시 표시이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726446"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-04 금요일 09:40:48 KST. 공개 원문의 게시 시각이다. 독자의 시간대와 노출 시점은 별개다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726446"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 2건, 모바일 원문 총수 2, 읽을 수 있었던 댓글과 답글 2건. 시간상 첫 확인 독자 반응(12월 04일 09:41 KST, 게시 약 1분 뒤)은 두 후보 가운데 외장 그래픽이 붙은 두 번째 조합을 짧게 추천.시간상 첫 확인 작성자 반응은 12월 04일 10:19 KST이며 공개 목록 순서 기준이다. 공개 분 단위 시각이며 화면에서 1건이 들여쓰기 답글이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726446",
+            "https://m.dcinside.com/board/laptop/2726446"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "구매 도구는 동일 게임과 편집 앱에서 두 조합의 비교 수치를 보여 준다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726446"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

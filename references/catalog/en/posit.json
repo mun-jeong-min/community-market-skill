@@ -98,6 +98,85 @@
         "source": "https://forum.posit.co/t/223621.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "First-person loss of unsaved RStudio files conveys urgency and a concrete problem.",
+          "urls": [
+            "https://forum.posit.co/t/rstudio-lost-the-source-files-i-was-working-on/223621"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Opener distinguishes unsaved tabs from potentially lost changes to saved files and reports loss after reopening.",
+          "urls": [
+            "https://forum.posit.co/t/rstudio-lost-the-source-files-i-was-working-on/223621"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Short narrative of what vanished leads to questions on session startup/recovery and how to reduce future instability.",
+          "urls": [
+            "https://forum.posit.co/t/rstudio-lost-the-source-files-i-was-working-on/223621"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No screenshot, paths or logs in the initial post. The evidence links and exact filenames come after the first response.",
+          "urls": [
+            "https://forum.posit.co/t/rstudio-lost-the-source-files-i-was-working-on/223621"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Ends asking for recovery steps and stability options, mentioning RStudio or Positron as context.",
+          "urls": [
+            "https://forum.posit.co/t/rstudio-lost-the-source-files-i-was-working-on/223621"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Candid distress followed by actionable troubleshooting questions.",
+          "urls": [
+            "https://forum.posit.co/t/rstudio-lost-the-source-files-i-was-working-on/223621"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “Michigan_Water”. Separately displayed name “Brian Bucher”. Public handle and separately displayed name; says they were working with source files and are considering the IDE trade-off.",
+          "urls": [
+            "https://forum.posit.co/t/rstudio-lost-the-source-files-i-was-working-on/223621",
+            "https://forum.posit.co/t/rstudio-lost-the-source-files-i-was-working-on/223621.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Tuesday 2026-11-24 05:41:07.544 UTC. The earliest visible reply was Tuesday 2026-11-24 06:46:57.264 UTC (1h 5m 50s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://forum.posit.co/t/rstudio-lost-the-source-files-i-was-working-on/223621",
+            "https://forum.posit.co/t/rstudio-lost-the-source-files-i-was-working-on/223621.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "jaharoni listed local IDE state paths (#2). The author then linked the exact external fix and reported restoring files by clearing stale state markers (#3). jaharoni explained that result and cautioned about a backup (#4); a later reader related their experience (#5).",
+          "urls": [
+            "https://forum.posit.co/t/rstudio-lost-the-source-files-i-was-working-on/223621",
+            "https://forum.posit.co/t/rstudio-lost-the-source-files-i-was-working-on/223621/2",
+            "https://forum.posit.co/t/rstudio-lost-the-source-files-i-was-working-on/223621/3",
+            "https://forum.posit.co/t/rstudio-lost-the-source-files-i-was-working-on/223621/4",
+            "https://forum.posit.co/t/rstudio-lost-the-source-files-i-was-working-on/223621/5",
+            "https://forum.posit.co/t/rstudio-lost-the-source-files-i-was-working-on/223621.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a local calendar editor, publish a support note listing where recovering draft state is possible and what is actually saved. Test on throwaway data before making a loss-recovery claim.",
+          "urls": [
+            "https://forum.posit.co/t/rstudio-lost-the-source-files-i-was-working-on/223621"
+          ]
+        }
       }
     },
     {
@@ -119,6 +198,82 @@
         "source": "https://forum.posit.co/t/223610.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Presents a mismatch between apparent silent success and absent R objects.",
+          "urls": [
+            "https://forum.posit.co/t/r-code-succeeded-silently-but-no-objects-were-created/223610"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Ascribes the silence tentatively to Posit Cloud suppressing errors, then asks for help with the attempted command.",
+          "urls": [
+            "https://forum.posit.co/t/r-code-succeeded-silently-but-no-objects-were-created/223610"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "A short hypothesis followed by a dplyr-style multiline pipeline. No printed error or session details beyond Posit Cloud in the opener.",
+          "urls": [
+            "https://forum.posit.co/t/r-code-succeeded-silently-but-no-objects-were-created/223610"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Code appears as lines and bullets, not a screenshot or output transcript.",
+          "urls": [
+            "https://forum.posit.co/t/r-code-succeeded-silently-but-no-objects-were-created/223610"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "A general request for support is in the opening sentence. No explicit action at the end beyond the submitted snippet.",
+          "urls": [
+            "https://forum.posit.co/t/r-code-succeeded-silently-but-no-objects-were-created/223610"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Polite and tentative. The initial problem description treats a perceived success as a hypothesis.",
+          "urls": [
+            "https://forum.posit.co/t/r-code-succeeded-silently-but-no-objects-were-created/223610"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “R-Guru”. Separately displayed name “Sunil Gupta”. Public profession-styled handle and separately displayed name. The post describes their own Posit Cloud session, without a Posit role.",
+          "urls": [
+            "https://forum.posit.co/t/r-code-succeeded-silently-but-no-objects-were-created/223610",
+            "https://forum.posit.co/t/r-code-succeeded-silently-but-no-objects-were-created/223610.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Monday 2026-11-23 19:06:40.502 UTC. The earliest visible reply was Monday 2026-11-23 19:53:08.857 UTC (46m 28s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://forum.posit.co/t/r-code-succeeded-silently-but-no-objects-were-created/223610",
+            "https://forum.posit.co/t/r-code-succeeded-silently-but-no-objects-were-created/223610.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "jaharoni explained the console continuation prompt and why execution can still be awaiting input (#2). No author follow-up is visible in the public stream.",
+          "urls": [
+            "https://forum.posit.co/t/r-code-succeeded-silently-but-no-objects-were-created/223610",
+            "https://forum.posit.co/t/r-code-succeeded-silently-but-no-objects-were-created/223610/2",
+            "https://forum.posit.co/t/r-code-succeeded-silently-but-no-objects-were-created/223610.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a scheduling import, distinguish “processing”, “success” and “no new events” in the UI. A support example should show exact status and a small output expectation rather than framing the absence as success.",
+          "urls": [
+            "https://forum.posit.co/t/r-code-succeeded-silently-but-no-objects-were-created/223610"
+          ]
+        }
       }
     }
   ],

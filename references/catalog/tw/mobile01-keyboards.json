@@ -88,7 +88,153 @@
       "metrics": {
         "replies": 8
       },
-      "notes": "오피스 스프레드시트 입력, 메일, 화면 전환을 실제 기능과 연결하며 정량 규격보다 체감·자리 구성을 설명한다."
+      "notes": "오피스 스프레드시트 입력, 메일, 화면 전환을 실제 기능과 연결하며 정량 규격보다 체감·자리 구성을 설명한다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "사무실이라는 상황어를 모델 번호 앞에 둬 부품 독자가 아니어도 자기 업무와 바로 연결한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7317361"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "퇴근길 광화상가에서 원래는 구경만 하려다가 낮은 키 높이와 외관 때문에 직접 사 온 경위를 잡는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7317361"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "외관과 두께 → 포장 사양 → 점원 설명과 자기 지식의 한정 → 스프레드시트·메신저에서의 상대 강점 → 조명은 보통 꺼 둔다는 단점과 개인 평가다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7317361"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 처음 외관 이야기 뒤에 제품 사진 두 장이 붙고, 두께 문단의 컷과 중후반 회전 다이얼·광량 컷이 따로 나타난다. 보이는 본문에는 원격 음원 링크가 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7317361"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 3
+            },
+            {
+              "position": "중반",
+              "count": 1
+            },
+            {
+              "position": "후반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "마지막은 단정적 제품 평가 대신 자신의 사무 업무에 맞았다는 판단이다. 명시 구매 링크·할인·가입 CTA 대신 성능을 묻기 쉬운 실사용 장면을 남긴다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7317361"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "퇴근·보고서·야근으로 읽히는 일상 구어, 이모티콘, 자기가 규격에 깊지 않다는 고백이 있다. 사양 목록을 광고 문장처럼 앞세우지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7317361"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명과 회원 점수 카드. 상가에서 직접 결제하고 자기 사무 환경에서 사용했다는 독자 서사가 있다. 고용주나 판매사 관계를 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7317361"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-20 12:57 (달력 표기 기준 금요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7317361"
+          ],
+          "published_display": "2026-11-20 12:57",
+          "utc_offset": null,
+          "calendar_weekday": "금요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 시계상 #2 13:15 (게시 18분 뒤)는 창 전환에 다이얼이 편할 것이라 했고 #3 13:50은 실물 색상, #4 14:54는 책상 장식 기능, #5 19:40은 긴 입력 시 손목 피로를 물었다. 열람한 원문 구간에서 OP의 답 여부는 일부만 보인다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7317361"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-20 13:15",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 18
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-20 13:50",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "외관·사진 인상"
+              ],
+              "elapsed_display_minutes": 53
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-11-20 14:54",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "외관·사진 인상"
+              ],
+              "elapsed_display_minutes": 117
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-11-20 19:40",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ],
+              "elapsed_display_minutes": 403
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-11-21 23:02",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 2045
+            },
+            {
+              "display_id": "#7",
+              "site_display_time": "2026-11-22 0:23",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ],
+              "elapsed_display_minutes": 2126
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "생산성 기능이면 실제 보고서 화면에서 반복 전환 한 가지를 골라, 이름 설명을 붙인 안과 손 동작이 먼저 나오는 안을 비교한다. 기능 찾기·작업 전환 시간과 장시간 피로 질문을 별도 관찰한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7317361"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=351&t=7317484",
@@ -101,7 +247,110 @@
       "metrics": {
         "replies": 0
       },
-      "notes": "96% 배열 제품의 색상과 전체 구조를 중심으로 소개한다. 답글 0은 읽기 실패나 구매 없음의 증거가 아니다."
+      "notes": "96% 배열 제품의 색상과 전체 구조를 중심으로 소개한다. 답글 0은 읽기 실패나 구매 없음의 증거가 아니다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "기계식 키보드 개봉임을 먼저 알리고 모델·배열·배색으로 전문 관심 범위를 좁힌다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7317484"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "일련의 이전 개봉기에 이어지는 리뷰라고 밝힌 후, 길어서 시간이 없으면 사양과 요약으로 건너뛰라고 안내한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7317484"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "주의/브랜드 소개 → 제품·배색 구성표 → 규격·구조·가격 → 박스·스위치·키캡 상세 → 음원·조명·개조 테스트로 층층이 확대한다. 최종 요약은 읽힌 화면 바깥이다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7317484"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "전반에 브랜드 공식 구성표·제품 사진, 중반에 개봉·키 구조 상세 컷, 소리 평가 옆에 Whyp 링크 두 개가 서로 다른 소리 증거로 붙는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7317484"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 8
+            },
+            {
+              "position": "중반",
+              "count": 17
+            },
+            {
+              "position": "후반",
+              "count": 9
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "시작에 검색이나 개인 쪽지로 전편 찾기를 제시하고, 오류 지적을 부탁한다. 중반에 스위치·타건 소리 링크를 붙인다. 이러한 외부연결 전술은 제품 게시 시 허용된다는 뜻이 아니다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7317484"
+          ],
+          "external_domains": [
+            {
+              "domain": "whyp.it",
+              "position": "중반"
+            },
+            {
+              "domain": "whyp.it",
+              "position": "후반"
+            }
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "스위치·배열·키 높이 용어와 항목 제목이 많다. 과거 리뷰어로서 비교하되 정숙·불만 관찰도 구체적으로 적는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7317484"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명과 회원 점수가 보인다. 이전 개봉기를 이어 쓴다고 밝힌 취미 리뷰어의 말투이며 제품 관계를 공개한 문구는 읽힌 구간에 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7317484"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-20 19:59 (달력 표기 기준 금요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7317484"
+          ],
+          "published_display": "2026-11-20 19:59",
+          "utc_offset": null,
+          "calendar_weekday": "금요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "보드 목록 공개 답글 0건이다. 현재 원문 스냅샷에서도 글 본문 다음에 번호 붙은 회신이 나타나지 않는다. 후속 반응과 편집 기록은 확인하지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7317484"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "소리나 입력 변화가 중요한 제품이면 사양 표보다 재생 가능한 자사 테스트를 앞에 둔 안을 별도 제작한다. 20초 안에 사용자가 ‘조용한지, 어떤 작업에 맞는지’를 맞히는 비율과 재생 이탈을 비교한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7317484"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

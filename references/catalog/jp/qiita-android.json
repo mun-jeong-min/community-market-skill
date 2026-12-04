@@ -82,7 +82,81 @@
         "stocks": 0,
         "comments": 0
       },
-      "notes": "휴대 게임기에 Pyxel을 띄운 일이 오디오·게임 제작으로 넓어진 과정을 보여 준다. 배포와 제작을 위한 기기 화면과 이미지가 많다."
+      "notes": "휴대 게임기에 Pyxel을 띄운 일이 오디오·게임 제작으로 넓어진 과정을 보여 준다. 배포와 제작을 위한 기기 화면과 이미지가 많다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Pyxel이라는 기술이나 생태계명과 개인 개발 기록이라는 연재형 표현이 중심이다.",
+          "urls": [
+            "https://qiita.com/moto_game_de_it/items/fdbb9bb7486bc3975b78"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "커버 이미지와 moto 인사 뒤 휴대기에서 시작해 소리와 게임 제작으로 넓어진 경로를 두 편으로 예고한다.",
+          "urls": [
+            "https://qiita.com/moto_game_de_it/items/fdbb9bb7486bc3975b78"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "휴대 게임기 실행 → MIDI 음원 실험 → 기기별 입력 맞춤 → 게임별 배포·화면 → 타인이 다른 환경에서 해본 기록의 의미.",
+          "urls": [
+            "https://qiita.com/moto_game_de_it/items/fdbb9bb7486bc3975b78"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "텍스트 앞 커버 뒤에 휴대기와 여러 작품의 이미지·영상 썸네일을 각 장 사례에 둔다. 한 그림으로 전체 제작을 대체하지 않는다.",
+          "urls": [
+            "https://qiita.com/moto_game_de_it/items/fdbb9bb7486bc3975b78"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "초반 배포 및 재현에서 OS·커밋·직전 글 링크. 끝에 작성자의 코드 저장소 및 Pyxel 공식 링크로 실험을 이어가게 한다.",
+          "urls": [
+            "https://qiita.com/moto_game_de_it/items/fdbb9bb7486bc3975b78"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "스스로 찾아간 계기를 가볍게 이야기하되 장비와 배포 조건은 기술 이름으로 정확히 적는다.",
+          "urls": [
+            "https://qiita.com/moto_game_de_it/items/fdbb9bb7486bc3975b78"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "@moto_game_de_it 계정과 자기 소개 moto. Pyxel Advent Calendar 게시이며 본문은 장비용 수정과 게임 제작을 자신의 작업으로 밝힌다.",
+          "urls": [
+            "https://qiita.com/moto_game_de_it/items/fdbb9bb7486bc3975b78"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-02 (수요일) 14:11:48 JST. UTC 2026-12-02 05:11:48. 원문 표기 또는 게시 메타데이터 2026-12-02T14:11:48+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://qiita.com/moto_game_de_it/items/fdbb9bb7486bc3975b78"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공식 API 관측 기록에서 댓글이 0건이며 공개 글에 발언 본문이 없었다. 최초 댓글, 답글 순서·작성자 응답 시각은 확인되지 않는다.",
+          "urls": [
+            "https://qiita.com/moto_game_de_it/items/fdbb9bb7486bc3975b78",
+            "https://qiita.com/api/v2/items?page=1&per_page=35&query=tag%3AAndroid+created%3A%3E%3D2026-11-19+created%3A%3C%3D2026-12-02"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "기기 지원이 강점인 앱은 같은 조작의 실제 두 환경을 보여주고 각각을 설치 가능한 링크로 연결한다. 어느 화면에서 다음 조작을 이해했는지 확인한다.",
+          "urls": [
+            "https://qiita.com/moto_game_de_it/items/fdbb9bb7486bc3975b78"
+          ]
+        }
+      }
     },
     {
       "url": "https://qiita.com/HiroshiTsu/items/a14a09e39b53cffb96c0",
@@ -96,7 +170,81 @@
         "stocks": 0,
         "comments": 0
       },
-      "notes": "이전 식의 계산 결과를 다시 쓰는 Android 계산기를 Google Play에 등록했다. 실제 입력 예와 libqalculate·WebView 선택을 설명한다."
+      "notes": "이전 식의 계산 결과를 다시 쓰는 Android 계산기를 Google Play에 등록했다. 실제 입력 예와 libqalculate·WebView 선택을 설명한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "수식 기록이 스프레드시트처럼 동작한다는 결과 뒤 libqalculate와 WebView를 기술 단서로 넣는다.",
+          "urls": [
+            "https://qiita.com/HiroshiTsu/items/a14a09e39b53cffb96c0"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "1인 출시와 행 번호로 과거 결과를 재사용하는 일대일 사용 사례를 곧바로 보여 준다.",
+          "urls": [
+            "https://qiita.com/HiroshiTsu/items/a14a09e39b53cffb96c0"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "앱 한 줄과 예제 → 기술 구조 → 언어별 소수점·긴 수식·동명 함수 문제 → 테스트 및 라이선스 → Google Play 등록 회고.",
+          "urls": [
+            "https://qiita.com/HiroshiTsu/items/a14a09e39b53cffb96c0"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "작품 소개 소제목 직후 계산이 보이는 폰 스크린샷 1장과 본문 구현의 코드 예제를 담는다.",
+          "urls": [
+            "https://qiita.com/HiroshiTsu/items/a14a09e39b53cffb96c0"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "초반 계산 엔진 공식 링크. 마지막에 Play·GitHub 한 쌍과 직접 써본 뒤 원하는 기능을 댓글로 알려 달라는 요청.",
+          "urls": [
+            "https://qiita.com/HiroshiTsu/items/a14a09e39b53cffb96c0"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "첫 성과를 평이한 정중체로 적고 구현 제약과 라이선스는 실제 출시 경험으로 구체화한다.",
+          "urls": [
+            "https://qiita.com/HiroshiTsu/items/a14a09e39b53cffb96c0"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "@HiroshiTsu의 영문 계정명. 본인 혼자 개발하고 출시했다는 역할이 첫 문장에 명시됐다.",
+          "urls": [
+            "https://qiita.com/HiroshiTsu/items/a14a09e39b53cffb96c0"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-01 (화요일) 20:58:09 JST. UTC 2026-12-01 11:58:09. 원문 표기 또는 게시 메타데이터 2026-12-01T20:58:09+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://qiita.com/HiroshiTsu/items/a14a09e39b53cffb96c0"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공식 API 관측 기록에서 댓글이 0건이며 공개 글에 발언 본문이 없었다. 최초 댓글, 답글 순서·작성자 응답 시각은 확인되지 않는다.",
+          "urls": [
+            "https://qiita.com/HiroshiTsu/items/a14a09e39b53cffb96c0",
+            "https://qiita.com/api/v2/items?page=1&per_page=35&query=tag%3AAndroid+created%3A%3E%3D2026-11-19+created%3A%3C%3D2026-12-02"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "계산 앱이라면 신규 화면의 사용자 동작을 샘플 입력·출력 한 쌍으로 제시한다. 설치 뒤 첫 계산 성공 여부와 결과를 재사용한 비율을 나눠 본다.",
+          "urls": [
+            "https://qiita.com/HiroshiTsu/items/a14a09e39b53cffb96c0"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

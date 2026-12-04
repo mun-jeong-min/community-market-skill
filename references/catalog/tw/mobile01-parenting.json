@@ -92,7 +92,156 @@
       "metrics": {
         "replies": 14
       },
-      "notes": "다기능과 분리 구매의 명확한 선택지를 제기하고 자기 상황의 고려조건을 붙인다."
+      "notes": "다기능과 분리 구매의 명확한 선택지를 제기하고 자기 상황의 고려조건을 붙인다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「新手爸媽買育兒用品，到底該買多功能還是分開買？」. 질문형 어미로 독자 응답을 열어 둔다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=375&t=7318483"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "모든 육아 기능을 한 가전에 묶을지 하나씩 살지 다른 보호자에게 묻고 실제 분유 준비용 기능이 많았다고 예시 든다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=375&t=7318483"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "선택지 두 개 → 분유 준비에 필요한 기기 수와 집 부피 → 여러 보호자의 실제 경험 요청.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=375&t=7318483"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 1개를 확인했다. 중반 1개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=375&t=7318483"
+          ],
+          "image_markers": [
+            {
+              "position": "중반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 도입·후반에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=375&t=7318483"
+          ],
+          "text_request_positions": [
+            "도입",
+            "후반"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 정중한 부탁 또는 감사다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=375&t=7318483"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=375&t=7318483"
+          ],
+          "display_style": "라틴 문자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-24 17:28 (달력 표기 기준 화요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=375&t=7318483"
+          ],
+          "published_display": "2026-11-24 17:28",
+          "utc_offset": null,
+          "calendar_weekday": "화요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 8건 중 가장 낮은 표시 번호 #2 2026-11-24 17:53. 화면 시계 기준 발행 후 25분이다. 관측 저장된 공개 답글수 14개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 비교 조건과 결과·추가 설명 질문·대안·다음 행동 제안·개인 사용 조건의 사례다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. #2는 한 가지 조절 가능한 물 가열과 성장 후 용도를, #3은 편리 대 전문 기능의 차, #4는 좁은 집과 하루 반복 횟수를 언급했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=375&t=7318483"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-24 17:53",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "대안·다음 행동 제안",
+                "비교 조건과 결과"
+              ],
+              "elapsed_display_minutes": 25
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-24 18:04",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "비교 조건과 결과"
+              ],
+              "elapsed_display_minutes": 36
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-11-24 18:58",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "개인 사용 조건의 사례",
+                "대안·다음 행동 제안"
+              ],
+              "elapsed_display_minutes": 90
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-11-25 12:46",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "비교 조건과 결과"
+              ],
+              "elapsed_display_minutes": 1158
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-11-25 12:58",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "비교 조건과 결과"
+              ],
+              "elapsed_display_minutes": 1170
+            },
+            {
+              "display_id": "#7",
+              "site_display_time": "2026-11-25 14:42",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ],
+              "elapsed_display_minutes": 1274
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "육아 루틴 제품이면 가족을 대신해 한 기기 추천을 약속하지 않고 새벽 준비의 단계 수와 보관 부피를 표로 보여 준다. 아동 식이 관련 수치는 검증 자료를 따로 요구한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=375&t=7318483"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=375&t=7319429",
@@ -105,7 +254,164 @@
       "metrics": {
         "replies": 7
       },
-      "notes": "다수 브랜드 경험을 제품별로 나누는 일반 사용기다. 건강 주장이나 권장은 재사용하지 않는다."
+      "notes": "다수 브랜드 경험을 제품별로 나누는 일반 사용기다. 건강 주장이나 권장은 재사용하지 않는다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「這些東西真的經典的好用，優生a+奶粉、貝恩屁屁膏、媽媽餵洗衣」. 본문의 주제를 제목에서 직접 명시한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=375&t=7319429"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "몇 년 만의 임신에서 새 제품 검색에 들일 힘이 없었다는 사정과 검증된 익숙한 물건을 먼저 산 계기다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=375&t=7319429"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "기력과 검색 부담 → 이전에 써 본 세 후보 → 아이와 가족의 과업별 사용 → 기본 후보부터 시험하자는 소감.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=375&t=7319429"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 3개를 확인했다. 중반 2개, 후반 1개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=375&t=7319429"
+          ],
+          "image_markers": [
+            {
+              "position": "중반",
+              "count": 2
+            },
+            {
+              "position": "후반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=375&t=7319429"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=375&t=7319429"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자·숫자 조합 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=375&t=7319429"
+          ],
+          "display_style": "라틴 문자·숫자 조합 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-27 17:15 (달력 표기 기준 금요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=375&t=7319429"
+          ],
+          "published_display": "2026-11-27 17:15",
+          "utc_offset": null,
+          "calendar_weekday": "금요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 6건 중 가장 낮은 표시 번호 #2 2026-11-28 13:30. 화면 시계 기준 발행 후 20시간 15분이다. 관측 저장된 공개 답글수 7개.  같은 작성자 배지가 확인된 회신 3건을 열람했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문·문제·반례 보고·대안·다음 행동 제안다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. 첫 회신들은 예전부터 먹었던 제품, 다른 영양 제품, 가족이 표준처럼 쓰는 품목을 이야기한다. 육아 효능·제품 추천의 타당성과 구분한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=375&t=7319429"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-28 13:30",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 1215,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-12-01 13:37",
+                  "themes": []
+                }
+              ]
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-28 13:34",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 1219
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-11-30 7:09",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 3714,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-12-01 13:38",
+                  "themes": []
+                }
+              ]
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-11-30 10:22",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "대안·다음 행동 제안"
+              ],
+              "elapsed_display_minutes": 3907,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-12-01 13:39",
+                  "themes": []
+                }
+              ]
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-11-30 19:39",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 4464
+            },
+            {
+              "display_id": "#7",
+              "site_display_time": "2026-11-30 23:13",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "문제·반례 보고"
+              ],
+              "elapsed_display_minutes": 4678
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "육아 구매 기록 도구면 처음 키울 때 익숙했던 목록을 다시 찾는 장면을 잡고, 추천업체명 없이 소진·교체 여부 체크리스트의 이용률을 평가한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=375&t=7319429"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

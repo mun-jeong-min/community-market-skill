@@ -18,6 +18,7 @@ python3 scripts/community_market.py audit
 python3 scripts/community_market.py list --region tw --term '行事曆' --term '排程'
 python3 scripts/community_market.py show <profile-id>
 python3 scripts/community_market.py compare <profile-id>
+python3 scripts/community_market.py review-post <profile-id> <strategy.json>
 python3 scripts/community_market.py capabilities <profile-id>
 python3 scripts/community_market.py init <campaign-dir> <brief.json>
 ```
@@ -25,6 +26,7 @@ python3 scripts/community_market.py init <campaign-dir> <brief.json>
 ## 게시판 분석과 제품 맞춤 초안
 
 - 제품 적합도와 게시 허용 여부를 따로 판단한다. 게시판마다 독자, 자주 보는 문제와 주제, 형식, 말투, 신뢰를 얻는 자료, 관측 시각, 운영 공지와 반응 상위·보통 사례를 기록한다. 카탈로그 수치는 조사 당시 값이다. 목표 캠페인의 최신 공지와 표본을 확인한다.
+- 제품별 글을 설계할 때는 [게시물별 원문 분석](references/post-analysis.md)을 적용한다. 같은 게시판의 유사 형식에서 상위 글과 보통 글을 하나씩 열어 제목, 도입, 본문 순서, 소재, 행동 요청, 말투, 작성자 표시, 시각, 실제 댓글, 제품 적용안을 기록한다. 각 항목을 출처와 함께 게시할 글의 구체적인 선택으로 바꾸고 `review-post`로 점검한다. 제품 유형이 가까운 글은 보조 근거로 추가한다.
 - [스토리와 실험 기준](references/experiments.md)을 사용한다. 현지어 A/B는 실사용 장면이나 재현 자료로 시작하고 제품과의 관계를 밝힌다. 독자에게 줄 수 있는 독립적인 가치를 먼저 쓰고, 어떤 증거를 보고 어떤 설계를 골랐는지 캠페인에 남긴다. 두 변형 사이에서 결정 변수를 하나 고른다.
 - 홍보 금지 또는 불명 채널은 내부 인사이트, 패널 테스트, 운영자 승인 절차로 연결한다. AI 작성·편집 금지 채널은 조사 자료까지만 전달한다. 공식 게시판의 글, 댓글, 승인 가능한 스레드를 각각 별도 게시 단위로 본다.
 - 결과물에는 제품 적합도, 근거 링크, 규정, 게시 방식, 보통 글과 다른 점, 관측 제한, 측정 계획을 넣는다. [모의 캠페인](examples/README.md)에서 예제를 볼 수 있다.

@@ -102,7 +102,151 @@
       "metrics": {
         "replies": 5
       },
-      "notes": "100대 봉우리 완등이라는 개인 목표를 산맥별 편집 구조와 여러 화각의 실제 샘플로 연결한다."
+      "notes": "100대 봉우리 완등이라는 개인 목표를 산맥별 편집 구조와 여러 화각의 실제 샘플로 연결한다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「[分享 / 圖多] 百岳完登紀念：這幾年用SONY A7M3拍下的台灣高山影像」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다. 괄호/구분 기호로 보충 조건을 덧붙인다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7317158"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 제목 다음에 본문이 이어진다. 초반에 독자가 먼저 알게 되는 것은 동선 또는 시기 범위다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7317158"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 122개. 100대 봉우리 완등이라는 개인 목표를 산맥별 편집 구조와 여러 화각의 실제 샘플로 연결한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7317158"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 106개를 확인했다. 도입 29개, 중반 46개, 후반 31개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7317158"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 29
+            },
+            {
+              "position": "중반",
+              "count": 46
+            },
+            {
+              "position": "후반",
+              "count": 31
+            }
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 도입에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7317158"
+          ],
+          "text_request_positions": [
+            "도입"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 정중한 부탁 또는 감사다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7317158"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자·숫자 조합 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7317158"
+          ],
+          "display_style": "라틴 문자·숫자 조합 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-19 17:49 (달력 표기 기준 목요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7317158"
+          ],
+          "published_display": "2026-11-19 17:49",
+          "utc_offset": null,
+          "calendar_weekday": "목요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 3건 중 가장 낮은 표시 번호 #2 2026-11-19 23:04. 화면 시계 기준 발행 후 5시간 15분이다. 관측 저장된 공개 답글수 5개.  같은 작성자 배지가 확인된 회신 2건을 열람했다. 확인한 회신에서 나타나는 주제는 공감·감사·외관·사진 인상·문제·반례 보고다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7317158"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-19 23:04",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "문제·반례 보고",
+                "공감·감사"
+              ],
+              "elapsed_display_minutes": 315,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-11-20 13:58",
+                  "themes": [
+                    "공감·감사"
+                  ]
+                }
+              ]
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-22 17:20",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "외관·사진 인상",
+                "공감·감사"
+              ],
+              "elapsed_display_minutes": 4291,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-11-23 17:02",
+                  "themes": [
+                    "공감·감사"
+                  ]
+                }
+              ]
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-11-24 12:10",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "공감·감사"
+              ],
+              "elapsed_display_minutes": 6861
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "촬영 도구라면 같은 장소에서 원본의 실제 출력·사진 작업의 실수 한 가지만 드러내는 ‘同一個位置，兩種焦段’ 안과 완성 사진 중심 안을 비교한다. 독자가 자신의 장비로 장면을 재현하는지 확인한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7317158"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=254&t=7318508",
@@ -115,7 +259,132 @@
       "metrics": {
         "replies": 3
       },
-      "notes": "지역 서핑 대회 현장으로 운동 피사체를 묶었다. 산악 사진의 장기 회고와는 피사체·축제 일정이 다르다."
+      "notes": "지역 서핑 대회 현장으로 운동 피사체를 묶었다. 산악 사진의 장기 회고와는 피사체·축제 일정이 다르다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「2026 台東金樽國際衝浪賽」. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7318508"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 제목 다음에 본문이 이어진다. 이 확인 범위를 넘어 도입의 효과는 추정하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7318508"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 3개. 지역 서핑 대회 현장으로 운동 피사체를 묶었다. 산악 사진의 장기 회고와는 피사체·축제 일정이 다르다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7318508"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 14개를 확인했다. 도입 3개, 중반 6개, 후반 5개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7318508"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 3
+            },
+            {
+              "position": "중반",
+              "count": 6
+            },
+            {
+              "position": "후반",
+              "count": 5
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7318508"
+          ]
+        },
+        "tone": {
+          "status": "not_visible",
+          "note": "본문의 말끝·자기 소개·감탄·독자 호출을 특정할 만큼 충분한 문장이 공개 화면에 남아 있지 않다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7318508"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자·숫자 조합 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7318508"
+          ],
+          "display_style": "라틴 문자·숫자 조합 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-24 20:17 (달력 표기 기준 화요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7318508"
+          ],
+          "published_display": "2026-11-24 20:17",
+          "utc_offset": null,
+          "calendar_weekday": "화요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 3건 중 가장 낮은 표시 번호 #2 2026-11-25 2:40. 화면 시계 기준 발행 후 6시간 23분이다. 관측 저장된 공개 답글수 3개.  같은 작성자 배지가 확인된 회신 1건을 열람했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문·공감·감사·비교 조건과 결과·문제·반례 보고다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7318508"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-25 2:40",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "공감·감사",
+                "비교 조건과 결과"
+              ],
+              "elapsed_display_minutes": 383
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-25 8:14",
+              "display_role": "글쓴이 표시 확인",
+              "themes": [
+                "추가 설명 질문",
+                "문제·반례 보고",
+                "공감·감사"
+              ],
+              "elapsed_display_minutes": 717
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-11-25 10:52",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 875
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "촬영 도구라면 같은 장소에서 원본의 실제 출력·사진 작업의 실수 한 가지만 드러내는 ‘同一個位置，兩種焦段’ 안과 완성 사진 중심 안을 비교한다. 독자가 자신의 장비로 장면을 재현하는지 확인한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7318508"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=254&t=7254735",
@@ -130,7 +399,152 @@
       },
       "notes": "간사이에서 직접 운전한 여행을 이동 동선과 장소를 엮는 구성으로 소개한다.",
       "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=254&p=3",
-      "metrics_source_freshness": "3 months ago"
+      "metrics_source_freshness": "3 months ago",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「2026 關西自駕賞櫻之旅」. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7254735"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "개화와 만개가 지역별로 예상과 달라진 기상 변수로 시작하고 자가운전 덕분에 날마다 계획을 바꿀 수 있었다고 설명한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7254735"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "날씨와 자차 전략 → 사용 바디·렌즈 → 실제 장소와 사진 → 올해 만개를 찾아본 결과·감상.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7254735"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 89개를 확인했다. 도입 19개, 중반 39개, 후반 31개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7254735"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 19
+            },
+            {
+              "position": "중반",
+              "count": 39
+            },
+            {
+              "position": "후반",
+              "count": 31
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7254735"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7254735"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자·숫자 조합 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7254735"
+          ],
+          "display_style": "라틴 문자·숫자 조합 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-04-25 0:28 (달력 표기 기준 토요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 3 months ago.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7254735",
+            "https://www.mobile01.com/topiclist.php?f=254&p=3"
+          ],
+          "published_display": "2026-04-25 0:28",
+          "utc_offset": null,
+          "calendar_weekday": "토요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 9건 중 가장 낮은 표시 번호 #2 2026-04-25 1:41. 화면 시계 기준 발행 후 1시간 13분이다. 관측 저장된 공개 답글수 22개.  같은 작성자 배지가 확인된 회신 1건을 열람했다. 확인한 회신에서 나타나는 주제는 공감·감사·외관·사진 인상다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. #2는 실제 만개를 만난 공감, #3은 특정 사찰의 날씨, #4는 일본 벚꽃 감흥을 남겼다. 공개 사진은 촬영 시점의 자료다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7254735"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-04-25 1:41",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "공감·감사"
+              ],
+              "elapsed_display_minutes": 73
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-04-25 15:10",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "공감·감사"
+              ],
+              "elapsed_display_minutes": 882
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-04-27 11:42",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 3554
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-04-27 21:32",
+              "display_role": "글쓴이 표시 확인",
+              "themes": [],
+              "elapsed_display_minutes": 4144
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-04-28 16:49",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "공감·감사"
+              ],
+              "elapsed_display_minutes": 5301
+            },
+            {
+              "display_id": "#7",
+              "site_display_time": "2026-04-29 10:43",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 6375
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "사진 여행 도구라면 날씨 때문에 목적지를 바꾼 전·후의 일정과 실촬영 한 장을 함께 제시한다. 센서 사양보다 다음 촬영장소 선택의 개선을 확인한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7254735"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=254&t=7254865",
@@ -145,7 +559,101 @@
       },
       "notes": "같은 날짜 같은 간사이 지역 벚꽃 여행을 사진 연재의 첫 글로 편집했다. 사진의 수량·저자의 팔로워는 통제하지 못했다.",
       "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=254&p=3",
-      "metrics_source_freshness": "3 months ago"
+      "metrics_source_freshness": "3 months ago",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「2026關西櫻花之旅（上）」. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다. 괄호/구분 기호로 보충 조건을 덧붙인다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7254865"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "연초 예약과 6일 일정, 여러 도시를 묶은 교통 패스라는 준비 기반을 인용문 형식으로 알린다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7254865"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "간사이 교통 수단 → 도시별 장소와 사진 → 현지 일상과 추억 → 제목이 연결된 다음 편.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7254865"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 51개를 확인했다. 도입 13개, 중반 22개, 후반 16개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7254865"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 13
+            },
+            {
+              "position": "중반",
+              "count": 22
+            },
+            {
+              "position": "후반",
+              "count": 16
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7254865"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7254865"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자·숫자 조합 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7254865"
+          ],
+          "display_style": "라틴 문자·숫자 조합 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-04-25 14:25 (달력 표기 기준 토요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 3 months ago.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7254865",
+            "https://www.mobile01.com/topiclist.php?f=254&p=3"
+          ],
+          "published_display": "2026-04-25 14:25",
+          "utc_offset": null,
+          "calendar_weekday": "토요일"
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "열람한 원문 범위에 번호와 내용이 함께 보이는 댓글이 없다. 관측 저장된 공개 답글수 12개. 작성자의 응답 여부와 순서를 확인할 수 없다. 페이지에서 읽힌 댓글 구간이 제한적이라 공개 답글 수를 사진 평가·동선 의견으로 나눌 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7254865"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "사진 카탈로그 제품이면 경로별 사진과 장소마다 선택한 카메라 설정을 한 장의 지도에 배치한다. 다음 편의 도착점과 설정을 다시 찾는 성공시간을 측정한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=254&t=7254865"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

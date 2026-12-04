@@ -117,6 +117,84 @@
           "preformatted block"
         ],
         "has_accepted_answer": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Desired one-level folder move and “without flattening” distinguish it from generic recursive moves.",
+          "urls": [
+            "https://superuser.com/questions/1941527/how-to-move-a-nested-folders-contents-up-one-level-without-flattening-using-powe"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Specifies Windows 11 and PowerShell, then renders the input folder tree.",
+          "urls": [
+            "https://superuser.com/questions/1941527/how-to-move-a-nested-folders-contents-up-one-level-without-flattening-using-powe"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Shows input tree, target tree, code attempt and observed flattening/error. This lets readers compare resulting structures directly.",
+          "urls": [
+            "https://superuser.com/questions/1941527/how-to-move-a-nested-folders-contents-up-one-level-without-flattening-using-powe"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Inline preformatted input/output trees and script are the working visual evidence. No asset or download shown.",
+          "urls": [
+            "https://superuser.com/questions/1941527/how-to-move-a-nested-folders-contents-up-one-level-without-flattening-using-powe"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Wants a command that preserves nested folders, with no product promotion.",
+          "urls": [
+            "https://superuser.com/questions/1941527/how-to-move-a-nested-folders-contents-up-one-level-without-flattening-using-powe"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Clear outcome-based support wording and concrete file names.",
+          "urls": [
+            "https://superuser.com/questions/1941527/how-to-move-a-nested-folders-contents-up-one-level-without-flattening-using-powe"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “Kai Li”. Public multi-part display name; describes own Windows workflow.",
+          "urls": [
+            "https://superuser.com/questions/1941527/how-to-move-a-nested-folders-contents-up-one-level-without-flattening-using-powe",
+            "https://api.stackexchange.com/2.3/questions/1941527?site=superuser&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Thursday 2026-11-12 19:21:19 UTC. Earliest accessible question comment at Thursday 2026-11-12 19:40:16 UTC (18m 57s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://superuser.com/questions/1941527/how-to-move-a-nested-folders-contents-up-one-level-without-flattening-using-powe",
+            "https://api.stackexchange.com/2.3/questions/1941527?site=superuser&filter=withbody",
+            "https://superuser.com/posts/comments/3039722"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Ramhound first flagged a repost of a closed question (#3039722). Franck Dernoncourt provided one command approach (#1941529); user314159 gave an accepted wildcard-based answer (#1941532). Later comments discussed PowerShell version differences.",
+          "urls": [
+            "https://superuser.com/questions/1941527/how-to-move-a-nested-folders-contents-up-one-level-without-flattening-using-powe",
+            "https://superuser.com/posts/comments/3039722",
+            "https://superuser.com/questions/1941527/how-to-move-a-nested-folders-contents-up-one-level-without-flattening-using-powe#1941529",
+            "https://superuser.com/questions/1941527/how-to-move-a-nested-folders-contents-up-one-level-without-flattening-using-powe#1941532"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a calendar folder/collection migration, show fake before/after hierarchies in monospaced form and test that organizers can identify which items remain inside the collection.",
+          "urls": [
+            "https://superuser.com/questions/1941527/how-to-move-a-nested-folders-contents-up-one-level-without-flattening-using-powe"
+          ]
+        }
       }
     },
     {
@@ -140,6 +218,84 @@
         "origin": "Stack Exchange official API 2.3",
         "body_features": [],
         "has_accepted_answer": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Sounds like a file association failure; the problem is clarified as window activation in the body.",
+          "urls": [
+            "https://superuser.com/questions/1941722/why-arent-windows-opening-the-default-app-for-jpg-files"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Says GIMP is set as default and already opens JPG files successfully.",
+          "urls": [
+            "https://superuser.com/questions/1941722/why-arent-windows-opening-the-default-app-for-jpg-files"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Explains current two-step behavior and contrasts it with desired one-step focus.",
+          "urls": [
+            "https://superuser.com/questions/1941722/why-arent-windows-opening-the-default-app-for-jpg-files"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "A two-item step list appears in the middle. No video, screen capture or settings link from OP.",
+          "urls": [
+            "https://superuser.com/questions/1941722/why-arent-windows-opening-the-default-app-for-jpg-files"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Direct close asks how to make the correct window activate automatically.",
+          "urls": [
+            "https://superuser.com/questions/1941722/why-arent-windows-opening-the-default-app-for-jpg-files"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Plain everyday support language with a strongly observable problem.",
+          "urls": [
+            "https://superuser.com/questions/1941722/why-arent-windows-opening-the-default-app-for-jpg-files"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “delphirules”. Lowercase compound nickname; self-reported GIMP user.",
+          "urls": [
+            "https://superuser.com/questions/1941722/why-arent-windows-opening-the-default-app-for-jpg-files",
+            "https://api.stackexchange.com/2.3/questions/1941722?site=superuser&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Saturday 2026-11-21 13:35:53 UTC. Earliest accessible question comment at Saturday 2026-11-21 14:55:03 UTC (1h 19m 10s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://superuser.com/questions/1941722/why-arent-windows-opening-the-default-app-for-jpg-files",
+            "https://api.stackexchange.com/2.3/questions/1941722?site=superuser&filter=withbody",
+            "https://superuser.com/posts/comments/3040045"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "ChanganAuto supplied a related link first (#3040045). After a settings suggestion, Theo’s accepted answer explained foreground activation (#1941812); OP confirmed it fixed the issue (#3040262).",
+          "urls": [
+            "https://superuser.com/questions/1941722/why-arent-windows-opening-the-default-app-for-jpg-files",
+            "https://superuser.com/posts/comments/3040045",
+            "https://superuser.com/questions/1941722/why-arent-windows-opening-the-default-app-for-jpg-files#1941812",
+            "https://superuser.com/posts/comments/3040262"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a calendar link opening externally, document observable difference between launch and focus. Test both clean startup and pre-running application before writing a feature promise.",
+          "urls": [
+            "https://superuser.com/questions/1941722/why-arent-windows-opening-the-default-app-for-jpg-files"
+          ]
+        }
       }
     }
   ],

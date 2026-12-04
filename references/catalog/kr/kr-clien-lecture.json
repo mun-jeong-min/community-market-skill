@@ -90,7 +90,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "이전 녹투아 조립을 기준으로 남는 크기가 아쉬웠다고 밝힌다.",
+          "urls": [
+            "https://www.clien.net/service/board/lecture/19300037"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "장비 모델과 케이스 최대치라는 좁은 물리적 조건을 제시한다. 원문 분류는 PC/모바일.",
+          "urls": [
+            "https://www.clien.net/service/board/lecture/19300037"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "이전 녹투아 조립을 기준으로 남는 크기가 아쉬웠다고 밝힌다. 케이스·냉각 부품 규격과 직접 조립 사진 네 장을 제시하고 문제의 한계를 설명했다. 실측과 가격을 적고 새로 조립하는 독자에게 확인을 권한다.",
+          "urls": [
+            "https://www.clien.net/service/board/lecture/19300037"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 4개. 실사용 조립 결과와 비교 치수가 자료의 중심이다.",
+          "urls": [
+            "https://www.clien.net/service/board/lecture/19300037"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "실측과 가격을 적고 새로 조립하는 독자에게 확인을 권한다.",
+          "urls": [
+            "https://www.clien.net/service/board/lecture/19300037"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "부품명과 mm 수치를 붙이는 실사용자 존댓말.",
+          "urls": [
+            "https://www.clien.net/service/board/lecture/19300037"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 한글형다. 본문에서 이전 동일 모델을 직접 조립했다고 설명한다.",
+          "urls": [
+            "https://www.clien.net/service/board/lecture/19300037"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-29 일요일 17:56:33 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/lecture/19300037"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 12건, 열린 원문에서 읽을 수 있었던 댓글 12건. 시간상 첫 확인 독자 댓글(게시 후 3시간 7분, 11월 29일 21:04:15 KST)은 47mm 한도에서 45mm를 썼다는 점을 짚고 두께와 값에 관심. 첫 확인 글쓴이 댓글(게시 후 14시간 19분, 11월 30일 08:16:17 KST)은 다른 추천 부품이 케이스에 닿을 위험과 재조립 계획을 답함. 이 화면의 들여쓰기 답글 4건.",
+          "urls": [
+            "https://www.clien.net/service/board/lecture/19300037",
+            "https://www.clien.net/service/board/lecture/19300037#comment_152805059",
+            "https://www.clien.net/service/board/lecture/19300037#comment_152806366"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "하드웨어 제품은 맞물리는 공간의 경계 치수와 시험 조건을 우선 공개한다.",
+          "urls": [
+            "https://www.clien.net/service/board/lecture/19300037"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.clien.net/service/board/lecture/19299876",
@@ -110,7 +184,81 @@
         "video_or_embed": 0,
         "outbound_links": 3
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "좋은 프롬프트가 어렵다는 공통 경험에서 출발한다.",
+          "urls": [
+            "https://www.clien.net/service/board/lecture/19299876"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "AI에게 질문하는 작업과 질문·답변 12쌍을 제목에 붙인다. 원문 분류는 PC/모바일.",
+          "urls": [
+            "https://www.clien.net/service/board/lecture/19299876"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "좋은 프롬프트가 어렵다는 공통 경험에서 출발한다. AI 질문 방법의 개인적 불편을 다루고 화면과 표, 밖의 참고 링크를 사용했다. 공감 수는 같은 표본이다. 본문의 소제목 또는 태그에는 ‘묻다’라는 말부터 찾아봤습니다, 질문 하나를 12갈래로 펼치는 방법, “왜 저 사람은 약속에 늦을까?”이 보인다. 향후 스스로 판단하는 에이전트로 발전시킬 생각을 쓴다.",
+          "urls": [
+            "https://www.clien.net/service/board/lecture/19299876"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 6개, 표 1개, 외부 링크 3개.",
+          "urls": [
+            "https://www.clien.net/service/board/lecture/19299876"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "향후 스스로 판단하는 에이전트로 발전시킬 생각을 쓴다.",
+          "urls": [
+            "https://www.clien.net/service/board/lecture/19299876"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "막연한 요구를 다루는 실험 이야기를 존댓말로 전개한다.",
+          "urls": [
+            "https://www.clien.net/service/board/lecture/19299876"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://www.clien.net/service/board/lecture/19299876"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-29 일요일 09:26:51 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/lecture/19299876"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 5건, 열린 원문에서 읽을 수 있었던 댓글 5건. 시간상 첫 확인 독자 댓글(게시 후 24분 40초, 11월 29일 09:51:31 KST)은 AI에 질문까지 맡길 때 사람의 역할에 관한 우려. 첫 확인 글쓴이 댓글(게시 후 27분 7초, 11월 29일 09:53:58 KST)은 당시 대화에서 나온 문제와 계속 탐색할 이유 설명. 이 화면의 들여쓰기 답글 3건.",
+          "urls": [
+            "https://www.clien.net/service/board/lecture/19299876",
+            "https://www.clien.net/service/board/lecture/19299876#comment_152802585",
+            "https://www.clien.net/service/board/lecture/19299876#comment_152802593"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "AI 워크플로 제품은 같은 모호한 질문으로 탐색이 어떻게 진전되는지 보여 준다.",
+          "urls": [
+            "https://www.clien.net/service/board/lecture/19299876"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

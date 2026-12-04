@@ -81,7 +81,81 @@
         "stocks": 3,
         "comments": 0
       },
-      "notes": "개인 상태 관리 혼란에서 출발해 예전 React 메모와 최신 버전을 비교하고 확인 환경과 패턴을 명시한다."
+      "notes": "개인 상태 관리 혼란에서 출발해 예전 React 메모와 최신 버전을 비교하고 확인 환경과 패턴을 명시한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "React 버전, TypeScript, 12개 패턴을 제목에 미리 고정해 범위와 양을 명시한다.",
+          "urls": [
+            "https://qiita.com/takuya035035/items/ab7664767613926920a3"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "기본 React 조작은 알지만 상태가 어느 컴포넌트에 속해야 할지 몰랐다는 자신의 문제와 버전 차이로 진입한다.",
+          "urls": [
+            "https://qiita.com/takuya035035/items/ab7664767613926920a3"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "옛 메모와 최신 조건 → 선택 순서 → 12개 패턴에 판단 기준·예제 → 실제 수정 범위 회고 → 자료.",
+          "urls": [
+            "https://qiita.com/takuya035035/items/ab7664767613926920a3"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "그림 대신 검증 환경과 코드 블록을 각 패턴명 뒤에 붙인다. 초기부터 상태의 책임 범위를 글로 먼저 설명한다.",
+          "urls": [
+            "https://qiita.com/takuya035035/items/ab7664767613926920a3"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "대부분의 외부 링크는 끝의 React 공식 참고 자료에 모인다. 결론에는 상품 주문보다 설계 판단을 바꾸는 조언을 적었다.",
+          "urls": [
+            "https://qiita.com/takuya035035/items/ab7664767613926920a3"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "배우는 개발자의 일인칭과 실험한 버전을 구체화하는 설명체를 함께 쓴다.",
+          "urls": [
+            "https://qiita.com/takuya035035/items/ab7664767613926920a3"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "@takuya035035 및 공개 표시명 吉田 拓矢. 오래된 본인 메모를 검토하는 작성자라는 역할이 드러난다.",
+          "urls": [
+            "https://qiita.com/takuya035035/items/ab7664767613926920a3"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-02 (수요일) 10:26:15 JST. UTC 2026-12-02 01:26:15. 원문 표기 또는 게시 메타데이터 2026-12-02T10:26:15+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://qiita.com/takuya035035/items/ab7664767613926920a3"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공식 API 관측 기록에서 댓글이 0건이며 공개 글에 발언 본문이 없었다. 최초 댓글, 답글 순서·작성자 응답 시각은 확인되지 않는다.",
+          "urls": [
+            "https://qiita.com/takuya035035/items/ab7664767613926920a3",
+            "https://qiita.com/api/v2/items?page=1&per_page=35&query=tag%3ATypeScript+created%3A%3E%3D2026-11-19+created%3A%3C%3D2026-12-02"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "타입 정의 제품은 상반된 두 UI 상태가 섞이는 하나의 상황과 실행 환경을 공개한다. 만든 표를 본 사용자가 어떤 값이 원본인지 맞히는지 확인한다.",
+          "urls": [
+            "https://qiita.com/takuya035035/items/ab7664767613926920a3"
+          ]
+        }
+      }
     },
     {
       "url": "https://qiita.com/Maku-Inc/items/6b1aaa95e29356fc8d18",
@@ -95,7 +169,81 @@
         "stocks": 0,
         "comments": 0
       },
-      "notes": "온라인 스토어 주문 처리 한 사례에 일반적인 Factory·Observer 등의 패턴을 적용해 선택 기준을 설명한다."
+      "notes": "온라인 스토어 주문 처리 한 사례에 일반적인 Factory·Observer 등의 패턴을 적용해 선택 기준을 설명한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "스파게티 코드 문제를 강하게 명명한 뒤 변경에 강한 구조라는 이익을 거는 제목.",
+          "urls": [
+            "https://qiita.com/Maku-Inc/items/6b1aaa95e29356fc8d18"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "큰 클래스나 특정 파일에 업무 로직을 몰아두며 미래 리뷰와 신규 입사 비용이 커지는 모습을 질문으로 시작한다.",
+          "urls": [
+            "https://qiita.com/Maku-Inc/items/6b1aaa95e29356fc8d18"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "주문 구현의 갈라진 필요 → Logger·Observer·Strategy·Factory → 결제/배송 통합 → 실행 예와 실패 조건 → 정리 → DokuPro 별도 모집.",
+          "urls": [
+            "https://qiita.com/Maku-Inc/items/6b1aaa95e29356fc8d18"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "시각 자료 없이 길게 쪼갠 파일별 구현·실행 코드로 예제 근거를 제공한다.",
+          "urls": [
+            "https://qiita.com/Maku-Inc/items/6b1aaa95e29356fc8d18"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "본문 끝 기술 요약 다음, 가로 분리선 뒤에 DokuPro 교사·학생 가입 모집과 링크가 놓인다. 관측 사례의 존재만 기록한다.",
+          "urls": [
+            "https://qiita.com/Maku-Inc/items/6b1aaa95e29356fc8d18"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "상단에는 경고형 어휘가 있고 본문은 튜토리얼과 외부 등록 요청으로 갈린다.",
+          "urls": [
+            "https://qiita.com/Maku-Inc/items/6b1aaa95e29356fc8d18"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "@Maku-Inc / MAKU와 조직 DokuPro 표기가 글 위에 있다. 이 역할은 끝의 DokuPro 모집과 함께 읽힌다.",
+          "urls": [
+            "https://qiita.com/Maku-Inc/items/6b1aaa95e29356fc8d18"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-01 (화요일) 20:01:16 JST. UTC 2026-12-01 11:01:16. 원문 표기 또는 게시 메타데이터 2026-12-01T20:01:16+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://qiita.com/Maku-Inc/items/6b1aaa95e29356fc8d18"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공식 API 관측 기록에서 댓글이 0건이며 공개 글에 발언 본문이 없었다. 최초 댓글, 답글 순서·작성자 응답 시각은 확인되지 않는다.",
+          "urls": [
+            "https://qiita.com/Maku-Inc/items/6b1aaa95e29356fc8d18",
+            "https://qiita.com/api/v2/items?page=1&per_page=35&query=tag%3ATypeScript+created%3A%3E%3D2026-11-19+created%3A%3C%3D2026-12-02"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "개발 라이브러리는 독자 재현에 필요한 기술 설명부터 완성한다. 직접 관련된 저장소 링크만 사용하고 무관한 회원 모집을 붙이는 방식은 시험하지 않는다.",
+          "urls": [
+            "https://qiita.com/Maku-Inc/items/6b1aaa95e29356fc8d18"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

@@ -109,6 +109,86 @@
         "source": "https://forums.swift.org/t/91044.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Names the original and renamed package, states distributed actors over HTTP, and adds “playing in a browser” as a practical surprise.",
+          "urls": [
+            "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "A warm greeting leads into Embedded Swift gaining Distributed support and the maker putting an actor in a browser treasure hunt.",
+          "urls": [
+            "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "A rename notice and clickable treasure-hunt preview lead into shared protocol and client calls, then the transport, deployment options, fine print and repository.",
+          "urls": [
+            "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Auto-embedded preview for the playable treasure hunt appears before the protocol and client code blocks. The repository preview is near the end. The preview thumbnails are not separate demo recordings.",
+          "urls": [
+            "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Early playable link; the closing fine print asks readers to try it and report what they think, with a repository preview immediately afterward.",
+          "urls": [
+            "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Playful GTA and treasure references are interspersed with plain statements about transport, dependencies and architectural exclusions.",
+          "urls": [
+            "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “sliemeobn”. Separately displayed name “Simon Leeb”. First-person creator of the proof of concept. Subsequent posts document that the same author implemented the rename.",
+          "urls": [
+            "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044",
+            "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Tuesday 2026-11-24 10:01:34.425 UTC. The earliest visible reply was Wednesday 2026-11-25 07:18:27.302 UTC (21h 16m 53s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044",
+            "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "The first reply praised the transport and requested a more distinctive name (#2). The author replied directly and asked for ideas (#4), filed Swift issues on request (#8), then announced ActorRPC → CovalentRPC (#10). Later replies reflected on streaming and Wasm. The inspected public stream had 11 posts after the opener; the old profile snapshot uses the platform reply counter, which can differ from the stream.",
+          "urls": [
+            "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044",
+            "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044/2",
+            "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044/4",
+            "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044/8",
+            "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044/10",
+            "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044/11",
+            "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a Swift-feature launch, give readers one working interaction before the architecture. For a calendar SDK, open an example that creates a holiday as a civil date and demonstrate an unchanged day after switching device time zones. Link one minimal implementation and state experimental dependencies.",
+          "urls": [
+            "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044"
+          ]
+        }
       }
     },
     {
@@ -134,6 +214,85 @@
         "source": "https://forums.swift.org/t/90990.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Lists three familiar civil-time types and narrows the proposition with “no time zone, no Foundation.”",
+          "urls": [
+            "https://forums.swift.org/t/swift-civil-time-plaindate-plaintime-and-plaindatetime-for-swift-no-time-zone-no-foundation/90990"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "A one-sentence package introduction and GitHub preview establish scope before a short due-date example.",
+          "urls": [
+            "https://forums.swift.org/t/swift-civil-time-plaindate-plaintime-and-plaindatetime-for-swift-no-time-zone-no-foundation/90990"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "The author gives a repository and executable-style snippet, explains birthday and database DATE bugs, lists types and calendar operations, then sets out compatibility, alternatives and feedback questions.",
+          "urls": [
+            "https://forums.swift.org/t/swift-civil-time-plaindate-plaintime-and-plaindatetime-for-swift-no-time-zone-no-foundation/90990"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "A GitHub-generated preview card is placed immediately after the opening. Two principal Swift blocks show month clamping and optional time-zone disambiguation; further examples are inline.",
+          "urls": [
+            "https://forums.swift.org/t/swift-civil-time-plaindate-plaintime-and-plaindatetime-for-swift-no-time-zone-no-foundation/90990"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Repository is surfaced above the first code example. A closing “Status and feedback” section requests specific input on names and API semantics.",
+          "urls": [
+            "https://forums.swift.org/t/swift-civil-time-plaindate-plaintime-and-plaindatetime-for-swift-no-time-zone-no-foundation/90990"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Technical and restrained; examples include an invalid February date and named platform issue threads.",
+          "urls": [
+            "https://forums.swift.org/t/swift-civil-time-plaindate-plaintime-and-plaindatetime-for-swift-no-time-zone-no-foundation/90990"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “MacchaCat”. First-person package author. The GitHub preview uses the same public handle.",
+          "urls": [
+            "https://forums.swift.org/t/swift-civil-time-plaindate-plaintime-and-plaindatetime-for-swift-no-time-zone-no-foundation/90990",
+            "https://forums.swift.org/t/swift-civil-time-plaindate-plaintime-and-plaindatetime-for-swift-no-time-zone-no-foundation/90990.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Sunday 2026-11-22 16:02:09.783 UTC. The earliest visible reply was Sunday 2026-11-22 20:28:55.948 UTC (4h 26m 46s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://forums.swift.org/t/swift-civil-time-plaindate-plaintime-and-plaindatetime-for-swift-no-time-zone-no-foundation/90990",
+            "https://forums.swift.org/t/swift-civil-time-plaindate-plaintime-and-plaindatetime-for-swift-no-time-zone-no-foundation/90990.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Dmitriy_Ignatyev opened with date ranges and duration naming (#2). The author replied with a vacation range example (#4), the reader explained multi-zone travel cases (#6), and the author promised naming and duration changes (#7). Five posts after the opener were visible in the inspected stream.",
+          "urls": [
+            "https://forums.swift.org/t/swift-civil-time-plaindate-plaintime-and-plaindatetime-for-swift-no-time-zone-no-foundation/90990",
+            "https://forums.swift.org/t/swift-civil-time-plaindate-plaintime-and-plaindatetime-for-swift-no-time-zone-no-foundation/90990/2",
+            "https://forums.swift.org/t/swift-civil-time-plaindate-plaintime-and-plaindatetime-for-swift-no-time-zone-no-foundation/90990/4",
+            "https://forums.swift.org/t/swift-civil-time-plaindate-plaintime-and-plaindatetime-for-swift-no-time-zone-no-foundation/90990/6",
+            "https://forums.swift.org/t/swift-civil-time-plaindate-plaintime-and-plaindatetime-for-swift-no-time-zone-no-foundation/90990/7",
+            "https://forums.swift.org/t/swift-civil-time-plaindate-plaintime-and-plaindatetime-for-swift-no-time-zone-no-foundation/90990.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a planning SDK, show a birthday or holiday that stays on its selected date through persistence and timezone conversion. Ask experienced users which ambiguous input matters rather than requesting generic praise.",
+          "urls": [
+            "https://forums.swift.org/t/swift-civil-time-plaindate-plaintime-and-plaindatetime-for-swift-no-time-zone-no-foundation/90990"
+          ]
+        }
       }
     }
   ],

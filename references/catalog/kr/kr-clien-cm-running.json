@@ -83,7 +83,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "첫 글임을 밝히고 아침 러닝 거리와 빈도를 쓴다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_running/19075623"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "휴대폰을 두고 워치만 차는 조건을 제목에서 묻는다. 원문 분류는 잡담.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_running/19075623"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "첫 글임을 밝히고 아침 러닝 거리와 빈도를 쓴다. 주 3회와 3~5km라는 자신의 루틴을 공개하고 워치만 쓴 실제 후기 질문으로 끝낸다. 셀룰러 워치 단독으로 달리는 사람의 후기를 요청한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_running/19075623"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_running/19075623"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "셀룰러 워치 단독으로 달리는 사람의 후기를 요청한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_running/19075623"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "입문자 존댓말과 기기 약칭 중심.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_running/19075623"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 한글형다. 게시판 첫 글인 달리기 입문자라고 본문에서 밝힌다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_running/19075623"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2025-10-09 목요일 21:41:29 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_running/19075623"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 11건, 열린 원문에서 읽을 수 있었던 댓글 11건. 시간상 첫 확인 독자 댓글(게시 후 1시간 30분, 10월 09일 23:12:00 KST)은 울트라1로 폰 없이 전화와 메신저도 쓴다는 체험. 첫 확인 글쓴이 댓글(게시 후 1시간 43분, 10월 09일 23:25:19 KST)은 셀룰러를 개통해서 써보겠다고 답함. 이 화면의 들여쓰기 답글 3건.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_running/19075623",
+            "https://www.clien.net/service/board/cm_running/19075623#comment_150581120",
+            "https://www.clien.net/service/board/cm_running/19075623#comment_150581169"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "모바일 러닝 제품은 휴대폰 없이 기록·연락·배터리가 어떻게 되는지 한 코스로 시연한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_running/19075623"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.clien.net/service/board/cm_running/19084614",
@@ -103,7 +177,80 @@
         "video_or_embed": 0,
         "outbound_links": 1
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "아이폰과 애플워치 대응을 밝히고 한시 무료라고 안내한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_running/19084614"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "한시 가격 혜택과 상품명을 첫 줄에 노출한다. 원문 분류는 잡담.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_running/19084614"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "아이폰과 애플워치 대응을 밝히고 한시 무료라고 안내한다. 앱 무료 기간과 클릭 순서를 공유한다. 가격 공지라 댓글 목적이 다를 수 있다. 설정·Pro·인앱 구매 순서 뒤 공식 스토어 링크를 둔다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_running/19084614"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 3개, 외부 링크 1개.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_running/19084614"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "설정·Pro·인앱 구매 순서 뒤 공식 스토어 링크를 둔다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_running/19084614"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "가격 정보 전달형의 짧은 존댓말.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_running/19084614"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 영문형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_running/19084614"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2025-10-27 월요일 10:21:09 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_running/19084614"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 1건, 열린 원문에서 읽을 수 있었던 댓글 1건. 시간상 첫 확인 독자 댓글(게시 후 6시간 33분, 10월 27일 16:54:11 KST)은 심박 기록이 따로 보이지 않는 한계를 지적. 열람 범위에서 글쓴이 답글이 확인되지 않았다. 이 화면의 들여쓰기 답글 0건.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_running/19084614",
+            "https://www.clien.net/service/board/cm_running/19084614#comment_150658082"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "신체 활동 앱은 주요 센서 기록 지원 여부를 구매 동선 가까이에서 확인시킨다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_running/19084614"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

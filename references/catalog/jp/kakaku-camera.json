@@ -85,7 +85,84 @@
       "group": "high",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "발광 간판이 날아가는 장면을 카메라와 스마트폰 원본으로 대조하고 각 사진에 어떤 장면인지 붙였다. 관측 주제 경로: デジタル一眼カメラ > パナソニック > LUMIX DC-G100DK レンズキット"
+      "notes": "발광 간판이 날아가는 장면을 카메라와 스마트폰 원본으로 대조하고 각 사진에 어떤 장면인지 붙였다. 관측 주제 경로: デジタル一眼カメラ > パナソニック > LUMIX DC-G100DK レンズキット",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "야간의 발광 간판을 제대로 못 찍는다는 평이한 증상형 제목.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001589790/SortID=26593174/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "첫 줄에서 사진을 보도록 하고 같은 간판의 카메라·스마트폰 사진 차이를 번호로 해석한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001589790/SortID=26593174/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "4장 현장 비교 → 기본 설정과 초기 사용 기간 → 여러 노출·촬영 모드 및 초기화 시도 → 카메라 성능 또는 고장인지 질문.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001589790/SortID=26593174/"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "작성자 첫 글의 본문 위에 사진 4장. 닉네임 아바타와 하단 독자 첨부는 제외했다. 본문에서 카메라와 스마트폰 사례를 번호별로 설명한다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001589790/SortID=26593174/",
+            "https://bbsimg03.kakaku.k-img.com/images/bbs/004/185/4185250_s.jpg",
+            "https://bbsimg03.kakaku.k-img.com/images/bbs/004/185/4185251_s.jpg"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "끝에 설정과 고장 구분을 부탁한다. 카메라 매뉴얼 외부 주소는 작성자 본문이 아니라 첫 공개 답글에 있다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001589790/SortID=26593174/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "사진을 직접 보라고 먼저 말하고 문제를 겪은 자신의 시도와 낯선 설정을 가감없이 적는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001589790/SortID=26593174/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 neeree와 スレ主 배지가 첫 게시물에 보인다. 개봉한 지 약 일주일인 사용자가 표준 렌즈와 두 스마트폰 비교를 설명했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001589790/SortID=26593174/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-11-29 (일요일) 08:09 JST. UTC 2026-11-28 23:09. 원문 표기 또는 게시 메타데이터 2026-11-29T08:09+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001589790/SortID=26593174/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 원문 페이지의 답글 70건. 첫 표시 답글 11월 29일 08:29 JST (게시 후 20분). 첫 스레드 작성자 후속 11월 29일 09:21 JST. 첫 답은 자동 HDR 차이와 제조사 매뉴얼 쪽수를 주고, 다음 두 답은 노출을 낮추는 경우와 카메라 메뉴 옵션을 각각 제시했다. 첫 작성자 답은 그날 밤 직접 해 보겠다는 약속이다. 뒤에는 EXIF가 있어야 더 정확히 질문할 수 있다는 후속 조언이 보인다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001589790/SortID=26593174/",
+            "https://bbs.kakaku.com/bbs/K0001589790/SortID=26593174/#26593191",
+            "https://bbs.kakaku.com/bbs/K0001589790/SortID=26593174/#26593235"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "사진 보조 앱에서 같은 장면의 성공·실패 원본과 EXIF를 같이 제시한다. 첫 테스트 조건을 실제로 다시 설정한 비율을 본다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001589790/SortID=26593174/"
+          ]
+        }
+      }
     },
     {
       "url": "https://bbs.kakaku.com/bbs/K0001357379/SortID=26595415/",
@@ -98,7 +175,82 @@
       "group": "ordinary",
       "format": "질문 스레드",
       "observed_on": "2026-12-04",
-      "notes": "동영상 크롭의 해제 가능 여부를 기종별로 묻는 짧은 설정 질문이다. 관측 주제 경로: デジタル一眼カメラ > パナソニック > LUMIX DC-GH5M2 ボディ"
+      "notes": "동영상 크롭의 해제 가능 여부를 기종별로 묻는 짧은 설정 질문이다. 관측 주제 경로: デジタル一眼カメラ > パナソニック > LUMIX DC-GH5M2 ボディ",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "촬영장면 대신 동영상 Cropping이라는 설정 한 가지를 명사형으로 적는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001357379/SortID=26595415/"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "이미 나온 질문일 수 있다고 양해한 뒤 영상이 잘린다고 짧게 쓴다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001357379/SortID=26595415/"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "현재 상태 → 자름을 끄는 설정이 있는지 → 인사. 렌즈나 모드는 나중에 답글에서 밝혀진다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001357379/SortID=26595415/"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "작성자 원문에 직접 첨부한 이미지나 동영상이 보이지 않는다. 본문의 텍스트 조건과 독자가 뒤에 올린 자료는 분리했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001357379/SortID=26595415/"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "설정이 있으면 알려 달라는 부탁이 끝에 있다. 원문 링크 없이 첫 답글이 제조사 설명서를 연결했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001357379/SortID=26595415/"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "상대의 시간을 존중하는 정중체이며 본문에 불만보다 기능 질문만 적었다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001357379/SortID=26595415/"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 표시명 kじぃ～와 スレ主 배지가 첫 게시물에 보인다. 기기 게시판의 스레드 주인. 동영상 촬영을 시도하는 사용자라는 점 외 직책은 없다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001357379/SortID=26595415/"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-02 (수요일) 16:54 JST. UTC 2026-12-02 07:54. 원문 표기 또는 게시 메타데이터 2026-12-02T16:54+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001357379/SortID=26595415/"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "공개 원문 페이지의 답글 7건. 첫 표시 답글 12월 02일 17:13 JST (게시 후 19분). 첫 스레드 작성자 후속 12월 03일 10:10 JST. 첫 독자는 라이브 크롭·전자 보정을 끄는 메뉴와 설명서를 골라 주고, 두 번째는 현재 설정이 필요하다고 답했다. 작성자는 다음 날 라이브 크롭을 꺼도 조금 남는다고 답하고 렌즈·모드를 추가했다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001357379/SortID=26595415/",
+            "https://bbs.kakaku.com/bbs/K0001357379/SortID=26595415/#26595428",
+            "https://bbs.kakaku.com/bbs/K0001357379/SortID=26595415/#26595761"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "촬영 지원 문서라면 메뉴 상태와 깎인 범위를 한 장에 붙여 문의 수집에 쓴다. 증상 보고만 있을 때보다 지원자가 확인하는 단계가 줄었는지 본다.",
+          "urls": [
+            "https://bbs.kakaku.com/bbs/K0001357379/SortID=26595415/"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

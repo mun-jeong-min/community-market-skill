@@ -88,7 +88,147 @@
       "metrics": {
         "replies": 18
       },
-      "notes": "한국식 잡채의 음식 레퍼런스를 커뮤니티 집밥 맥락에 가져온 짧은 구조다."
+      "notes": "한국식 잡채의 음식 레퍼런스를 커뮤니티 집밥 맥락에 가져온 짧은 구조다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「韓式雜菜」. 본문의 주제를 제목에서 직접 명시한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=602&t=7314821"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "인사 없이 밑간과 식재료, 소스를 실제 한 끼 단위로 적어 바로 따라 할 수 있게 한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=602&t=7314821"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "계량표 → 재료 준비와 한 가지씩 조리 → 면과 재료 합치기 → 차게 또는 바로 먹을 때의 느낌으로 끝난다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=602&t=7314821"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 7개를 확인했다. 도입 2개, 중반 3개, 후반 2개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=602&t=7314821"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 2
+            },
+            {
+              "position": "중반",
+              "count": 3
+            },
+            {
+              "position": "후반",
+              "count": 2
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=602&t=7314821"
+          ]
+        },
+        "tone": {
+          "status": "not_visible",
+          "note": "본문의 말끝·자기 소개·감탄·독자 호출을 특정할 만큼 충분한 문장이 공개 화면에 남아 있지 않다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=602&t=7314821"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=602&t=7314821"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-10 16:16 (달력 표기 기준 화요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=602&t=7314821"
+          ],
+          "published_display": "2026-11-10 16:16",
+          "utc_offset": null,
+          "calendar_weekday": "화요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 8건 중 가장 낮은 표시 번호 #2 2026-11-10 17:34. 화면 시계 기준 발행 후 1시간 18분이다. 관측 저장된 공개 답글수 18개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 공감·감사다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. 초반은 식욕·맛의 반응, 간장을 더 넣고 싶은 조리 아이디어로 이어졌다. 첨부된 메뉴 사진으로 실제 맛을 검증할 수는 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=602&t=7314821"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-10 17:34",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 78
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-11 9:48",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 1052
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-11-11 11:27",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 1151
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-11-11 12:53",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 1237
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-11-12 0:52",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "공감·감사"
+              ],
+              "elapsed_display_minutes": 1956
+            },
+            {
+              "display_id": "#7",
+              "site_display_time": "2026-11-12 12:11",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 2635
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "가정식 앱이면 장보기와 양념 구분을 앞에 따로 표시한다. 두 재료 카드 방식에서 사용자가 첫 조리 단계까지 필요한 재료를 확보했는지 잰다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=602&t=7314821"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=602&t=7317836",
@@ -101,7 +241,131 @@
       "metrics": {
         "replies": 3
       },
-      "notes": "대만식 면의 현지 이름·로마자 식별을 제시한다. 메뉴 친숙도와 댓글의 민족음식 관심이 통제되지 않는다."
+      "notes": "대만식 면의 현지 이름·로마자 식별을 제시한다. 메뉴 친숙도와 댓글의 민족음식 관심이 통제되지 않는다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「摵仔麵（臺羅：tshi̍k-á-mī）切阿麵」. 괄호/구분 기호로 보충 조건을 덧붙인다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=602&t=7317836"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "혼자 먹는 점심과 시장에서 산 거위고기라는 실제 생활 제약을 먼저 적는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=602&t=7317836"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "현지 면 명칭과 로마자 → 시장 재료 → 국물을 붓기까지 짧은 조리 서술 → 사진은 작성자 회신에서 추가 제공.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=602&t=7317836"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 2개를 확인했다. 중반 1개, 후반 1개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=602&t=7317836"
+          ],
+          "image_markers": [
+            {
+              "position": "중반",
+              "count": 1
+            },
+            {
+              "position": "후반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=602&t=7317836"
+          ]
+        },
+        "tone": {
+          "status": "not_visible",
+          "note": "본문의 말끝·자기 소개·감탄·독자 호출을 특정할 만큼 충분한 문장이 공개 화면에 남아 있지 않다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=602&t=7317836"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=602&t=7317836"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-22 13:12 (달력 표기 기준 일요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=602&t=7317836"
+          ],
+          "published_display": "2026-11-22 13:12",
+          "utc_offset": null,
+          "calendar_weekday": "일요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 3건 중 가장 낮은 표시 번호 #2 2026-11-22 13:40. 화면 시계 기준 발행 후 28분이다. 관측 저장된 공개 답글수 3개.  같은 작성자 배지가 확인된 회신 3건을 열람했다. 확인한 회신에서 나타나는 주제는 외관·사진 인상·문제·반례 보고·대안·다음 행동 제안다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. #2의 OP가 음식 사진을 어떻게 담았는지 설명하고 식재료 보관을 보탰다. #3은 옛 면 조리 방식의 도구를 언급했고 #4의 OP는 한 그릇 사진으로 대화를 더했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=602&t=7317836"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-22 13:40",
+              "display_role": "글쓴이 표시 확인",
+              "themes": [
+                "외관·사진 인상",
+                "문제·반례 보고"
+              ],
+              "elapsed_display_minutes": 28
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-22 15:51",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "대안·다음 행동 제안"
+              ],
+              "elapsed_display_minutes": 159,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-11-22 17:52",
+                  "themes": []
+                }
+              ]
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-12-01 9:05",
+              "display_role": "글쓴이 표시 확인",
+              "themes": [],
+              "elapsed_display_minutes": 12713
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "레시피 도구면 표준 한국식 재료 목록 대신 대만 시장의 선택지와 같은 점심 메뉴 대체를 보여 준다. 지역 이름을 확인한 사용자 재현률을 비교한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=602&t=7317836"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

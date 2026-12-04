@@ -99,6 +99,84 @@
         "source": "https://discourse.nixos.org/t/81538.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Introduces BiebOS and turns “library” into a small joke by specifying a real library with books.",
+          "urls": [
+            "https://discourse.nixos.org/t/biebos-a-nixos-configuration-for-a-library-the-kind-with-books/81538"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "The volunteer group opens with its year of work, four deployed laptops, who uses them and concrete workshop context, then names the supported features.",
+          "urls": [
+            "https://discourse.nixos.org/t/biebos-a-nixos-configuration-for-a-library-the-kind-with-books/81538"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Current use precedes central config, users and ephemeral sessions; follow-up paragraphs set out the proposed 100-computer rollout, proof-of-concept mandate and volunteer roles.",
+          "urls": [
+            "https://discourse.nixos.org/t/biebos-a-nixos-configuration-for-a-library-the-kind-with-books/81538"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No screenshot or demo clip appears in the opener. Early bare text links to Codeberg and the volunteer group, followed by structured inventories.",
+          "urls": [
+            "https://discourse.nixos.org/t/biebos-a-nixos-configuration-for-a-library-the-kind-with-books/81538"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "The Codeberg repository and club link sit in the first paragraph. The ending solicits volunteers and questions, explicitly stating the absence of payment at this stage.",
+          "urls": [
+            "https://discourse.nixos.org/t/biebos-a-nixos-configuration-for-a-library-the-kind-with-books/81538"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Locally grounded and candid about stage, funding and collaborators; combines a playful clarification with exact fleet counts.",
+          "urls": [
+            "https://discourse.nixos.org/t/biebos-a-nixos-configuration-for-a-library-the-kind-with-books/81538"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “tad-lispy”. Separately displayed name “Tad Lispy”. First-person member of Better Tech Club and publicly says they contracted to develop the prototype.",
+          "urls": [
+            "https://discourse.nixos.org/t/biebos-a-nixos-configuration-for-a-library-the-kind-with-books/81538",
+            "https://discourse.nixos.org/t/biebos-a-nixos-configuration-for-a-library-the-kind-with-books/81538.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Monday 2026-11-30 08:56:06.993 UTC. The earliest visible reply was Monday 2026-11-30 09:17:25.33 UTC (21m 18s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://discourse.nixos.org/t/biebos-a-nixos-configuration-for-a-library-the-kind-with-books/81538",
+            "https://discourse.nixos.org/t/biebos-a-nixos-configuration-for-a-library-the-kind-with-books/81538.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "jfly first linked UC Berkeley’s NixOS fleet (#2). kiara then cited DAWO (#3). The author thanked both and named potential Sextant/DAWO follow-up (#4). Visible replies look like practitioner referrals.",
+          "urls": [
+            "https://discourse.nixos.org/t/biebos-a-nixos-configuration-for-a-library-the-kind-with-books/81538",
+            "https://discourse.nixos.org/t/biebos-a-nixos-configuration-for-a-library-the-kind-with-books/81538/2",
+            "https://discourse.nixos.org/t/biebos-a-nixos-configuration-for-a-library-the-kind-with-books/81538/3",
+            "https://discourse.nixos.org/t/biebos-a-nixos-configuration-for-a-library-the-kind-with-books/81538/4",
+            "https://discourse.nixos.org/t/biebos-a-nixos-configuration-for-a-library-the-kind-with-books/81538.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a civic-tool rollout, show a real pilot size and user task and list unmet accessibility or deployment work. For a calendar product, use this as a private template for a genuine public institution trial, after permission to identify it.",
+          "urls": [
+            "https://discourse.nixos.org/t/biebos-a-nixos-configuration-for-a-library-the-kind-with-books/81538"
+          ]
+        }
       }
     },
     {
@@ -124,6 +202,81 @@
         "source": "https://discourse.nixos.org/t/81563.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "The name plus “LaTeX builds with Tectonic and Nix” tells readers exactly which tools the wrapper connects.",
+          "urls": [
+            "https://discourse.nixos.org/t/tectonix-latex-builds-with-tectonic-and-nix/81563"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "First-person introduction says Tectonix combines a specific LaTeX compiler with Nix’s package management, followed by the repository.",
+          "urls": [
+            "https://discourse.nixos.org/t/tectonix-latex-builds-with-tectonic-and-nix/81563"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "A problem/solution sequence explains discovering TeX packages, fetching through nixpkgs and locking dependencies, then gives one try-it command and flags the project as early.",
+          "urls": [
+            "https://discourse.nixos.org/t/tectonix-latex-builds-with-tectonic-and-nix/81563"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "GitHub preview immediately follows the opener. A one-line Nix example appears near the close; there is no build output image or independently hosted interactive demo in the post.",
+          "urls": [
+            "https://discourse.nixos.org/t/tectonix-latex-builds-with-tectonic-and-nix/81563"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "The immediate repo link and “Try it out” command are actionable. The last sentence requests feedback from Nix users working with LaTeX.",
+          "urls": [
+            "https://discourse.nixos.org/t/tectonix-latex-builds-with-tectonic-and-nix/81563"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Direct and narrowly technical with explicit “early-stage” qualifier.",
+          "urls": [
+            "https://discourse.nixos.org/t/tectonix-latex-builds-with-tectonic-and-nix/81563"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “pineapplehunter”. Separately displayed name “Shogo Takata”. Separately displayed name and project-owning handle. The first line says the author built the tool.",
+          "urls": [
+            "https://discourse.nixos.org/t/tectonix-latex-builds-with-tectonic-and-nix/81563",
+            "https://discourse.nixos.org/t/tectonix-latex-builds-with-tectonic-and-nix/81563.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Tuesday 2026-12-01 05:57:23.712 UTC. No visible reply clock in the sampled public stream. The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://discourse.nixos.org/t/tectonix-latex-builds-with-tectonic-and-nix/81563",
+            "https://discourse.nixos.org/t/tectonix-latex-builds-with-tectonic-and-nix/81563.json"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "No accessible replies were visible in the public topic stream, so no inference about installation or user objections is available.",
+          "urls": [
+            "https://discourse.nixos.org/t/tectonix-latex-builds-with-tectonic-and-nix/81563",
+            "https://discourse.nixos.org/t/tectonix-latex-builds-with-tectonic-and-nix/81563.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a reproducible build utility, let readers run one real command against a tiny sanitized input. Compare the bare command with a version showing its expected single output and a rollback instruction.",
+          "urls": [
+            "https://discourse.nixos.org/t/tectonix-latex-builds-with-tectonic-and-nix/81563"
+          ]
+        }
       }
     }
   ],

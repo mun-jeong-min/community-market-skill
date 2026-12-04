@@ -88,7 +88,147 @@
       "metrics": {
         "replies": 17
       },
-      "notes": "2인의 섬 일주라는 여정과 먹고 자는 일을 함께 설명하는 체험형 글이다."
+      "notes": "2인의 섬 일주라는 여정과 먹고 자는 일을 함께 설명하는 체험형 글이다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「兩人開車出遊~吃好睡好的車泊環島」. 본문의 주제를 제목에서 직접 명시한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=641&t=7318159"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "여러 해 미뤄 온 여행을 두 사람이 마쳤으며 10일 중 대부분을 차에서 잤다고 밝힌다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=641&t=7318159"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "미뤄졌던 목적 → 타이베이 출발과 순환 경로 → 자연 풍경·우연한 대접 → 차량용 매트의 수면 경험과 추천.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=641&t=7318159"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 2개를 확인했다. 도입 1개, 후반 1개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=641&t=7318159"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 1
+            },
+            {
+              "position": "후반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=641&t=7318159"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=641&t=7318159"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=641&t=7318159"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-23 16:06 (달력 표기 기준 월요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=641&t=7318159"
+          ],
+          "published_display": "2026-11-23 16:06",
+          "utc_offset": null,
+          "calendar_weekday": "월요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 8건 중 가장 낮은 표시 번호 #2 2026-11-23 16:55. 화면 시계 기준 발행 후 49분이다. 관측 저장된 공개 답글수 17개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 문제·반례 보고·외관·사진 인상·개인 사용 조건의 사례·비교 조건과 결과다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. #2는 여러 날의 차내 수면, #3은 타이둥에서의 대접, #4는 여행 중 먹은 것에 반응했다. 제품이 아닌 이야기에 있었던 반응을 구분한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=641&t=7318159"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-23 16:55",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 49
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-23 19:41",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 215
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-11-23 21:12",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 306
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-11-24 3:24",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 678
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-11-24 10:20",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "외관·사진 인상",
+                "문제·반례 보고",
+                "개인 사용 조건의 사례"
+              ],
+              "elapsed_display_minutes": 1094
+            },
+            {
+              "display_id": "#7",
+              "site_display_time": "2026-11-24 16:04",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "비교 조건과 결과"
+              ],
+              "elapsed_display_minutes": 1438
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "여행 용품이면 10일 여행 중 첫 수면 실패와 바뀐 장비의 구체 증거를 빌린다. 타이완 장비 조건을 고정하고 이야기 훅과 수납/매트 수치 중심 안을 비교한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=641&t=7318159"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=641&t=7318786",
@@ -101,7 +241,86 @@
       "metrics": {
         "replies": 0
       },
-      "notes": "시간과 전력 제약을 전면에 두고 24시간 측정을 이야기한다. 시작 조건·장비·주차지의 일반화는 어렵다."
+      "notes": "시간과 전력 제약을 전면에 두고 24시간 측정을 이야기한다. 시작 조건·장비·주차지의 일반화는 어렵다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「包場五星級0元車泊點／不改電撐得住24小時？無明火煮食.工作.生活用電實測」. 질문형 어미로 독자 응답을 열어 둔다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=641&t=7318786"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "뜨거운 물과 자유롭게 주는 비용이라는 장소 특징을 먼저 밝히고, 차량 전기 개조 없이 생활한 하루를 테스트한다고 알린다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=641&t=7318786"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "조건 좋은 과거 차박지 → 2인과 반려견의 일상 → 무화기 조리·업무·전력 시험 → 어떤 가전을 가져갈지 댓글 질문.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=641&t=7318786"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 직접 첨부된 이미지 표식이나 외부 미디어 링크를 확인하지 못했다. 댓글과 사이트 프로필 이미지는 세지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=641&t=7318786"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "제목의 질문이 독자 응답을 여는 역할을 한다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=641&t=7318786"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=641&t=7318786"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자와 라틴 문자의 혼용 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=641&t=7318786"
+          ],
+          "display_style": "한자와 라틴 문자의 혼용 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-25 20:04 (달력 표기 기준 수요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=641&t=7318786"
+          ],
+          "published_display": "2026-11-25 20:04",
+          "utc_offset": null,
+          "calendar_weekday": "수요일"
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "게시판 공개 집계 답글 0건. 원문 화면에서 읽을 수 있는 번호 붙은 댓글이 확인되지 않았다. 별도 노출 또는 이후 답글은 이 화면으로 검증하지 못한다. 보드 답글이 0인 시점에 관측되어 끝의 선택 질문이 실제 참여를 일으켰는지 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=641&t=7318786"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "차박 전력 제품이라면 동일 서플라이에서 소비량 센서와 조건표를 직접 기록한다. 과업을 ‘24시간 유지’로 제한하고 독자가 충분한 용량을 예측하는지 테스트한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=641&t=7318786"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

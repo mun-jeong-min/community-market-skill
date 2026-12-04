@@ -82,7 +82,81 @@
         "stocks": 0,
         "comments": 0
       },
-      "notes": "기존에 쓰던 스크린샷 주석 앱의 향후 호환 문제를 계기로 대안을 만든 뒤 직접 찾을 조작과 코드·이미지를 보여준다."
+      "notes": "기존에 쓰던 스크린샷 주석 앱의 향후 호환 문제를 계기로 대안을 만든 뒤 직접 찾을 조작과 코드·이미지를 보여준다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "익숙한 이전 앱에 작별을 건넨 뒤 10일·Claude Code·AI 사용 가능을 제시한다.",
+          "urls": [
+            "https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "자주 쓰던 주석 앱의 향후 호환 문제가 내 작업을 막아서 대체품을 무료로 공개했다는 서사.",
+          "urls": [
+            "https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "대체 동기 → 조작과 기존 아쉬움 → 렌더러·문서·서명 선택 → CLI/MCP 예 → 설치와 다음 단계.",
+          "urls": [
+            "https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "제품 공식 링크 뒤 소개 시작 부분에 GIF로 조작을 보여주고 이후 구버전 비교 화면·실제 주석과 CLI 사례를 분산한다.",
+          "urls": [
+            "https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "도입부 공식 사이트와 GIF, 중간 구현 예 저장소, 말미에는 DMG·저장소·두 Homebrew 설치 경로를 묶는다.",
+          "urls": [
+            "https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "오래 쓰던 제품에 대한 애정과 스스로 만든 구현 선택을 기술체로 옮기는 일인칭.",
+          "urls": [
+            "https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "@sumihiro3와 Sumihiro Kagawa가 공개되며 본인이 해당 앱을 개발하고 무료 공개했다고 본문에서 밝힌다.",
+          "urls": [
+            "https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-11-24 (화요일) 08:39:11 JST. UTC 2026-11-23 23:39:11. 원문 표기 또는 게시 메타데이터 2026-11-24T08:39:11+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공식 API 관측 기록에서 댓글이 0건이며 공개 글에 발언 본문이 없었다. 최초 댓글, 답글 순서·작성자 응답 시각은 확인되지 않는다.",
+          "urls": [
+            "https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b",
+            "https://qiita.com/api/v2/items?page=1&per_page=35&query=tag%3ASwift+created%3A%3E%3D2026-11-19+created%3A%3C%3D2026-12-02"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "대체 생산성 도구를 알릴 때 사용자 작업을 하나 골라 GIF 첫 5초에서 재현한다. 비교 제품에 대한 확인된 제약과 실제 설치 경로를 분리해 문서화한다.",
+          "urls": [
+            "https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b"
+          ]
+        }
+      }
     },
     {
       "url": "https://qiita.com/hooosberg/items/8ff84d5a18465b4913b9",
@@ -96,7 +170,81 @@
         "stocks": 0,
         "comments": 0
       },
-      "notes": "녹화를 마친 뒤 기다리는 불편과 부족한 편집 도구를 이야기하고 ScreenCaptureKit 선택과 직접 만든 녹화기 화면으로 답한다."
+      "notes": "녹화를 마친 뒤 기다리는 불편과 부족한 편집 도구를 이야기하고 ScreenCaptureKit 선택과 직접 만든 녹화기 화면으로 답한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "4.1MB·Swift·대기 없음·ScreenCaptureKit을 넣어 설치 크기와 기술 제약을 앞에서 제안한다.",
+          "urls": [
+            "https://qiita.com/hooosberg/items/8ff84d5a18465b4913b9"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "표준 도구는 기능 부족, 통합 편집기는 무겁고 대기와 과금이 있다는 두 경험을 나누고 즉시 공유 목표를 설명한다.",
+          "urls": [
+            "https://qiita.com/hooosberg/items/8ff84d5a18465b4913b9"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "일의 마찰 → 접근과 제품 링크 → 대기 제거와 그리기·확대 → 커서·스텔스·절전 → OS와 무료/유료 범위.",
+          "urls": [
+            "https://qiita.com/hooosberg/items/8ff84d5a18465b4913b9"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "첫 제품 소개에 대표 화면 1장, 이어지는 기술별 소제목에 화면 3장을 두어 동작과 노출 여부를 보여 준다.",
+          "urls": [
+            "https://qiita.com/hooosberg/items/8ff84d5a18465b4913b9"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "초반 공식 제품 링크가 있다. 끝에 사이트 또는 댓글로 기능 개선 의견을 남겨 달라고 요청하고 무료·유료 범위를 먼저 공개한다.",
+          "urls": [
+            "https://qiita.com/hooosberg/items/8ff84d5a18465b4913b9"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "실제 일과에서 느낀 문제를 일인칭으로 말한 뒤 제품 수치와 제한 사항을 명시한다.",
+          "urls": [
+            "https://qiita.com/hooosberg/items/8ff84d5a18465b4913b9"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "@hooosberg라는 공개 핸들. 본인이 Mac 기록이 필요해 직접 만들어 사용한 사람임을 첫머리에서 밝힌다.",
+          "urls": [
+            "https://qiita.com/hooosberg/items/8ff84d5a18465b4913b9"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-11-22 (일요일) 21:15:46 JST. UTC 2026-11-22 12:15:46. 원문 표기 또는 게시 메타데이터 2026-11-22T21:15:46+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://qiita.com/hooosberg/items/8ff84d5a18465b4913b9"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공식 API 관측 기록에서 댓글이 0건이며 공개 글에 발언 본문이 없었다. 최초 댓글, 답글 순서·작성자 응답 시각은 확인되지 않는다.",
+          "urls": [
+            "https://qiita.com/hooosberg/items/8ff84d5a18465b4913b9",
+            "https://qiita.com/api/v2/items?page=1&per_page=35&query=tag%3ASwift+created%3A%3E%3D2026-11-19+created%3A%3C%3D2026-12-02"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "녹화 도구 글이면 멈춤에서 파일 공유까지 실제 과정을 같은 해상도에서 기록한다. 스크린샷 유무를 사전 테스트하고 체험 후 공유까지 걸린 시간을 본다.",
+          "urls": [
+            "https://qiita.com/hooosberg/items/8ff84d5a18465b4913b9"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

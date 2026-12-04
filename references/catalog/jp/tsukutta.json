@@ -86,7 +86,80 @@
         "views": 4,
         "downloads": 1
       },
-      "notes": "꿈을 입력하면 아이 그림일기 스타일의 결과를 돌려주는 무료 웹앱. 메인 카드의 4와 구조화 데이터 ViewAction 4, DownloadAction 1이 일치했다."
+      "notes": "꿈을 입력하면 아이 그림일기 스타일의 결과를 돌려주는 무료 웹앱. 메인 카드의 4와 구조화 데이터 ViewAction 4, DownloadAction 1이 일치했다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "夢와 絵日記 세 글자 조합으로 사용 결과를 이름에서 예고한다.",
+          "urls": [
+            "https://www.tsukutta.app/apps/aabbae0b-4c80-4ce0-9f61-5f17a5e45d34"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "상단 한 줄은 본 꿈을 쓰면 아이가 그린 그림일기처럼 변한다는 입력·결과를 같이 보여준다.",
+          "urls": [
+            "https://www.tsukutta.app/apps/aabbae0b-4c80-4ce0-9f61-5f17a5e45d34"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "제목·짧은 태그라인 → 생활 도구 분류와 주간 사용 표시 → 브라우저 실행 → 앱 설명과 피드백 탭 → 관련 도구와 하단 제작자 카드.",
+          "urls": [
+            "https://www.tsukutta.app/apps/aabbae0b-4c80-4ce0-9f61-5f17a5e45d34"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "앱 카드·상세 대표 이미지는 소재가 먼저 인지되게 한다. 공개 페이지에 영상 섹션은 확인되지 않았다.",
+          "urls": [
+            "https://www.tsukutta.app/apps/aabbae0b-4c80-4ce0-9f61-5f17a5e45d34"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "제목 아래 ブラウザで開く가 먼저 보이고 공개 댓글에는 로그인 요구가 있다. 메뉴의 X 공유 및 링크 복사는 재공유 버튼이다.",
+          "urls": [
+            "https://www.tsukutta.app/apps/aabbae0b-4c80-4ce0-9f61-5f17a5e45d34"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "꿈을 적기만 하면 된다는 낮은 부담의 설명으로 시작한다. 소재에서 보이는 세계관과 가능한 결과에 초점을 둔다.",
+          "urls": [
+            "https://www.tsukutta.app/apps/aabbae0b-4c80-4ce0-9f61-5f17a5e45d34"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "하단 제작자 표시는 4545nameless라는 숫자와 영문을 조합한 이름. 공개한 앱 수와 사용수가 카드에 있지만 개인 신원은 나타나지 않는다.",
+          "urls": [
+            "https://www.tsukutta.app/apps/aabbae0b-4c80-4ce0-9f61-5f17a5e45d34"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-04 (금요일) 09:07:20 JST. UTC 2026-12-04 00:07:20. 원문 표기 또는 게시 메타데이터 2026-12-04T00:07:20.532486+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://www.tsukutta.app/apps/aabbae0b-4c80-4ce0-9f61-5f17a5e45d34"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "공개 피드백 영역에 로그인 선택과 반응 세 가지는 보이지만 댓글 본문·합계·작성 시각은 렌더링에서 확인할 수 없다.",
+          "urls": [
+            "https://www.tsukutta.app/apps/aabbae0b-4c80-4ce0-9f61-5f17a5e45d34"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "일상 기록 도구라면 제품이 실제 생성한 예시와 입력 UI 중 무엇을 대표 이미지로 쓰는지 바꾼다. 링크의 첫 생성 성공과 저장을 같은 시간 창에서 확인한다.",
+          "urls": [
+            "https://www.tsukutta.app/apps/aabbae0b-4c80-4ce0-9f61-5f17a5e45d34"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.tsukutta.app/apps/f28add6b-4f8e-44aa-a381-0768103b957a",
@@ -98,7 +171,80 @@
       "metrics": {
         "views": 0
       },
-      "notes": "가족·친구가 추천한 책·영화·가게에 추천한 사람을 함께 기록하는 iOS 앱이다. 같은 목록의 새 앱 카드에 0이 표시됐다."
+      "notes": "가족·친구가 추천한 책·영화·가게에 추천한 사람을 함께 기록하는 iOS 앱이다. 같은 목록의 새 앱 카드에 0이 표시됐다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "すすめとメモ를 합친 짧은 제품명. 쓰임새 설명은 바로 아래 문장에 둔다.",
+          "urls": [
+            "https://www.tsukutta.app/apps/f28add6b-4f8e-44aa-a381-0768103b957a"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "첫 설명은 친구·가족이 추천한 책, 영화, 가게와 추천자를 함께 저장한다고 말한다.",
+          "urls": [
+            "https://www.tsukutta.app/apps/f28add6b-4f8e-44aa-a381-0768103b957a"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "한 줄 기능 소개와 생활 도구 분류 → iOS 실행 링크 → 설명·반응 → 연관 기록 앱과 하단 제작자 공개 목록.",
+          "urls": [
+            "https://www.tsukutta.app/apps/f28add6b-4f8e-44aa-a381-0768103b957a"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "앱 대표 카드 표시가 있고 아이콘과 본문을 구분한다. 공개 상세에서 별도 데모 영상을 확인하지 못했다.",
+          "urls": [
+            "https://www.tsukutta.app/apps/f28add6b-4f8e-44aa-a381-0768103b957a"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "상단 App Storeで開く로 이동하며 외부 브라우저 데모 버튼은 보이지 않는다. 피드백 로그인과 공유 메뉴가 분리된다.",
+          "urls": [
+            "https://www.tsukutta.app/apps/f28add6b-4f8e-44aa-a381-0768103b957a"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "작고 익숙한 관계와 자료를 짧은 일상 문장에 넣는다. 첫 소개에는 기능 과장이나 숫자 약속이 없다.",
+          "urls": [
+            "https://www.tsukutta.app/apps/f28add6b-4f8e-44aa-a381-0768103b957a"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "하단 동일 게시자의 라틴 문자 이름 Showgo Sakai가 표시되고 공개 작품 3건 카드가 보인다. 자기 직함·외부 소속은 거기서 확인되지 않는다.",
+          "urls": [
+            "https://www.tsukutta.app/apps/f28add6b-4f8e-44aa-a381-0768103b957a"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-04 (금요일) 10:57:57 JST. UTC 2026-12-04 01:57:57. 원문 표기 또는 게시 메타데이터 2026-12-04T01:57:57.654396+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://www.tsukutta.app/apps/f28add6b-4f8e-44aa-a381-0768103b957a"
+          ]
+        },
+        "comments": {
+          "status": "not_visible",
+          "note": "비로그인 스냅샷은 로그인 후 피드백 안내만 표시한다. 댓글 합계, 작성 시각, 작성자 답글 여부는 확인하지 못했다.",
+          "urls": [
+            "https://www.tsukutta.app/apps/f28add6b-4f8e-44aa-a381-0768103b957a"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "추천 기록 앱이면 가상의 친구가 추천한 책을 한 번 저장하는 테스트를 만든다. 데모 접근이 가능한지와 스토어 이동 후 첫 저장 완료를 따로 기록한다.",
+          "urls": [
+            "https://www.tsukutta.app/apps/f28add6b-4f8e-44aa-a381-0768103b957a"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

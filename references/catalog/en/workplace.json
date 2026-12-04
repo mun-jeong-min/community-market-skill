@@ -111,6 +111,86 @@
         "origin": "Stack Exchange official API 2.3",
         "body_features": [],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "A repeated job listing creates a concrete question and a two-way decision: apply again or not.",
+          "urls": [
+            "https://workplace.stackexchange.com/questions/203824/why-would-the-same-job-opening-be-reposted-a-few-weeks-later-should-i-apply-aga"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Job seeker describes low callback rate and saving two job descriptions, three weeks apart.",
+          "urls": [
+            "https://workplace.stackexchange.com/questions/203824/why-would-the-same-job-opening-be-reposted-a-few-weeks-later-should-i-apply-aga"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Starts on possible fake listings, gives the repeated-post example and distinguishes LinkedIn from the employer form before listing questions.",
+          "urls": [
+            "https://workplace.stackexchange.com/questions/203824/why-would-the-same-job-opening-be-reposted-a-few-weeks-later-should-i-apply-aga"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No job links, screenshots or employer dataset are attached. The saved copy and timing are reported in prose.",
+          "urls": [
+            "https://workplace.stackexchange.com/questions/203824/why-would-the-same-job-opening-be-reposted-a-few-weeks-later-should-i-apply-aga"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks about legitimate reposting reasons and whether to reuse or revise an application.",
+          "urls": [
+            "https://workplace.stackexchange.com/questions/203824/why-would-the-same-job-opening-be-reposted-a-few-weeks-later-should-i-apply-aga"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Frustration combined with an attempt at evidence; “fake” is framed as suspicion.",
+          "urls": [
+            "https://workplace.stackexchange.com/questions/203824/why-would-the-same-job-opening-be-reposted-a-few-weeks-later-should-i-apply-aga"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “PoliteShark”. Readable pseudonymous display, self-disclosed applicant role.",
+          "urls": [
+            "https://workplace.stackexchange.com/questions/203824/why-would-the-same-job-opening-be-reposted-a-few-weeks-later-should-i-apply-aga",
+            "https://api.stackexchange.com/2.3/questions/203824?site=workplace&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Sunday 2026-10-25 21:42:03 UTC. Earliest accessible answer at Monday 2026-10-26 11:53:20 UTC (14h 11m 17s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://workplace.stackexchange.com/questions/203824/why-would-the-same-job-opening-be-reposted-a-few-weeks-later-should-i-apply-aga",
+            "https://api.stackexchange.com/2.3/questions/203824?site=workplace&filter=withbody",
+            "https://workplace.stackexchange.com/questions/203824/why-would-the-same-job-opening-be-reposted-a-few-weeks-later-should-i-apply-aga#203827"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "mhoran_psprep first described routine recurring recruitment (#203827); Anketam then proposed other motives (#203828). A moderator-style related-question prompt came later (#670815), and OP followed up about repeat applications and sources of quick rejection (#670835/#670836).",
+          "urls": [
+            "https://workplace.stackexchange.com/questions/203824/why-would-the-same-job-opening-be-reposted-a-few-weeks-later-should-i-apply-aga",
+            "https://workplace.stackexchange.com/questions/203824/why-would-the-same-job-opening-be-reposted-a-few-weeks-later-should-i-apply-aga#203827",
+            "https://workplace.stackexchange.com/questions/203824/why-would-the-same-job-opening-be-reposted-a-few-weeks-later-should-i-apply-aga#203828",
+            "https://workplace.stackexchange.com/posts/comments/670815",
+            "https://workplace.stackexchange.com/posts/comments/670835",
+            "https://workplace.stackexchange.com/posts/comments/670836"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a job tracker, show how a genuine posting date and original employer URL can be compared. Ask whether a repeat is useful context before labelling it suspicious.",
+          "urls": [
+            "https://workplace.stackexchange.com/questions/203824/why-would-the-same-job-opening-be-reposted-a-few-weeks-later-should-i-apply-aga"
+          ]
+        }
       }
     },
     {
@@ -135,6 +215,85 @@
         "origin": "Stack Exchange official API 2.3",
         "body_features": [],
         "has_accepted_answer": false
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Names simultaneous same-company applications, with the dilemma clear without employer details.",
+          "urls": [
+            "https://workplace.stackexchange.com/questions/203852/apply-for-another-position-at-same-company-while-in-hiring-process"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Describes existing interview stages and a new role that better fits their goals.",
+          "urls": [
+            "https://workplace.stackexchange.com/questions/203852/apply-for-another-position-at-same-company-while-in-hiring-process"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Explains both roles and desired options, proposes a recruiter note, then gives profession details below a divider.",
+          "urls": [
+            "https://workplace.stackexchange.com/questions/203852/apply-for-another-position-at-same-company-while-in-hiring-process"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "No résumé, company links or screenshot. A hypothetical note is supplied as inline text.",
+          "urls": [
+            "https://workplace.stackexchange.com/questions/203852/apply-for-another-position-at-same-company-while-in-hiring-process"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Asks how to approach the recruiter while preserving consideration, with a sample note for critique.",
+          "urls": [
+            "https://workplace.stackexchange.com/questions/203852/apply-for-another-position-at-same-company-while-in-hiring-process"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Pragmatic and cautious, disclosing tradeoffs rather than demanding an answer.",
+          "urls": [
+            "https://workplace.stackexchange.com/questions/203852/apply-for-another-position-at-same-company-while-in-hiring-process"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public display name “LLLM”. Four-letter public handle; says they are a software developer looking for a role with more people skills.",
+          "urls": [
+            "https://workplace.stackexchange.com/questions/203852/apply-for-another-position-at-same-company-while-in-hiring-process",
+            "https://api.stackexchange.com/2.3/questions/203852?site=workplace&filter=withbody"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Thursday 2026-11-05 07:01:35 UTC. Earliest accessible answer at Thursday 2026-11-05 11:28:02 UTC (4h 26m 27s later). The day and clock are UTC; author-local and audience-local times are unverified.",
+          "urls": [
+            "https://workplace.stackexchange.com/questions/203852/apply-for-another-position-at-same-company-while-in-hiring-process",
+            "https://api.stackexchange.com/2.3/questions/203852?site=workplace&filter=withbody",
+            "https://workplace.stackexchange.com/questions/203852/apply-for-another-position-at-same-company-while-in-hiring-process#203853"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "Joe Strazzere first recommended picking one and spoke from hiring experience (#203853). OP clarified why they did not want to shut a door (#670878); mhoran_psprep then offered process-dependent advice (#203854).",
+          "urls": [
+            "https://workplace.stackexchange.com/questions/203852/apply-for-another-position-at-same-company-while-in-hiring-process",
+            "https://workplace.stackexchange.com/questions/203852/apply-for-another-position-at-same-company-while-in-hiring-process#203853",
+            "https://workplace.stackexchange.com/posts/comments/670878",
+            "https://workplace.stackexchange.com/questions/203852/apply-for-another-position-at-same-company-while-in-hiring-process#203854",
+            "https://workplace.stackexchange.com/posts/comments/670883"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For an interview scheduler, test whether two roles for one employer can stay linked while distinct timeline and contact details remain clear. Use a mock company and role names.",
+          "urls": [
+            "https://workplace.stackexchange.com/questions/203852/apply-for-another-position-at-same-company-while-in-hiring-process"
+          ]
+        }
       }
     }
   ],

@@ -87,7 +87,152 @@
       "metrics": {
         "replies": 38
       },
-      "notes": "게임 용도에서 구성 변경 기준을 묻고 독자가 실제 부품 추천으로 답할 여지가 있다."
+      "notes": "게임 용도에서 구성 변경 기준을 묻고 독자가 실제 부품 추천으로 답할 여지가 있다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「遊戲電腦請益」. 본문의 주제를 제목에서 직접 명시한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=174&t=7314809"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "행사 카드 혜택과 고장 나기 쉬워진 오래된 PC를 교체 계기로 제시한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=174&t=7314809"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "교체할 시점 → 게임 PC의 현재 견적과 부품별 구성 → 바꿀 곳이 있는지 자유롭게 검토.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=174&t=7314809"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 직접 첨부된 이미지 표식이나 외부 미디어 링크를 확인하지 못했다. 댓글과 사이트 프로필 이미지는 세지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=174&t=7314809"
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=174&t=7314809"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=174&t=7314809"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자·숫자 조합 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=174&t=7314809"
+          ],
+          "display_style": "라틴 문자·숫자 조합 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-10 15:18 (달력 표기 기준 화요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=174&t=7314809"
+          ],
+          "published_display": "2026-11-10 15:18",
+          "utc_offset": null,
+          "calendar_weekday": "화요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 8건 중 가장 낮은 표시 번호 #2 2026-11-10 15:54. 화면 시계 기준 발행 후 36분이다. 관측 저장된 공개 답글수 38개.  같은 작성자 배지가 확인된 회신 2건을 열람했다. 확인한 회신에서 나타나는 주제는 가격·비용·문제·반례 보고·대안·다음 행동 제안·추가 설명 질문다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. #2는 M.2 슬롯 수, #3은 보드와 메모리 부품, #4는 SSD 캐시의 절충을 집었다. 구성표가 있어 후보를 구체적으로 짚을 수 있었다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=174&t=7314809"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-10 15:54",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "문제·반례 보고"
+              ],
+              "elapsed_display_minutes": 36
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-10 16:00",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 42
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-11-10 16:39",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "가격·비용"
+              ],
+              "elapsed_display_minutes": 81
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-11-10 17:14",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 116
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-11-10 18:16",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "문제·반례 보고",
+                "비교 조건과 결과"
+              ],
+              "elapsed_display_minutes": 178
+            },
+            {
+              "display_id": "#7",
+              "site_display_time": "2026-11-10 18:52",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "가격·비용",
+                "도구·링크·버전"
+              ],
+              "elapsed_display_minutes": 214
+            },
+            {
+              "display_id": "#8",
+              "site_display_time": "2026-11-10 19:27",
+              "display_role": "글쓴이 표시 확인",
+              "themes": [
+                "가격·비용",
+                "대안·다음 행동 제안"
+              ],
+              "elapsed_display_minutes": 249
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "견적 제품이면 댓글에 한 부품 변경을 요청하기 좋은 케이스를 골라 사양표와 예산 상한을 함께 제시한다. 호환 안 되는 기본안의 감지율을 테스트한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=174&t=7314809"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=174&t=7315973",
@@ -100,7 +245,176 @@
       "metrics": {
         "replies": 24
       },
-      "notes": "대만 현지 견적 출처가 제목에 분명하다. 예산·게임·부품 조건은 글 안에서 읽어야 한다."
+      "notes": "대만 현지 견적 출처가 제목에 분명하다. 예산·게임·부품 조건은 글 안에서 읽어야 한다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「求原價屋菜單」. 본문의 주제를 제목에서 직접 명시한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=174&t=7315973"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "대만 PC 부품 판매점 기준의 구매 가격과 그래픽 카드·운영체제·게임·동영상 요구를 짧게 나열한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=174&t=7315973"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "예산 상·하한 → 고정 부품과 OS → 실제 게임 및 영상 용도 → 회원의 구체 견적을 요청.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=174&t=7315973"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 직접 첨부된 이미지 표식이나 외부 미디어 링크를 확인하지 못했다. 댓글과 사이트 프로필 이미지는 세지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=174&t=7315973"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 질문·의견을 요청하는 문구가 도입에 보인다. 본문에서 직접 노출된 외부 URL은 확인되지 않았다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=174&t=7315973"
+          ],
+          "text_request_positions": [
+            "도입"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체, 정중한 부탁 또는 감사다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=174&t=7315973"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자·숫자 조합 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=174&t=7315973"
+          ],
+          "display_style": "라틴 문자·숫자 조합 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-15 12:30 (달력 표기 기준 일요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=174&t=7315973"
+          ],
+          "published_display": "2026-11-15 12:30",
+          "utc_offset": null,
+          "calendar_weekday": "일요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 7건 중 가장 낮은 표시 번호 #2 2026-11-15 14:31. 화면 시계 기준 발행 후 2시간 1분이다. 관측 저장된 공개 답글수 24개.  같은 작성자 배지가 확인된 회신 4건을 열람했다. 확인한 회신에서 나타나는 주제는 가격·비용·추가 설명 질문·문제·반례 보고·대안·다음 행동 제안다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. #2는 시스템 번들 그림, #3은 예산을 올려 RAM을 늘린 조합 이미지, #4는 다른 부품표를 제공했다. 회신에 외부 판매점 견적이 있어도 원문 제품 후원 근거는 아니다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=174&t=7315973"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-15 14:31",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "가격·비용"
+              ],
+              "elapsed_display_minutes": 121,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-11-15 15:10",
+                  "themes": [
+                    "공감·감사"
+                  ]
+                }
+              ]
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-15 17:01",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "대안·다음 행동 제안"
+              ],
+              "elapsed_display_minutes": 271,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-11-15 19:20",
+                  "themes": [
+                    "공감·감사"
+                  ]
+                }
+              ]
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-11-15 18:23",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 353,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-11-15 19:21",
+                  "themes": [
+                    "공감·감사"
+                  ]
+                }
+              ]
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-11-15 18:40",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "가격·비용",
+                "추가 설명 질문"
+              ],
+              "elapsed_display_minutes": 370,
+              "visible_author_followups": [
+                {
+                  "site_display_time": "2026-11-15 19:21",
+                  "themes": [
+                    "공감·감사"
+                  ]
+                }
+              ]
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-11-16 19:27",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 1857
+            },
+            {
+              "display_id": "#7",
+              "site_display_time": "2026-11-16 23:14",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "가격·비용",
+                "문제·반례 보고"
+              ],
+              "elapsed_display_minutes": 2084
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "견적 도구면 서로 다른 조합의 예산 초과와 부품 교체 이유를 한눈에 표시한다. 같은 게임·해상도를 쓰고 선택자에게 한 가지 스펙 트레이드오프를 묻는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=174&t=7315973"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

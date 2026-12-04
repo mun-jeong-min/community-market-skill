@@ -85,7 +85,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "설계를 해도 구현에 시간이 들어 제한되던 개인 작업을 제시한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580883"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "개발자라고 밝힌 뒤 AI가 오히려 전성기를 만들었다고 주장한다. 원문 분류는 일반.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580883"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "설계를 해도 구현에 시간이 들어 제한되던 개인 작업을 제시한다. 설계에서 구현까지 개인 작업 과정이 바뀌었다는 주장으로 동일 직군의 의견을 불러 들였다. 구현 시간과 판단 능력에서 사람별 차이가 크다는 견해로 마친다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580883"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580883"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "구현 시간과 판단 능력에서 사람별 차이가 크다는 견해로 마친다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580883"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "현업 자기 소개와 생산성·ASI 어휘를 쓴 반말.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580883"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임 및 익명 게시 표시이 보이며 문자·숫자 또는 기호가 섞인 표시다. 제목에서 개발자라고 자칭한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580883"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-04 금요일 11:41:34 KST. 공개 원문의 게시 시각이다. 독자의 시간대와 노출 시점은 별개다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580883"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 19건, 모바일 원문 총수 19, 읽을 수 있었던 댓글과 답글 19건. 시간상 첫 확인 독자 반응(12월 04일 11:41 KST, 게시와 같은 분)은 DC콘 반응 뒤 개발 과도기에 수익을 확보하라는 답변.시간상 첫 확인 작성자 반응(12월 04일 11:44 KST, 게시 약 3분 뒤)은 같은 분 DC콘 뒤에 변화기를 대비해 자금을 모으겠다는 후속 답변. 공개 분 단위 시각이며 화면에서 14건이 들여쓰기 답글이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580883",
+            "https://m.dcinside.com/board/thesingularity/1580883"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "개발 생산성 앱은 실제 구현 단계와 사람이 판단한 구간의 차이를 기록한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580883"
+          ]
+        }
+      }
     },
     {
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580887",
@@ -105,7 +178,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "본문에서 가상의 숨 쉴 수 있는 매체로 과장된 주장을 이어 간다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580887"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "AI가 산소를 대체해야 한다는 과장된 AGI 기준을 제목에 쓴다. 원문 분류는 일반.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580887"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "본문에서 가상의 숨 쉴 수 있는 매체로 과장된 주장을 이어 간다. AGI를 공기 대체와 연결한 한 문장 의견이다. 비교는 동일 분류·시각의 댓글 후보 수준이다. 실제 제품 행동 요청은 텍스트에서 확인되지 않는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580887"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580887"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "실제 제품 행동 요청은 텍스트에서 확인되지 않는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580887"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "ㄹㅇ 같은 축약을 쓰는 짧은 가정형.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580887"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임 및 멤버 아이콘이 보이며 문자·숫자 또는 기호가 섞인 표시다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580887"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-04 금요일 11:48:29 KST. 공개 원문의 게시 시각이다. 독자의 시간대와 노출 시점은 별개다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580887"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 3건, 모바일 원문 총수 3, 읽을 수 있었던 댓글과 답글 3건. 시간상 첫 확인 독자 반응(12월 04일 11:48 KST, 게시와 같은 분)은 Gemini와 산소를 결합한 농담.시간상 첫 확인 작성자 반응(12월 04일 11:49 KST, 게시 약 1분 뒤)은 숨소리처럼 표현하며 농담을 이어 감. 공개 분 단위 시각이며 화면에서 1건이 들여쓰기 답글이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580887",
+            "https://m.dcinside.com/board/thesingularity/1580887"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "AI 제품의 기술 검증에는 단문 밈의 호감과 실사용 지표를 구분한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580887"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

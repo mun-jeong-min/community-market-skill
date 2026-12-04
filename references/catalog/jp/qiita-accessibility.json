@@ -82,7 +82,81 @@
         "stocks": 1,
         "comments": 0
       },
-      "notes": "CSS를 끄면 의미 구조를 살피기 쉬운 이유를 기준과 연결하고 Firefox·Safari의 기본 기능과 Chrome·Edge의 확장을 나눠 설명한다."
+      "notes": "CSS를 끄면 의미 구조를 살피기 쉬운 이유를 기준과 연결하고 Firefox·Safari의 기본 기능과 Chrome·Edge의 확장을 나눠 설명한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "브라우저에서 CSS를 끄는 한 작업을 검색 가능한 말로 적는다.",
+          "urls": [
+            "https://qiita.com/chuff_chuff/items/61b02cb3bb02d9660f99"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "CSS를 끄면 무슨 접근성 검사를 할 수 있는지와 WCAG 구조·순서 조건을 먼저 연결한다.",
+          "urls": [
+            "https://qiita.com/chuff_chuff/items/61b02cb3bb02d9660f99"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "WCAG 근거 → Firefox·Safari의 기본 설정 → Chrome·Edge 웹 확장 → 브라우저별 동작 차이와 아직 확인 못한 범위.",
+          "urls": [
+            "https://qiita.com/chuff_chuff/items/61b02cb3bb02d9660f99"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "첫 조작 단계부터 브라우저 메뉴와 변경된 페이지를 담은 캡처 5장. 해당 브라우저 설명 옆에 분산한다.",
+          "urls": [
+            "https://qiita.com/chuff_chuff/items/61b02cb3bb02d9660f99"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "첫 문장 안에 WCAG 설명 링크. 중간에 Apple 도움말과 확장 프로그램 다운로드를 해당 브라우저 맥락에 둔다. 마지막에 상품 유도는 없다.",
+          "urls": [
+            "https://qiita.com/chuff_chuff/items/61b02cb3bb02d9660f99"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "버전과 달라질 수 있는 구현을 정중하고 제한적으로 설명한다.",
+          "urls": [
+            "https://qiita.com/chuff_chuff/items/61b02cb3bb02d9660f99"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "@chuff_chuff와 山崎를 같이 표시하고 접근성 Advent Calendar Day 1에 참여한다. 서비스 판매 역할은 본문에 나타나지 않는다.",
+          "urls": [
+            "https://qiita.com/chuff_chuff/items/61b02cb3bb02d9660f99"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-11-30 (월요일) 22:46:01 JST. UTC 2026-11-30 13:46:01. 원문 표기 또는 게시 메타데이터 2026-11-30T22:46:01+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://qiita.com/chuff_chuff/items/61b02cb3bb02d9660f99"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공식 API 관측 기록에서 댓글이 0건이며 공개 글에 발언 본문이 없었다. 최초 댓글, 답글 순서·작성자 응답 시각은 확인되지 않는다.",
+          "urls": [
+            "https://qiita.com/chuff_chuff/items/61b02cb3bb02d9660f99",
+            "https://qiita.com/api/v2/items?page=1&per_page=35&query=tag%3A%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B7%E3%83%93%E3%83%AA%E3%83%86%E3%82%A3+created%3A%3E%3D2026-11-19+created%3A%3C%3D2026-12-02"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "브라우저 검사 제품이면 첫 해결 단계 바로 뒤에 접근성 모드의 결과 한 장을 넣는다. 독자가 CSS 비활성화 버튼을 찾고 구조 순서를 확인할 수 있는지 비교한다.",
+          "urls": [
+            "https://qiita.com/chuff_chuff/items/61b02cb3bb02d9660f99"
+          ]
+        }
+      }
     },
     {
       "url": "https://qiita.com/palafonda67/items/89612d4d289aaeb39a19",
@@ -96,7 +170,81 @@
         "stocks": 0,
         "comments": 0
       },
-      "notes": "디자인 토큰을 CSS와 Tailwind에 적용할 때 대비를 자동 검사하고 대체색을 찾는 Node.js 스크립트다."
+      "notes": "디자인 토큰을 CSS와 Tailwind에 적용할 때 대비를 자동 검사하고 대체색을 찾는 Node.js 스크립트다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "입력 JSON에서 CSS·Tailwind 설정을 만들고 대비까지 검사한다는 범위를 제목에 모두 적는다.",
+          "urls": [
+            "https://qiita.com/palafonda67/items/89612d4d289aaeb39a19"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "색상 값이 정리돼도 색의 조합이 읽히지는 않는다는 설계 함정에서 출발한다.",
+          "urls": [
+            "https://qiita.com/palafonda67/items/89612d4d289aaeb39a19"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "환경·WCAG 기준 → 입력 JSON → Node.js 스크립트 → 예상 결과 → 오해하기 쉬운 점 → 참고와 사용 데모의 제작 관계.",
+          "urls": [
+            "https://qiita.com/palafonda67/items/89612d4d289aaeb39a19"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "인라인 이미지 없이 초기 입력과 가운데 코드 블록, 후반 실행 출력으로 차이를 보여 준다.",
+          "urls": [
+            "https://qiita.com/palafonda67/items/89612d4d289aaeb39a19"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "결과 설명 뒤 참고 목록에 WCAG와 Tailwind. 맨 마지막에 친구와 만든 무료 Site in One 예제 링크와 일부 유료라는 조건을 붙인다.",
+          "urls": [
+            "https://qiita.com/palafonda67/items/89612d4d289aaeb39a19"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "기술 명사와 짧은 질문을 써서 실제 실행을 돕고 AI 도움 및 코드 검증을 끝에서 공개한다.",
+          "urls": [
+            "https://qiita.com/palafonda67/items/89612d4d289aaeb39a19"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "@palafonda67 단독 표시. 본문 맨 끝에 예제 서비스의 공동 제작자임을 밝힌다.",
+          "urls": [
+            "https://qiita.com/palafonda67/items/89612d4d289aaeb39a19"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-11-29 (일요일) 11:39:32 JST. UTC 2026-11-29 02:39:32. 원문 표기 또는 게시 메타데이터 2026-11-29T11:39:32+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://qiita.com/palafonda67/items/89612d4d289aaeb39a19"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공식 API 관측 기록에서 댓글이 0건이며 공개 글에 발언 본문이 없었다. 최초 댓글, 답글 순서·작성자 응답 시각은 확인되지 않는다.",
+          "urls": [
+            "https://qiita.com/palafonda67/items/89612d4d289aaeb39a19",
+            "https://qiita.com/api/v2/items?page=1&per_page=35&query=tag%3A%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B7%E3%83%93%E3%83%AA%E3%83%86%E3%82%A3+created%3A%3E%3D2026-11-19+created%3A%3C%3D2026-12-02"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "디자인 토큰 도구 글에는 같은 입력의 대비 실패와 교체 뒤 값을 텍스트 로그 또는 화면 한 장으로 바꿔 비교한다. WCAG 검사에서 불일치 요소를 고르는 정확도를 본다.",
+          "urls": [
+            "https://qiita.com/palafonda67/items/89612d4d289aaeb39a19"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

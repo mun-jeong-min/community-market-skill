@@ -6,6 +6,7 @@
 python3 scripts/community_market.py init community-campaigns/loomly-cut examples/brief.json
 python3 scripts/community_market.py list --region en --term productivity --term launch --limit 5
 python3 scripts/community_market.py compare en-product-hunt
+python3 scripts/community_market.py review-post kr-okky-feedback examples/okky-post-strategy.json
 python3 scripts/community_market.py capabilities en-show-hn
 python3 scripts/community_market.py preview examples/product-hunt-plan.json examples/product-hunt-connection.json
 ```
@@ -22,6 +23,8 @@ python3 scripts/community_market.py preview examples/product-hunt-plan.json exam
 Show HN에서도 211점·댓글 82건과 23점·댓글 0건의 데모 소개를 확인했다. 사용자에게 직접 체험할 수 있는 제품이 필요하고 AI 작성·편집 및 자동 게시 금지 규칙이 있어 내부 레퍼런스로만 쓴다. [상위 사례](https://news.ycombinator.com/item?id=50690132) · [보통 사례](https://news.ycombinator.com/item?id=50704833) · [HN 규칙](https://news.ycombinator.com/newsguidelines.html)
 
 ## 게시 문구 사전 실험
+
+[OKKY 게시 전략 JSON](okky-post-strategy.json)은 상위·보통 원문에서 배운 점을 제목, 본문, 소재, CTA, 말투, 닉네임과 관계 표시, 시간, 답변 운영, 제품 가설에 연결한다. `review-post`로 선택별 근거와 함께 볼 수 있다.
 
 첫 문장만 공유 직전 상황 A와 작업 순서 B로 바꾼다. 제품 설명, 출시명, 자료, 질문은 유지한다.
 

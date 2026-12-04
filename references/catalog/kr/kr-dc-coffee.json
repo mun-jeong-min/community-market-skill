@@ -85,7 +85,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "100g 3만~4만원 구간이라는 단위를 먼저 준다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795346"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "개인 기준을 앞세워 커피의 가성비를 논한다. 원문 분류는 잡담.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795346"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "100g 3만~4만원 구간이라는 단위를 먼저 준다. 100g당 구체적인 가격 구간을 제시해 다른 사람도 자신의 기준을 답할 수 있게 했다. 가격대 바깥의 아쉬움을 말하고 맛·비용의 판단을 독자에게 열어 둔다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795346"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 1개.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795346"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "가격대 바깥의 아쉬움을 말하고 맛·비용의 판단을 독자에게 열어 둔다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795346"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "짧은 반말과 실제 구매 판단 위주다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795346"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임 및 고정닉 아이콘이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795346"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-04 금요일 11:47:45 KST. 공개 원문의 게시 시각이다. 독자의 시간대와 노출 시점은 별개다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795346"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 31건, 모바일 원문 총수 32, 읽을 수 있었던 댓글과 답글 32건. 시간상 첫 확인 독자 반응(12월 04일 11:48 KST, 게시 약 1분 뒤)은 해당 가격대가 가끔 먹는 특식 원두라고 응답.시간상 첫 확인 작성자 반응(12월 04일 11:51 KST, 게시 약 4분 뒤)은 비싼 전용 라인보다 이 구간이 부담이 적다고 설명. 공개 분 단위 시각이며 화면에서 20건이 들여쓰기 답글이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795346",
+            "https://m.dcinside.com/board/coffee/795346"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "가격 추천 제품은 100g 환산 가격과 장단점을 우선 제시한다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795346"
+          ]
+        }
+      }
     },
     {
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795344",
@@ -105,7 +178,80 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "not_present",
+          "note": "공개 본문에서 설명 문장은 확인되지 않는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795344"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "등록을 시험한 금지어 처리에 의문을 표한다. 원문 분류는 잡담.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795344"
+          ]
+        },
+        "body_structure": {
+          "status": "not_visible",
+          "note": "공개 본문에서 설명 문장은 확인되지 않는다. 본문은 이미지 중심의 게시판 기능 관련 잡담으로 소비 주제와 다르다. 글 제목이 시스템 동작에 대한 질문이다. 별도 요청은 확인되지 않았다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795344"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 이미지 1개.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795344"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "글 제목이 시스템 동작에 대한 질문이다. 별도 요청은 확인되지 않았다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795344"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "제목은 반말, 짧은 의문과 감탄으로 구성된다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795344"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임 및 고정닉 아이콘이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795344"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-12-04 금요일 11:46:18 KST. 공개 원문의 게시 시각이다. 독자의 시간대와 노출 시점은 별개다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795344"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 4건, 모바일 원문 총수 4, 읽을 수 있었던 댓글과 답글 4건. 시간상 첫 확인 독자 반응(12월 04일 11:56 KST, 게시 약 10분 뒤)은 금지어를 넣으면 글 자체를 쓰지 못할 것이라는 답.시간상 첫 확인 작성자 반응(12월 04일 11:56 KST, 게시 약 10분 뒤)은 짧게 수용 표현. 공개 분 단위 시각이며 화면에서 2건이 들여쓰기 답글이다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795344",
+            "https://m.dcinside.com/board/coffee/795344"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "커피 제품 실험에서는 운영 이슈를 커피 소비자 수요로 집계하지 않는다.",
+          "urls": [
+            "https://gall.dcinside.com/mgallery/board/view/?id=coffee&no=795344"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

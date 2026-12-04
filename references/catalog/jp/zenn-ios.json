@@ -82,7 +82,80 @@
       "group": "high",
       "format": "기술 구현·경험 기사",
       "observed_on": "2026-12-04",
-      "notes": "폴더블 안쪽 화면에서 QR 카메라가 90도 회전하는 증상을 보여 주고 센서와 화면 좌표 차이, 수정 코드, 최소 재현 프로젝트를 설명한다."
+      "notes": "폴더블 안쪽 화면에서 QR 카메라가 90도 회전하는 증상을 보여 주고 센서와 화면 좌표 차이, 수정 코드, 최소 재현 프로젝트를 설명한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "실기기 이름·내부 화면·90도라는 고장 위치와 정량 증상·수정 의도를 함께 적는다.",
+          "urls": [
+            "https://zenn.dev/genda_jp/articles/0a5edde8099f98"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "팀 달력과 OS·Xcode 버전을 표시하고 TL;DR에서 증상의 조건, 가설, 수정 인터페이스와 저장소를 즉시 요약한다.",
+          "urls": [
+            "https://zenn.dev/genda_jp/articles/0a5edde8099f98"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "QR 카메라 실제 증상 → 최소 Swift로 재현 → 물리 센서 좌표 설명 → 변경 → Flutter 라이브러리/상류 수정 → 확인 환경.",
+          "urls": [
+            "https://zenn.dev/genda_jp/articles/0a5edde8099f98"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "첫 장애 재현 섹션의 실제 가로 캡처, 중간 좌표 도식, 수정 뒤 동일 장면 캡처 3장. 저장소 카드는 재현 준비 문단에서 먼저 등장한다.",
+          "urls": [
+            "https://zenn.dev/genda_jp/articles/0a5edde8099f98"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "처음 요약 뒤 최소 재현 GitHub, 중후반 Apple 자료와 라이브러리 이슈·PR. 결론 링크 대신 같은 장비에서 회전 여부를 확인해보라 한다.",
+          "urls": [
+            "https://zenn.dev/genda_jp/articles/0a5edde8099f98"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "요약은 단호하지만 센서 가설과 실제 재현을 구분하는 기술체.",
+          "urls": [
+            "https://zenn.dev/genda_jp/articles/0a5edde8099f98"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "WorldDownTown 공개 영문 표기, 앱 개발자 역할이 표시되고 GENDA Publication의 Advent Calendar 글이다.",
+          "urls": [
+            "https://zenn.dev/genda_jp/articles/0a5edde8099f98"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-01 (화요일) 09:00:18 JST. UTC 2026-12-01 00:00:18. 원문 표기 또는 게시 메타데이터 2026-12-01T09:00:18.114000+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://zenn.dev/genda_jp/articles/0a5edde8099f98"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공개 Discussion과 함께 내려온 댓글 목록 및 댓글 수가 0이다. 첫 발언 시각, 답글·작성자 응답은 없었다.",
+          "urls": [
+            "https://zenn.dev/genda_jp/articles/0a5edde8099f98"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "SDK 설치 글에서 어려운 실기기 시험을 첫 줄 요약과 전후 사진으로 보여준다. 재현 앱을 같은 기기 방향에서 실행했는지 확인한다.",
+          "urls": [
+            "https://zenn.dev/genda_jp/articles/0a5edde8099f98"
+          ]
+        }
+      }
     },
     {
       "url": "https://zenn.dev/prevent/articles/ac8f3464a4e97c",
@@ -96,7 +169,80 @@
       "group": "ordinary",
       "format": "기술 구현·경험 기사",
       "observed_on": "2026-12-04",
-      "notes": "새 HealthKit 조회 허용 범위 때문에 수면 기록이 짧아지는 사례를 발견하고 권한 화면 변화와 테스트 조건을 설명한다."
+      "notes": "새 HealthKit 조회 허용 범위 때문에 수면 기록이 짧아지는 사례를 발견하고 권한 화면 변화와 테스트 조건을 설명한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "새 OS의 HealthKit 권한 안에서 30일이라는 숫자에 막혔음을 제목으로 좁힌다.",
+          "urls": [
+            "https://zenn.dev/prevent/articles/ac8f3464a4e97c"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "회사에서 iOS 앱 개발 중이라는 인사 뒤 수면 기록이 실제보다 짧은 문제를 권한 조건과 연결한다.",
+          "urls": [
+            "https://zenn.dev/prevent/articles/ac8f3464a4e97c"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "새 권한의 2단계 선택 → 수면 단편 누락 → UI/데이터 수정 → Xcode 변경 후 → 매년 사전 확인 및 날짜 비교 규칙.",
+          "urls": [
+            "https://zenn.dev/prevent/articles/ac8f3464a4e97c"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "권한 시트 캡처와 수면 문제 도식은 해당 문제가 어디서 발생하는지 설명한 직후 나온다. 구현 구간에 코드 2개가 보인다.",
+          "urls": [
+            "https://zenn.dev/prevent/articles/ac8f3464a4e97c"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "마지막 参考 내 Apple HealthKit 공식 문서. 제품이나 개인 다운로드의 직접 CTA는 확인되지 않았다.",
+          "urls": [
+            "https://zenn.dev/prevent/articles/ac8f3464a4e97c"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "현업의 작은 실패를 담백하게 돌아보고 일찍 테스트하는 조건을 정리한다.",
+          "urls": [
+            "https://zenn.dev/prevent/articles/ac8f3464a4e97c"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "hisakioomae 표기, @kumanohisaki 및 株式会社PREVENT開発部 게시. 본문에서 PREVENT 앱 개발 역할을 공개한다.",
+          "urls": [
+            "https://zenn.dev/prevent/articles/ac8f3464a4e97c"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-04 (금요일) 08:00:07 JST. UTC 2026-12-03 23:00:07. 원문 표기 또는 게시 메타데이터 2026-12-04T08:00:07.259000+09:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://zenn.dev/prevent/articles/ac8f3464a4e97c"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공개 Discussion과 함께 내려온 댓글 목록 및 댓글 수가 0이다. 첫 발언 시각, 답글·작성자 응답은 없었다.",
+          "urls": [
+            "https://zenn.dev/prevent/articles/ac8f3464a4e97c"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "권한이 필요한 앱 글을 쓴다면 실제로 적게 받는 권한 선택지를 버전·스크린샷과 같이 설명한다. 사용자가 동의하려는 범위를 올바르게 선택했는지 확인한다.",
+          "urls": [
+            "https://zenn.dev/prevent/articles/ac8f3464a4e97c"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

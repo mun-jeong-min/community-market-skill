@@ -105,6 +105,84 @@
         "source": "https://community.home-assistant.io/t/1037609.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "A native, local shopping-list promise opens with the no-cloud benefit, then enumerates aisle sorting, search, stats and reminders.",
+          "urls": [
+            "https://community.home-assistant.io/t/share-100-native-local-to-do-smart-shopping-list-aisle-sorting-instant-catalog-search-restock-suggestions-purchase-stats-geofenced-reminders-hacs-blueprints/1037609"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "The maker introduces a daily-use supermarket workflow and names the external dependencies the design avoids.",
+          "urls": [
+            "https://community.home-assistant.io/t/share-100-native-local-to-do-smart-shopping-list-aisle-sorting-instant-catalog-search-restock-suggestions-purchase-stats-geofenced-reminders-hacs-blueprints/1037609"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Early interface images precede “The core trick”: a dual-purpose Local To-do list with aisle prefixes and completed state. A final source section names the HACS card, blueprints, dashboard and starter data.",
+          "urls": [
+            "https://community.home-assistant.io/t/share-100-native-local-to-do-smart-shopping-list-aisle-sorting-instant-catalog-search-restock-suggestions-purchase-stats-geofenced-reminders-hacs-blueprints/1037609"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "Two adjacent mobile-shaped screenshots follow paragraph two, before the implementation. Code identifiers and package links come later; this is a visual walkthrough, not an inline video.",
+          "urls": [
+            "https://community.home-assistant.io/t/share-100-native-local-to-do-smart-shopping-list-aisle-sorting-instant-catalog-search-restock-suggestions-purchase-stats-geofenced-reminders-hacs-blueprints/1037609"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Ends with the MIT GitHub repository, one-click import links described nearby, and a request for feedback, ideas and PRs.",
+          "urls": [
+            "https://community.home-assistant.io/t/share-100-native-local-to-do-smart-shopping-list-aisle-sorting-instant-catalog-search-restock-suggestions-purchase-stats-geofenced-reminders-hacs-blueprints/1037609"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Friendly household anecdote plus concrete Home Assistant identifiers and choices for local operation.",
+          "urls": [
+            "https://community.home-assistant.io/t/share-100-native-local-to-do-smart-shopping-list-aisle-sorting-instant-catalog-search-restock-suggestions-purchase-stats-geofenced-reminders-hacs-blueprints/1037609"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “Herve81100”. Author describes building and using the setup; the same handle owns the linked GitHub project. No brand or staff role is disclosed.",
+          "urls": [
+            "https://community.home-assistant.io/t/share-100-native-local-to-do-smart-shopping-list-aisle-sorting-instant-catalog-search-restock-suggestions-purchase-stats-geofenced-reminders-hacs-blueprints/1037609",
+            "https://community.home-assistant.io/t/share-100-native-local-to-do-smart-shopping-list-aisle-sorting-instant-catalog-search-restock-suggestions-purchase-stats-geofenced-reminders-hacs-blueprints/1037609.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Wednesday 2026-12-02 02:40:09.344 UTC. The earliest visible reply was Wednesday 2026-12-02 06:04:50.52 UTC (3h 24m 41s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://community.home-assistant.io/t/share-100-native-local-to-do-smart-shopping-list-aisle-sorting-instant-catalog-search-restock-suggestions-purchase-stats-geofenced-reminders-hacs-blueprints/1037609",
+            "https://community.home-assistant.io/t/share-100-native-local-to-do-smart-shopping-list-aisle-sorting-instant-catalog-search-restock-suggestions-purchase-stats-geofenced-reminders-hacs-blueprints/1037609.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "First, williamwilliams flagged duplicate same-day purchase and geofence edge cases (#2). Sir_Goodenough raised Marketplace install compatibility (#3). The maker returned with v1.1.0 and explained the configurable purchase and install adjustments (#4). These are later stream details alongside the earlier stored metrics.",
+          "urls": [
+            "https://community.home-assistant.io/t/share-100-native-local-to-do-smart-shopping-list-aisle-sorting-instant-catalog-search-restock-suggestions-purchase-stats-geofenced-reminders-hacs-blueprints/1037609",
+            "https://community.home-assistant.io/t/share-100-native-local-to-do-smart-shopping-list-aisle-sorting-instant-catalog-search-restock-suggestions-purchase-stats-geofenced-reminders-hacs-blueprints/1037609/2",
+            "https://community.home-assistant.io/t/share-100-native-local-to-do-smart-shopping-list-aisle-sorting-instant-catalog-search-restock-suggestions-purchase-stats-geofenced-reminders-hacs-blueprints/1037609/3",
+            "https://community.home-assistant.io/t/share-100-native-local-to-do-smart-shopping-list-aisle-sorting-instant-catalog-search-restock-suggestions-purchase-stats-geofenced-reminders-hacs-blueprints/1037609/4",
+            "https://community.home-assistant.io/t/share-100-native-local-to-do-smart-shopping-list-aisle-sorting-instant-catalog-search-restock-suggestions-purchase-stats-geofenced-reminders-hacs-blueprints/1037609.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a shared household planner, show one paired shopping or calendar change using actual devices before describing storage. Link setup only if it is a genuine Home Assistant integration; request one concrete offline or permissions edge case.",
+          "urls": [
+            "https://community.home-assistant.io/t/share-100-native-local-to-do-smart-shopping-list-aisle-sorting-instant-catalog-search-restock-suggestions-purchase-stats-geofenced-reminders-hacs-blueprints/1037609"
+          ]
+        }
       }
     },
     {
@@ -128,6 +206,82 @@
         "source": "https://community.home-assistant.io/t/1037632.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Names the printer vendor, local operation and HACS integration. It targets readers with compatible hardware.",
+          "urls": [
+            "https://community.home-assistant.io/t/ricoh-local-integration-for-ricoh-printers-and-multifunction-devices-hacs-custom-integration/1037632"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "The first paragraph identifies the 0.7.2 release and gives its two local interfaces, then lists same-hardware brands.",
+          "urls": [
+            "https://community.home-assistant.io/t/ricoh-local-integration-for-ricoh-printers-and-multifunction-devices-hacs-custom-integration/1037632"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Features and permission levels come first, followed by custom-repository installation, tested models, safety constraints, source/issues and a final independence disclosure.",
+          "urls": [
+            "https://community.home-assistant.io/t/ricoh-local-integration-for-ricoh-printers-and-multifunction-devices-hacs-custom-integration/1037632"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "The opener contains text, lists and source/issue links; it describes a device picture in the integration but displays no interface image or recording itself.",
+          "urls": [
+            "https://community.home-assistant.io/t/ricoh-local-integration-for-ricoh-printers-and-multifunction-devices-hacs-custom-integration/1037632"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "Instructions embed the path and GitHub repository in the middle. Toward the end it links the source and issues and asks for reports on additional printer models.",
+          "urls": [
+            "https://community.home-assistant.io/t/ricoh-local-integration-for-ricoh-printers-and-multifunction-devices-hacs-custom-integration/1037632"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Matter-of-fact. Lists exact admin-only operations and explicitly says the project is independent of Ricoh.",
+          "urls": [
+            "https://community.home-assistant.io/t/ricoh-local-integration-for-ricoh-printers-and-multifunction-devices-hacs-custom-integration/1037632"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “Virki”. First-person integration releaser. GitHub and the disclosure identify the artifact as an independent community project.",
+          "urls": [
+            "https://community.home-assistant.io/t/ricoh-local-integration-for-ricoh-printers-and-multifunction-devices-hacs-custom-integration/1037632",
+            "https://community.home-assistant.io/t/ricoh-local-integration-for-ricoh-printers-and-multifunction-devices-hacs-custom-integration/1037632.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Wednesday 2026-12-02 09:33:07.408 UTC. The earliest visible reply was Thursday 2026-12-03 06:42:38.554 UTC (21h 9m 31s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://community.home-assistant.io/t/ricoh-local-integration-for-ricoh-printers-and-multifunction-devices-hacs-custom-integration/1037632",
+            "https://community.home-assistant.io/t/ricoh-local-integration-for-ricoh-printers-and-multifunction-devices-hacs-custom-integration/1037632.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "The first accessible reply is Sir_Goodenough pointing to an EZ-Button for the install instructions (#2). No author reply appears in the sampled stream.",
+          "urls": [
+            "https://community.home-assistant.io/t/ricoh-local-integration-for-ricoh-printers-and-multifunction-devices-hacs-custom-integration/1037632",
+            "https://community.home-assistant.io/t/ricoh-local-integration-for-ricoh-printers-and-multifunction-devices-hacs-custom-integration/1037632/2",
+            "https://community.home-assistant.io/t/ricoh-local-integration-for-ricoh-printers-and-multifunction-devices-hacs-custom-integration/1037632.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a device-hub integration, give an honest compatibility matrix and one native install action. Test whether an early setup image helps readers get to the same verified device status faster.",
+          "urls": [
+            "https://community.home-assistant.io/t/ricoh-local-integration-for-ricoh-printers-and-multifunction-devices-hacs-custom-integration/1037632"
+          ]
+        }
       }
     }
   ],

@@ -88,7 +88,147 @@
       "metrics": {
         "replies": 29
       },
-      "notes": "배송을 기다린 뒤 조리 초보 시점의 돼지족 요리를 실물 단계와 함께 소개한다."
+      "notes": "배송을 기다린 뒤 조리 초보 시점의 돼지족 요리를 실물 단계와 함께 소개한다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「等了快兩個月！飛利浦歐in萬Pro萬用鍋開箱＋不專業醬燒豬腳初體驗」. 본문의 주제를 제목에서 직접 명시한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=729&t=7315182"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "실제로 가전을 온라인에서 공동 주문했고 기다렸다는 개인 맥락을 공개하며 첫 요리를 예고한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=729&t=7315182"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "예매와 도착 → 부품·조리 설정 → 간장 족발에 쓴 준비·도구 → 한 냄비에 끝나는 순서와 씻는 부담에 대한 평가.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=729&t=7315182"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 16개를 확인했다. 도입 4개, 중반 8개, 후반 4개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=729&t=7315182"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 4
+            },
+            {
+              "position": "중반",
+              "count": 8
+            },
+            {
+              "position": "후반",
+              "count": 4
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=729&t=7315182"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=729&t=7315182"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=729&t=7315182"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-11 23:54 (달력 표기 기준 수요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=729&t=7315182"
+          ],
+          "published_display": "2026-11-11 23:54",
+          "utc_offset": null,
+          "calendar_weekday": "수요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 9건 중 가장 낮은 표시 번호 #2 2026-11-12 10:03. 화면 시계 기준 발행 후 10시간 9분이다. 관측 저장된 공개 답글수 29개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 공감·감사다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. #2·#3은 결과 사진의 매력에, #4는 첫 요리가 한 냄비라 설거지를 줄이는 점에 반응했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=729&t=7315182"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-12 10:03",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 609
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-12 10:52",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "공감·감사"
+              ],
+              "elapsed_display_minutes": 658
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-11-12 11:03",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 669
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-11-12 11:09",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 675
+            },
+            {
+              "display_id": "#6",
+              "site_display_time": "2026-11-12 11:28",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 694
+            },
+            {
+              "display_id": "#7",
+              "site_display_time": "2026-11-12 12:20",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 746
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "주방 도구면 예쁜 결과 이미지와 씻어야 할 도구의 실제 개수를 함께 넣는다. ‘완성 시간’과 ‘처음부터 세척까지’의 회상 차이를 본다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=729&t=7315182"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.mobile01.com/topicdetail.php?f=729&t=7319496",
@@ -101,7 +241,135 @@
       "metrics": {
         "replies": 17
       },
-      "notes": "전자레인지 복합 기능을 아침 메뉴의 과업에 연결한다. 다른 브랜드와 용량이 가시 수치에 영향을 줄 수 있다."
+      "notes": "전자레인지 복합 기능을 아침 메뉴의 과업에 연결한다. 다른 브랜드와 용량이 가시 수치에 영향을 줄 수 있다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「Panasonic 旗艦蒸烘烤微波爐開箱！在家也能輕鬆準備豐盛早午餐」. 본문의 주제를 제목에서 직접 명시한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=729&t=7319496"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "주말 브런치를 집에서도 카페처럼 차리고 싶다고 설명한 다음 여러 조리 단계를 준비하기 어렵다고 밝혔다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=729&t=7319496"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "브런치 장면 → 복합 오븐 개봉과 기능 → 서로 다른 재료의 동시 조리 → 결과와 감사로 이어진다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=729&t=7319496"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 8개를 확인했다. 도입 3개, 중반 3개, 후반 2개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=729&t=7319496"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 3
+            },
+            {
+              "position": "중반",
+              "count": 3
+            },
+            {
+              "position": "후반",
+              "count": 2
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=729&t=7319496"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체, 정중한 부탁 또는 감사다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=729&t=7319496"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자와 기호 조합 별명와 공개 활동 점수가 헤더에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=729&t=7319496"
+          ],
+          "display_style": "라틴 문자와 기호 조합 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 2026-11-27 21:31 (달력 표기 기준 금요일). 같은 화면에 표시된 시계이며, 오프셋은 원문에서 확인되지 않았다. 집계 열람일 2026-12-04.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=729&t=7319496"
+          ],
+          "published_display": "2026-11-27 21:31",
+          "utc_offset": null,
+          "calendar_weekday": "금요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "# 번호가 보이는 공개 회신을 기준으로 했다. 읽힌 회신 4건 중 가장 낮은 표시 번호 #2 2026-11-30 13:59. 화면 시계 기준 발행 후 64시간 28분이다. 관측 저장된 공개 답글수 17개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 대안·다음 행동 제안·공감·감사다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. #2는 모르는 시간과 온도에 자동 메뉴가 도움이 될 것이라 했고 #3은 여러 가전이 줄어드는 점, #4는 고기와 채소 동시 조리에 주목했다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=729&t=7319496"
+          ],
+          "public_replies": [
+            {
+              "display_id": "#2",
+              "site_display_time": "2026-11-30 13:59",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "대안·다음 행동 제안"
+              ],
+              "elapsed_display_minutes": 3868
+            },
+            {
+              "display_id": "#3",
+              "site_display_time": "2026-11-30 14:03",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 3872
+            },
+            {
+              "display_id": "#4",
+              "site_display_time": "2026-11-30 14:07",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [],
+              "elapsed_display_minutes": 3876
+            },
+            {
+              "display_id": "#5",
+              "site_display_time": "2026-11-30 15:07",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "공감·감사"
+              ],
+              "elapsed_display_minutes": 3936
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "조리 앱이면 사진 중심 접시와 동시에 굽는 재료용 시간 안내를 비교한다. 온도와 단계 선택이 실제로 쉬운지 제조사와 무관한 식재료로 측정한다.",
+          "urls": [
+            "https://www.mobile01.com/topicdetail.php?f=729&t=7319496"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

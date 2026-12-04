@@ -92,7 +92,157 @@
         "reactions": 280,
         "comments": 51
       },
-      "notes": "1년 동안 집에서 진행한 훈련의 실행 맥락, 사진과 구체적 시간 경과를 포함한다. 동일 결과를 약속하지 않는 개인 사례다."
+      "notes": "1년 동안 집에서 진행한 훈련의 실행 맥락, 사진과 구체적 시간 경과를 포함한다. 동일 결과를 약속하지 않는 개인 사례다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#心得 懶惰的貪吃肉肉女居家重訓一年心得雜記（文長）155/57」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다. 괄호/구분 기호로 보충 조건을 덧붙인다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261511886"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭·질문형·최근 사건·경험 표시·금액·시간·제품 수치처럼 구체 단위를 붙인 설명로 연다. 초반에 독자가 먼저 알게 되는 것은 함께 쓰는 생활 맥락다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261511886"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 7개. 1년 동안 집에서 진행한 훈련의 실행 맥락, 사진과 구체적 시간 경과를 포함한다. 동일 결과를 약속하지 않는 개인 사례다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261511886"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 10개를 확인했다. 도입 4개, 중반 2개, 후반 4개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261511886"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 4
+            },
+            {
+              "position": "중반",
+              "count": 2
+            },
+            {
+              "position": "후반",
+              "count": 4
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261511886"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261511886"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261511886"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261511886"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 17건 중 가장 낮은 표시 번호 B1 5/19 17:36. 관측 저장된 공개 답글수 51개.  같은 작성자 배지가 확인된 회신 1건을 열람했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문·대안·다음 행동 제안·공감·감사·도구·링크·버전다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261511886"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "5/19 17:36",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "가격·비용",
+                "대안·다음 행동 제안",
+                "비교 조건과 결과"
+              ]
+            },
+            {
+              "display_id": "B2",
+              "site_display_time": "5/19 18:53",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B3",
+              "site_display_time": "5/19 19:19",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "도구·링크·버전"
+              ]
+            },
+            {
+              "display_id": "B4",
+              "site_display_time": "5/19 19:57",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "대안·다음 행동 제안",
+                "도구·링크·버전"
+              ]
+            },
+            {
+              "display_id": "B5",
+              "site_display_time": "5/19 20:56",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "공감·감사"
+              ]
+            },
+            {
+              "display_id": "B6",
+              "site_display_time": "5/19 21:25",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ]
+            },
+            {
+              "display_id": "B12",
+              "site_display_time": "5/21 21:04",
+              "display_role": "글쓴이 표시 확인",
+              "themes": []
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "운동 기록 도구라면 보유 장비가 적은 사람에게 ‘下雨／晚下班也能做完哪三組？’를 제목으로 제시하고, 레시피 카드와 실패 일지 중 저장 후 일주일 유지율의 차이를 모집 패널에서 관찰한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261511886"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/fitness/p/261623307",
@@ -109,7 +259,143 @@
         "views_lower_bound": 40000
       },
       "notes": "반기 경험을 바탕으로 운동의 불안과 지속성을 설명한다. 사진 중심의 체형 변화보다 심리적 맥락이 전면에 있다.",
-      "metrics_source_freshness": "4 weeks ago"
+      "metrics_source_freshness": "4 weeks ago",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#心得 2026已經過半年啦---淺談健身焦慮」. 장르 태그로 읽기 목적을 표시한다. 숫자·기종을 제목에 남겨 사례 범위를 좁힌다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261623307"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "연초가 금방 지나 반년이 된 감각과 최근 몸이 무겁게 느껴진 일을 가볍게 털어놓고 운동 불안 이야기로 전환한다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261623307"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "말하고 싶은 이유 → 연말 데드리프트 일화 → 반년 동안 운동 성과와 마음의 상태를 되돌아봄 → 비슷한 경험에 대한 공감으로 끝난다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261623307"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문의 운동 자료는 경과의 맥락을 보조한다. 보이는 기사 변환은 여러 문장을 한 줄로 뭉치므로 표지/실제 운동 수치를 검증하기 어렵다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261623307"
+          ],
+          "image_markers": [
+            {
+              "position": "중반",
+              "count": 1
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261623307"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체, 정중한 부탁 또는 감사다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261623307"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "라틴 문자 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261623307"
+          ],
+          "display_style": "라틴 문자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 6 月 7 日 14:01 (달력 표기 기준 일요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 4 weeks ago.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261623307"
+          ],
+          "published_display": "6 月 7 日 14:01",
+          "utc_offset": null,
+          "calendar_weekday": "일요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 8건 중 가장 낮은 표시 번호 B1 6/7 23:01. 관측 저장된 공개 답글수 15개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문·비교 조건과 결과·문제·반례 보고·대안·다음 행동 제안다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. B1은 운동과 일상 균형이 어렵다는 점을 짚었고 B2는 지지, B3는 운동 기간에 대하여 의견을 나눴다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261623307"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "6/7 23:01",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "문제·반례 보고"
+              ]
+            },
+            {
+              "display_id": "B2",
+              "site_display_time": "6/7 23:23",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "공감·감사"
+              ]
+            },
+            {
+              "display_id": "B3",
+              "site_display_time": "6/7 23:41",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ]
+            },
+            {
+              "display_id": "B4",
+              "site_display_time": "6/8 07:49",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "대안·다음 행동 제안",
+                "비교 조건과 결과"
+              ]
+            },
+            {
+              "display_id": "B5",
+              "site_display_time": "6/8 08:45",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B6",
+              "site_display_time": "6/8 08:57",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문"
+              ]
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "운동 앱이면 외형 변화 대신 꾸준함을 놓친 날과 다시 돌아온 날을 필터로 보여 준다. 가상 이탈 사례로 다시 시작 버튼과 실패 회고의 선택률을 비교한다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261623307"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/fitness/p/257556008",
@@ -122,7 +408,106 @@
         "reactions": 1,
         "comments": 1
       },
-      "notes": "짧은 진행 업데이트는 설득 구조가 다른 참고 사례다."
+      "notes": "짧은 진행 업데이트는 설득 구조가 다른 참고 사례다.",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#心得 #心得 紀錄分享」. 장르 태그로 읽기 목적을 표시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/257556008"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "확인 가능한 본문은 1인칭·최근 사건·경험 표시로 연다. 이 확인 범위를 넘어 도입의 효과는 추정하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/257556008"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "공개 변환 화면의 텍스트 구간 5개. 짧은 진행 업데이트는 설득 구조가 다른 참고 사례다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/257556008"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 렌더러에서 이미지 첨부 표식 9개를 확인했다. 도입 2개, 중반 5개, 후반 2개. 이 수는 공개 텍스트에 표시된 본문 이미지 표식이며 로고, 프로필 사진, 반응 이모지는 제외했다. 사진의 원본 출처, 저작권 또는 이미지 내 수치는 표식만으로 확인할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/257556008"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 2
+            },
+            {
+              "position": "중반",
+              "count": 5
+            },
+            {
+              "position": "후반",
+              "count": 2
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/257556008"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/257556008"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "학교·학과 표기가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/257556008"
+          ],
+          "display_style": "학교·학과 표기"
+        },
+        "timing": {
+          "status": "not_visible",
+          "note": "열람일 2026-12-04. 공개 화면에서 원글의 절대 발행 시각 또는 달력 날짜를 확인하지 못했다. 본문 이벤트·첫 댓글의 날짜를 게시 날짜로 대체하지 않았다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/257556008"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 1건 중 가장 낮은 표시 번호 B1 12/21/24 13:17. 관측 저장된 공개 답글수 1개.  열람한 회신에서 글쓴이 배지가 붙은 답변을 확인하지 못했다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/257556008"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "12/21/24 13:17",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "운동 기록 도구라면 보유 장비가 적은 사람에게 ‘下雨／晚下班也能做完哪三組？’를 제목으로 제시하고, 레시피 카드와 실패 일지 중 저장 후 일주일 유지율의 차이를 모집 패널에서 관찰한다. 이 사례의 첫 미디어가 도입에 놓인 구조를 이용해, 같은 바로잡을 과업에서 자사 자료의 위치만 옮겨 비교한다. 작성자 개인과 가상의 댓글은 재현하지 않는다. 실제 게시 자격은 해당 보드의 조건을 확인하고, 현재 사례에 제품 홍보 허가를 부여하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/257556008"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.dcard.tw/f/fitness/p/261614222",
@@ -139,7 +524,146 @@
         "views_lower_bound": 100000
       },
       "notes": "반년 동안의 운동 기록을 전후 체감과 사진으로 정리하고 세부 루틴에 관한 독자 질문을 유도한다.",
-      "metrics_source_freshness": "last month"
+      "metrics_source_freshness": "last month",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "표시 제목은 「#閒聊 #閒聊 半年的體態變化」. 장르 태그로 읽기 목적을 표시한다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261614222"
+          ],
+          "source_section": "원글 제목과 상단 게시판 분류"
+        },
+        "opening": {
+          "status": "observed",
+          "note": "얼마나 운동했는지 짧게 밝히고 예전 사진을 훑어봤다는 낮은 톤으로 연다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261614222"
+          ],
+          "source_section": "작성자 카드와 원문 상단 뒤의 첫 문장"
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "자기 운동 경과 → 시기별 모습·사진 → 자기 비유와 가벼운 질문으로 이어지는 사진 일지다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261614222"
+          ],
+          "source_section": "원글 본문 영역 (회신·사이트 추천 제외)"
+        },
+        "media": {
+          "status": "observed",
+          "note": "변화 자료가 읽는 도중 단계별로 나온다. 수치·사진의 기준 조건은 본문 자체로 검증할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261614222"
+          ],
+          "image_markers": [
+            {
+              "position": "도입",
+              "count": 1
+            },
+            {
+              "position": "중반",
+              "count": 3
+            }
+          ]
+        },
+        "cta": {
+          "status": "not_present",
+          "note": "확인한 본문에 명시적으로 참여·구매·다운로드를 요구하거나 외부 URL을 노출하는 CTA가 없었다. 페이지의 기본 제어 버튼과 글 본문을 분리해 관찰했다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261614222"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "확인된 문장 표현은 직접 경험을 밝히는 1인칭, 독자 응답을 요청하는 의문형, 기호·감탄을 섞은 구어체다. 관찰 범위는 표기와 문장 형식이며 필자의 성격으로 해석하지 않는다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261614222"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한자 별명가 작성자 카드에 표시된다. 본문에 드러난 경험·질문 범위 이상으로 직업, 소속, 제휴 여부를 확정할 근거는 찾지 못했다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261614222"
+          ],
+          "display_style": "한자 별명"
+        },
+        "timing": {
+          "status": "observed",
+          "note": "공개 발행 표시 6 月 5 日 18:21 (달력 표기 기준 금요일). 현지어 검색에 색인된 원글 헤더 표기다. UTC 오프셋이 없어 영어 화면의 댓글 시각과는 경과시간을 계산하지 않았다. 집계 열람일 2026-12-04 · 소스 캐시 표기 last month.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261614222"
+          ],
+          "published_display": "6 月 5 日 18:21",
+          "utc_offset": null,
+          "calendar_weekday": "금요일"
+        },
+        "comments": {
+          "status": "observed",
+          "note": "화면 표시 순서는 인기·고정 등 영향으로 B번호 순과 다를 수 있다. 읽힌 회신 30건 중 가장 낮은 표시 번호 B1 6/6 03:13. 관측 저장된 공개 답글수 52개.  같은 작성자 배지가 확인된 회신 1건을 열람했다. 확인한 회신에서 나타나는 주제는 추가 설명 질문·공감·감사·외관·사진 인상·반려동물 돌봄 경험다. 숨겨진 답글·다음 페이지의 대화까지 본 것은 아니다. B1은 외관에 공감했고 B2는 두 달 운동 입장에서 실제 메뉴를 요청했다. 이후 농담·찬사가 섞여 운동 지속성 지표로 사용할 수 없다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261614222"
+          ],
+          "public_replies": [
+            {
+              "display_id": "B1",
+              "site_display_time": "6/6 03:13",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B2",
+              "site_display_time": "6/6 03:51",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": [
+                "추가 설명 질문",
+                "공감·감사"
+              ]
+            },
+            {
+              "display_id": "B3",
+              "site_display_time": "6/6 04:36",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B4",
+              "site_display_time": "6/6 05:51",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B5",
+              "site_display_time": "6/6 06:57",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B6",
+              "site_display_time": "6/6 08:06",
+              "display_role": "글쓴이 표지 미확인",
+              "themes": []
+            },
+            {
+              "display_id": "B28",
+              "site_display_time": "6/7 12:49",
+              "display_role": "글쓴이 표시 확인",
+              "themes": [
+                "추가 설명 질문"
+              ]
+            }
+          ],
+          "timeline_limit": "원문에서 읽힌 낮은 표시 번호를 우선했다. 펼쳐지지 않은 답글과 다음 페이지를 포함하지 않으며, 보이는 번호는 수집 서버의 확정 순위나 우선 노출을 뜻하지 않는다."
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "운동 제품이면 사용자 동의 없이 전후 신체 사진을 쓰지 않고 실제 주차별 완료 기록에 동일 조건을 붙인다. 사진 중심과 과업 완료 주차표에서 계획 찾기 정확도를 비교한다.",
+          "urls": [
+            "https://www.dcard.tw/f/fitness/p/261614222"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

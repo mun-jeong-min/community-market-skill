@@ -80,7 +80,82 @@
         "추천": 8
       },
       "notes": "공개 카드에 시즌·소재·상품 종류가 제시됐다. 수치는 12월 4일 첫 화면의 국내 카드 값이다.",
-      "observed_on": "2026-12-04"
+      "observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "골드윈, 시즌 표기, 소재, 패딩 네 종류를 순서대로 표시해 상품을 바로 특정한다.",
+          "urls": [
+            "https://eomisae.co.kr/os/214372404"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "폼에서 네이버 스마트스토어와 알림 쿠폰을 앞에 두고 본문은 추가할인, 남은 3·4 사이즈로 시작한다.",
+          "urls": [
+            "https://eomisae.co.kr/os/214372404"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "구매 링크·쿠폰 → 실질 할인과 품절 조건 → 과거 기억 가격 → 상품 이미지. 외부 링크 전환 시 커미션 안내는 게시판 표시다.",
+          "urls": [
+            "https://eomisae.co.kr/os/214372404"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "상품 이미지 5장. 소재와 모델 정보를 확인할 수 있는 상품 비교가 근거다. 본문에는 영상 태그가 없었다.",
+          "urls": [
+            "https://eomisae.co.kr/os/214372404"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "상단 링크와 쿠폰을 제시한다. 결제 인증 버튼은 포럼이 제공한다.",
+          "urls": [
+            "https://eomisae.co.kr/os/214372404"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "재고가 얼마 남았는지와 가격을 짧은 존댓말로 설명하며 과거 가격을 기억이라고 표현한다.",
+          "urls": [
+            "https://eomisae.co.kr/os/214372404"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한글과 영문이 붙은 개인형 닉네임. 댓글에서 작성자 배지와 구매 조언을 확인했다. 별도 소속은 확인되지 않았다.",
+          "urls": [
+            "https://eomisae.co.kr/os/214372404"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "원문 2026-12-04 금요일 09:56:08 KST. 댓글의 상대 시간은 페이지에서 시간 단위였다.",
+          "urls": [
+            "https://eomisae.co.kr/os/214372404"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "이전 목록 20건, 원문 재확인 때 댓글 본문 23건. 가장 먼저 보이는 독자는 원하던 사이즈가 없다고 답변했고 작성자가 같은 분기에서 답했다. 이전에 유사 정보를 올렸다는 댓글에 다른 구매자의 사용 보고와 작성자 감사 답변이 붙었다. 상대 시각 3시간 전 표시이며 열람 순서를 실제 최초 시각으로 단정하기 어렵다.",
+          "urls": [
+            "https://eomisae.co.kr/os/214372404",
+            "https://eomisae.co.kr/os/214372404#comment_214373546",
+            "https://eomisae.co.kr/os/214372404#comment_214374319",
+            "https://eomisae.co.kr/os/214372404#comment_214373795"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "쇼핑 검색 서비스는 남은 사이즈를 첫 카드에 포함하고 할인 전후·색상별 적용과 품절을 별도 확인한다.",
+          "urls": [
+            "https://eomisae.co.kr/os/214372404"
+          ]
+        }
+      }
     },
     {
       "url": "https://eomisae.co.kr/os/214383137",
@@ -94,7 +169,82 @@
         "추천": 3
       },
       "notes": "공개 카드에서 모델과 한 품목의 가격 정보를 밝혀 빠른 가격 판단을 돕는다.",
-      "observed_on": "2026-12-04"
+      "observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "유니클로·윈드블럭·후리스와 5.49만원을 함께 둔 가격 카드형이다.",
+          "urls": [
+            "https://eomisae.co.kr/os/214383137"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "감사제와 평소 할인이 잘 없었다는 맥락을 첫 부분에 설명한다.",
+          "urls": [
+            "https://eomisae.co.kr/os/214383137"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "행사 → 겉과 안감·방풍과 발수 → 매장에서 입은 인상 → 온라인 쿠폰 적용가와 구매 요청. 제목 표시 가격과 본문 온라인 가격은 달라 쿠폰 별도를 읽어야 한다.",
+          "urls": [
+            "https://eomisae.co.kr/os/214383137"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "본문 상품 이미지 3장. 매장에서 입었다고 언급하고 온라인 행사 맥락을 붙인다.",
+          "urls": [
+            "https://eomisae.co.kr/os/214383137"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "위시리스트에 두었던 사람에게 구매를 권하고, 온라인 쿠폰 적용 5.99만원을 본문에 쓴다.",
+          "urls": [
+            "https://eomisae.co.kr/os/214383137"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "따뜻함과 핏을 체험형 존댓말로 쓰고 재료와 할인 정보를 바로 붙인다.",
+          "urls": [
+            "https://eomisae.co.kr/os/214383137"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "한글 개인형 닉네임과 매장 방문·착용 경험을 공개한다. 판매자와의 관계는 확인되지 않았다.",
+          "urls": [
+            "https://eomisae.co.kr/os/214383137"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "원문 2026-12-04 금요일 11:09:12 KST. 첫 화면의 상대 댓글 시각이 시간 단위로 표시된다.",
+          "urls": [
+            "https://eomisae.co.kr/os/214383137"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "이전 목록 3건, 원문 재확인 때 공개 댓글 본문 5건. 처음 보이는 질문은 여성을 위한 규격, 같은 분기는 하락 가능 가격과 남은 사이즈에 관한 답변으로 이어졌다. 공개 범위에 작성자 답글은 보이지 않았다. 첫 화면은 2시간 전의 상대 표시다.",
+          "urls": [
+            "https://eomisae.co.kr/os/214383137",
+            "https://eomisae.co.kr/os/214383137#comment_214387265",
+            "https://eomisae.co.kr/os/214383137#comment_214388389",
+            "https://eomisae.co.kr/os/214383137#comment_214392787"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "패션 비교 도구는 성별·핏·가격 필터를 별개로 보여 주고 제목과 화면 계산의 조건이 같은지 확인한다.",
+          "urls": [
+            "https://eomisae.co.kr/os/214383137"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

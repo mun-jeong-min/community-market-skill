@@ -85,7 +85,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "원문 구조화 시각과 목록 시각 대조"
+      "time_source": "원문 구조화 시각과 목록 시각 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "구매한 노트북과 CPU, 그래픽 이름을 밝힌다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_nb/views/177712"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "내장 그래픽의 조건을 제목에서 이야기한다. 원문 분류는 질문.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_nb/views/177712"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "구매한 노트북과 CPU, 그래픽 이름을 밝힌다. 싱글·듀얼 구성에 따라 어떤 내장 그래픽으로 인식되고 필요한 게임이 돌아갈지 구체적으로 묻는다. 일반 내장 그래픽과의 차이와 롤 구동을 묻는다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_nb/views/177712"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_nb/views/177712"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "일반 내장 그래픽과의 차이와 롤 구동을 묻는다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_nb/views/177712"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "제품명과 기술 조건을 말하고 짧게 질문한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_nb/views/177712"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "프로필 아이콘과 공개 닉네임이 보이며 한글형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_nb/views/177712"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-30 월요일 14:46:50 KST. 게시물 구조화 시각에서 확인했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_nb/views/177712"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 12건, 열린 원문에서 읽을 수 있었던 댓글 12건. 시간상 첫 확인 독자 댓글(게시 후 4분 16초, 11월 30일 14:51:06 KST)은 Intel 그래픽으로 표시되는 장치의 관계를 설명. 첫 확인 글쓴이 댓글(게시 후 5분 25초, 11월 30일 14:52:15 KST)은 듀얼 채널이 아니어서 잡히지 않는 줄 알았다고 답변. 이 화면의 들여쓰기 답글 8건.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_nb/views/177712",
+            "https://quasarzone.com/bbs/qf_nb/views/177712#comment177713",
+            "https://quasarzone.com/bbs/qf_nb/views/177712#comment177716"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "성능 제품은 싱글·듀얼 RAM 조건에서 같은 작업의 실측값을 둔다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_nb/views/177712"
+          ]
+        }
+      }
     },
     {
       "url": "https://quasarzone.com/bbs/qf_nb/views/177695",
@@ -105,7 +179,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "원문 구조화 시각과 목록 시각 대조"
+      "time_source": "원문 구조화 시각과 목록 시각 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "포트와 화면 확장 상태, 전체화면과 창모드의 차이를 제시한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_nb/views/177695"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "노트북 모델과 외부 화면 프레임 저하를 바로 쓴다. 원문 분류는 질문.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_nb/views/177695"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "포트와 화면 확장 상태, 전체화면과 창모드의 차이를 제시한다. 전체화면에만 생기는 프레임 문제와 USB-C DP 연결 조건을 적었다. HDMI 2.0 장비 제약 뒤 대안을 요청한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_nb/views/177695"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_nb/views/177695"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "HDMI 2.0 장비 제약 뒤 대안을 요청한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_nb/views/177695"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "포트·주사율을 구어체로 나열하고 한 문장 질문을 붙인다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_nb/views/177695"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "프로필 아이콘과 공개 닉네임이 보이며 user 표기와 숫자 조합다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_nb/views/177695"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-29 일요일 21:19:02 KST. 게시물 구조화 시각에서 확인했다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_nb/views/177695"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 3건, 열린 원문에서 읽을 수 있었던 댓글 4건. 시간상 첫 확인 독자 댓글(게시 후 44분 59초, 11월 29일 22:04:01 KST)은 외장 단독 모드와 HDMI 직접 연결을 점검하라고 제안. 첫 확인 글쓴이 댓글(게시 후 59분 30초, 11월 29일 22:18:32 KST)은 현재 HDMI에서는 원하는 240Hz에 못 미친다는 제약 제시. 이 화면의 들여쓰기 답글 2건.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_nb/views/177695",
+            "https://quasarzone.com/bbs/qf_nb/views/177695#comment177696cider",
+            "https://quasarzone.com/bbs/qf_nb/views/177695#comment177697"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "호환성 제품은 연결 경로별로 가능한 주사율과 해상도를 결과표로 제공한다.",
+          "urls": [
+            "https://quasarzone.com/bbs/qf_nb/views/177695"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

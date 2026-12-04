@@ -84,7 +84,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "시놀로지 사용자 공간을 출발점으로 알려 주고 영향받는 장비를 설명한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_nas/19285196"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "업데이트 행동을 먼저 쓰고 랜섬웨어를 긴급 이유로 제시한다. 원문 분류는 잡담.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_nas/19285196"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "시놀로지 사용자 공간을 출발점으로 알려 주고 영향받는 장비를 설명한다. 랜섬웨어 우려와 개인의 분리 보관 경험을 함께 올린 긴급 정보 글이다. 독자에게 보안 점검과 업데이트를 요청한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_nas/19285196"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_nas/19285196"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "독자에게 보안 점검과 업데이트를 요청한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_nas/19285196"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "긴급 어미와 수십 년 보관 자료의 개인 경험을 섞는다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_nas/19285196"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 영문형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_nas/19285196"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-10-31 토요일 02:39:51 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_nas/19285196"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 15건, 열린 원문에서 읽을 수 있었던 댓글 15건. 시간상 첫 확인 독자 댓글(게시 후 16시간 53분, 10월 31일 19:33:31 KST)은 특정 날짜부터 자신의 기기에서 로그인 시도가 많았다고 보고. 첫 확인 글쓴이 댓글(게시 후 2일 6시간, 11월 02일 08:46:44 KST)은 업데이트한 뒤 문제가 없었다고 개인 사례 답변. 이 화면의 들여쓰기 답글 5건.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_nas/19285196",
+            "https://www.clien.net/service/board/cm_nas/19285196#comment_152650107",
+            "https://www.clien.net/service/board/cm_nas/19285196#comment_152656545"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "스토리지 제품은 데이터 보호 조치의 검증된 변경 범위와 공식 자료를 연결한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_nas/19285196"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.clien.net/service/board/cm_nas/19289208",
@@ -104,7 +178,81 @@
         "video_or_embed": 0,
         "outbound_links": 0
       },
-      "time_source": "게시판 목록/원문 대조"
+      "time_source": "게시판 목록/원문 대조",
+      "breakdown": {
+        "opening": {
+          "status": "observed",
+          "note": "구독 스트리밍이 늘어 NAS의 영화 재생을 줄이게 된 경험을 이야기한다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_nas/19289208"
+          ]
+        },
+        "title_hook": {
+          "status": "observed",
+          "note": "NAS와 Apple TV라는 연결 장면을 제목에 넣는다. 원문 분류는 잡담.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_nas/19289208"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "구독 스트리밍이 늘어 NAS의 영화 재생을 줄이게 된 경험을 이야기한다. OTT 사용 증가 뒤 NAS 영상 재생 서비스 구독을 끊은 경험을 적었다. 한밤의 구독 해지 생각으로 끝난다. 본문의 명시적인 댓글 요청은 확인되지 않는다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_nas/19289208"
+          ]
+        },
+        "media": {
+          "status": "not_present",
+          "note": "확인한 본문에서 이미지, 영상, 표 또는 외부 링크를 찾지 못했다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_nas/19289208"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "한밤의 구독 해지 생각으로 끝난다. 본문의 명시적인 댓글 요청은 확인되지 않는다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_nas/19289208"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "서비스 이름과 비용을 일상형 존댓말로 풀어 쓴다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_nas/19289208"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "공개 닉네임이 보이며 영문과 한글 혼합형다. 닉네임과 글에 나온 경험으로 역할을 읽을 수 있다. 별도 소속 검증은 확보하지 않았다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_nas/19289208"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "2026-11-08 일요일 03:57:26 KST. 원문의 time 속성에 +09:00이 표시된다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_nas/19289208"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "목록 5건, 열린 원문에서 읽을 수 있었던 댓글 5건. 시간상 첫 확인 독자 댓글(게시 후 5시간 37분, 11월 08일 09:34:46 KST)은 Jellyfin과 Apple TV 플레이어의 대체 조합 제시. 첫 확인 글쓴이 댓글(게시 후 6시간 8분, 11월 08일 10:06:06 KST)은 직접 시도해 보겠다고 답함. 이 화면의 들여쓰기 답글 1건.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_nas/19289208",
+            "https://www.clien.net/service/board/cm_nas/19289208#comment_152690405",
+            "https://www.clien.net/service/board/cm_nas/19289208#comment_152690516"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "미디어 제품 평가라면 기기 두 개와 실제 주간 사용 횟수를 먼저 보여 준다.",
+          "urls": [
+            "https://www.clien.net/service/board/cm_nas/19289208"
+          ]
+        }
+      }
     }
   ],
   "analysis": {

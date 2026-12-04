@@ -102,6 +102,88 @@
         "source": "https://discourse.julialang.org/t/143139.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "An [ANN] title links the name and a specific desired behavior: stay inside help/REPL to browse docs.",
+          "urls": [
+            "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Starts with a question about leaving the REPL, jumps directly to a two-line help-mode invocation and screenshot.",
+          "urls": [
+            "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Quick product proof precedes bullet-list coverage of manuals, offline cache and search, followed by documentation link.",
+          "urls": [
+            "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "A REPL screenshot (2000×1180) sits directly after the invocation and before the feature list. The link preview at the end sends readers to docs.",
+          "urls": [
+            "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "First viable action is the opening REPL code. The official project docs are the last visible linked asset.",
+          "urls": [
+            "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Friendly pain point and then usage proof. Minimal introductory prose and native Julia terms.",
+          "urls": [
+            "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “ianshmean”. Separately displayed name “Ian Butterworth”. Public handle plus separate name; first person project maintainer is established by responding with code changes and version releases.",
+          "urls": [
+            "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139",
+            "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Monday 2026-11-23 22:31:44.901 UTC. The earliest visible reply was Monday 2026-11-23 23:15:46.974 UTC (44m 2s later). The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139",
+            "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139.json"
+          ]
+        },
+        "comments": {
+          "status": "observed",
+          "note": "dcelisgarza first reported rapid install (#2); tecosaur described an unsupported docs pipeline (#3) and the author asked for format specifics (#4). The maker then posted an image-support PR (#10), reproduced and fixed a resize issue (#12/#13), and announced v0.1.5 (#17).",
+          "urls": [
+            "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139",
+            "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139/2",
+            "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139/3",
+            "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139/4",
+            "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139/10",
+            "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139/12",
+            "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139/13",
+            "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139/17",
+            "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For scheduling developer tooling, put a one-command local demo and current output before setup details. Invite reports of one render/export boundary and log fixes openly after reproducing them.",
+          "urls": [
+            "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139"
+          ]
+        }
       }
     },
     {
@@ -126,6 +208,81 @@
         "source": "https://discourse.julialang.org/t/143158.json",
         "pinned": false,
         "public": true
+      },
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "Names the package and language-specific capability, using the [ANN] category cue.",
+          "urls": [
+            "https://discourse.julialang.org/t/ann-kiwikorean-jl-korean-morphological-analysis-for-julia/143158"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "Announces Julia bindings to Kiwi, with immediate links to both.",
+          "urls": [
+            "https://discourse.julialang.org/t/ann-kiwikorean-jl-korean-morphological-analysis-for-julia/143158"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "Names prior Python bridge, direct C API and supported platforms, then runnable Korean text example, function inventory, bilingual docs and thanks.",
+          "urls": [
+            "https://discourse.julialang.org/t/ann-kiwikorean-jl-korean-morphological-analysis-for-julia/143158"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "A multi-line code block with Korean tokens comes before the capabilities list. No screenshot or interactive asset.",
+          "urls": [
+            "https://discourse.julialang.org/t/ann-kiwikorean-jl-korean-morphological-analysis-for-julia/143158"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "The package links open the body; the ending asks for feedback, issues or PRs from named user groups.",
+          "urls": [
+            "https://discourse.julialang.org/t/ann-kiwikorean-jl-korean-morphological-analysis-for-julia/143158"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "Concise package announcement and transparent dependency/credit language.",
+          "urls": [
+            "https://discourse.julialang.org/t/ann-kiwikorean-jl-korean-morphological-analysis-for-julia/143158"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "Public handle “sorrychoe”. Separately displayed name “Jaeseong Choe”. Public repository-owner handle with separately displayed name. First-person release announcement and acknowledgements disclose maker role.",
+          "urls": [
+            "https://discourse.julialang.org/t/ann-kiwikorean-jl-korean-morphological-analysis-for-julia/143158",
+            "https://discourse.julialang.org/t/ann-kiwikorean-jl-korean-morphological-analysis-for-julia/143158.json"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "Public post record gives Tuesday 2026-11-24 14:56:36.481 UTC. No visible reply clock in the sampled public stream. The day and clock are UTC; no author-local or audience-local posting time established.",
+          "urls": [
+            "https://discourse.julialang.org/t/ann-kiwikorean-jl-korean-morphological-analysis-for-julia/143158",
+            "https://discourse.julialang.org/t/ann-kiwikorean-jl-korean-morphological-analysis-for-julia/143158.json"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "No publicly visible activity after the opener in the sampled thread. No topical replies or maintainer callbacks to infer.",
+          "urls": [
+            "https://discourse.julialang.org/t/ann-kiwikorean-jl-korean-morphological-analysis-for-julia/143158",
+            "https://discourse.julialang.org/t/ann-kiwikorean-jl-korean-morphological-analysis-for-julia/143158.json"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "For a localization or calendar text parser, place a verifiable native-language input and exact parsed output early. Recruit feedback from readers who recognize that expression and document supported platforms.",
+          "urls": [
+            "https://discourse.julialang.org/t/ann-kiwikorean-jl-korean-morphological-analysis-for-julia/143158"
+          ]
+        }
       }
     }
   ],

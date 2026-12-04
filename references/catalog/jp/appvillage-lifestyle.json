@@ -86,7 +86,80 @@
         "favorites": 1,
         "cheers": 0
       },
-      "notes": "여행 사진, 다시 듣고 싶은 목소리를 모아 iPhone·iPad에서 한 권에 붙이는 실제 사용 장면으로 출발한다."
+      "notes": "여행 사진, 다시 듣고 싶은 목소리를 모아 iPhone·iPad에서 한 권에 붙이는 실제 사용 장면으로 출발한다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "영문명 다음에 손글씨와 사진이라는 두 입력을 두고 디지털 수첩이라는 즉시 분류가 가능한 약속을 한다.",
+          "urls": [
+            "https://www.app-village.jp/apps/0ac20fe6-f1d5-43b9-ab72-9211c4195ab6-cluero-journal"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "여행 사진, 기억에 남은 말, 나중에 듣고 싶은 목소리 등 실제로 쌓이는 세 기억을 첫 문단에 배치한다.",
+          "urls": [
+            "https://www.app-village.jp/apps/0ac20fe6-f1d5-43b9-ab72-9211c4195ab6-cluero-journal"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "기록할 기억 → iPhone·iPad 배치와 종이 감각 → 여행·독서·콜라주와 PDF·오디오 → 일본어와 무료 3권 한도 → Screens → 개발자 편지 순서다.",
+          "urls": [
+            "https://www.app-village.jp/apps/0ac20fe6-f1d5-43b9-ab72-9211c4195ab6-cluero-journal"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "제목 아이콘 다음에는 글이 먼저 나오며 설명 뒤 스크린샷 5장을 모아 보여준다. 제작자 편지 다음에는 댓글 영역이다.",
+          "urls": [
+            "https://www.app-village.jp/apps/0ac20fe6-f1d5-43b9-ab72-9211c4195ab6-cluero-journal"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "제목 가까이 App Store 버튼이 있고 사이트의 Get 섹션에 반복한다. 무료 노트 3권 조건은 갤러리보다 먼저 공개된다.",
+          "urls": [
+            "https://www.app-village.jp/apps/0ac20fe6-f1d5-43b9-ab72-9211c4195ab6-cluero-journal"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "감각적 명사의 열거와 책처럼 기억을 모으는 결과를 차분한 정중체로 연결한다.",
+          "urls": [
+            "https://www.app-village.jp/apps/0ac20fe6-f1d5-43b9-ab72-9211c4195ab6-cluero-journal"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "상단 by와 하단 개발자 편지가 peakcoder를 표시한다. 편지에서 종이 질감과 배치 즐거움을 목표로 만들었다고 자기 역할을 밝힌다.",
+          "urls": [
+            "https://www.app-village.jp/apps/0ac20fe6-f1d5-43b9-ab72-9211c4195ab6-cluero-journal"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-04 (금요일) 11:02:09 JST. UTC 2026-12-04 02:02:09. 원문 표기 또는 게시 메타데이터 2026-12-04T02:02:09.446306+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://www.app-village.jp/apps/0ac20fe6-f1d5-43b9-ab72-9211c4195ab6-cluero-journal"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "Talk에 0건이 표시되며 작성자 후속 응답 시각은 없다.",
+          "urls": [
+            "https://www.app-village.jp/apps/0ac20fe6-f1d5-43b9-ab72-9211c4195ab6-cluero-journal"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "일정과 기록이 연결되는 제품이면 소재 첫 장을 빈 편집 화면과 실제 여행 노트 한 장으로 바꿔 미리보기 이해도를 비교한다. 문구의 무료 범위는 두 안에서 통일한다.",
+          "urls": [
+            "https://www.app-village.jp/apps/0ac20fe6-f1d5-43b9-ab72-9211c4195ab6-cluero-journal"
+          ]
+        }
+      }
     },
     {
       "url": "https://www.app-village.jp/apps/19b90db8-16dc-48f5-a1df-150e5dec49ce-",
@@ -99,7 +172,80 @@
         "favorites": 0,
         "cheers": 0
       },
-      "notes": "모임 주최자가 LINE으로 공유하면 참가자가 설치나 회원 가입 없이 웹으로 비용을 확인한다고 작업을 구체화했다."
+      "notes": "모임 주최자가 LINE으로 공유하면 참가자가 설치나 회원 가입 없이 웹으로 비용을 확인한다고 작업을 구체화했다.",
+      "breakdown_observed_on": "2026-12-04",
+      "breakdown": {
+        "title_hook": {
+          "status": "observed",
+          "note": "割り勘과 立て替え精算을 앞뒤로 두어 여행·동거·회식이라는 상황 검색을 한 줄에 포괄한다.",
+          "urls": [
+            "https://www.app-village.jp/apps/19b90db8-16dc-48f5-a1df-150e5dec49ce-"
+          ]
+        },
+        "opening": {
+          "status": "observed",
+          "note": "여행·회식 선지출을 기록하면 누구에게 얼마를 보내야 하는지 나온다는 한 작업으로 시작한다.",
+          "urls": [
+            "https://www.app-village.jp/apps/19b90db8-16dc-48f5-a1df-150e5dec49ce-"
+          ]
+        },
+        "body_structure": {
+          "status": "observed",
+          "note": "정산 결과 → 주최자만 설치하고 LINE 링크 공유 → 참가자는 브라우저에서 확인 → 로그인 불필요·155통화·결과 복사 → 개발자 편지에서 여럿이 따로 결제한 여행 경험을 적는다.",
+          "urls": [
+            "https://www.app-village.jp/apps/19b90db8-16dc-48f5-a1df-150e5dec49ce-"
+          ]
+        },
+        "media": {
+          "status": "observed",
+          "note": "설명 직후 스크린샷 4장이 나오고, 그 다음에 체험 링크가 반복된다. 하루 기록이나 사진 앱과 다른 조작형 자료다.",
+          "urls": [
+            "https://www.app-village.jp/apps/19b90db8-16dc-48f5-a1df-150e5dec49ce-"
+          ]
+        },
+        "cta": {
+          "status": "observed",
+          "note": "앱명 아래와 스크린샷 뒤에 App Store·Google Play·Web版 버튼. 설명에서 LINE 링크는 사용 흐름이며 게시물 자체가 LINE을 열도록 누르게 하는 링크는 아니다.",
+          "urls": [
+            "https://www.app-village.jp/apps/19b90db8-16dc-48f5-a1df-150e5dec49ce-"
+          ]
+        },
+        "tone": {
+          "status": "observed",
+          "note": "누가 설치하고 누구는 설치하지 않아도 되는지 역할을 나누는 설명체. 편지에서 개인적 동기를 보충한다.",
+          "urls": [
+            "https://www.app-village.jp/apps/19b90db8-16dc-48f5-a1df-150e5dec49ce-"
+          ]
+        },
+        "author_presentation": {
+          "status": "observed",
+          "note": "상단 by와 하단 開発者에 村人#c99006이라는 플랫폼형 표시명이 보인다. 개인 신원은 확인하지 않았고 편지의 여행 정산 경험과 제작 역할만 사용한다.",
+          "urls": [
+            "https://www.app-village.jp/apps/19b90db8-16dc-48f5-a1df-150e5dec49ce-"
+          ]
+        },
+        "timing": {
+          "status": "observed",
+          "note": "최초 게시 2026-12-04 (금요일) 01:23:11 JST. UTC 2026-12-03 16:23:11. 원문 표기 또는 게시 메타데이터 2026-12-03T16:23:11.215099+00:00. 관측 스냅샷으로 최적 게시 시간은 판단하지 않는다.",
+          "urls": [
+            "https://www.app-village.jp/apps/19b90db8-16dc-48f5-a1df-150e5dec49ce-"
+          ]
+        },
+        "comments": {
+          "status": "not_present",
+          "note": "공개 댓글 0건. 첫 비작성자 의견이나 글쓴이 응답을 확인할 수 없다.",
+          "urls": [
+            "https://www.app-village.jp/apps/19b90db8-16dc-48f5-a1df-150e5dec49ce-"
+          ]
+        },
+        "product_application": {
+          "status": "inferred",
+          "note": "공동 일정 제품이라면 공유 초대에서 팀원에게 설치가 필요한지를 명시한다. 동일 예제의 초대 전환과 첫 공동 응답률을 기준으로 한다.",
+          "urls": [
+            "https://www.app-village.jp/apps/19b90db8-16dc-48f5-a1df-150e5dec49ce-"
+          ]
+        }
+      }
     }
   ],
   "analysis": {
