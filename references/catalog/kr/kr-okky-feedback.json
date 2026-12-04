@@ -79,32 +79,34 @@
       "title": "오프라인 연동시험 패킷 분석 프로그램 공개",
       "group": "high",
       "format": "직접 만든 도구 피드백",
-      "published_at": null,
+      "published_at": "2026-11-28T12:12:27+09:00",
       "metrics": {
         "조회": 360,
         "댓글": 3
       },
       "notes": "반복적인 PCAP 작업의 불편, 오프라인 제약, 공개 정합성 검증과 베타 사용 요청이 이어진다.",
-      "observed_on": "2026-12-04"
+      "observed_on": "2026-12-04",
+      "time_source": "OKKY 공식 게시물 HTML의 DiscussionForumPosting.datePublished"
     },
     {
       "url": "https://cdn.okky.kr/articles/1567958?topic=request-for-comments",
       "title": "로보틱스 개인 학습 플랫폼 공개",
       "group": "ordinary",
       "format": "직접 만든 도구 피드백",
-      "published_at": null,
+      "published_at": "2026-11-28T10:38:03+09:00",
       "metrics": {
         "조회": 336,
         "댓글": 0
       },
       "notes": "본인 학습 동기, 접속 링크와 리포지터리, 인증 구현 상태, 여러 지점의 개선 의견을 요청한다.",
-      "observed_on": "2026-12-04"
+      "observed_on": "2026-12-04",
+      "time_source": "OKKY 공식 게시물 HTML의 DiscussionForumPosting.datePublished"
     }
   ],
   "analysis": {
     "performance": "텍스트 도구 공개 두 건을 같은 피드에서 관측했다. 상대 3 대 0 댓글과 360 대 336 조회다. 전자의 구체적 과업·검증 근거와 후자의 넓은 피드백 질문은 비교할 설계 요소다.",
-    "timing": "피드와 원문 모두 상대 나이 6일로 표시했다. 절대 날짜나 한국 시간대별 노출 효과는 확인되지 않았다.",
+    "timing": "원문 구조화 데이터에서 11월 28일 KST 12:12와 10:38 게시를 각각 확인했다. 게시일과 게시 간격을 확인했지만 시간대별 노출 효과는 미확인이다.",
     "test": "개발 도구는 공개 샘플 하나의 동작을 보여 준다. 질문을 구매·가입 유도 없이 하나의 검증 과업으로 좁힌 안과 넓은 사용성 의견 요청안을 내부 사용자 평가로 비교한다.",
-    "limitations": "보기·댓글은 공개 스냅샷이고 구매 및 전환 값이 없다. 게시 절대 시각을 숨긴 상대 시각이므로 자동 날짜 비교에는 포함되지 않는다."
+    "limitations": "보기와 댓글은 공개 스냅샷이고 구매 및 전환 값이 없다. 패킷 분석과 로보틱스 학습에 관심을 두는 독자군도 다를 수 있다."
   }
 }

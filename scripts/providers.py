@@ -153,7 +153,7 @@ def account_identity(connection, token, request=request_json):
 
 def verify_identity(connection, request=request_json):
     if connection["provider"] == "manual":
-        return {"mode": "manual", "reported_account": connection["account"]}
+        return {"mode": "manual", "status": "requires_browser_verification", "reported_account": connection["account"]}
     identity = account_identity(connection, token_from(connection), request)
     require(identity == connection["account"], "provider identity did not match the configured account")
     return {"mode": "api", "account": identity}
@@ -230,3 +230,52 @@ def capabilities(profile):
     return {"profile_id": profile["id"], "board": profile["url"], "route": route, "connector": connector,
             "official_guide": guide, "promotion": rules["promotion"], "rule_source": rules["url"],
             "agent_draft": rules.get("agent_draft", "unclear"), "automation": rules.get("automation", "unclear")}
+
+
+def observe(connection, post_id, request=request_json):
+    """Read observed metrics only for a post by the configured account and destination."""
+    from datetime import datetime, timezone
+
+    provider, target, account = (connection[field] for field in ("provider", "target", "account"))
+    require(provider in ("qiita", "discourse", "reddit"), "this connection uses manual or native-connector measurement")
+    require(slug(post_id), "invalid provider post ID")
+    token = token_from(connection)
+    auth = {"Authorization": f"Bearer {token}"}
+    if provider == "qiita":
+        item = request("GET", f"https://qiita.com/api/v2/items/{post_id}", auth)
+        tags = {tag["name"].casefold() for tag in item.get("tags", [])}
+        require(item.get("id") == post_id and item.get("user", {}).get("id") == account and
+                {tag.casefold() for tag in target["tags"]} <= tags, "Qiita post does not match the account and tags")
+        url, posted_at = item.get("url"), item.get("created_at")
+        metrics = {name: item.get(field) for name, field in
+                   (("likes", "likes_count"), ("comments", "comments_count"),
+                    ("stocks", "stocks_count"), ("views", "page_views_count"))}
+    elif provider == "discourse":
+        base = origin(target["origin"])
+        user_auth = {"User-Api-Key": token}
+        post = request("GET", base + f"/posts/{post_id}.json", user_auth)
+        topic_id = post.get("topic_id")
+        require(str(post.get("id")) == post_id and positive_id(topic_id) and post.get("post_number") == 1 and
+                post.get("username") == account, "Discourse post is not the account's topic")
+        topic = request("GET", base + f"/t/{topic_id}.json", user_auth)
+        require(str(topic.get("category_id")) == str(target["category_id"]), "Discourse topic moved to another category")
+        url, posted_at = base + f"/t/{topic_id}", post.get("created_at")
+        posts_count = topic.get("posts_count")
+        metrics = {"views": topic.get("views"),
+                   "replies": posts_count - 1 if type(posts_count) is int and posts_count > 0 else None}
+    else:
+        auth["User-Agent"] = f"community-market-skill/0.1 (by /u/{account})"
+        post_id = post_id.removeprefix("t3_")
+        result = request("GET", "https://oauth.reddit.com/api/info?" + urlencode({"id": f"t3_{post_id}"}), auth)
+        entries = result.get("data", {}).get("children", [])
+        require(len(entries) == 1 and entries[0].get("kind") == "t3", "Reddit post could not be found")
+        item = entries[0]["data"]
+        require(item.get("id") == post_id and item.get("author") == account and
+                item.get("subreddit", "").lower() == target["subreddit"].lower(), "Reddit post differs from the configured account or board")
+        path = item.get("permalink", "")
+        require(path.startswith(f"/r/{item['subreddit']}/comments/{post_id}/"), "unexpected Reddit permalink")
+        url = "https://www.reddit.com" + path
+        posted_at = datetime.fromtimestamp(item["created_utc"], timezone.utc).isoformat()
+        metrics = {"reddit_score": item.get("score"), "comments": item.get("num_comments")}
+    require(https_url(url) and isinstance(posted_at, str), "provider did not return post URL and publication time")
+    return {"url": url, "posted_at": posted_at, "metrics": {k: v for k, v in metrics.items() if type(v) is int}}

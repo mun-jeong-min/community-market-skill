@@ -39,9 +39,10 @@
     ]
   },
   "rules": {
-    "promotion": "unknown",
-    "detail": "Mobile01 공개 회원 약관과 공식 ‘合作與廣告’ 창구를 확인했다. 허위·권리 침해 행위를 금지하고 정식 광고 문의를 받는다. 일반 회원의 제품 홍보·자동 게시 허용은 확인되지 않아 게시판 공지와 운영진 판단을 먼저 확인한다.",
-    "url": "https://www.mobile01.com/tos.php"
+    "promotion": "prohibited",
+    "detail": "Mobile01 운영 공지는 居家版의 일부 업종 정보 공유 예외를 설명하면서 나머지 영역에서 광고 게시가 금지된다고 명시한다. 제품 관련 일반 토론이나 과거 회원 제작기 존재는 일반 계정의 광고 허용 근거로 쓰지 않는다. 공식 제휴·광고 연락 창구 또는 게시판별로 확인한 적법한 경로를 사용한다. 폰 고장이나 수리 불만을 다루는 경우 스마트폰·일반폰 구역의 공식 실물/수리서류 첨부 지침이 해당되는지 확인한다. 앱 사용 중 단순 오류를 하드웨어 불량으로 가정하지 않는다.",
+    "url": "https://www.mobile01.com/topicdetail.php?f=356&t=5776874",
+    "automation": "unclear"
   },
   "sources": [
     {
@@ -78,6 +79,16 @@
       "url": "https://www.mobile01.com/topicdetail.php?f=383&t=7318152",
       "kind": "post",
       "note": "추가 날짜·포맷 짝의 공개 원문 유무 및 서사 검토."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=356&t=5776874",
+      "kind": "rules",
+      "note": "Mobile01 운영자 공식 주거 채널 예외와 다른 채널의 광고 금지 공지. 현행 캠페인별 예외 재확인 필요."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=61&t=3036682",
+      "kind": "rules",
+      "note": "휴대폰 고장·수리 관련 글의 실물 사진 또는 서류 첨부에 관한 운영 공지."
     }
   ],
   "samples": [

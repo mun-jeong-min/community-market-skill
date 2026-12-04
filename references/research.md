@@ -26,7 +26,7 @@
 
 후보마다 `fit_reason`, `verified_product_evidence`, `unanswered_user_problem`, `evidence_quality`, `rule_status`, `next_research`를 남긴다. 간단한 우선순위는 독자 문제 일치, 갖고 있는 증거, 형식 적합, 실험 가능 여부 순서로 검토한다. 검색 키워드 점수는 후보를 빠르게 찾는 용도다. 제품 문제와 정확히 겹치는 대화가 있는지 사람이 판단한다.
 
-프로필 JSON은 `references/catalog/<region>/<profile-id>.json`을 참고한다. `sources`는 공개 출발점과 공지, 게시글을 구분한다. `samples`의 `group`은 `high`, `ordinary`, `unclassified` 중 하나이며, `format`은 게시판의 원래 분류 또는 근거가 같은 형식명이다. `metrics`는 관측된 정수 원값이고 표시가 반올림된 수는 별도의 메모에 남긴다. `rules.agent_draft`와 `rules.automation`에는 명시적으로 확인한 `permitted`, `prohibited`, `unclear`를 저장할 수 있다.
+프로필 JSON은 `references/catalog/<region>/<profile-id>.json`을 참고한다. 제품 조사에서 찾은 새 게시판은 캠페인 내부에 같은 구조로 저장하고 `--overlay <campaign-catalog>`를 명령 앞에 넣어 기존 카탈로그와 함께 검색한다. `sources`는 공개 출발점과 공지, 게시글을 구분한다. `samples`의 `group`은 `high`, `ordinary`, `unclassified` 중 하나이며, `format`은 게시판의 원래 분류 또는 근거가 같은 형식명이다. `metrics`는 관측된 정수 원값이고 표시가 반올림된 수는 별도의 메모에 남긴다. `rules.agent_draft`와 `rules.automation`에는 명시적으로 확인한 `permitted`, `prohibited`, `unclear`를 저장할 수 있다.
 
 ## 새 표본의 동등 시점 비교
 

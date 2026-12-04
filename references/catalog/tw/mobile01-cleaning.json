@@ -38,9 +38,10 @@
     ]
   },
   "rules": {
-    "promotion": "unknown",
-    "detail": "Mobile01 공개 회원 약관과 공식 ‘合作與廣告’ 창구를 확인했다. 허위·권리 침해 행위를 금지하고 정식 광고 문의를 받는다. 일반 회원의 제품 홍보·자동 게시 허용은 확인되지 않아 게시판 공지와 운영진 판단을 먼저 확인한다.",
-    "url": "https://www.mobile01.com/tos.php"
+    "promotion": "conditional",
+    "detail": "2019-04-24 운영 공지는 居家版에서 신원이 분명한 디자이너·인테리어 업체·건설사의 해당 분야 정보 공유를 허용한다. 공식 관계를 드러낸 계정과 실제 사진·설명이 있는 정보성 글에 적용하며, 광고성 반복 게시·동일 댓글·다계정 반응을 금한다. 가전·소프트웨어 등 예외에 직접 해당하지 않는 제품군은 게시 경로의 현행 허용 여부를 별도 확인한다. 자동 게시 권한은 이 공지에서 확인되지 않는다.",
+    "url": "https://www.mobile01.com/topicdetail.php?f=356&t=5776874",
+    "automation": "unclear"
   },
   "sources": [
     {
@@ -77,6 +78,11 @@
       "url": "https://www.mobile01.com/topicdetail.php?f=728&t=7314756",
       "kind": "post",
       "note": "추가 날짜·포맷 짝의 공개 원문 유무 및 서사 검토."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=356&t=5776874",
+      "kind": "rules",
+      "note": "Mobile01 운영자 공식 주거 채널 예외와 다른 채널의 광고 금지 공지. 현행 캠페인별 예외 재확인 필요."
     }
   ],
   "samples": [

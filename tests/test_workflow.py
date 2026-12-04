@@ -50,6 +50,7 @@ class WorkflowTest(unittest.TestCase):
         self.assertEqual({region: summary["profiles"] for region, summary in coverage.items()},
                          {region: 40 for region in catalog.REGIONS})
         self.assertTrue(all(summary["profiles_with_samples"] == 40 for summary in coverage.values()))
+        self.assertTrue(all(summary["profiles_with_matched_pair"] == 40 for summary in coverage.values()))
         self.assertGreaterEqual(sum(row["samples"] for row in coverage.values()), 320)
         data = self.call("list", "--region", "jp", "--term", "Python")
         self.assertIn("jp-qiita-python", {row["id"] for row in data})
@@ -211,6 +212,18 @@ class WorkflowTest(unittest.TestCase):
                     connection = {**CONNECTION, "provider": provider, "target": target}
                     self.assertEqual(providers.publish(connection, PLAN["draft"], request)["post_id"], "1")
 
+    def test_changed_local_attachment_invalidates_existing_preview(self):
+        plan = copy.deepcopy(PLAN)
+        with tempfile.TemporaryDirectory() as directory:
+            asset = Path(directory) / "screen.png"
+            asset.write_bytes(b"first screenshot")
+            plan["draft"]["assets"] = [str(asset)]
+            before = campaign.verify_plan(plan, CONNECTION, PROFILE)
+            asset.write_bytes(b"updated screenshot")
+            after = campaign.verify_plan(plan, CONNECTION, PROFILE)
+            self.assertNotEqual(before["digest"], after["digest"])
+            self.assertEqual(before["assets_review"][0]["path"], str(asset.resolve()))
+
     def test_provider_destination_requires_exact_board(self):
         self.assertRaisesRegex(ValueError, "board tag", providers.validate_destination,
                                PROFILE, "qiita", {"tags": ["Swift"]})
@@ -218,6 +231,33 @@ class WorkflowTest(unittest.TestCase):
         self.assertRaisesRegex(ValueError, "category ID", providers.validate_destination,
                                profile, "discourse", {"origin": "https://example.org", "category_id": 13})
         providers.validate_destination(profile, "discourse", {"origin": "https://example.org", "category_id": 12})
+
+
+    def test_observation_is_bound_to_programmed_author_and_tags(self):
+        item = {"id": "post-1", "user": {"id": "maker"}, "tags": [{"name": "Python"}],
+                "url": "https://qiita.com/maker/items/post-1", "created_at": "2026-01-01T06:00:00Z",
+                "likes_count": 5, "comments_count": 2, "stocks_count": 6, "page_views_count": None}
+        def request(method, url, headers):
+            self.assertEqual((method, url), ("GET", "https://qiita.com/api/v2/items/post-1"))
+            self.assertEqual(headers["Authorization"], "Bearer fixture-token")
+            return item
+        with patch.dict(os.environ, {"CM_TEST_TOKEN": "fixture-token"}):
+            result = providers.observe(CONNECTION, "post-1", request)
+            self.assertEqual(result["metrics"], {"likes": 5, "comments": 2, "stocks": 6})
+            item["user"]["id"] = "unrelated"
+            with self.assertRaisesRegex(ValueError, "account and tags"):
+                providers.observe(CONNECTION, "post-1", request)
+
+    def test_overlay_adds_product_specific_profiles_through_the_cli(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            profile = self.call("show", "kr-okky-feedback")
+            profile["id"] = "kr-product-specific"
+            profile["url"] = "https://example.com/product-board"
+            (root / "kr").mkdir()
+            (root / "kr" / "product-specific.json").write_text(json.dumps(profile), encoding="utf-8")
+            found = self.call("--overlay", root, "show", "kr-product-specific")
+            self.assertEqual(found["url"], profile["url"])
 
 
 if __name__ == "__main__":

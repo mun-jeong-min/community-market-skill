@@ -4,11 +4,12 @@ from datetime import datetime, timezone
 from hashlib import sha256
 import json
 from pathlib import Path
+from pathlib import Path
 from contextlib import closing
 import sqlite3
 from statistics import median
 
-from catalog import https_url, nonempty, published_date, require, text_fields
+from catalog import https_url, metric_value, nonempty, published_date, require, text_fields
 import providers
 
 
@@ -51,8 +52,20 @@ def verify_plan(plan, connection, profile):
     require(catalog_rules.get("agent_draft") != "prohibited" or authorship == "human",
             "this community's published rules prohibit agent-authored or agent-edited content")
     require(draft["disclosure"].strip() in draft["body"], "affiliate disclosure must be in the final body")
-    require(isinstance(draft.get("assets", []), list) and all(map(nonempty, draft.get("assets", []))),
-            "assets must be an array of paths or URLs")
+    assets = draft.get("assets", [])
+    require(isinstance(assets, list) and all(map(nonempty, assets)), "assets must be an array of paths or HTTPS URLs")
+    asset_checks = []
+    for asset in assets:
+        if https_url(asset):
+            asset_checks.append({"url": asset})
+        else:
+            path = Path(asset).expanduser().resolve()
+            require(path.is_file(), "attachment must be a local file or HTTPS URL")
+            checksum = sha256()
+            with path.open("rb") as stream:
+                for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+                    checksum.update(chunk)
+            asset_checks.append({"path": str(path), "sha256": checksum.hexdigest()})
     text_fields(connection, "provider profile_id account")
     require(profile["id"] == plan.get("profile_id") == connection["profile_id"], "profile and connection differ")
     require(plan.get("variant") in ("A", "B"), "variant must be A or B")
@@ -70,7 +83,8 @@ def verify_plan(plan, connection, profile):
     base = {
         "profile_id": profile["id"], "community": profile["url"],
         "connection": {key: connection[key] for key in ("provider", "account", "target")},
-        "draft": draft, "rule_review": review, "variant": plan["variant"], "experiment_id": plan["experiment_id"],
+        "draft": draft, "assets_review": asset_checks, "rule_review": review,
+        "variant": plan["variant"], "experiment_id": plan["experiment_id"],
         "scheduled_at_utc": plan.get("scheduled_at_utc"),
         "catalog_rule_status": catalog_rules["promotion"],
         "catalog_automation": catalog_rules.get("automation", "unclear"),
@@ -170,7 +184,7 @@ def evaluate(observations, metric, observation_hours, tolerance):
         value = row["metrics"].get(metric)
         if value is None:
             continue
-        require(type(value) is int and value >= 0, "observations use nonnegative integer metrics")
+        require(metric_value(metric, value), "observations use integer counts or signed vote scores")
         key = (row["profile_id"], row["experiment_id"])
         unique = (*key, row["url"])
         require(unique not in seen, "only one observation per URL in this window")

@@ -68,6 +68,21 @@
       "url": "https://www.dcard.tw/f/savemoney/p/254296683",
       "kind": "post",
       "note": "기간 한정 혜택 모음 / 원문과 가시 반응 비교 근거"
+    },
+    {
+      "url": "https://www.dcard.tw/f/savemoney/p/254271333",
+      "kind": "post",
+      "note": "공개 게시물의 가시 반응과 번체 검색 원글 헤더에서 발행 날짜를 확인한 비교 자료."
+    },
+    {
+      "url": "https://www.dcard.tw/f/savemoney/p/254155190",
+      "kind": "post",
+      "note": "공개 게시물의 가시 반응과 번체 검색 원글 헤더에서 발행 날짜를 확인한 비교 자료."
+    },
+    {
+      "url": "https://www.dcard.tw/f/savemoney/p/254307499",
+      "kind": "post",
+      "note": "공개 게시물의 가시 반응과 번체 검색 원글 헤더에서 발행 날짜를 확인한 비교 자료."
     }
   ],
   "samples": [
@@ -90,20 +105,70 @@
       "title": "#情報 新年快樂跨年優惠詳細統整！ 12/31-113/1/1 #小資冬季圖鑑",
       "group": "ordinary",
       "format": "기간 한정 혜택 모음",
-      "published_at": null,
+      "published_at": "2023-12-31",
       "observed_on": "2026-12-04",
       "metrics": {
         "reactions": 10,
         "comments": 1
       },
-      "notes": "연말 편의점·식음료·생활용품 행사를 넓게 묶는다. 날짜와 범위가 달라 동일한 상품 관심군으로 보기 어렵다."
+      "notes": "연말 편의점·식음료·생활용품 행사를 넓게 묶는다. 날짜와 범위가 달라 동일한 상품 관심군으로 보기 어렵다.",
+      "published_site_time": "23/12/31 16:21",
+      "date_source_url": "https://www.dcard.tw/f/savemoney/p/254296683"
+    },
+    {
+      "url": "https://www.dcard.tw/f/savemoney/p/254271333",
+      "title": "#情報 最後上班日-限定買一送一！ 12/29",
+      "group": "high",
+      "format": "며칠 간 진행되는 편의점 한정 할인 정보 모음",
+      "published_at": "2023-12-28",
+      "published_site_time": "23/12/28 14:05",
+      "date_source_url": "https://www.dcard.tw/f/savemoney/p/254271333",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "reactions": 21,
+        "comments": 4
+      },
+      "notes": "금요일인 12월 29일이라는 짧은 사용 기간과 연말 마지막 근무일 장면을 제목에 붙이고 매장별 혜택을 사진과 함께 보여 준다.",
+      "metrics_source_freshness": "2 months ago"
+    },
+    {
+      "url": "https://www.dcard.tw/f/savemoney/p/254155190",
+      "title": "#情報 超商週末優惠～～🎊",
+      "group": "ordinary",
+      "format": "며칠 간 진행되는 편의점 한정 할인 정보 모음",
+      "published_at": "2023-12-15",
+      "published_site_time": "23/12/15 11:11",
+      "date_source_url": "https://www.dcard.tw/f/savemoney/p/254155190",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "reactions": 6,
+        "comments": 1
+      },
+      "notes": "편의점 주말 할인 정보를 사진과 함께 나눈다. 할인 요일과 종류를 빠르게 찾을 수 있으나 제목은 연말 같은 추가 맥락을 설정하지 않는다.",
+      "metrics_source_freshness": "today"
+    },
+    {
+      "url": "https://www.dcard.tw/f/savemoney/p/254307499",
+      "title": "#情報 星巴克. 超商咖啡優惠整理☕️",
+      "group": "unclassified",
+      "format": "커피 할인 정보 모음",
+      "published_at": "2024-01-02",
+      "published_site_time": "24/1/2 06:17",
+      "date_source_url": "https://www.dcard.tw/f/savemoney/p/254307499",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "reactions": 33,
+        "comments": 1
+      },
+      "notes": "스타벅스와 편의점의 커피 종류 할인 소식을 선택적으로 묶는다. 유통점 프로모션과 유사하지만 음료에 한정된 보조 사례다.",
+      "metrics_source_freshness": "3 months ago"
     }
   ],
   "analysis": {
-    "performance": "관찰 표본 2건의 공개 반응/댓글 순서값 43/8, 10/1. 특정 배달 앱의 기간 한정 코드 정리가 범용 연말 행사 정리보다 반응·댓글 수가 컸다. 캠페인 날짜와 국가·브랜드 관련 관심이 달라 사례 비교로 제한한다.",
-    "timing": "독자 가설의 시간대는 Asia/Taipei. 열람 페이지에서 원글의 절대 게시 시각을 분리해 검증하지 못했다. 표본의 댓글 시각으로 게시 시각을 대신하지 않으며, 게시 가능 시 신선도와 요일을 맞춰 2개 시간대를 비교한다.",
+    "performance": "관찰 표본 2건의 공개 반응/댓글 순서값 43/8, 10/1. 특정 배달 앱의 기간 한정 코드 정리가 범용 연말 행사 정리보다 반응·댓글 수가 컸다. 캠페인 날짜와 국가·브랜드 관련 관심이 달라 사례 비교로 제한한다. 같은 보드의 편의점 행사 글 두 건은 13일 간격으로 가시 반응 21 대 6, 댓글 4 대 1이었다. 기간과 연말 근무일이라는 상황을 제목에 드러낸 사례가 반응이 더 컸다. 휴일과 상품 차이가 있어 효과가 검증된 것은 아니다.",
+    "timing": "공개 검색 화면의 원글 제목·작성자 아래 표기에서 확인된 네 게시물의 날짜를 기록했다. 종료일과 원문 발행일을 분리했으며 UTC 오프셋은 검증하지 못했다. 특정 시간대 성과는 동일한 기한·지역·광고 조건에서 확인해야 한다.",
     "test": "대만 소매 혜택 도구라면 타지역 제외·종료 시점이 드러나는 표와 목록형 표현 중, 독자가 실제로 쓸 수 있는 할인행을 고르는 정확도를 비교한다. 위원회 승인·보드 현행 분류 확인 이후에만 게시 경로를 검토한다.",
-    "limitations": "목적 검색으로 고른 소수 표본의 누적 화면 수치다. 매체 노출량, 팔로워, 후속 업데이트, 글별 경과시간을 통제하지 못했다. high/ordinary는 분류한 경우에도 아래 표본 안의 상대 사례다. 조회수는 웹이 표시한 하한만 보관했다. 게시판 개설 연도·현행 개별 규칙·게시 API 권한은 확인 범위 밖이다."
+    "limitations": "목적 검색으로 고른 소수 표본의 누적 화면 수치다. 매체 노출량, 팔로워, 후속 업데이트, 글별 경과시간을 통제하지 못했다. high/ordinary는 분류한 경우에도 아래 표본 안의 상대 사례다. 조회수는 웹이 표시한 하한만 보관했다. 게시판 개설 연도·현행 개별 규칙·게시 API 권한은 확인 범위 밖이다. 확인한 연말 할인 글은 지난 행사 기록이다. 각 할인 유효성과 현재 게시판 안내는 실제 캠페인에서 별도로 확인한다."
   },
   "sample_context": {
     "cohort": "promotion-roundup",

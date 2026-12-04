@@ -100,8 +100,8 @@ def verify_profile(profile, path):
             require(published_date(sample["published_at"]).date() <= observation, "post is after observation")
         require(sample["group"] in ("high", "ordinary", "unclassified"), "invalid sample group")
         require(isinstance(sample["metrics"], dict), "metrics must be an object")
-        require(all(nonempty(key) and type(value) is int and value >= 0 for key, value in sample["metrics"].items()),
-                "metrics must be nonnegative integers")
+        require(all(nonempty(key) and metric_value(key, value) for key, value in sample["metrics"].items()),
+                "metrics must be integer counts or signed vote scores")
 
 
 def load_catalog(root=CATALOG):
@@ -122,6 +122,15 @@ def load_catalog(root=CATALOG):
     return profiles, issues
 
 
+def metric_is_rank(name):
+    return "rank" in name.casefold() or "順位" in name or "순위" in name or "名次" in name
+
+
+def metric_value(name, value):
+    signed_scores = {"score", "displayed_score", "reddit_score", "net_votes"}
+    return type(value) is int and (value >= 0 or name.casefold() in signed_scores)
+
+
 def find_pairs(profile, maximum_days=30):
     """Identify comparable candidates, leaving placement and causality to the reviewer."""
     samples = profile["samples"]
@@ -136,8 +145,10 @@ def find_pairs(profile, maximum_days=30):
                 continue
             counts = []
             for metric in sorted(high["metrics"].keys() & baseline["metrics"].keys()):
-                counts.append({"metric": metric, "high": high["metrics"][metric], "ordinary": baseline["metrics"][metric]})
-            if any(item["high"] > item["ordinary"] for item in counts):
+                counts.append({"metric": metric, "high": high["metrics"][metric],
+                               "ordinary": baseline["metrics"][metric], "rank": metric_is_rank(metric)})
+            if any((item["high"] < item["ordinary"] if item["rank"] else item["high"] > item["ordinary"])
+                   for item in counts):
                 pairs.append({
                     "high": high["url"], "ordinary": baseline["url"], "format": high["format"],
                     "published_days_apart": abs((dates[0] - dates[1]).days),

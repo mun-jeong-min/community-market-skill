@@ -5,11 +5,12 @@ from statistics import median
 from zoneinfo import ZoneInfo
 
 from campaign import aware
-from catalog import https_url, nonempty, require, text_fields
+from catalog import https_url, metric_is_rank, metric_value, nonempty, require, text_fields
 
 
 def compare(rows, metric, hours, tolerance, timezone, minimum):
     require(hours > 0 and 0 <= tolerance < hours and minimum >= 5, "invalid observation window or cohort minimum")
+    require(not metric_is_rank(metric), "cohort requires an engagement count or signed vote score, not a rank")
     local_zone = ZoneInfo(timezone) if timezone else None
     grouped = defaultdict(list)
     ids = set()
@@ -28,7 +29,7 @@ def compare(rows, metric, hours, tolerance, timezone, minimum):
         value = row["metrics"].get(metric)
         if value is None:
             continue
-        require(type(value) is int and value >= 0, "metrics must be nonnegative integer counts")
+        require(metric_value(metric, value), "metrics must be integer counts or signed vote scores")
         key = (row["profile_id"], row["format"])
         unique = (row["profile_id"], row["url"])
         require(unique not in ids, "a post can enter an observation window only once")

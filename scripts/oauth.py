@@ -23,7 +23,7 @@ def authorization_url(provider, client_id, uri, state):
     if provider != "qiita":
         params["response_type"] = "code"
     if provider == "reddit":
-        params.update(scope="identity submit", duration="temporary")
+        params.update(scope="identity submit read", duration="temporary")
     elif provider == "qiita":
         params["scope"] = "read_qiita write_qiita"
     return AUTHORIZE[provider] + "?" + urlencode(params)
@@ -45,7 +45,7 @@ def exchange(provider, code, state, client_id, secret, uri, request=providers.re
         credentials = b64encode(f"{client_id}:{secret}".encode()).decode()
         result = request("POST", "https://www.reddit.com/api/v1/access_token", {"Authorization": f"Basic {credentials}"},
                          {"grant_type": "authorization_code", "code": code, "redirect_uri": uri}, form=True)
-        require({"identity", "submit"} <= set(result.get("scope", "").split()), "Reddit did not return both OAuth scopes")
+        require({"identity", "submit", "read"} <= set(result.get("scope", "").split()), "Reddit did not return the identity, submit and read scopes")
         token = result.get("access_token")
     else:
         raise ValueError("provider does not use this OAuth flow")

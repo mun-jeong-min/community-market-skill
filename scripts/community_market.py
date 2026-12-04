@@ -16,6 +16,7 @@ import providers
 def parser():
     main = argparse.ArgumentParser(description=__doc__)
     main.add_argument("--catalog", type=Path, default=CATALOG, help="alternate catalog root with region directories")
+    main.add_argument("--overlay", type=Path, action="append", default=[], help="add a campaign-specific catalog root")
     sub = main.add_subparsers(dest="command", required=True)
     audit = sub.add_parser("audit", help="audit evidence coverage and catalog structure")
     audit.add_argument("--minimum-per-region", type=int, default=0)
@@ -38,6 +39,11 @@ def parser():
     init.add_argument("brief", type=Path)
     check = sub.add_parser("check-account", help="verify identity using a read-only provider call")
     check.add_argument("connection", type=Path)
+    observe = sub.add_parser("observe", help="read measurements for an account's verified-provider post")
+    observe.add_argument("connection", type=Path)
+    observe.add_argument("post_id")
+    observe.add_argument("--experiment-id", required=True)
+    observe.add_argument("--variant", choices=("A", "B"), required=True)
     login = sub.add_parser("oauth-login", help="connect via browser consent and a loopback OAuth callback")
     login.add_argument("connection", type=Path)
     login.add_argument("--port", type=int, default=8765)
@@ -81,6 +87,17 @@ def execute(args):
     if command == "reconcile":
         return campaign.reconcile(args.state, args.digest, read_json(args.receipt)), False
     profiles, issues = load_catalog(args.catalog)
+    urls = {profile["url"].rstrip("/"): profile_id for profile_id, profile in profiles.items()}
+    for root in args.overlay:
+        supplemental, errors = load_catalog(root)
+        issues.extend(errors)
+        for profile_id, profile in supplemental.items():
+            url = profile["url"].rstrip("/")
+            if profile_id in profiles or url in urls:
+                issues.append(f"{root}: profile duplicates an existing ID or URL: {profile_id}")
+                continue
+            profiles[profile_id] = profile
+            urls[url] = profile_id
     if command == "audit":
         require(min(args.minimum_per_region, args.minimum_pairs_per_region) >= 0, "minimums must be nonnegative")
         result = coverage(profiles)
@@ -102,10 +119,14 @@ def execute(args):
                 "samples": profile["samples"], "analysis": profile["analysis"]}, False
     connection = read_json(args.connection)
     profile = profiles[connection["profile_id"]]
-    if command in ("check-account", "oauth-login"):
+    if command in ("check-account", "oauth-login", "observe"):
         providers.validate_destination(profile, connection["provider"], connection["target"])
         if command == "oauth-login":
             return oauth.oauth_login(connection, args.port, args.approved_reddit_app), False
+        if command == "observe":
+            sample = providers.observe(connection, args.post_id)
+            return {**sample, "profile_id": profile["id"], "experiment_id": args.experiment_id,
+                    "variant": args.variant, "observed_at": campaign.now()}, False
         return providers.verify_identity(connection), False
     preview = campaign.verify_plan(read_json(args.plan), connection, profile)
     if command == "preview":

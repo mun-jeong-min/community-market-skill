@@ -46,3 +46,9 @@ python3 scripts/community_market.py reconcile --state <campaign-dir>/dispatch.sq
 ```
 
 확인한 게시 기록 JSON에는 실제 `url`, `post_id`, `confirmed_by`를 넣는다. 수동 연결은 `manual_handoff` 상태와 검토본을 반환한다. 이후 공식 사이트에서 한 작업의 결과 URL은 캠페인 `receipts/`에 기록한다.
+
+공식 API에서 본인 게시물의 수치를 볼 수 있는 Qiita·Discourse·승인된 Reddit 연결은 `observe`로 공개 시각과 지표를 얻는다. 응답의 게시자와 대상 게시판을 연결 정보와 검증한다. 이 명령이 돌려준 JSON 행을 캠페인 관측 배열에 추가한다. Naver Cafe 등의 수치는 공식 화면에서 제공되는 조건을 확인하여 기록한다.
+
+```bash
+python3 scripts/community_market.py observe <connection.json> <post-id> --experiment-id <id> --variant A
+```
