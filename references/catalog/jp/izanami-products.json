@@ -1,0 +1,116 @@
+{
+  "id": "jp-izanami-products",
+  "region": "jp",
+  "name": "izanami 個人開発プロダクト一覧",
+  "platform": "izanami",
+  "url": "https://izanami.dev/products",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "개인 개발자, 웹 엔지니어, 직접 도구나 모바일 제품을 써볼 얼리어답터. 제작물과 기술 글이 같은 서비스에서 별도 형식으로 나뉜다.",
+    "topics": [
+      "일기 앱",
+      "인디 소프트웨어",
+      "개발 도구",
+      "기술 사례"
+    ],
+    "history": "공식 제품 목록에는 Launched·Beta·Pre-launch 상태를 표시한다. 기술 정보와 제품 등록을 함께 운영한다."
+  },
+  "culture": {
+    "voice": "한 문장에 기능과 사용자 행동 변화를 함께 담고 구현 방식, 공개 링크, 의견을 요청할 위치를 구분한다.",
+    "native_terms": [
+      "個人開発",
+      "プロダクトを登録",
+      "意見",
+      "開発ステータス"
+    ],
+    "formats": [
+      "제품 카드",
+      "관련 기술 문서",
+      "독자 의견"
+    ],
+    "assets": [
+      "공개 스토어·리포 링크",
+      "실제 기기 화면",
+      "설치 가능 환경"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "자기 프로젝트를 제품 등록 유형으로 제출할 수 있다. 무료 등록과 제품 상태 분류를 제공하며 콘텐츠 규칙과 권리 조건을 따르고, 단순 상품 설명을 기술 기사로 위장하지 않는다.",
+    "url": "https://izanami.dev/docs/content-guide"
+  },
+  "sources": [
+    {
+      "url": "https://izanami.dev/products",
+      "kind": "board",
+      "note": "공식 목록"
+    },
+    {
+      "url": "https://izanami.dev/docs/content-guide",
+      "kind": "rules",
+      "note": "공식 등록 조건"
+    },
+    {
+      "url": "https://izanami.dev/",
+      "kind": "board",
+      "note": "홈의 Popular Products와 일반 제품 목록"
+    },
+    {
+      "url": "https://izanami.dev/guideline",
+      "kind": "rules",
+      "note": "커뮤니티 가이드라인"
+    },
+    {
+      "url": "https://izanami.dev/post/f8c2a328-1b29-433c-a10b-832bb37d601d",
+      "kind": "post",
+      "note": "실제 사례의 설명과 공개 지표"
+    },
+    {
+      "url": "https://izanami.dev/post/c3b38635-0800-4882-b7e0-714485fcc322",
+      "kind": "post",
+      "note": "실제 사례의 설명과 공개 지표"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://izanami.dev/post/f8c2a328-1b29-433c-a10b-832bb37d601d",
+      "title": "Diaquest｜日記がRPGの1枚の絵になる",
+      "group": "high",
+      "format": "자가 작품 공개 카드",
+      "published_at": "2026-11-26T14:06:14.042335+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "opinions": 2,
+        "popular_list_rank": 2
+      },
+      "notes": "일기에 적은 사건을 RPG 한 장면으로 바꾸고 회고와 성장을 연결한다. 의견 2건, 홈 Popular Products 위치 2."
+    },
+    {
+      "url": "https://izanami.dev/post/c3b38635-0800-4882-b7e0-714485fcc322",
+      "title": "カタリア。",
+      "group": "ordinary",
+      "format": "자가 작품 공개 카드",
+      "published_at": "2026-12-02T10:37:37.977166+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "opinions": 1,
+        "popular_list_rank": 7
+      },
+      "notes": "일기를 오래 못 쓰는 사람에게 네 명의 상대 중 한 명과 대화하는 입력 방식을 소개한다. 보관과 AI 이용 범위를 설명한다. 의견 1건, 같은 목록 위치 7."
+    }
+  ],
+  "analysis": {
+    "performance": "같은 AI 일기 제품 안에서 산출물이 시각적으로 뚜렷한 글과 기록 마찰을 줄이는 글이 보인다. 의견 수가 1건 차이여서 승패를 가르기 어렵고 인기 목록 생성 로직은 확인하지 않았다.",
+    "timing": "표본 게시 시각 또는 날짜는 2026-11-26T14:06:14.042335+00:00 및 2026-12-02T10:37:37.977166+00:00. 한국과 같은 UTC+9 현지 시간을 실험 기록에 사용할 수 있으나 요일 또는 시각 우열은 확인하지 못했다.",
+    "test": "기록 제품이면 첫 화면의 스크린샷을 긴 글 입력 화면과 이용자가 받는 결과물로 바꾸고, 처음 기록한 시간 및 다음날 재방문을 비교한다.",
+    "limitations": "홈 위치는 관측 당시 인기 목록 순서만을 뜻한다. 개별 의견에 선택·노출 편향이 있으며 활성화 및 설치의 대리 지표로 해석할 수 없다.",
+    "draft_examples": {
+      "variable": "카드에 바로 보이는 산출물",
+      "control": "今日の出来事を記録する日記",
+      "variant": "今日の出来事を1枚のカードにする日記",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

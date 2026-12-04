@@ -1,0 +1,151 @@
+{
+  "id": "en-show-hn",
+  "region": "en",
+  "name": "Hacker News · Show HN",
+  "platform": "Hacker News",
+  "url": "https://news.ycombinator.com/shownew",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "People who build and test software, games, hardware, and other nontrivial artifacts. English-language and international. Some projects appeal beyond software developers.",
+    "topics": [
+      "working prototypes",
+      "open-source releases",
+      "interactive explanations",
+      "developer tools",
+      "educational projects"
+    ],
+    "history": "Show HN is a dedicated original-project submission type with its own guidelines, newest feed and ranked public showcase."
+  },
+  "culture": {
+    "voice": "Lead with what someone can try and what made the project worth building. Expect technical questions and substantive replies. Follow the human-authorship requirement.",
+    "native_terms": [
+      "Show HN",
+      "Shownew",
+      "points",
+      "discuss",
+      "no signup",
+      "repository"
+    ],
+    "formats": [
+      "personal project origin story",
+      "working interactive demo",
+      "repository submission",
+      "hardware demonstration with video"
+    ],
+    "assets": [
+      "no-login demo",
+      "project repository",
+      "short original video for hardware",
+      "method comparison or limitations"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "agent_draft": "prohibited",
+    "automation": "prohibited",
+    "url": "https://news.ycombinator.com/newsguidelines.html",
+    "detail": "A human creator may post a non-trivial project that people can try and must be around to discuss it. Avoid signup barriers where possible. Landing pages and fundraisers do not qualify. Do not solicit votes/comments, repost deleted material, use generated or AI-edited writing, or automate posting."
+  },
+  "sources": [
+    {
+      "url": "https://news.ycombinator.com/shownew",
+      "kind": "board",
+      "note": "Public community surface and format."
+    },
+    {
+      "url": "https://news.ycombinator.com/newsguidelines.html",
+      "kind": "rules",
+      "note": "Official policy."
+    },
+    {
+      "url": "https://news.ycombinator.com/showhn.html",
+      "kind": "rules",
+      "note": "Eligibility, title prefix, access to artifacts and creator responsibility."
+    },
+    {
+      "url": "https://news.ycombinator.com/show",
+      "kind": "board",
+      "note": "Ranked Show HN feed; crossing a low points threshold places submissions here."
+    },
+    {
+      "url": "https://github.com/HackerNews/API",
+      "kind": "other",
+      "note": "Public item API score and descendants definitions."
+    },
+    {
+      "url": "https://hacker-news.firebaseio.com/v0/item/50690132.json",
+      "kind": "other",
+      "note": "Timestamp and metrics returned for the higher-response item."
+    },
+    {
+      "url": "https://hacker-news.firebaseio.com/v0/item/50704833.json",
+      "kind": "other",
+      "note": "Timestamp and metrics returned for the lower-response item."
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50690132",
+      "kind": "post",
+      "note": "Higher-engagement reference."
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50704833",
+      "kind": "post",
+      "note": "Lower or ordinary comparison with matched format."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://news.ycombinator.com/item?id=50690132",
+      "title": "Show HN: Learn Japanese kanji by understanding their parts",
+      "group": "high",
+      "format": "Show HN project submission",
+      "published_at": "2026-11-29T17:34:59+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "points": 211,
+        "comments": 82
+      },
+      "notes": "A traveller explains the gap in existing kanji lessons, credits sources, shows a runnable browser experience with progress stored client-side, and offers source code. The discussion includes a beginner trying it.",
+      "evidence": {
+        "origin": "https://hacker-news.firebaseio.com/v0/item/50690132.json",
+        "linked_artifact": "https://p.migdal.pl/kanly/",
+        "has_submission_text": true
+      }
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50704833",
+      "title": "Show HN: Fork-point – Practice a language by rewinding to your first mistake",
+      "group": "ordinary",
+      "format": "Show HN project submission",
+      "published_at": "2026-11-30T19:30:37+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "points": 23,
+        "comments": 0
+      },
+      "notes": "The repo-first submission introduces a practice loop that rewinds after a mistake. The HN submission had no accompanying text or comments at capture. Its niche and posting circumstances differ from the kanji lesson.",
+      "evidence": {
+        "origin": "https://hacker-news.firebaseio.com/v0/item/50704833.json",
+        "linked_artifact": "https://github.com/hiAndrewQuinn/fork-point",
+        "has_submission_text": false
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "211 points and 82 comments versus 23 points and zero comments in the public item API capture. Both are language-practice projects in Show HN. A situated story plus a runnable trial is a plausible differentiator from a repository link with no contextual post text.",
+    "timing": "The stronger reference was submitted Sunday at 17:34 UTC. The comparator was submitted Monday at 19:30 UTC. The stronger post also appeared on the HN front page and had about 26 extra hours of exposure by capture.",
+    "test": "For a genuine language-learning prototype, privately test a no-login one-exercise trial against clicking a README first, with the same exercise outcome. Ask three testers whether they can start without assistance and where proof is missing. The developer writes and posts any qualifying submission in their own words.",
+    "limitations": "Same broad category and format, different exact task, distribution, and exposure time. HN improves visibility through ranking. HN API points and descendants are not unique impressions or conversions."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

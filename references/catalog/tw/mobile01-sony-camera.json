@@ -1,0 +1,175 @@
+{
+  "id": "tw-mobile01-sony-camera",
+  "region": "tw",
+  "name": "Sony單眼相機",
+  "platform": "Mobile01",
+  "url": "https://www.mobile01.com/topiclist.php?f=254",
+  "locale": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Sony 교환렌즈 카메라 사용자들이 바디·화각을 실제 촬영 장소와 장르에 매핑하고 작품을 나눈다.",
+    "topics": [
+      "Sony α",
+      "百岳",
+      "焦段/鏡頭",
+      "運動攝影"
+    ],
+    "history": "열람한 공개 보드 첫 페이지에서 2012-09-30 게시 글이 최근 회신으로 다시 나타난다. 해당 글은 게시판이 과거에도 활동했음을 보여 주며 개설일은 확인되지 않았다."
+  },
+  "culture": {
+    "voice": "장소와 촬영 의도를 함께 제시하고, 사진 묶음마다 바디·렌즈·구도를 밝힌다. 장기 갤러리에는 蓋樓 참여 표현이 관찰된다.",
+    "native_terms": [
+      "小廣角",
+      "長焦",
+      "實拍",
+      "蓋樓",
+      "圖多"
+    ],
+    "formats": [
+      "주제별 사진 작업기",
+      "기종 사진 갤러리",
+      "스포츠 현장 연사 예시"
+    ],
+    "assets": [
+      "직접 촬영한 이미지",
+      "한 구도 초점거리 비교",
+      "기종·렌즈 표"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "Mobile01 공개 회원 약관과 공식 ‘合作與廣告’ 창구를 확인했다. 허위·권리 침해 행위를 금지하고 정식 광고 문의를 받는다. 일반 회원의 제품 홍보·자동 게시 허용은 확인되지 않아 게시판 공지와 운영진 판단을 먼저 확인한다.",
+    "url": "https://www.mobile01.com/tos.php"
+  },
+  "sources": [
+    {
+      "url": "https://www.mobile01.com/topiclist.php?f=254",
+      "kind": "board",
+      "note": "공개 게시판 첫 페이지의 발행 시각·답글·고정/편집 추천 표지. 웹 관측 시 캐시 표기 today."
+    },
+    {
+      "url": "https://www.mobile01.com/tos.php",
+      "kind": "rules",
+      "note": "Mobile01 서비스 약관 및 사용자 의무."
+    },
+    {
+      "url": "https://www.mobile01.com/proposal.php",
+      "kind": "other",
+      "note": "공식 제휴·광고 연락 창구."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=254&t=7317158",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=254&t=7318508",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=254&t=7254735",
+      "kind": "post",
+      "note": "같은 유형의 추가 날짜 비교에 사용한 글 원문."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=254&t=7254865",
+      "kind": "post",
+      "note": "같은 유형의 추가 날짜 비교에 사용한 글 원문."
+    },
+    {
+      "url": "https://www.mobile01.com/topiclist.php?f=254&p=3",
+      "kind": "board",
+      "note": "추가 날짜 비교의 두 글이 함께 보이는 게시판 페이지. 검색 캐시 상태 3 months ago."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=254&t=7317158",
+      "title": "[分享 / 圖多] 百岳完登紀念：這幾年用SONY A7M3拍下的台灣高山影像",
+      "group": "unclassified",
+      "format": "사진 중심 실제 촬영 체험",
+      "published_at": "2026-11-19",
+      "published_site_time": "2026-11-19 17:49",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 5
+      },
+      "notes": "100대 봉우리 완등이라는 개인 목표를 산맥별 편집 구조와 여러 화각의 실제 샘플로 연결한다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=254&t=7318508",
+      "title": "2026 台東金樽國際衝浪賽",
+      "group": "unclassified",
+      "format": "사진 중심 실제 촬영 체험",
+      "published_at": "2026-11-24",
+      "published_site_time": "2026-11-24 20:17",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 3
+      },
+      "notes": "지역 서핑 대회 현장으로 운동 피사체를 묶었다. 산악 사진의 장기 회고와는 피사체·축제 일정이 다르다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=254&t=7254735",
+      "title": "2026 關西自駕賞櫻之旅",
+      "group": "high",
+      "format": "간사이 꽃구경 직접 촬영 사진 여행기",
+      "published_at": "2026-04-25",
+      "published_site_time": "2026-04-25 0:28",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 22
+      },
+      "notes": "간사이에서 직접 운전한 여행을 이동 동선과 장소를 엮는 구성으로 소개한다.",
+      "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=254&p=3",
+      "metrics_source_freshness": "3 months ago"
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=254&t=7254865",
+      "title": "2026關西櫻花之旅（上）",
+      "group": "ordinary",
+      "format": "간사이 꽃구경 직접 촬영 사진 여행기",
+      "published_at": "2026-04-25",
+      "published_site_time": "2026-04-25 14:25",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 12
+      },
+      "notes": "같은 날짜 같은 간사이 지역 벚꽃 여행을 사진 연재의 첫 글로 편집했다. 사진의 수량·저자의 팔로워는 통제하지 못했다.",
+      "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=254&p=3",
+      "metrics_source_freshness": "3 months ago"
+    }
+  ],
+  "analysis": {
+    "performance": "2건 답글 5 대 3건(게시일 간격 5일). 서로 다른 촬영 행사의 두 회원 사진 게시물은 답글 차가 작다. 수백 개 답글의 누적 蓋樓는 여러 해의 날짜와 반복 참여 때문에 이 비교에 넣지 않았다. 별도 간사이 꽃구경 직접 촬영 사진 여행기 두 글은 게시일 간격 0일, 관찰 답글 22 대 12건이었다. 같은 게시일과 지역·계절의 대조로 소재 영향을 일부 줄였다. 움직이는 동선 정보가 장소별 사진 기록보다 추가 회신을 만드는지 살펴볼 수 있다.",
+    "timing": "게시판의 발행 화면 시각은 2026-11-19 17:49 / 2026-11-24 20:17이다. 화면에 UTC 오프셋은 드러나지 않아 로컬 표시값만 보관했다. Asia/Taipei 기준으로 게시 효과를 판단하려면 유사 요일·주제의 발행 후 동일 시점 수치가 필요하다.",
+    "test": "촬영 도구라면 같은 장소에서 원본의 실제 출력·사진 작업의 실수 한 가지만 드러내는 ‘同一個位置，兩種焦段’ 안과 완성 사진 중심 안을 비교한다. 독자가 자신의 장비로 장면을 재현하는지 확인한다.",
+    "limitations": "공개 첫 페이지 28개 일반 행에서 유사 주제의 예시를 골랐다. 목록은 마지막 회신의 영향을 받고 답글은 게시 후 누적이다. high/ordinary는 분류한 경우에도 이 선택 범위의 상대 사례다. 조회수·고유 작성자 수·전환과 같은 노출 분모 및 삭제 기록은 통제하지 못했다. 추가 비교 두 건은 동일 목록을 열람해 발행일·답글을 읽었으며 검색 캐시 표시와 실제 열람일이 다를 수 있다."
+  },
+  "sample_context": {
+    "metric_source": "공개 게시판 목록의 回應. 게시 시각과 관측 날짜는 별도 보관함.",
+    "comparison": "동일 게시판의 유사한 글 구조·주제 사례. 고정 및 편집 추천은 표본에서 제외.",
+    "board_render_freshness": "today",
+    "eligible_rows": 28,
+    "board_page_metric": {
+      "metric": "replies",
+      "rows": 28,
+      "median": 19,
+      "min": 1,
+      "max": 7986,
+      "selection": "열람된 공개 첫 페이지의 발행 시각·답글이 모두 표시된 비고정 행에서 편집 추천 중복을 제외했다. 오래된 글도 최근 회신의 영향으로 포함되므로 모집단의 반응 분포로 해석하지 않는다."
+    },
+    "publication_month_metric": {
+      "months": [
+        "2026-11"
+      ],
+      "rows": 11,
+      "median": 3,
+      "min": 1,
+      "max": 24,
+      "selection": "같은 보드 첫 페이지 표본 중 비교 글의 발행 연월과 하나라도 같은 행의 대조용 누적 답글. 주제, 포맷, 관측후 경과일이 고정된 대조군은 아니다."
+    }
+  }
+}

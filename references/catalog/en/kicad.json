@@ -1,0 +1,145 @@
+{
+  "id": "en-kicad",
+  "region": "en",
+  "name": "KiCad.info Forums · External Plugins",
+  "platform": "Discourse",
+  "url": "https://forum.kicad.info/c/external-plugins/16",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "KiCad users and developers comparing external tools to improve electronics design, documentation and review. The sampled audience uses English and has no evidenced single location.",
+    "topics": [
+      "PCB design plugins",
+      "fabrication documentation",
+      "browser viewers",
+      "plugin support"
+    ],
+    "history": "The public About metadata records the present forum instance's creation on 2016-03-19. The linked category description establishes its current scope."
+  },
+  "culture": {
+    "voice": "Open with the precise workflow gap and evidence of a working KiCad project. State compatibility and limits, including format/version differences.",
+    "native_terms": [
+      "KiCad",
+      "Draftsman",
+      "fabrication drawing",
+      "assembly documentation",
+      "external plugin"
+    ],
+    "formats": [
+      "tool demonstration",
+      "plugin announcement",
+      "version-specific support"
+    ],
+    "assets": [
+      "sample board with safe/lab data",
+      "generated PDF",
+      "screenshot",
+      "migration or install instructions"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "The External Plugins category is for third-party KiCad tools and their support. Share only a directly relevant tool or workflow. Forum anti-spam rules still apply. Confirm any commercial terms before campaign use.",
+    "url": "https://forum.kicad.info/guidelines",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://forum.kicad.info/c/external-plugins/16",
+      "kind": "board",
+      "note": "Exact category, activity and topic guide."
+    },
+    {
+      "url": "https://forum.kicad.info/guidelines",
+      "kind": "rules",
+      "note": "Locally published forum rules. Apply category-specific limits too."
+    },
+    {
+      "url": "https://forum.kicad.info/about.json",
+      "kind": "about",
+      "note": "Public About metadata for the forum instance."
+    },
+    {
+      "url": "https://forum.kicad.info/latest.json?order=created&per_page=50",
+      "kind": "other",
+      "note": "Public forum-wide creation-sorted topic listing, filtered locally to this category for sampling. Observed 13 unpinned topics from this category in the sampled newest forum page(s), with a median of 3 topic likes."
+    },
+    {
+      "url": "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552",
+      "kind": "post",
+      "note": "Higher cumulative topic likes in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    },
+    {
+      "url": "https://forum.kicad.info/t/kicad-online-and-kicad-webview-open-your-github-gitlab-hosted-projects-in-the-browser-locally-or-host-kicad-files-in-webpages/72562",
+      "kind": "post",
+      "note": "Lower or typical reactions in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552",
+      "title": "Tool for fabrication and assembly documentation",
+      "group": "high",
+      "format": "External plugin announcement",
+      "published_at": "2026-11-26T08:28:26.786Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 9,
+        "replies": 2,
+        "views": 296
+      },
+      "notes": "The documentation tool contrasts a familiar Altium workflow with a specific KiCad gap, then describes a tool made to create the desired output.",
+      "evidence": {
+        "category_id": 16,
+        "body_features": [
+          "hyperlink"
+        ],
+        "source": "https://forum.kicad.info/t/72552.json",
+        "pinned": false,
+        "public": true
+      }
+    },
+    {
+      "url": "https://forum.kicad.info/t/kicad-online-and-kicad-webview-open-your-github-gitlab-hosted-projects-in-the-browser-locally-or-host-kicad-files-in-webpages/72562",
+      "title": "KiCad-Online and KiCAD webview: open your github/gitlab hosted projects in the browser locally or host kicad files in webpages",
+      "group": "ordinary",
+      "format": "External plugin announcement",
+      "published_at": "2026-11-27T07:36:53.582Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 1,
+        "replies": 1,
+        "views": 157
+      },
+      "notes": "The viewer announcement starts from opening a remote project without downloading it, then distinguishes an extension from an embedded viewer.",
+      "evidence": {
+        "category_id": 16,
+        "body_features": [
+          "inline image",
+          "block quote",
+          "hyperlink"
+        ],
+        "source": "https://forum.kicad.info/t/72562.json",
+        "pinned": false,
+        "public": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "9 vs 1 cumulative topic likes, 2 vs 1 replies, and 296 vs 157 views. Both are external-plugin announcements on neighbouring days, with comparable technical evidence. Assembly documentation and browser viewing have different installed audiences. High likes are not a measure of fabrication readiness or reliability.",
+    "timing": "Published Thu 08:28 UTC and Fri 07:36 UTC. API timestamps are UTC. No mixed-audience timezone or enough matched captures to identify a best slot.",
+    "test": "For a design documentation plugin, compare a before/after fabrication packet with an interface-only demo, using the same open sample board. Ask reviewers whether they can identify the document, run the workflow and find an unsupported case.",
+    "limitations": "Observed 13 unpinned topics from this category in the sampled newest forum page(s), with a median of 3 topic likes. Post pairs are exploratory and classification is relative to this slice. Topic likes can aggregate reactions across replies. Captures include different exposure, account histories and feed positions. They cannot establish conversion or a causal media/timing rule."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

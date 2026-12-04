@@ -1,0 +1,149 @@
+{
+  "id": "en-rust",
+  "region": "en",
+  "name": "The Rust Programming Language Forum · help",
+  "platform": "Discourse",
+  "url": "https://users.rust-lang.org/c/help/5",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Rust users troubleshooting language ownership, lifetime constraints and implementation choices in the Help category. The sampled audience uses English and has no evidenced single location.",
+    "topics": [
+      "ownership and borrowing",
+      "trait implementations",
+      "compiler errors",
+      "minimal reproducible examples"
+    ],
+    "history": "The public About metadata records the present forum instance's creation on 2016-02-22. The linked category description establishes its current scope."
+  },
+  "culture": {
+    "voice": "Show the error or unwanted behaviour in a reduced program and clarify which allocations or lifetimes are intentional.",
+    "native_terms": [
+      "from_fn",
+      "borrow checker",
+      "lifetime",
+      "trait impl",
+      "MWE",
+      "Cargo"
+    ],
+    "formats": [
+      "debugging Q&A",
+      "minimal reproduction",
+      "language idiom question"
+    ],
+    "assets": [
+      "Rust Playground link or code",
+      "compiler output",
+      "allocation count",
+      "version"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "Help is for genuine requests. The general guidelines prohibit spam. No commercial promotion or automatic publishing permission was identified for Help. Read Announcements or other relevant categories separately if a genuine project qualifies.",
+    "url": "https://users.rust-lang.org/guidelines",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://users.rust-lang.org/c/help/5",
+      "kind": "board",
+      "note": "Exact category, activity and topic guide."
+    },
+    {
+      "url": "https://users.rust-lang.org/guidelines",
+      "kind": "rules",
+      "note": "Locally published forum rules. Apply category-specific limits too."
+    },
+    {
+      "url": "https://users.rust-lang.org/about.json",
+      "kind": "about",
+      "note": "Public About metadata for the forum instance."
+    },
+    {
+      "url": "https://users.rust-lang.org/latest.json?order=created&per_page=50",
+      "kind": "other",
+      "note": "Public forum-wide creation-sorted topic listing, filtered locally to this category for sampling. Observed 34 unpinned topics from this category in the sampled newest forum page(s), with a median of 4 topic likes."
+    },
+    {
+      "url": "https://users.rust-lang.org/latest.json?order=created&per_page=50&page=1",
+      "kind": "other",
+      "note": "Second recent listing page used to identify comparable earlier topics."
+    },
+    {
+      "url": "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029",
+      "kind": "post",
+      "note": "Higher cumulative topic likes in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    },
+    {
+      "url": "https://users.rust-lang.org/t/different-lifetimes-in-struct-impl-and-trait-impl/144032",
+      "kind": "post",
+      "note": "Lower or typical reactions in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029",
+      "title": "Avoid unecesary copy for recursive from_fn evaluation",
+      "group": "high",
+      "format": "Rust help question",
+      "published_at": "2026-11-28T22:38:27.123Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 14,
+        "replies": 12,
+        "views": 279
+      },
+      "notes": "The recursive-array question highlights a concrete seemingly redundant clone and shows a minimal alloc-and-copy program.",
+      "evidence": {
+        "category_id": 5,
+        "body_features": [
+          "preformatted block"
+        ],
+        "source": "https://users.rust-lang.org/t/144029.json",
+        "pinned": false,
+        "public": true
+      }
+    },
+    {
+      "url": "https://users.rust-lang.org/t/different-lifetimes-in-struct-impl-and-trait-impl/144032",
+      "title": "Different lifetimes in struct impl and trait impl",
+      "group": "ordinary",
+      "format": "Rust help question",
+      "published_at": "2026-11-29T02:17:23.159Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 1,
+        "replies": 1,
+        "views": 89
+      },
+      "notes": "The lexer question shows a struct lifetime and a targeted Index implementation. Its difficulty centres on a narrower distinction between trait signature and inherent method behaviour.",
+      "evidence": {
+        "category_id": 5,
+        "body_features": [
+          "preformatted block"
+        ],
+        "source": "https://users.rust-lang.org/t/144032.json",
+        "pinned": false,
+        "public": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "14 vs 1 cumulative topic likes, 12 vs 1 replies, and 279 vs 89 views. Both are Help threads concerning ownership or borrowing mechanics within four hours. The former has more visible activity. Familiarity with cloning and performance versus trait details can confound framing.",
+    "timing": "Published Sat 22:38 UTC and Sun 02:17 UTC. API timestamps are UTC. No mixed-audience timezone or enough matched captures to identify a best slot.",
+    "test": "For a Rust profiling/developer tool, test a minimal before/after allocation example privately. Ask Rust users to predict what the compiler will permit, then verify it with the same Rust release.",
+    "limitations": "Observed 34 unpinned topics from this category in the sampled newest forum page(s), with a median of 4 topic likes. Post pairs are exploratory and classification is relative to this slice. Topic likes can aggregate reactions across replies. Captures include different exposure, account histories and feed positions. They cannot establish conversion or a causal media/timing rule."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

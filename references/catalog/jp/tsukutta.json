@@ -1,0 +1,116 @@
+{
+  "id": "jp-tsukutta",
+  "region": "jp",
+  "name": "Tsukutta 個人開発アプリ一覧",
+  "platform": "Tsukutta",
+  "url": "https://www.tsukutta.app/",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "직접 만든 웹·모바일 앱을 쉽게 공개하고 독자가 빠르게 실행해보는 일본어 제작자 및 앱 탐색 이용자. AI를 제작 수단으로 언급하는 작가도 보인다.",
+    "topics": [
+      "생활 기록 앱",
+      "웹 도구",
+      "AI 활용 앱",
+      "인디 게임"
+    ],
+    "history": "공식 이용약관 제정일이 2026-03-27이다. URL 또는 ZIP 공유, 자동 캡처, 댓글·저장·앱 요청, 공식 MCP 게시 경로를 제공한다."
+  },
+  "culture": {
+    "voice": "한두 문장에 앱에서 하는 첫 행동과 결과를 보여 주고, 제품 설명에서 미리보기와 준비물을 좁힌다.",
+    "native_terms": [
+      "作ったアプリ",
+      "共有",
+      "公開",
+      "ブラウザで開く",
+      "反応"
+    ],
+    "formats": [
+      "링크형 릴리스 카드",
+      "브라우저 상에서 실행",
+      "앱 독자 피드백"
+    ],
+    "assets": [
+      "검증된 첫 동작 스크린샷",
+      "스토어 또는 공개 웹 링크",
+      "실행 조건"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "직접 제작했거나 권리를 보유한 앱을 공유한다. Google 로그인 또는 공식 MCP 사용 시 계정에서 만든 토큰을 실행 환경에 둔다. ZIP을 올리기 전에 비밀키·개인정보를 확인하고, 링크 공유를 선택할 수 있다. 허위 제품·사칭·다른 서비스의 규칙 위반이 목적인 도구는 제한한다.",
+    "url": "https://tsukutta.app/terms"
+  },
+  "sources": [
+    {
+      "url": "https://www.tsukutta.app/",
+      "kind": "board",
+      "note": "공식 목록"
+    },
+    {
+      "url": "https://tsukutta.app/terms",
+      "kind": "rules",
+      "note": "공식 등록 조건"
+    },
+    {
+      "url": "https://www.tsukutta.app/guide",
+      "kind": "about",
+      "note": "공식 사용자·제작자 가이드"
+    },
+    {
+      "url": "https://tsukutta.app/guide/mcp",
+      "kind": "other",
+      "note": "MCP 설치, 토큰·공개 흐름, 수정은 웹 상세의 편집 사용"
+    },
+    {
+      "url": "https://www.tsukutta.app/apps/aabbae0b-4c80-4ce0-9f61-5f17a5e45d34",
+      "kind": "post",
+      "note": "실제 사례의 설명과 공개 지표"
+    },
+    {
+      "url": "https://www.tsukutta.app/apps/f28add6b-4f8e-44aa-a381-0768103b957a",
+      "kind": "post",
+      "note": "실제 사례의 설명과 공개 지표"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.tsukutta.app/apps/aabbae0b-4c80-4ce0-9f61-5f17a5e45d34",
+      "title": "夢絵日記",
+      "group": "high",
+      "format": "자가 작품 공개 카드",
+      "published_at": "2026-12-04T00:07:20.532486+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "views": 4,
+        "downloads": 1
+      },
+      "notes": "꿈을 입력하면 아이 그림일기 스타일의 결과를 돌려주는 무료 웹앱. 메인 카드의 4와 구조화 데이터 ViewAction 4, DownloadAction 1이 일치했다."
+    },
+    {
+      "url": "https://www.tsukutta.app/apps/f28add6b-4f8e-44aa-a381-0768103b957a",
+      "title": "おすすメモ",
+      "group": "ordinary",
+      "format": "자가 작품 공개 카드",
+      "published_at": "2026-12-04T01:57:57.654396+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "views": 0
+      },
+      "notes": "가족·친구가 추천한 책·영화·가게에 추천한 사람을 함께 기록하는 iOS 앱이다. 같은 목록의 새 앱 카드에 0이 표시됐다."
+    }
+  ],
+  "analysis": {
+    "performance": "두 기록 앱은 몇 시간 간격으로 공개됐다. 그림 결과를 눈앞에 그릴 수 있는 웹앱은 초기 조회 수가 4이고 비교 앱은 0이었다. 브라우저 공개와 iOS 전용 배포의 도달 차이를 통제하지 않았고 조회수는 호의 표시가 아니다.",
+    "timing": "표본 게시 시각 또는 날짜는 2026-12-04T00:07:20.532486+00:00 및 2026-12-04T01:57:57.654396+00:00. 한국과 같은 UTC+9 현지 시간을 실험 기록에 사용할 수 있으나 요일 또는 시각 우열은 확인하지 못했다.",
+    "test": "기록 앱을 공유한다면 대표 이미지에 입력 화면과 실제 완성 예를 비교해 한 가지를 선택한다. 첫 방문→첫 결과 생성 및 관련 댓글 종류를 24시간과 7일에 같은 기준으로 기록한다.",
+    "limitations": "표본의 노출이 거의 없어 상위와 보통은 리스트 내 소량 비교다. Card의 노출 위치·언어·스크린샷이 다른 제한이 있다.",
+    "draft_examples": {
+      "variable": "앱 대표 이미지의 주 피사체",
+      "control": "夢を書いて残す日記",
+      "variant": "書いた夢が一枚の絵になる日記",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

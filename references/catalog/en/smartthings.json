@@ -1,0 +1,145 @@
+{
+  "id": "en-smartthings",
+  "region": "en",
+  "name": "SmartThings Community · Community Created Drivers",
+  "platform": "Discourse",
+  "url": "https://community.smartthings.com/c/devices-integrations/community-created-drivers/68",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "SmartThings community members publishing drivers and comparing actual device features and their automation behaviours. The sampled audience uses English and has no evidenced single location.",
+    "topics": [
+      "Zigbee and Edge drivers",
+      "hub compatibility",
+      "lighting routines",
+      "heating integration"
+    ],
+    "history": "The public About metadata records the present forum instance's creation on 2016-03-14. The linked category description establishes its current scope."
+  },
+  "culture": {
+    "voice": "Describe a specific device and the unexpected or desired routine behaviour, then state what the driver changes and what it supports.",
+    "native_terms": [
+      "ST Edge",
+      "Zigbee",
+      "device type",
+      "profile",
+      "routine",
+      "dim level",
+      "fade effect"
+    ],
+    "formats": [
+      "community driver release",
+      "device workflow proof",
+      "compatibility update"
+    ],
+    "assets": [
+      "device model table",
+      "routine screenshot without household data",
+      "repository",
+      "revert steps"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "This category exists for community-created Device Types. The guidelines prohibit spam. A real driver with relevant device details may fit. Generic smart-home advertising and automated publishing are not authorised by the category description.",
+    "url": "https://community.smartthings.com/guidelines",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://community.smartthings.com/c/devices-integrations/community-created-drivers/68",
+      "kind": "board",
+      "note": "Exact category, activity and topic guide."
+    },
+    {
+      "url": "https://community.smartthings.com/guidelines",
+      "kind": "rules",
+      "note": "Locally published forum rules. Apply category-specific limits too."
+    },
+    {
+      "url": "https://community.smartthings.com/about.json",
+      "kind": "about",
+      "note": "Public About metadata for the forum instance."
+    },
+    {
+      "url": "https://community.smartthings.com/latest.json?order=created&per_page=50",
+      "kind": "other",
+      "note": "Public forum-wide creation-sorted topic listing, filtered locally to this category for sampling. Observed 5 unpinned topics from this category in the sampled newest forum page(s), with a median of 0 topic likes."
+    },
+    {
+      "url": "https://community.smartthings.com/t/st-edge-zigbee-light-plain-dimmable-zigbee-bulbs-shown-as-a-light-so-routines-get-the-fade-effect/314249",
+      "kind": "post",
+      "note": "Higher cumulative topic likes in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    },
+    {
+      "url": "https://community.smartthings.com/t/st-edge-heat-plan-and-weather-boost-a-pick-list-your-calendar-and-the-frost-forecast-steer-one-thermostat-small-bridge/314250",
+      "kind": "post",
+      "note": "Lower or typical reactions in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://community.smartthings.com/t/st-edge-zigbee-light-plain-dimmable-zigbee-bulbs-shown-as-a-light-so-routines-get-the-fade-effect/314249",
+      "title": "[ST Edge] Zigbee Light: plain dimmable Zigbee bulbs shown as a light, so routines get the fade effect",
+      "group": "high",
+      "format": "Edge driver release",
+      "published_at": "2026-11-30T23:22:41.514Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 4,
+        "replies": 1,
+        "views": 54
+      },
+      "notes": "The Zigbee light post starts with a device-category mismatch that prevents the same fade behaviour the author sees on similar bulbs.",
+      "evidence": {
+        "category_id": 68,
+        "body_features": [
+          "hyperlink"
+        ],
+        "source": "https://community.smartthings.com/t/314249.json",
+        "pinned": false,
+        "public": true
+      }
+    },
+    {
+      "url": "https://community.smartthings.com/t/st-edge-heat-plan-and-weather-boost-a-pick-list-your-calendar-and-the-frost-forecast-steer-one-thermostat-small-bridge/314250",
+      "title": "[ST Edge] Heat plan and weather boost: a pick list, your calendar and the frost forecast steer one thermostat (small bridge)",
+      "group": "ordinary",
+      "format": "Edge driver release",
+      "published_at": "2026-11-30T23:24:24.014Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 0,
+        "replies": 0,
+        "views": 34
+      },
+      "notes": "The heating bridge topic opens with a household situation and names two additions to a specific thermostat integration.",
+      "evidence": {
+        "category_id": 68,
+        "body_features": [
+          "hyperlink"
+        ],
+        "source": "https://community.smartthings.com/t/314250.json",
+        "pinned": false,
+        "public": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "4 vs 0 cumulative topic likes, 1 vs 0 replies, and 54 vs 34 views. The same category and near-identical posting minute provide a strong timing match. The four-like lead is a small absolute difference. Lighting's broader device ownership and retrofit needs are plausible alternative drivers.",
+    "timing": "Published Mon 23:22 UTC and Mon 23:24 UTC. API timestamps are UTC. No mixed-audience timezone or enough matched captures to identify a best slot.",
+    "test": "For a compatible driver, compare an observed stock-vs-driver behaviour table against a story-led setup. Keep device, method and outcome fixed, then count correct compatibility checks and follow-up questions.",
+    "limitations": "Observed 5 unpinned topics from this category in the sampled newest forum page(s), with a median of 0 topic likes. Post pairs are exploratory and classification is relative to this slice. Topic likes can aggregate reactions across replies. Captures include different exposure, account histories and feed positions. They cannot establish conversion or a causal media/timing rule."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

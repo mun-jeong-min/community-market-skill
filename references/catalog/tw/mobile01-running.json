@@ -1,0 +1,172 @@
+{
+  "id": "tw-mobile01-running",
+  "region": "tw",
+  "name": "慢跑",
+  "platform": "Mobile01",
+  "url": "https://www.mobile01.com/topiclist.php?f=558",
+  "locale": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "대만 마라톤 완주자, 지역 러닝 커뮤니티와 해외 대회를 검토하는 러너가 코스, 진입 난도, 장비와 보급을 검토한다.",
+    "topics": [
+      "半馬",
+      "田中馬",
+      "補給站",
+      "賽道",
+      "跑旅"
+    ],
+    "history": "열람한 공개 보드 첫 페이지에서 2012-09-25 게시 글이 최근 회신으로 다시 나타난다. 해당 글은 게시판이 과거에도 활동했음을 보여 주며 개설일은 확인되지 않았다."
+  },
+  "culture": {
+    "voice": "지역 행사 이름과 할인/브랜드보다 보급·이동·첫 참가에서 놓친 일상을 현장 중심으로 이야기한다.",
+    "native_terms": [
+      "半馬",
+      "賽道",
+      "補給",
+      "跑旅",
+      "完賽"
+    ],
+    "formats": [
+      "현장 완주 회고",
+      "구간 사진",
+      "페이스·첫 대회 질문"
+    ],
+    "assets": [
+      "구간별 위치·거리",
+      "현장 사진",
+      "직접 경험의 체크리스트",
+      "등록 정보 기준일"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "Mobile01 공개 회원 약관과 공식 ‘合作與廣告’ 창구를 확인했다. 허위·권리 침해 행위를 금지하고 정식 광고 문의를 받는다. 일반 회원의 제품 홍보·자동 게시 허용은 확인되지 않아 게시판 공지와 운영진 판단을 먼저 확인한다.",
+    "url": "https://www.mobile01.com/tos.php"
+  },
+  "sources": [
+    {
+      "url": "https://www.mobile01.com/topiclist.php?f=558",
+      "kind": "board",
+      "note": "공개 게시판 첫 페이지의 발행 시각·답글·고정/편집 추천 표지. 웹 관측 시 캐시 표기 today."
+    },
+    {
+      "url": "https://www.mobile01.com/tos.php",
+      "kind": "rules",
+      "note": "Mobile01 서비스 약관 및 사용자 의무."
+    },
+    {
+      "url": "https://www.mobile01.com/proposal.php",
+      "kind": "other",
+      "note": "공식 제휴·광고 연락 창구."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=558&t=7314392",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=558&t=7315112",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=558&t=7309465",
+      "kind": "post",
+      "note": "같은 유형의 추가 날짜 비교에 사용한 글 원문."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=558&t=7303097",
+      "kind": "post",
+      "note": "같은 유형의 추가 날짜 비교에 사용한 글 원문."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=558&t=7314392",
+      "title": "〖2026台灣米倉田中馬〗人生必跑的美食馬拉松｜半馬沿途吃不停的完賽幸福紀錄",
+      "group": "unclassified",
+      "format": "마라톤 참가·코스 관찰",
+      "published_at": "2026-11-09",
+      "published_site_time": "2026-11-09 8:44",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 24
+      },
+      "notes": "동행 10명, 현지 행사 보급, 등록·교통 준비와 당일 완주 흐름을 함께 다룬다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=558&t=7315112",
+      "title": "法蘭克福馬拉松賽道風光",
+      "group": "unclassified",
+      "format": "마라톤 참가·코스 관찰",
+      "published_at": "2026-11-11",
+      "published_site_time": "2026-11-11 17:38",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 1
+      },
+      "notes": "해외 마라톤 코스의 경험과 풍경에 집중한다. 같은 대만 행사로 범위를 맞춘 비교가 필요하다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=558&t=7309465",
+      "title": "adidas Pro 5開箱：越跑會越愛的跑鞋",
+      "group": "high",
+      "format": "러닝화 개봉과 실제 달리기 후기",
+      "published_at": "2026-10-21",
+      "published_site_time": "2026-10-21 14:21",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 32
+      },
+      "notes": "반마라톤 후반 안정성, 시간 목표와 신발의 소감을 실제 달리기에 연결한다.",
+      "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=558",
+      "metrics_source_freshness": "today"
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=558&t=7303097",
+      "title": "〖小氣開箱〗ASICS基礎跑鞋GT2000 14代 (中秋烤肉吃多了的贖罪補償)",
+      "group": "ordinary",
+      "format": "러닝화 개봉과 실제 달리기 후기",
+      "published_at": "2026-09-27",
+      "published_site_time": "2026-09-27 16:47",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 15
+      },
+      "notes": "중추절 이후 돌아오는 러닝 습관을 제목에 두고 기초용 모델을 개봉한다. 장거리 사용 후기 일수는 같지 않다.",
+      "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=558",
+      "metrics_source_freshness": "today"
+    }
+  ],
+  "analysis": {
+    "performance": "2건 답글 24 대 1건(게시일 간격 2일). 현지 인기 대회의 보급과 동행 서사가 있는 완주기가 해외 코스 사진보다 답글이 많았다. 대회 인지도와 독자 거주지 영향이 커 동일 반응군이라고 보기 어렵다. 별도 러닝화 개봉과 실제 달리기 후기 두 글은 게시일 간격 24일, 관찰 답글 32 대 15건이었다. 일반 러닝화보다 레이스 목표를 분명히 밝힌 제품 글에서 답글이 더 많았다. 신발 가격·인기·신제품 노출 차이가 있다.",
+    "timing": "게시판의 발행 화면 시각은 2026-11-09 8:44 / 2026-11-11 17:38이다. 화면에 UTC 오프셋은 드러나지 않아 로컬 표시값만 보관했다. Asia/Taipei 기준으로 게시 효과를 판단하려면 유사 요일·주제의 발행 후 동일 시점 수치가 필요하다.",
+    "test": "러닝 일정 도구라면 ‘第一個半馬，補給站怎麼抓？’ 예시에서 현지 보급·교통을 3구간 지도로 바꾼 안과 단순 기록 안을 같은 초보 패널에서 다음 행동 기억으로 테스트한다.",
+    "limitations": "공개 첫 페이지 29개 일반 행에서 유사 주제의 예시를 골랐다. 목록은 마지막 회신의 영향을 받고 답글은 게시 후 누적이다. high/ordinary는 분류한 경우에도 이 선택 범위의 상대 사례다. 조회수·고유 작성자 수·전환과 같은 노출 분모 및 삭제 기록은 통제하지 못했다. 추가 비교 두 건은 동일 목록을 열람해 발행일·답글을 읽었으며 검색 캐시 표시와 실제 열람일이 다를 수 있다."
+  },
+  "sample_context": {
+    "metric_source": "공개 게시판 목록의 回應. 게시 시각과 관측 날짜는 별도 보관함.",
+    "comparison": "동일 게시판의 유사한 글 구조·주제 사례. 고정 및 편집 추천은 표본에서 제외.",
+    "board_render_freshness": "today",
+    "eligible_rows": 29,
+    "board_page_metric": {
+      "metric": "replies",
+      "rows": 29,
+      "median": 11,
+      "min": 0,
+      "max": 85,
+      "selection": "열람된 공개 첫 페이지의 발행 시각·답글이 모두 표시된 비고정 행에서 편집 추천 중복을 제외했다. 오래된 글도 최근 회신의 영향으로 포함되므로 모집단의 반응 분포로 해석하지 않는다."
+    },
+    "publication_month_metric": {
+      "months": [
+        "2026-11"
+      ],
+      "rows": 12,
+      "median": 2,
+      "min": 0,
+      "max": 24,
+      "selection": "같은 보드 첫 페이지 표본 중 비교 글의 발행 연월과 하나라도 같은 행의 대조용 누적 답글. 주제, 포맷, 관측후 경과일이 고정된 대조군은 아니다."
+    }
+  }
+}

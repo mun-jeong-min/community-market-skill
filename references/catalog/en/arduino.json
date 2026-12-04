@@ -1,0 +1,145 @@
+{
+  "id": "en-arduino",
+  "region": "en",
+  "name": "Arduino Forum · General Guidance",
+  "platform": "Discourse",
+  "url": "https://forum.arduino.cc/c/projects/general-guidance/19",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Arduino and embedded-system practitioners asking general hardware-and-code questions about a project as a whole. The sampled audience uses English and has no evidenced single location.",
+    "topics": [
+      "board and component behaviour",
+      "pin mapping",
+      "sensors",
+      "physical prototyping"
+    ],
+    "history": "The public About metadata records the present forum instance's creation on 2021-04-12. The linked category description establishes its current scope."
+  },
+  "culture": {
+    "voice": "Name the board, part markings and expected behaviour. Include the precise observation or wiring diagram that others can reason about.",
+    "native_terms": [
+      "SOT-89",
+      "ATMEGA328P",
+      "pinout",
+      "schematic",
+      "Arduino Nano"
+    ],
+    "formats": [
+      "project diagnosis",
+      "hardware interface question",
+      "beginner design review"
+    ],
+    "assets": [
+      "component markings photo",
+      "schematic",
+      "pinout table",
+      "minimal sketch"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "The rules put relevant advertising in the dedicated Community > Products and Services category, not General Guidance. Cross-posting, duplicate accounts and spam are prohibited. AI-assisted support has narrower limits than requesting help. Verify the live Use AI Responsibly section.",
+    "url": "https://forum.arduino.cc/guidelines",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://forum.arduino.cc/c/projects/general-guidance/19",
+      "kind": "board",
+      "note": "Exact category, activity and topic guide."
+    },
+    {
+      "url": "https://forum.arduino.cc/guidelines",
+      "kind": "rules",
+      "note": "Locally published forum rules. Apply category-specific limits too."
+    },
+    {
+      "url": "https://forum.arduino.cc/about.json",
+      "kind": "about",
+      "note": "Public About metadata for the forum instance."
+    },
+    {
+      "url": "https://forum.arduino.cc/latest.json?order=created&per_page=50",
+      "kind": "other",
+      "note": "Public forum-wide creation-sorted topic listing, filtered locally to this category for sampling. Observed 10 unpinned topics from this category in the sampled newest forum page(s), with a median of 1 topic likes."
+    },
+    {
+      "url": "https://forum.arduino.cc/t/how-can-this-work/1469802",
+      "kind": "post",
+      "note": "Higher cumulative topic likes in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    },
+    {
+      "url": "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907",
+      "kind": "post",
+      "note": "Lower or typical reactions in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://forum.arduino.cc/t/how-can-this-work/1469802",
+      "title": "How can this work?",
+      "group": "high",
+      "format": "Embedded project diagnostic",
+      "published_at": "2026-12-01T05:41:02.052Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 9,
+        "replies": 10,
+        "views": 281
+      },
+      "notes": "The toe-warmer thread combines a real failed object, component markings and a photo. It turns the author's circuit mystery into one shared debugging question.",
+      "evidence": {
+        "category_id": 19,
+        "body_features": [
+          "inline image",
+          "hyperlink"
+        ],
+        "source": "https://forum.arduino.cc/t/1469802.json",
+        "pinned": false,
+        "public": true
+      }
+    },
+    {
+      "url": "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907",
+      "title": "Mapping the pinout of an Arduino nano to a lone ATMEGA328P",
+      "group": "ordinary",
+      "format": "Embedded project diagnostic",
+      "published_at": "2026-12-01T14:27:10.994Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 1,
+        "replies": 15,
+        "views": 143
+      },
+      "notes": "The standalone microcontroller question explains a board-to-chip mapping attempt. Its initial problems depend heavily on a niche project and existing pin assumptions.",
+      "evidence": {
+        "category_id": 19,
+        "body_features": [
+          "inline image",
+          "hyperlink"
+        ],
+        "source": "https://forum.arduino.cc/t/1469907.json",
+        "pinned": false,
+        "public": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "9 vs 1 cumulative topic likes, 10 vs 15 replies, and 281 vs 143 views. Shared category and posting day support a close comparison of problem framing. The lower-like thread has more replies. Broad recognition of a small product failure is a different outcome from technical help.",
+    "timing": "Published Tue 05:41 UTC and Tue 14:27 UTC. API timestamps are UTC. No mixed-audience timezone or enough matched captures to identify a best slot.",
+    "test": "For an Arduino-compatible prototyping kit, compare component-first and symptom-first explanations privately using the same labelled diagram. Measure whether readers identify the missing measurement. Keep actual advertising in the forum's designated venue.",
+    "limitations": "Observed 10 unpinned topics from this category in the sampled newest forum page(s), with a median of 1 topic likes. Post pairs are exploratory and classification is relative to this slice. Topic likes can aggregate reactions across replies. Captures include different exposure, account histories and feed positions. They cannot establish conversion or a causal media/timing rule."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

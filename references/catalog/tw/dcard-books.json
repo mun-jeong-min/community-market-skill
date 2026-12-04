@@ -1,0 +1,123 @@
+{
+  "id": "tw-dcard-books",
+  "region": "tw",
+  "name": "書籍",
+  "platform": "Dcard",
+  "url": "https://www.dcard.tw/f/book",
+  "locale": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "책 추천·완독 기록을 공유하고 대만 전자책 플랫폼의 대여·구매·기기 호환을 고민하는 독자.",
+    "topics": [
+      "電子書平台",
+      "電子書閱讀器",
+      "借閱",
+      "註記匯出"
+    ],
+    "history": null
+  },
+  "culture": {
+    "voice": "개인의 읽는 방식부터 밝히고 플랫폼마다 돈·검색·대여·메모의 제약을 사례로 말한다.",
+    "native_terms": [
+      "紙本",
+      "讀墨",
+      "博客來",
+      "借閱證",
+      "畫線"
+    ],
+    "formats": [
+      "플랫폼 비교",
+      "읽기 환경 전환기",
+      "독서 기록"
+    ],
+    "assets": [
+      "지원 포맷·오프라인·대출 요건 표",
+      "직접 만든 예시 화면"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "Dcard 공식 상업 공지는 홍보 링크, 앱 다운로드, 외부 가입 유도, 리워드·시장조사, 사적 판매 유도 및 일반 이용자처럼 꾸미는 입소문 운영을 금지한다. 일반 보드에서는 제품 마케팅 연구와 비공개 초안을 진행하고, 공식 협업 승인 경로를 확인한다. 게시판 검색에 전자책 영리 코드 및 거래 금지가 노출된다. 현행 본문과 게시판별 공지를 다시 확인한다.",
+    "url": "https://www.dcard.tw/f/announcement/p/234243656.dcard"
+  },
+  "sources": [
+    {
+      "url": "https://www.dcard.tw/f/book",
+      "kind": "board",
+      "note": "공개 토론 보드 / 최신성과 상업 승인 여부는 캠페인마다 재확인한다."
+    },
+    {
+      "url": "https://www.dcard.tw/f/announcement/p/234243656.dcard",
+      "kind": "rules",
+      "note": "Dcard 상업 콘텐츠 정의 및 공식 협업·일부 보드 예외 공지."
+    },
+    {
+      "url": "https://www.dcard.tw/f/book/p/257923274",
+      "kind": "post",
+      "note": "전자책 사용·비교 회고 / 원문과 가시 반응 비교 근거"
+    },
+    {
+      "url": "https://www.dcard.tw/f/book/p/242321010",
+      "kind": "post",
+      "note": "전자책 사용·비교 회고 / 원문과 가시 반응 비교 근거"
+    },
+    {
+      "url": "https://www.dcard.tw/f/book/p/232929968",
+      "kind": "post",
+      "note": "전자책 플랫폼과 기기 비교 / 원문과 가시 반응 비교 근거"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.dcard.tw/f/book/p/257923274",
+      "title": "#書籍相關 生活工具 EP1｜免費仔的各大電子書平台💕愛用分析",
+      "group": "high",
+      "format": "전자책 사용·비교 회고",
+      "published_at": null,
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "reactions": 198,
+        "comments": 16
+      },
+      "notes": "여러 서비스를 책 종류, 예산, 필기 내보내기 등 실제 사용 기준에 따라 구분한다."
+    },
+    {
+      "url": "https://www.dcard.tw/f/book/p/242321010",
+      "title": "紙本書讀者的電子書使用心得",
+      "group": "ordinary",
+      "format": "전자책 사용·비교 회고",
+      "published_at": null,
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "reactions": 11,
+        "comments": 15
+      },
+      "notes": "종이책 사용자가 바뀐 점을 다룬 개별 회고다. 플랫폼 비교 글과 정보량은 다르고 외부 채널 유도 언급도 관찰됐다."
+    },
+    {
+      "url": "https://www.dcard.tw/f/book/p/232929968",
+      "title": "#分享 電子書平台Kindle、Kobo、Mooink及閱讀器心得",
+      "group": "unclassified",
+      "format": "전자책 플랫폼과 기기 비교",
+      "published_at": null,
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "reactions": 579,
+        "comments": 24
+      },
+      "notes": "반응 수는 크나 오래된 글로 플랫폼 정책과 대여 지원의 현행 근거로 쓰기 어렵다."
+    }
+  ],
+  "analysis": {
+    "performance": "관찰 표본 3건의 공개 반응/댓글 순서값 198/16, 11/15, 579/24. 복수 전자책 플랫폼을 과업별로 나눈 두 글은 단일 사용 회고보다 반응 수가 많았다. 댓글 크기 차이는 작거나 뒤집히고 원글 게시시점이 달라 포맷 우세는 제한적인 가설이다.",
+    "timing": "독자 가설의 시간대는 Asia/Taipei. 열람 페이지에서 원글의 절대 게시 시각을 분리해 검증하지 못했다. 표본의 댓글 시각으로 게시 시각을 대신하지 않으며, 게시 가능 시 신선도와 요일을 맞춰 2개 시간대를 비교한다.",
+    "test": "독서 서비스라면 무료 대여, 기기 동기화, 주석 내보내기의 세 가지 검증 작업을 표로 설명한 안과 독서 전환기로 연결한 안을 비교한다.",
+    "limitations": "목적 검색으로 고른 소수 표본의 누적 화면 수치다. 매체 노출량, 팔로워, 후속 업데이트, 글별 경과시간을 통제하지 못했다. high/ordinary는 분류한 경우에도 아래 표본 안의 상대 사례다. 조회수는 웹이 표시한 하한만 보관했다. 게시판 개설 연도·현행 개별 규칙·게시 API 권한은 확인 범위 밖이다."
+  },
+  "sample_context": {
+    "cohort": "ebook-experience",
+    "metric_source": "공개 글 본문의 반응과 댓글 표시, 조회수는 K+ 하한",
+    "comparison": "목적 검색으로 찾은 동일 보드의 문맥 비교"
+  }
+}

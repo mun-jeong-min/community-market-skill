@@ -1,0 +1,117 @@
+{
+  "id": "kr-dc-digitalpicture",
+  "region": "kr",
+  "name": "디시인사이드 디지털 사진 마이너 갤러리",
+  "platform": "디시인사이드",
+  "url": "https://gall.dcinside.com/mgallery/board/lists/?id=digitalpicture",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "observed_at": "2026-12-04T12:17:37.058854+09:00",
+  "audience": {
+    "description": "사진을 촬영할 뿐 아니라 장비, 후처리, 셀렉 작업을 공유하는 이용자",
+    "topics": [
+      "사진",
+      "미러리스",
+      "셀렉",
+      "AI 컬링",
+      "카메라"
+    ],
+    "history": "업로드 원문을 읽을 수 있는 독립 사진 갤러리다. 개설일은 미확인이다."
+  },
+  "culture": {
+    "voice": "사진 동호회 별칭과 반말을 쓰고 첫 장비나 작은 도구를 직접 보여 주는 글이 있다.",
+    "native_terms": [
+      "디붕이",
+      "박스추",
+      "컬링",
+      "미러리스"
+    ],
+    "formats": [
+      "장비 개봉",
+      "워크플로 도구",
+      "촬영 기록"
+    ],
+    "assets": [
+      "사용 권한 있는 사진",
+      "선택 시간",
+      "최소 PC 사양"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "공통 운영 기준에서 광고, 상업적 홍보, 가입 유도, 추천인 링크, 반복 게시를 삭제·이용 제한 대상으로 정한다. 제품부서는 수요 관측과 승인된 외부 테스트에 활용할 수 있다.",
+    "url": "https://nstatic.dcinside.com/dc/m/useinfo/use.html",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/lists/?id=digitalpicture",
+      "kind": "board",
+      "note": "첫 페이지 비고정 공개 표본 45건. 분류와 반응 수치 확인."
+    },
+    {
+      "url": "https://nstatic.dcinside.com/dc/m/useinfo/use.html",
+      "kind": "rules",
+      "note": "공식 이용·운영규칙. 캠페인 전 최신 공지와 자격을 다시 확인."
+    },
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089675",
+      "kind": "post",
+      "note": "셀렉 도구 제작자가 PC 사양의 제약과 추가 기능 질문을 드러냈다. 추천 수는 보통 글보다 낮다."
+    },
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089699",
+      "kind": "post",
+      "note": "입문자의 개봉기와 사진 두 장이다. 추천은 높고 댓글은 낮아 반응 종류가 다르다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089675",
+      "title": "디붕셀렉툴에 뭘 넣음 좋을까요",
+      "group": "high",
+      "format": "일반",
+      "published_at": "2026-12-04T11:14:10+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 33,
+        "조회": 111,
+        "추천": 0
+      },
+      "notes": "셀렉 도구 제작자가 PC 사양의 제약과 추가 기능 질문을 드러냈다. 추천 수는 보통 글보다 낮다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "게시판 목록/원문 대조"
+    },
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=digitalpicture&no=2089699",
+      "title": "박스추... 인사드립니다",
+      "group": "ordinary",
+      "format": "일반",
+      "published_at": "2026-12-04T11:42:42+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 5,
+        "조회": 119,
+        "추천": 10
+      },
+      "notes": "입문자의 개봉기와 사진 두 장이다. 추천은 높고 댓글은 낮아 반응 종류가 다르다.",
+      "media": {
+        "inline_images": 2,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "게시판 목록/원문 대조"
+    }
+  ],
+  "analysis": {
+    "performance": "현재 첫 페이지의 같은 일반 분류에 대한 댓글 비교다. 상위 33건, 보통 5건으로, 시기가 가까운 다른 후보 34건의 중앙 댓글 값은 5건이었다. 셀렉 도구 제작자가 PC 사양의 제약과 추가 기능 질문을 드러냈다. 추천 수는 보통 글보다 낮다. 입문자의 개봉기와 사진 두 장이다. 추천은 높고 댓글은 낮아 반응 종류가 다르다.",
+    "timing": "상위 2026-12-04 11:14, 보통 2026-12-04 11:42. 한국 게시판 표시 기준이며 시간대가 생략된 값은 KST로 해석했다. 한 차례 관측이므로 요일별·시간대별 우위는 미확인이다.",
+    "test": "사진 정리 제품이라면 동일 사진 묶음에서 AI가 잘못 버린 컷까지 예시로 공개한다. 속도 요약과 선택 오류 예시 중 첫 자료만 변경한다.",
+    "limitations": "누적 목록 수치는 게시 후 경과 시간이나 노출을 통제하지 않았다. 같은 분류 안에도 글의 실제 목적이 다르다. 구매, 전환, 홍보 허용 및 인과를 이 표본으로 확인할 수 없다."
+  }
+}

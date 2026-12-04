@@ -1,0 +1,110 @@
+{
+  "id": "kr-okky-feedback",
+  "region": "kr",
+  "name": "OKKY 피드백",
+  "platform": "OKKY",
+  "url": "https://cdn.okky.kr/community/request-for-comments",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "사이드프로젝트, 코드, 서비스의 첫 사용자 피드백이 필요한 개발자와 메이커.",
+    "topics": [
+      "개발자",
+      "출시",
+      "사이드프로젝트",
+      "코드리뷰",
+      "UX",
+      "서비스 제작"
+    ],
+    "history": "OKKY 공식 회사 소개에 JSP 공유·메일링리스트에서 출발한 플랫폼 연혁이 있다. 이 피드백 게시판은 프로젝트·포트폴리오·코드·사용성 테스트를 다루며 2026년 운영팀이 홍보와 반복 글 경계를 공개 논의했다."
+  },
+  "culture": {
+    "voice": "본인이 막힌 작업을 존댓말로 설명하고 지금 써볼 수 있는 버전과 질문을 붙인다. 기술 글은 사용 조건과 검증 방법이 중요한 근거가 된다.",
+    "native_terms": [
+      "피드백",
+      "사이드프로젝트",
+      "베타",
+      "사용성 테스트",
+      "오프라인"
+    ],
+    "formats": [
+      "도구 공개",
+      "특정 과업 피드백",
+      "포트폴리오 리뷰"
+    ],
+    "assets": [
+      "프로젝트 작동 화면",
+      "재현 입력 파일",
+      "정상·실패 조건",
+      "테스트 결과 표"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "공간 안내는 제작물의 실제 피드백을 허용한다. 운영팀이 반복 소개와 AI처럼 보이는 게시물에 대한 피로를 별도로 알렸다. 게시하려면 순수 홍보보다 실제 의견 수집에 초점을 두고 자동화 허용은 별도로 확인한다.",
+    "url": "https://cdn.okky.kr/articles/1567352?topic=community",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://cdn.okky.kr/community/request-for-comments",
+      "kind": "board",
+      "note": "카테고리 성격과 공개된 예시를 확인한 목록."
+    },
+    {
+      "url": "https://cdn.okky.kr/articles/1567352?topic=community",
+      "kind": "rules",
+      "note": "운영 주체가 공개한 규칙 또는 공식 안내."
+    },
+    {
+      "url": "https://okky.kr/corp/about",
+      "kind": "about",
+      "note": "OKKY 개발자 커뮤니티 연혁의 공식 설명."
+    },
+    {
+      "url": "https://cdn.okky.kr/articles/1567962?topic=request-for-comments",
+      "kind": "post",
+      "note": "반복적인 PCAP 작업의 불편, 오프라인 제약, 공개 정합성 검증과 베타 사용 요청이 이어진다."
+    },
+    {
+      "url": "https://cdn.okky.kr/articles/1567958?topic=request-for-comments",
+      "kind": "post",
+      "note": "본인 학습 동기, 접속 링크와 리포지터리, 인증 구현 상태, 여러 지점의 개선 의견을 요청한다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://cdn.okky.kr/articles/1567962?topic=request-for-comments",
+      "title": "오프라인 연동시험 패킷 분석 프로그램 공개",
+      "group": "high",
+      "format": "직접 만든 도구 피드백",
+      "published_at": null,
+      "metrics": {
+        "조회": 360,
+        "댓글": 3
+      },
+      "notes": "반복적인 PCAP 작업의 불편, 오프라인 제약, 공개 정합성 검증과 베타 사용 요청이 이어진다.",
+      "observed_on": "2026-12-04"
+    },
+    {
+      "url": "https://cdn.okky.kr/articles/1567958?topic=request-for-comments",
+      "title": "로보틱스 개인 학습 플랫폼 공개",
+      "group": "ordinary",
+      "format": "직접 만든 도구 피드백",
+      "published_at": null,
+      "metrics": {
+        "조회": 336,
+        "댓글": 0
+      },
+      "notes": "본인 학습 동기, 접속 링크와 리포지터리, 인증 구현 상태, 여러 지점의 개선 의견을 요청한다.",
+      "observed_on": "2026-12-04"
+    }
+  ],
+  "analysis": {
+    "performance": "텍스트 도구 공개 두 건을 같은 피드에서 관측했다. 상대 3 대 0 댓글과 360 대 336 조회다. 전자의 구체적 과업·검증 근거와 후자의 넓은 피드백 질문은 비교할 설계 요소다.",
+    "timing": "피드와 원문 모두 상대 나이 6일로 표시했다. 절대 날짜나 한국 시간대별 노출 효과는 확인되지 않았다.",
+    "test": "개발 도구는 공개 샘플 하나의 동작을 보여 준다. 질문을 구매·가입 유도 없이 하나의 검증 과업으로 좁힌 안과 넓은 사용성 의견 요청안을 내부 사용자 평가로 비교한다.",
+    "limitations": "보기·댓글은 공개 스냅샷이고 구매 및 전환 값이 없다. 게시 절대 시각을 숨긴 상대 시각이므로 자동 날짜 비교에는 포함되지 않는다."
+  }
+}

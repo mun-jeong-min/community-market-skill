@@ -1,0 +1,115 @@
+{
+  "id": "kr-clien-cm-app",
+  "region": "kr",
+  "name": "클리앙 개발한당",
+  "platform": "클리앙",
+  "url": "https://www.clien.net/service/board/cm_app",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "observed_at": "2026-12-04T12:17:37.855242+09:00",
+  "audience": {
+    "description": "사이드프로젝트 발표와 구현 문제, 개인 운영 고민을 공유하는 개발자",
+    "topics": [
+      "사이드프로젝트",
+      "개인 개발",
+      "앱개발",
+      "오픈소스"
+    ],
+    "history": "클리앙 공통 공지에 독립 소모임으로 등재되어 있고 자유 분류가 운영된다."
+  },
+  "culture": {
+    "voice": "혼자 만들거나 팀에서 어디까지 진행했는지 존댓말로 전달한다. 미완성이나 운영 부담을 솔직하게 쓰는 분위기가 관측된다.",
+    "native_terms": [
+      "개발한당",
+      "사이드프로젝트",
+      "앱개발"
+    ],
+    "formats": [
+      "메이커 회고",
+      "도움 요청",
+      "개발 공유"
+    ],
+    "assets": [
+      "기능 화면",
+      "작동하는 데모",
+      "리포지터리"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "사이트 공통 규칙과 해당 소모임의 용도를 적용한다. 제품·제휴 홍보를 허용하는 독립 규칙 및 자동 발행 권한을 이 조사에서 확인하지 못했다. 공식 직접홍보 안내 또는 운영자 확인을 이용한다.",
+    "url": "https://www.clien.net/service/board/rule/10707403",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://www.clien.net/service/board/cm_app",
+      "kind": "board",
+      "note": "첫 페이지 비고정 공개 표본 30건. 분류와 반응 수치 확인."
+    },
+    {
+      "url": "https://www.clien.net/service/board/rule/10707403",
+      "kind": "rules",
+      "note": "공식 이용·운영규칙. 캠페인 전 최신 공지와 자격을 다시 확인."
+    },
+    {
+      "url": "https://www.clien.net/service/board/cm_app/19301194",
+      "kind": "post",
+      "note": "프로젝트 이전과 1인 운영 사정을 보여 주고 독자를 초대했다."
+    },
+    {
+      "url": "https://www.clien.net/service/board/cm_app/19301585",
+      "kind": "post",
+      "note": "셀프 촬영 경험에서 출발해 실제 앱과 필터·편집 기능을 풀었다. 두 사례 모두 프로젝트 링크가 있다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.clien.net/service/board/cm_app/19301194",
+      "title": "커뮤니티를 만들고 있습니다",
+      "group": "high",
+      "format": "자유",
+      "published_at": "2026-12-02T07:17:57+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 8,
+        "조회": 465,
+        "공감": 2
+      },
+      "notes": "프로젝트 이전과 1인 운영 사정을 보여 주고 독자를 초대했다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 0,
+        "outbound_links": 1
+      },
+      "time_source": "게시판 목록/원문 대조"
+    },
+    {
+      "url": "https://www.clien.net/service/board/cm_app/19301585",
+      "title": "[앱개발]아날로그 느낌의 카메라 앱을 만들었습니다.",
+      "group": "ordinary",
+      "format": "자유",
+      "published_at": "2026-12-02T20:29:24+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 0,
+        "조회": 306,
+        "공감": 0
+      },
+      "notes": "셀프 촬영 경험에서 출발해 실제 앱과 필터·편집 기능을 풀었다. 두 사례 모두 프로젝트 링크가 있다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 0,
+        "outbound_links": 1
+      },
+      "time_source": "게시판 목록/원문 대조"
+    }
+  ],
+  "analysis": {
+    "performance": "현재 첫 페이지의 같은 자유 분류에 대한 댓글 비교다. 상위 8건, 보통 0건으로, 시기가 가까운 다른 후보 6건의 중앙 댓글 값은 0건이었다. 프로젝트 이전과 1인 운영 사정을 보여 주고 독자를 초대했다. 셀프 촬영 경험에서 출발해 실제 앱과 필터·편집 기능을 풀었다. 두 사례 모두 프로젝트 링크가 있다.",
+    "timing": "상위 2026-12-02 07:17, 보통 2026-12-02 20:29. 한국 게시판 표시 기준이며 시간대가 생략된 값은 KST로 해석했다. 한 차례 관측이므로 요일별·시간대별 우위는 미확인이다.",
+    "test": "개발 도구라면 같은 기능을 두고 유지보수 때문에 기존 방식을 접은 장면 A와 첫 실행 한 장 B로 도입부를 바꾼다. 설치 없이 검증할 수 있는 과업을 같은 위치에 둔다.",
+    "limitations": "누적 목록 수치는 게시 후 경과 시간이나 노출을 통제하지 않았다. 같은 분류 안에도 글의 실제 목적이 다르다. 구매, 전환, 홍보 허용 및 인과를 이 표본으로 확인할 수 없다."
+  }
+}

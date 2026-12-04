@@ -1,0 +1,114 @@
+{
+  "id": "jp-qiita-docker",
+  "region": "jp",
+  "name": "Qiita #Docker",
+  "platform": "Qiita",
+  "url": "https://qiita.com/tags/docker",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "개발 환경과 배포를 일관되게 구성하는 엔지니어. 로컬 컨테이너, 백그라운드 작업, 운영 디버깅에 관심이 있다.",
+    "topics": [
+      "Compose",
+      "컨테이너 환경",
+      "배포",
+      "비동기 큐"
+    ],
+    "history": "공개 기술 글에 붙는 태그이며 팔로우한 태그를 타임라인에서 구독할 수 있다. 태그 자체의 생성일과 소속 이용자 지역은 확인하지 못했다."
+  },
+  "culture": {
+    "voice": "같은 환경을 재현할 구성과 명령, 로그를 먼저 보여준 후 트레이드오프를 설명한다.",
+    "native_terms": [
+      "コンテナ",
+      "依存関係",
+      "起動",
+      "接続",
+      "手順"
+    ],
+    "formats": [
+      "Compose 실습",
+      "의존성 장애 재현",
+      "큐 아키텍처 비교"
+    ],
+    "assets": [
+      "docker-compose.yml",
+      "서비스 연결도",
+      "큐 상태 로그"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "url": "https://help.qiita.com/ja/articles/qiita-community-guideline",
+    "detail": "광고·판매를 주목적으로 한 기사는 제한한다. 자사·자작 기술을 설명하고 기록하는 행위는 가이드라인에서 허용한다. 실제 기술 제약, 재현 방법과 제작 관계를 명시하고 판매 유도보다 지식 전달을 앞세운다."
+  },
+  "sources": [
+    {
+      "url": "https://qiita.com/tags/docker",
+      "kind": "board",
+      "note": "태그 구독 및 공개 기술 글 목록"
+    },
+    {
+      "url": "https://qiita.com/api/v2/items?page=1&per_page=35&query=tag%3ADocker+created%3A%3E%3D2026-11-19+created%3A%3C%3D2026-12-02",
+      "kind": "other",
+      "note": "공식 API의 날짜·태그 필터 단일 페이지. 공개 게시물 본문·좋아요·스톡·댓글 관측"
+    },
+    {
+      "url": "https://help.qiita.com/ja/articles/qiita-community-guideline",
+      "kind": "rules",
+      "note": "광고·판매와 기술 설명의 구분"
+    },
+    {
+      "url": "https://help.qiita.com/ja/articles/qiita-feed",
+      "kind": "about",
+      "note": "태그와 트렌드 노출 방식"
+    },
+    {
+      "url": "https://qiita.com/api/v2/docs",
+      "kind": "other",
+      "note": "인증·게시 API 공식 문서"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://qiita.com/rino_yume/items/af8d540795ac806a2931",
+      "title": "Go + Asynqで時間のかかる処理をバックグラウンド実行する ― Gin・Redis・Docker Composeで試す",
+      "group": "high",
+      "format": "기술 구현·경험 기사",
+      "published_at": "2026-12-01T20:05:42+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "likes": 2,
+        "stocks": 1,
+        "comments": 0
+      },
+      "notes": "Go Asynq·Gin·Redis로 요청과 백그라운드 처리를 나눈 구성이다. 큐 상태와 실제 명령을 포함한다."
+    },
+    {
+      "url": "https://qiita.com/rino_yume/items/149fe3674ce408551213",
+      "title": "Python + Celeryで時間のかかる処理をバックグラウンドで実行する ― Redis・FastAPI・Docker Composeで試す",
+      "group": "ordinary",
+      "format": "기술 구현·경험 기사",
+      "published_at": "2026-12-01T09:27:35+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "likes": 0,
+        "stocks": 0,
+        "comments": 0
+      },
+      "notes": "같은 작성자가 같은 날 Python Celery·FastAPI·Redis로 작업 분리 예제를 설명했다. 구성·테스트·도해가 비슷하다."
+    }
+  ],
+  "analysis": {
+    "performance": "작성자와 날짜가 같은 한 쌍에서 Go 예제만 소량 반응이 있었다. 코드 구조나 이미지 수가 크게 다르지 않아 대상 언어·피드 노출을 분리하지 못한다. 같은 태그 API의 35개 공개 글에서 좋아요 중앙값은 0개다. 상위는 동일 표본의 상대적 관측값이다.",
+    "timing": "상위 2026-12-01T20:05:42+09:00, 보통 2026-12-01T09:27:35+09:00. 공개 시각 자체를 기록했다. 모집 기간과 노출 경로를 통제한 게시 시각별 자료는 없다.",
+    "test": "개발·배포 도구라면 동일 샘플 프로젝트에 작업별 큐 구성도 유무만 바꾸어 공개 전 재현 시간을 잰다. 사용자가 명령을 실행해 결과를 볼 수 있는 수준을 유지한다.",
+    "limitations": "API 단일 페이지와 선택한 유사 사례를 비교했다. 표본에 같은 작성자의 반복 게재, 뉴스·Advent Calendar 노출, 회사와 개인 팔로워 차이가 섞일 수 있다. 같은 경과 시간과 조회수로 보정하지 못했다.",
+    "draft_examples": {
+      "variable": "재현 근거 도식",
+      "control": "Docker Composeでバックグラウンド処理を動かす",
+      "variant": "Docker Composeで、リクエストからキューまでの流れを再現する",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

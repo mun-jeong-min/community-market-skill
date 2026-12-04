@@ -1,0 +1,146 @@
+{
+  "id": "jp-wordpress-installation",
+  "region": "jp",
+  "name": "WordPress.org 日本語 インストール フォーラム",
+  "platform": "WordPress.org 日本語",
+  "url": "https://ja.wordpress.org/support/forum/installation/",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "처음 설치·마이그레이션·업그레이드하면서 호스팅 버전 조합을 확인하는 운영자.",
+    "topics": [
+      "업그레이드",
+      "서버 이전",
+      "PHP 버전",
+      "설치 오류"
+    ],
+    "history": "공식 일본어 지원 포럼의 독립 분류. 자원봉사자 운영과 개발 기여를 연결하는 구조이며 분류 개설일은 확인하지 못했다."
+  },
+  "culture": {
+    "voice": "에러 원문, 해당 버전과 최근 바꾼 조치를 함께 적고 어떤 환경에서 실패했는지 명시한다.",
+    "native_terms": [
+      "更新",
+      "インストール",
+      "サーバー",
+      "推奨モジュール"
+    ],
+    "formats": [
+      "환경별 업데이트 이슈",
+      "이관·설치 질문"
+    ],
+    "assets": [
+      "PHP·WP 버전 표",
+      "사이트 헬스 기록",
+      "스테이징 재현"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "url": "https://ja.wordpress.org/support/article/guidelines/",
+    "detail": "자신 또는 타인의 사이트·서비스·플러그인·테마 광고는 금지. 상용 지원은 해당 공식 지원 채널로 안내한다. 표본은 제품 문제 조사와 자사 자료 개선에 한해 활용한다."
+  },
+  "sources": [
+    {
+      "url": "https://ja.wordpress.org/support/forum/installation/",
+      "kind": "board",
+      "note": "공식 포럼의 주제별 답글·참여자 목록"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/forums/",
+      "kind": "about",
+      "note": "분류 명칭과 운영 범위"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/article/guidelines/",
+      "kind": "rules",
+      "note": "공식 게시 규칙"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/%e6%9c%80%e6%96%b0%e3%81%aewp%e3%81%b8%e3%81%ae%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/",
+      "kind": "post",
+      "note": "개별 글 본문 및 메타데이터의 게시 시각 확인"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/wordpress%e3%81%ae%e6%9b%b4%e6%96%b0%e3%82%a8%e3%83%a9%e3%83%bc/",
+      "kind": "post",
+      "note": "개별 글 본문 및 메타데이터의 게시 시각 확인"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/",
+      "kind": "post",
+      "note": "공식 지원 글과 최초 게시 메타데이터"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/wp5-8-7%e2%86%926-9-4%ef%bc%88php5-6-40%e2%86%927-4-26%ef%bc%89%e5%be%8c%e3%81%abcurl-error-59%e3%81%a7%e6%9b%b4%e6%96%b0%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/",
+      "kind": "post",
+      "note": "공식 지원 글과 최초 게시 메타데이터"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://ja.wordpress.org/support/topic/%e6%9c%80%e6%96%b0%e3%81%aewp%e3%81%b8%e3%81%ae%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/",
+      "title": "最新のWPへのアップデートができない",
+      "published_at": "2026-07-09T07:39:35+00:00",
+      "metrics": {
+        "replies": 7,
+        "voices": 4
+      },
+      "group": "high",
+      "format": "기술 지원 질문",
+      "observed_on": "2026-12-04",
+      "notes": "결제 플러그인→WooCommerce→WordPress 순서로 상호 의존이 막힌 걸 설명한다. 최소 버전과 호스팅 환경을 곁들였다."
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/wordpress%e3%81%ae%e6%9b%b4%e6%96%b0%e3%82%a8%e3%83%a9%e3%83%bc/",
+      "title": "WordPressの更新エラー",
+      "published_at": "2026-03-12T03:16:59+00:00",
+      "metrics": {
+        "replies": 2,
+        "voices": 2
+      },
+      "group": "ordinary",
+      "format": "기술 지원 질문",
+      "observed_on": "2026-12-04",
+      "notes": "WP 업데이트가 실패하는 서버 버전을 보여 주고 PHP 모듈이 없어 권장 사항에 표시되는 현상을 적는다."
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/",
+      "title": "WordPress 6.9.4 日本語版が入手できない",
+      "published_at": "2026-03-12T02:07:44+00:00",
+      "metrics": {
+        "replies": 4,
+        "voices": 2
+      },
+      "group": "high",
+      "format": "기술 지원 질문",
+      "observed_on": "2026-12-04",
+      "notes": "같은 배포 버전 6.9.4가 나왔지만 일본어 다운로드 페이지에서 이전 판만 받게 된다는 구체적 시점과 예상 URL을 설명했다."
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/wp5-8-7%e2%86%926-9-4%ef%bc%88php5-6-40%e2%86%927-4-26%ef%bc%89%e5%be%8c%e3%81%abcurl-error-59%e3%81%a7%e6%9b%b4%e6%96%b0%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/",
+      "title": "WP5.8.7→6.9.4（PHP5.6.40→7.4.26）後にcURL error 59:で更新できない",
+      "published_at": "2026-03-13T08:22:27+00:00",
+      "metrics": {
+        "replies": 1,
+        "voices": 1
+      },
+      "group": "ordinary",
+      "format": "기술 지원 질문",
+      "observed_on": "2026-12-04",
+      "notes": "동일 WP 6.9.4 대상으로 필요한 PHP를 갱신한 뒤에도 cURL 오류로 파일을 내려받지 못하는 환경을 기술했다. 오류 원문과 버전을 밝혔다."
+    }
+  ],
+  "analysis": {
+    "performance": "둘 다 WP 업데이트 문제이나 사용하려는 결제 기능까지 구체화된 쪽에 더 많은 사람이 관여했다. 실제 게시일은 여러 달 차이가 있다. 공개 목록의 최근 활동 일반 스레드 30개에서 답글 중앙값은 4개다. 가까운 게시 시점의 추가 비교에서는 같은 버전 출시에서 일본어 패키지 제공을 확인하는 글 4답글, PHP 환경을 올린 뒤 배포를 못 내려받은 글 1답글이었다. 배포가 필요한 공통 요구와 개별 서버 쪽 조치는 문의를 다른 방향으로 이끌었다.",
+    "timing": "관측 표본의 원문 공개 시각: 2026-07-09T07:39:35+00:00, 2026-03-12T03:16:59+00:00. 경과 시간과 노출량을 맞춘 시간대별 자료는 없다.",
+    "test": "이관 제품 자체 도움말에서 모듈 목록을 그대로 보여 주는 버전과 버전 의존성 관계를 드러낸 진단 경로를 비교한다. 첫 진단 문항 완료율이 기준이다.",
+    "limitations": "답글에는 같은 사람이 여러 번 게시한 글과 작성자 후속 글이 섞인다. 최신 활동으로 정렬되는 목록이고 표본이 수개월 이상 걸칠 수 있어 반응 속도와 대표성을 판단하기 어렵다.",
+    "draft_examples": {
+      "variable": "지원 문서 제목의 장애 위치",
+      "control": "WordPress更新の確認事項",
+      "variant": "WordPressとプラグインの更新が互いに待っているときの確認順",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

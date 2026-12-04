@@ -1,0 +1,137 @@
+{
+  "id": "tw-mobile01-interior-design",
+  "region": "tw",
+  "name": "空間設計與裝潢",
+  "platform": "Mobile01",
+  "url": "https://www.mobile01.com/topiclist.php?f=360",
+  "locale": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "대만 소형 주거 실거주자와 인테리어 검토자. 평수, 예산, 구조, 스타일 취향과 선택을 공간별 사진으로 비교한다.",
+    "topics": [
+      "小宅裝修",
+      "收納",
+      "裝修坪數",
+      "設計師/統包"
+    ],
+    "history": "2020년 주거 채널의 인테리어 글에 업체 정보 주석 기능을 추가한 공지가 있다. 게시판의 독자 후기용 기능이며 업체의 광고 계정 권한으로 해석할 수 없다."
+  },
+  "culture": {
+    "voice": "첫 단락에 지역·평수·신축/리폼·실거주 인원 조건을 적고 사진으로 이전과 이후, 수정 비용을 이어간다.",
+    "native_terms": [
+      "小坪數",
+      "裝潢開箱",
+      "新成屋",
+      "無痕",
+      "動線"
+    ],
+    "formats": [
+      "리모델링 인테리어 개봉",
+      "작은 주택 동선",
+      "문제 해결 실거주기"
+    ],
+    "assets": [
+      "가려진 평면도",
+      "사용자 소유 전후 사진",
+      "공정별 비용 범위",
+      "동선 삽화"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "Mobile01 공개 회원 약관과 공식 ‘合作與廣告’ 창구를 확인했다. 허위·권리 침해 행위를 금지하고 정식 광고 문의를 받는다. 일반 회원의 제품 홍보·자동 게시 허용은 확인되지 않아 게시판 공지와 운영진 판단을 먼저 확인한다. 주거 채널 공지의 업체 정보 기능은 후기에 등장하는 업체를 공유하는 옵션이다. 작성자의 이해관계와 담합 없는 실제 후기를 확인한다.",
+    "url": "https://www.mobile01.com/topicdetail.php?f=360&t=6174614"
+  },
+  "sources": [
+    {
+      "url": "https://www.mobile01.com/topiclist.php?f=360",
+      "kind": "board",
+      "note": "공개 게시판 첫 페이지의 발행 시각·답글·고정/편집 추천 표지. 웹 관측 시 캐시 표기 today."
+    },
+    {
+      "url": "https://www.mobile01.com/tos.php",
+      "kind": "rules",
+      "note": "Mobile01 서비스 약관 및 사용자 의무."
+    },
+    {
+      "url": "https://www.mobile01.com/proposal.php",
+      "kind": "other",
+      "note": "공식 제휴·광고 연락 창구."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=360&t=6174614",
+      "kind": "rules",
+      "note": "세부 채널 운영·변경 공지."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=360&t=7283798",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=360&t=7292935",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=360&t=7283798",
+      "title": "[開箱]21坪小宅裝潢完工，小坪數住起來其實不壓迫(麒鉅設計)",
+      "group": "high",
+      "format": "소형 주거 완공 사진 사례",
+      "published_at": "2026-07-28",
+      "published_site_time": "2026-07-28 15:16",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 72
+      },
+      "notes": "가용 평수와 좁은 집에서 실제 압박감을 피하도록 한 공간 선택을 연결한다. 제목에서 주된 거주 제약이 명확하다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=360&t=7292935",
+      "title": "〖開箱〗台中24坪法式輕奢宅｜客房變空中瑜珈室×客廳無痕投影",
+      "group": "ordinary",
+      "format": "소형 주거 완공 사진 사례",
+      "published_at": "2026-08-21",
+      "published_site_time": "2026-08-21 15:50",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 14
+      },
+      "notes": "다중 공간 활용으로 객실을 홈 요가 공간으로 바꾼 디자인 사례다. 스타일과 사진 중심 개봉으로 제목이 수정된 화면이 관찰된다."
+    }
+  ],
+  "analysis": {
+    "performance": "2건 답글 72 대 14건(게시일 간격 24일). 근접한 여름 소형 아파트 완공 사례에서 비좁음 문제를 먼저 드러낸 글이 스타일명 중심 글보다 회신이 많았다. 관계 공개, 글 작성자·브랜드와 나머지 조건은 같지 않다.",
+    "timing": "게시판의 발행 화면 시각은 2026-07-28 15:16 / 2026-08-21 15:50이다. 화면에 UTC 오프셋은 드러나지 않아 로컬 표시값만 보관했다. Asia/Taipei 기준으로 게시 효과를 판단하려면 유사 요일·주제의 발행 후 동일 시점 수치가 필요하다.",
+    "test": "공간 설계 제품이면 21–24평 모의 도면과 같은 수납 요구를 기반으로 ‘同樣21坪，走路卡在哪裡？’ 동선형과 미감형을 비교한다. 주소·아이 방 사진 등 식별 요소를 제거한다.",
+    "limitations": "공개 첫 페이지 31개 일반 행에서 유사 주제의 예시를 골랐다. 목록은 마지막 회신의 영향을 받고 답글은 게시 후 누적이다. high/ordinary는 분류한 경우에도 이 선택 범위의 상대 사례다. 조회수·고유 작성자 수·전환과 같은 노출 분모 및 삭제 기록은 통제하지 못했다."
+  },
+  "sample_context": {
+    "metric_source": "공개 게시판 목록의 回應. 게시 시각과 관측 날짜는 별도 보관함.",
+    "comparison": "동일 게시판의 유사한 글 구조·주제 사례. 고정 및 편집 추천은 표본에서 제외.",
+    "board_render_freshness": "today",
+    "eligible_rows": 31,
+    "board_page_metric": {
+      "metric": "replies",
+      "rows": 31,
+      "median": 55,
+      "min": 0,
+      "max": 4812,
+      "selection": "열람된 공개 첫 페이지의 발행 시각·답글이 모두 표시된 비고정 행에서 편집 추천 중복을 제외했다. 오래된 글도 최근 회신의 영향으로 포함되므로 모집단의 반응 분포로 해석하지 않는다."
+    },
+    "publication_month_metric": {
+      "months": [
+        "2026-07",
+        "2026-08"
+      ],
+      "rows": 2,
+      "median": 43,
+      "min": 14,
+      "max": 72,
+      "selection": "같은 보드 첫 페이지 표본 중 비교 글의 발행 연월과 하나라도 같은 행의 대조용 누적 답글. 주제, 포맷, 관측후 경과일이 고정된 대조군은 아니다."
+    }
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "id": "tw-mobile01-road-bike",
+  "region": "tw",
+  "name": "公路車",
+  "platform": "Mobile01",
+  "url": "https://www.mobile01.com/topiclist.php?f=316",
+  "locale": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "로드바이크 실구매자와 조립 취미층. 프레임 규격·소재, 실제 라이딩 자세와 최신 모델의 구매 가치를 확인한다.",
+    "topics": [
+      "公路車",
+      "車架",
+      "入門選車",
+      "尺寸/空力"
+    ],
+    "history": "열람한 공개 보드 첫 페이지에서 2008-11-04 게시 글이 최근 회신으로 다시 나타난다. 해당 글은 게시판이 과거에도 활동했음을 보여 주며 개설일은 확인되지 않았다."
+  },
+  "culture": {
+    "voice": "신체 치수 또는 맞는 프레임과 실제 라이딩 거리를 기준으로 묻는다. 사진에는 세팅, 파츠, 사용에 따른 불편을 붙인다.",
+    "native_terms": [
+      "車架",
+      "空力",
+      "車店",
+      "開箱",
+      "通勤"
+    ],
+    "formats": [
+      "동일 모델 개봉 기록",
+      "프레임 핏 문의",
+      "견적·구성 비교"
+    ],
+    "assets": [
+      "페달·핸들 조건이 같은 측면 사진",
+      "경로·거리 기록",
+      "부품 호환표"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "Mobile01 공개 회원 약관과 공식 ‘合作與廣告’ 창구를 확인했다. 허위·권리 침해 행위를 금지하고 정식 광고 문의를 받는다. 일반 회원의 제품 홍보·자동 게시 허용은 확인되지 않아 게시판 공지와 운영진 판단을 먼저 확인한다.",
+    "url": "https://www.mobile01.com/tos.php"
+  },
+  "sources": [
+    {
+      "url": "https://www.mobile01.com/topiclist.php?f=316",
+      "kind": "board",
+      "note": "공개 게시판 첫 페이지의 발행 시각·답글·고정/편집 추천 표지. 웹 관측 시 캐시 표기 last week."
+    },
+    {
+      "url": "https://www.mobile01.com/tos.php",
+      "kind": "rules",
+      "note": "Mobile01 서비스 약관 및 사용자 의무."
+    },
+    {
+      "url": "https://www.mobile01.com/proposal.php",
+      "kind": "other",
+      "note": "공식 제휴·광고 연락 창구."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=316&t=7281439",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=316&t=7318176",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=316&t=7229250",
+      "kind": "post",
+      "note": "같은 유형의 추가 날짜 비교에 사용한 글 원문."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=316&t=7232412",
+      "kind": "post",
+      "note": "같은 유형의 추가 날짜 비교에 사용한 글 원문."
+    },
+    {
+      "url": "https://www.mobile01.com/topiclist.php?f=316&p=2",
+      "kind": "board",
+      "note": "추가 날짜 비교의 두 글이 함께 보이는 게시판 페이지. 검색 캐시 상태 2 months ago."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=316&t=7281439",
+      "title": "[開箱] 真的滿帥的 COLNAGO Y1RS",
+      "group": "unclassified",
+      "format": "COLNAGO Y1RS 차체 소개",
+      "published_at": "2026-07-21",
+      "published_site_time": "2026-07-21 0:22",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 27
+      },
+      "notes": "프레임 개봉과 외관 취향을 리드하고 사진·구성으로 이어간다. 장기 노출 이점이 있다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=316&t=7318176",
+      "title": "Colnago Y1rs",
+      "group": "unclassified",
+      "format": "COLNAGO Y1RS 차체 소개",
+      "published_at": "2026-11-23",
+      "published_site_time": "2026-11-23 17:32",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 3
+      },
+      "notes": "동일 기종을 제목으로 식별하는 짧은 사례. 공개 수치는 나중의 경과와 분리해서 해석한다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=316&t=7229250",
+      "title": "KHS FLITE 750 VS Giant Defy ad 1 2025",
+      "group": "high",
+      "format": "입문 로드바이크 구매 적합성 질문",
+      "published_at": "2026-02-25",
+      "published_site_time": "2026-02-25 22:06",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 13
+      },
+      "notes": "후보 두 개를 고른 뒤 주행감 차이를 회원에게 요청한다. 독자에게 추천 범위를 명확히 준다.",
+      "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=316&p=2",
+      "metrics_source_freshness": "2 months ago"
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=316&t=7232412",
+      "title": "對於新手，迪卡儂 VAN RYSEL RC100 V2到底適不適合?",
+      "group": "ordinary",
+      "format": "입문 로드바이크 구매 적합성 질문",
+      "published_at": "2026-03-08",
+      "published_site_time": "2026-03-08 23:03",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 6
+      },
+      "notes": "제한된 가격대의 단일 모델이 초보자에게 맞는지 질문한다. 같은 고민이지만 구체 브랜드를 이미 정했다.",
+      "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=316&p=2",
+      "metrics_source_freshness": "2 months ago"
+    }
+  ],
+  "analysis": {
+    "performance": "2건 답글 27 대 3건(게시일 간격 125일). 동일 COLNAGO 모델 두 글에서 차이가 크지만 여름 개봉기와 연말 글의 관측 기간을 고려하면 포맷 성과를 판정하기 어렵다. 2008년부터 보드 화면에 재등장하는 장기 갤러리도 비교에서 제외했다. 별도 입문 로드바이크 구매 적합성 질문 두 글은 게시일 간격 11일, 관찰 답글 13 대 6건이었다. 자전거 선택 후보를 둘로 좁힌 문의가 단일 모델 입문 질문보다 회신이 많았다. 가격대와 후보의 동호인 인지도를 통제하지 못했다.",
+    "timing": "게시판의 발행 화면 시각은 2026-07-21 0:22 / 2026-11-23 17:32이다. 화면에 UTC 오프셋은 드러나지 않아 로컬 표시값만 보관했다. Asia/Taipei 기준으로 게시 효과를 판단하려면 유사 요일·주제의 발행 후 동일 시점 수치가 필요하다.",
+    "test": "자전거 관리 도구라면 ‘同一台車，均速差在哪？’ 제목으로 부품 조건을 동일하게 유지하고 거리별 변경점 사진과 세팅 표를 비교한다. 독자가 호환 규격 하나를 확인할 수 있는지 잰다.",
+    "limitations": "공개 첫 페이지 30개 일반 행에서 유사 주제의 예시를 골랐다. 목록은 마지막 회신의 영향을 받고 답글은 게시 후 누적이다. high/ordinary는 분류한 경우에도 이 선택 범위의 상대 사례다. 조회수·고유 작성자 수·전환과 같은 노출 분모 및 삭제 기록은 통제하지 못했다. 추가 비교 두 건은 동일 목록을 열람해 발행일·답글을 읽었으며 검색 캐시 표시와 실제 열람일이 다를 수 있다."
+  },
+  "sample_context": {
+    "metric_source": "공개 게시판 목록의 回應. 게시 시각과 관측 날짜는 별도 보관함.",
+    "comparison": "동일 게시판의 유사한 글 구조·주제 사례. 고정 및 편집 추천은 표본에서 제외.",
+    "board_render_freshness": "last week",
+    "eligible_rows": 30,
+    "board_page_metric": {
+      "metric": "replies",
+      "rows": 30,
+      "median": 15.5,
+      "min": 3,
+      "max": 1323,
+      "selection": "열람된 공개 첫 페이지의 발행 시각·답글이 모두 표시된 비고정 행에서 편집 추천 중복을 제외했다. 오래된 글도 최근 회신의 영향으로 포함되므로 모집단의 반응 분포로 해석하지 않는다."
+    },
+    "publication_month_metric": {
+      "months": [
+        "2026-07",
+        "2026-11"
+      ],
+      "rows": 5,
+      "median": 9,
+      "min": 3,
+      "max": 27,
+      "selection": "같은 보드 첫 페이지 표본 중 비교 글의 발행 연월과 하나라도 같은 행의 대조용 누적 답글. 주제, 포맷, 관측후 경과일이 고정된 대조군은 아니다."
+    }
+  }
+}

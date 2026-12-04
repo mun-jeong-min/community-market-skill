@@ -1,0 +1,113 @@
+{
+  "id": "kr-clien-kin",
+  "region": "kr",
+  "name": "클리앙 아무거나질문",
+  "platform": "클리앙",
+  "url": "https://www.clien.net/service/board/kin",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "observed_at": "2026-12-04T12:17:31.366122+09:00",
+  "audience": {
+    "description": "가정·생활·기술에서 부딪힌 한 가지 문제를 묻는 이용자",
+    "topics": [
+      "생활 질문",
+      "가정",
+      "실내환경",
+      "기술 아이디어"
+    ],
+    "history": "2017년 운영규칙에서 질문 중심 게시판으로 확인된다."
+  },
+  "culture": {
+    "voice": "질문이 왜 생겼는지 짧게 밝힌다. 이미 알아봤거나 시도한 것 한 줄이 답변의 출발점이다.",
+    "native_terms": [
+      "아무거나질문",
+      "실내공기",
+      "환기",
+      "단열"
+    ],
+    "formats": [
+      "일반 질문",
+      "추천·사례 문의"
+    ],
+    "assets": [
+      "이미 시도한 조치",
+      "제약이 정리된 사진",
+      "질문에 필요한 조건"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "질문을 위한 공간이다. 홍보 게시 용도로 사용하지 않고, 필요한 경우 직접홍보 게시판 운영 규정을 따로 확인한다.",
+    "url": "https://www.clien.net/service/board/rule/10707405",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://www.clien.net/service/board/kin",
+      "kind": "board",
+      "note": "첫 페이지 비고정 공개 표본 30건. 분류와 반응 수치 확인."
+    },
+    {
+      "url": "https://www.clien.net/service/board/rule/10707405",
+      "kind": "rules",
+      "note": "공식 이용·운영규칙. 캠페인 전 최신 공지와 자격을 다시 확인."
+    },
+    {
+      "url": "https://www.clien.net/service/board/kin/19301371",
+      "kind": "post",
+      "note": "환기가 어려운 방에서 수면 질이 걱정된다는 흔한 상황과 이미 써본 장비를 제시했다."
+    },
+    {
+      "url": "https://www.clien.net/service/board/kin/19301133",
+      "kind": "post",
+      "note": "3D 시공 사례를 단열에 적용할 수 있을지 구체화했다. 답할 수 있는 전문 독자 범위가 좁다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.clien.net/service/board/kin/19301371",
+      "title": "실내공기가 수면의 영향이 클까요?",
+      "group": "high",
+      "format": "일반",
+      "published_at": "2026-12-02T13:04:41+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 25,
+        "조회": 1287
+      },
+      "notes": "환기가 어려운 방에서 수면 질이 걱정된다는 흔한 상황과 이미 써본 장비를 제시했다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "게시판 목록/원문 대조"
+    },
+    {
+      "url": "https://www.clien.net/service/board/kin/19301133",
+      "title": "질문) 3D프린팅과 인테리어업에 혹시 틈없는 일체형 단열재 만드는거 시도하는곳 yo",
+      "group": "ordinary",
+      "format": "일반",
+      "published_at": "2026-12-01T23:13:55+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 6,
+        "조회": 842
+      },
+      "notes": "3D 시공 사례를 단열에 적용할 수 있을지 구체화했다. 답할 수 있는 전문 독자 범위가 좁다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "게시판 목록/원문 대조"
+    }
+  ],
+  "analysis": {
+    "performance": "현재 첫 페이지의 같은 일반 분류에 대한 댓글 비교다. 상위 25건, 보통 6건으로, 시기가 가까운 다른 후보 26건의 중앙 댓글 값은 6건이었다. 환기가 어려운 방에서 수면 질이 걱정된다는 흔한 상황과 이미 써본 장비를 제시했다. 3D 시공 사례를 단열에 적용할 수 있을지 구체화했다. 답할 수 있는 전문 독자 범위가 좁다.",
+    "timing": "상위 2026-12-02 13:04, 보통 2026-12-01 23:13. 한국 게시판 표시 기준이며 시간대가 생략된 값은 KST로 해석했다. 한 차례 관측이므로 요일별·시간대별 우위는 미확인이다.",
+    "test": "실내 환경 도구라면 실제 사용자 인터뷰에서 질문을 수집한다. 같은 상황에 방 사진과 시간대별 센서 지표 중 어떤 자료가 더 구체적인 답을 만드는지 내부 패널로 검사한다.",
+    "limitations": "누적 목록 수치는 게시 후 경과 시간이나 노출을 통제하지 않았다. 같은 분류 안에도 글의 실제 목적이 다르다. 구매, 전환, 홍보 허용 및 인과를 이 표본으로 확인할 수 없다."
+  }
+}

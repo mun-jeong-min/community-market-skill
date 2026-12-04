@@ -1,0 +1,114 @@
+{
+  "id": "jp-zenn-nextjs",
+  "region": "jp",
+  "name": "Zenn Next.js トピック",
+  "platform": "Zenn",
+  "url": "https://zenn.dev/topics/nextjs",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "업무 UI, 상용 CMS, 독립 웹앱의 운영 제약을 해결하는 프런트엔드 및 풀스택 개발자.",
+    "topics": [
+      "CMS와 관리자 화면",
+      "React 렌더링",
+      "사용자 작업 흐름",
+      "개인 앱"
+    ],
+    "history": "Zenn의 주제별 글·책·스크랩 목록 중 공개 기술 글 섹션이다. 개별 토픽 시작 시점은 확인하지 않았다."
+  },
+  "culture": {
+    "voice": "실제 화면에서 깨진 상태를 구체화하고 제약, 설계, 구현, 결과 순으로 쓴다.",
+    "native_terms": [
+      "管理画面",
+      "実装の要点",
+      "本番",
+      "プレビュー",
+      "導入"
+    ],
+    "formats": [
+      "실제 화면 기반 기술 사례",
+      "배포 회고",
+      "렌더링 방법 비교"
+    ],
+    "assets": [
+      "실서비스 정보 제거된 캡처",
+      "컴포넌트 흐름",
+      "단계별 코드"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "url": "https://zenn.dev/guideline",
+    "detail": "개발 지식, 재현 가능한 경험과 자기 관점을 중심에 둔다. 광고만 목적인 글과 검증 없는 대량 생성은 제외한다. 관련 제품이 있는 경우 실제 작성 관계와 방법을 명확히 한다."
+  },
+  "sources": [
+    {
+      "url": "https://zenn.dev/topics/nextjs",
+      "kind": "board",
+      "note": "공개 토픽 문서에서 글 형식·시각·좋아요·저장·댓글 관측"
+    },
+    {
+      "url": "https://zenn.dev/guideline",
+      "kind": "rules",
+      "note": "기술 전문 콘텐츠 및 대량 생성 기준"
+    },
+    {
+      "url": "https://zenn.dev/zenn/articles/connect-to-github",
+      "kind": "other",
+      "note": "공식 GitHub 초안 연동 문서"
+    },
+    {
+      "url": "https://zenn.dev/my_vision/articles/b6a59833ef2356",
+      "kind": "post",
+      "note": "본문 구조·소재 확인"
+    },
+    {
+      "url": "https://zenn.dev/kenya0126/articles/juku-shift-manager",
+      "kind": "post",
+      "note": "본문 구조·소재 확인"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://zenn.dev/my_vision/articles/b6a59833ef2356",
+      "title": "管理画面の Markdown プレビューを公開サイトと同じ見た目にする（iframe + createPortal）",
+      "published_at": "2026-12-01T18:30:02.989000+09:00",
+      "metrics": {
+        "likes": 34,
+        "comments": 0,
+        "bookmarks": 2
+      },
+      "group": "high",
+      "format": "기술 구현·경험 기사",
+      "observed_on": "2026-12-04",
+      "notes": "다른 스타일을 쓰는 브랜드 사이트와 CMS 미리보기의 불일치를 보여 주고 iframe과 Portal로 DOM·CSS를 분리한 경위와 코드를 기록한다."
+    },
+    {
+      "url": "https://zenn.dev/kenya0126/articles/juku-shift-manager",
+      "title": "大学生がバイト先の塾のシフト管理を Web アプリにして実際に導入した話 ― 講師と教室長の画面付き",
+      "published_at": "2026-12-02T11:50:34.917000+09:00",
+      "metrics": {
+        "likes": 1,
+        "comments": 0,
+        "bookmarks": 0
+      },
+      "group": "ordinary",
+      "format": "기술 구현·경험 기사",
+      "observed_on": "2026-12-04",
+      "notes": "학원 강사와 교실장이 실제로 쓰는 시프트 앱을 가명 데이터 화면, 업무 순서, 구현 제약과 함께 소개한다."
+    }
+  ],
+  "analysis": {
+    "performance": "같은 주 웹앱 구현 글에서 독자가 만날 가능성이 높은 단일 CMS 문제의 재현·해결 글에 반응이 컸다. 기업 Publication과 개인 계정의 분배 효과를 배제할 수 없다. 11월 27일 이후 공개 토픽 목록에 표시된 기술 글 31건의 좋아요 중앙값은 1개였다. 고정 글로 표시된 사례는 제외했다.",
+    "timing": "관측 표본의 원문 공개 시각: 2026-12-01T18:30:02.989+09:00, 2026-12-02T11:50:34.917+09:00. 경과 시간과 노출량을 맞춘 시간대별 자료는 없다.",
+    "test": "웹앱 제작 도구라면 변화 전후를 전 과정 스크린샷으로 나열하는 버전과 실패한 화면 한 장 및 해당 재현 링크로 시작하는 버전을 비교한다. 5분 이내 예제 성공률을 비교한다.",
+    "limitations": "표시된 목록만 비교해 모집단 순위를 보장하지 않는다. 문서 업데이트, 세션·검색 유입, 발행 유형과 게시 경과 시간의 영향은 통제하지 못했다.",
+    "draft_examples": {
+      "variable": "첫 화면에서 보여줄 렌더링 차이",
+      "control": "Next.jsの管理画面にプレビューを実装する",
+      "variant": "管理画面と公開ページの改行がずれたので、同じ表示を再現した",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "kr-quasar-qf-input",
+  "region": "kr",
+  "name": "퀘이사존 키보드/마우스",
+  "platform": "퀘이사존",
+  "url": "https://quasarzone.com/bbs/qf_input",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "observed_at": "2026-12-04T12:17:34.779402+09:00",
+  "audience": {
+    "description": "키보드 배열, 축, 책상 사용 목적과 마우스를 비교하는 이용자",
+    "topics": [
+      "키보드",
+      "마우스",
+      "저소음",
+      "자석축",
+      "풀배열"
+    ],
+    "history": "키보드와 마우스 룸이 결합된 질문/토론 카테고리에서 확인된다."
+  },
+  "culture": {
+    "voice": "이미 쓰는 제품과 사무·게임 비중을 공유하며 소리와 품질 판단을 부탁한다.",
+    "native_terms": [
+      "자석축",
+      "통울림",
+      "흡음재",
+      "텐키리스"
+    ],
+    "formats": [
+      "신제품 비교",
+      "소리 개선",
+      "제품 추천"
+    ],
+    "assets": [
+      "같은 환경의 타건음",
+      "키배열 사진",
+      "소음 수치"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "공통 규정은 사적 홍보, 수익 활동, 도배와 중복 게시를 제재한다. 하드웨어 질문은 해당 질문/토론 게시판, 체험단은 공식 리뷰/체험기 절차를 따른다.",
+    "url": "https://quasarzone.com/bbs/qf_cmr/views/1660239",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://quasarzone.com/bbs/qf_input",
+      "kind": "board",
+      "note": "첫 페이지 비고정 공개 표본 30건. 분류와 반응 수치 확인."
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_cmr/views/1660239",
+      "kind": "rules",
+      "note": "공식 이용·운영규칙. 캠페인 전 최신 공지와 자격을 다시 확인."
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_input/views/425474",
+      "kind": "post",
+      "note": "사무 비중과 현재 배열, 품질 이슈에 대한 구매 위험을 명시했다."
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_input/views/425469",
+      "kind": "post",
+      "note": "풀배열과 가격대를 밝히고 튜닝 뒤 나타난 통울림을 해결하려는 질문이다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://quasarzone.com/bbs/qf_input/views/425474",
+      "title": "프리플로우 m1 pro2 풀배열 지금사도 괜찮을까요?",
+      "group": "high",
+      "format": "질문",
+      "published_at": "2026-11-27T16:16:15+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 8,
+        "조회": 327,
+        "추천": 1
+      },
+      "notes": "사무 비중과 현재 배열, 품질 이슈에 대한 구매 위험을 명시했다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "원문 구조화 시각과 목록 시각 대조"
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_input/views/425469",
+      "title": "통울림없는 풀배열키보드 추천부탁드려요.",
+      "group": "ordinary",
+      "format": "질문",
+      "published_at": "2026-11-27T11:16:59+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 2,
+        "조회": 195,
+        "추천": 0
+      },
+      "notes": "풀배열과 가격대를 밝히고 튜닝 뒤 나타난 통울림을 해결하려는 질문이다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "원문 구조화 시각과 목록 시각 대조"
+    }
+  ],
+  "analysis": {
+    "performance": "현재 첫 페이지의 같은 질문 분류에 대한 댓글 비교다. 상위 8건, 보통 2건으로, 시기가 가까운 다른 후보 7건의 중앙 댓글 값은 2건이었다. 사무 비중과 현재 배열, 품질 이슈에 대한 구매 위험을 명시했다. 풀배열과 가격대를 밝히고 튜닝 뒤 나타난 통울림을 해결하려는 질문이다.",
+    "timing": "상위 2026-11-27 16:16, 보통 2026-11-27 11:16. 한국 게시판 표시 기준이며 시간대가 생략된 값은 KST로 해석했다. 한 차례 관측이므로 요일별·시간대별 우위는 미확인이다.",
+    "test": "저소음 입력장치면 사무 환경과 동일 압력에서 타건음을 재현한다. 수치표와 실제 소리 중 첫 증거를 바꾼 뒤 모델 선택 이유를 묻는다.",
+    "limitations": "누적 목록 수치는 게시 후 경과 시간이나 노출을 통제하지 않았다. 같은 분류 안에도 글의 실제 목적이 다르다. 구매, 전환, 홍보 허용 및 인과를 이 표본으로 확인할 수 없다."
+  }
+}

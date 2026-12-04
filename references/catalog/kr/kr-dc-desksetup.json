@@ -1,0 +1,117 @@
+{
+  "id": "kr-dc-desksetup",
+  "region": "kr",
+  "name": "디시인사이드 데스크셋업 마이너 갤러리",
+  "platform": "디시인사이드",
+  "url": "https://gall.dcinside.com/mgallery/board/lists/?id=desksetup",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "observed_at": "2026-12-04T12:17:50.458609+09:00",
+  "audience": {
+    "description": "공간 면적과 색감, 예산을 바탕으로 책상과 장비 배치를 고민하는 이용자",
+    "topics": [
+      "데스크셋업",
+      "책상",
+      "인테리어",
+      "월넛",
+      "홈오피스"
+    ],
+    "history": "게시판 잡담 분류를 확인했다. 별도 창설 시점은 미확인이다."
+  },
+  "culture": {
+    "voice": "치수와 후보 브랜드를 빠르게 밝히고 타협 조건을 자연스러운 말투로 쓴다.",
+    "native_terms": [
+      "셋업",
+      "월넛",
+      "모션데스크",
+      "1200x600"
+    ],
+    "formats": [
+      "구매 고민",
+      "배치 사진",
+      "환경 잡담"
+    ],
+    "assets": [
+      "실제 치수 위 평면도",
+      "같은 조명 전후 사진",
+      "수납 측정"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "공통 운영 기준에서 광고, 상업적 홍보, 가입 유도, 추천인 링크, 반복 게시를 삭제·이용 제한 대상으로 정한다. 제품부서는 수요 관측과 승인된 외부 테스트에 활용할 수 있다.",
+    "url": "https://nstatic.dcinside.com/dc/m/useinfo/use.html",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/lists/?id=desksetup",
+      "kind": "board",
+      "note": "첫 페이지 비고정 공개 표본 45건. 분류와 반응 수치 확인."
+    },
+    {
+      "url": "https://nstatic.dcinside.com/dc/m/useinfo/use.html",
+      "kind": "rules",
+      "note": "공식 이용·운영규칙. 캠페인 전 최신 공지와 자격을 다시 확인."
+    },
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6953",
+      "kind": "post",
+      "note": "단종, 색 차이, 규격, 가격을 좁혀 독자가 유사 대안을 추가할 수 있다."
+    },
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6955",
+      "kind": "post",
+      "note": "PC 본체를 오브제로 보는 취향 발언이다. 조회는 이쪽이 더 높다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6953",
+      "title": "월넛 책상은 가성비 라인이 전멸이구나",
+      "group": "high",
+      "format": "잡담",
+      "published_at": "2026-12-02T17:54:47+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 31,
+        "조회": 271,
+        "추천": 0
+      },
+      "notes": "단종, 색 차이, 규격, 가격을 좁혀 독자가 유사 대안을 추가할 수 있다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "게시판 목록/원문 대조"
+    },
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=desksetup&no=6955",
+      "title": "본체를 내려야 이쁘다는건 거지들의 핑계같음",
+      "group": "ordinary",
+      "format": "잡담",
+      "published_at": "2026-12-02T22:16:06+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 7,
+        "조회": 322,
+        "추천": 0
+      },
+      "notes": "PC 본체를 오브제로 보는 취향 발언이다. 조회는 이쪽이 더 높다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "게시판 목록/원문 대조"
+    }
+  ],
+  "analysis": {
+    "performance": "현재 첫 페이지의 같은 잡담 분류에 대한 댓글 비교다. 상위 31건, 보통 7건으로, 시기가 가까운 다른 후보 21건의 중앙 댓글 값은 7건이었다. 단종, 색 차이, 규격, 가격을 좁혀 독자가 유사 대안을 추가할 수 있다. PC 본체를 오브제로 보는 취향 발언이다. 조회는 이쪽이 더 높다.",
+    "timing": "상위 2026-12-02 17:54, 보통 2026-12-02 22:16. 한국 게시판 표시 기준이며 시간대가 생략된 값은 KST로 해석했다. 한 차례 관측이므로 요일별·시간대별 우위는 미확인이다.",
+    "test": "케이블·수납 도구라면 한 집의 실제 책상 제약을 재고 보정 없이 촬영한다. 전후 사진과 같은 정보의 평면도를 교체하는 안을 검증한다.",
+    "limitations": "누적 목록 수치는 게시 후 경과 시간이나 노출을 통제하지 않았다. 같은 분류 안에도 글의 실제 목적이 다르다. 구매, 전환, 홍보 허용 및 인과를 이 표본으로 확인할 수 없다."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "profile_id": "en-product-hunt",
+  "experiment_id": "loomly-opening",
+  "variant": "A",
+  "draft": {
+    "title": "Trim meeting recordings and hide sensitive moments",
+    "body": "You find the 30 seconds from a meeting that your teammate needs, then remember the bit next to it shouldn’t be shared.\n\nI’m the solo maker of Loomly Cut. It lets you trim a meeting recording in your browser and hide sensitive sections locally before sharing the clip.\n\nIf you try it on a sample recording, what would you want to double-check before sharing the result?",
+    "disclosure": "I’m the solo maker of Loomly Cut.",
+    "authorship": "agent_assisted",
+    "assets": []
+  },
+  "rule_review": {
+    "decision": "unclear",
+    "automation": "unclear",
+    "checked_at": "2026-12-04T03:00:00Z",
+    "url": "https://www.producthunt.com/mcp/install",
+    "notes": "Fictional product. Operable product URL, demo and account have not been provided."
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "en-workplace",
+  "region": "en",
+  "name": "The Workplace",
+  "platform": "Stack Exchange",
+  "url": "https://workplace.stackexchange.com",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Employees and applicants asking generalisable workplace, interviewing and recruitment questions. English-language readers are geographically mixed.",
+    "topics": [
+      "job search",
+      "hiring stages",
+      "manager communication",
+      "performance"
+    ],
+    "history": "Listed by Stack Exchange with a launch date of 2014-02-20. Posts and replies remain indexed as a cumulative public Q&A archive."
+  },
+  "culture": {
+    "voice": "Use the employment stage and action being considered, with a short situation timeline that others can recognise.",
+    "native_terms": [
+      "reposted opening",
+      "recruiter",
+      "hiring process",
+      "application stages"
+    ],
+    "formats": [
+      "professional decision question",
+      "process clarification",
+      "communication dilemma"
+    ],
+    "assets": [
+      "anonymised timeline",
+      "role comparison",
+      "sample decision tree"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "Use a process-level workplace problem. Avoid platform promotion, personal data or speculation about specific employers. The local promotion policy expects answers to solve the question independently, with disclosure of affiliation for a product or site mention. Use the board for research or to answer a genuinely relevant question. Do not submit an announcement, unsolicited campaign post, or a question created to insert a link. Check the current local Meta and network attribution rules before using assisted content.",
+    "url": "https://workplace.stackexchange.com/help/promotion",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://workplace.stackexchange.com/questions?tab=Newest",
+      "kind": "board",
+      "note": "Public Questions list and tagging structure."
+    },
+    {
+      "url": "https://workplace.stackexchange.com/help/on-topic",
+      "kind": "rules",
+      "note": "Local definitions, examples, and exclusions for on-topic questions."
+    },
+    {
+      "url": "https://workplace.stackexchange.com/help/promotion",
+      "kind": "rules",
+      "note": "Affiliation disclosure and spam/promotion policy."
+    },
+    {
+      "url": "https://stackexchange.com/sites",
+      "kind": "about",
+      "note": "Stack Exchange public site directory. Creation/launch date extracted from the public /sites API record."
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions?site=workplace&sort=creation&order=desc&pagesize=100&fromdate=1790640000&todate=1795737600&filter=withbody",
+      "kind": "other",
+      "note": "Captured pool: 28 open questions dated 2026-09-30 to 2026-11-26 UTC, retrieved by creation date. Median net score was 4.5, with an empirical 75th percentile threshold of 11."
+    },
+    {
+      "url": "https://api.stackexchange.com/docs/dates",
+      "kind": "other",
+      "note": "Official API timestamp interpretation."
+    },
+    {
+      "url": "https://workplace.stackexchange.com/questions/203824/why-would-the-same-job-opening-be-reposted-a-few-weeks-later-should-i-apply-aga",
+      "kind": "post",
+      "note": "Higher net score in the recent pool, with source metrics and post structure."
+    },
+    {
+      "url": "https://workplace.stackexchange.com/questions/203852/apply-for-another-position-at-same-company-while-in-hiring-process",
+      "kind": "post",
+      "note": "Ordinary or lower net score in the recent pool, selected to match date and topic where possible."
+    },
+    {
+      "url": "https://workplace.meta.stackexchange.com/questions/7203/what-is-our-stance-regarding-ai-generated-answers",
+      "kind": "rules",
+      "note": "Reference for verifying the current local AI content policy."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://workplace.stackexchange.com/questions/203824/why-would-the-same-job-opening-be-reposted-a-few-weeks-later-should-i-apply-aga",
+      "title": "Why would the same job opening be reposted a few weeks later? Should I apply again?",
+      "group": "high",
+      "format": "Q&A question",
+      "published_at": "2026-10-25T21:42:03+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 14,
+        "answers": 4,
+        "views": 2911
+      },
+      "notes": "The question on a repeatedly reposted role hooks readers with a pattern they may have seen and asks whether it warrants applying again.",
+      "evidence": {
+        "tags": [
+          "job-search"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [],
+        "has_accepted_answer": false
+      }
+    },
+    {
+      "url": "https://workplace.stackexchange.com/questions/203852/apply-for-another-position-at-same-company-while-in-hiring-process",
+      "title": "Apply for another position at same company while in hiring process",
+      "group": "ordinary",
+      "format": "Q&A question",
+      "published_at": "2026-11-05T07:01:35+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 4,
+        "answers": 2,
+        "views": 1218
+      },
+      "notes": "The comparison focuses on a particular later-stage candidate experience and whether two applications can be pursued at one employer.",
+      "evidence": {
+        "tags": [
+          "job-search",
+          "recruitment",
+          "hiring-process"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [],
+        "has_accepted_answer": false
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "14 vs 4 net score, 4 vs 2 answers, and 2911 vs 1218 views. Both posts are about job search and happened 11 days apart. Shared curiosity about repeat openings may have widened reach. Specific outcomes for either employer remain unobserved.",
+    "timing": "The higher-score question was published Sun 21:42 UTC. The comparison was published Thu 07:01 UTC. No audience timezone or duration-matched timing series was available.",
+    "test": "For a hiring or job-tracking product, compare a compact story of a repeat listing with a decision tree. Measure whether testers recognise the action appropriate to their hiring stage. Do not claim an employer's motive from repeated listings.",
+    "limitations": "Captured pool: 28 open questions dated 2026-09-30 to 2026-11-26 UTC, retrieved by creation date. Median net score was 4.5, with an empirical 75th percentile threshold of 11. One pair is exploratory. Raw views and answers have accumulated uneven exposure. Search referrals, Hot Network Questions exposure, ranking, closure/deletion survivor effects and existing author reputation were not controlled."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

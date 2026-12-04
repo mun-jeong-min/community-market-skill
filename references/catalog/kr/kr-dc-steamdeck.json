@@ -1,0 +1,117 @@
+{
+  "id": "kr-dc-steamdeck",
+  "region": "kr",
+  "name": "디시인사이드 스팀덱 마이너 갤러리",
+  "platform": "디시인사이드",
+  "url": "https://gall.dcinside.com/mgallery/board/lists/?id=steamdeck",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "observed_at": "2026-12-04T12:17:34.463256+09:00",
+  "audience": {
+    "description": "스팀덱에서 게임 호환성, 플레이 환경과 하드웨어 개조를 공유하는 이용자",
+    "topics": [
+      "스팀덱",
+      "스팀",
+      "게임",
+      "핸드헬드",
+      "하우징"
+    ],
+    "history": "갤러리의 공지·일반 피드를 확인했다. 최초 활동일은 미확인이다."
+  },
+  "culture": {
+    "voice": "개조 결과나 플레이 느낌을 짧은 반말로 올리고 부품 출처나 실제 경험을 묻는다.",
+    "native_terms": [
+      "덱",
+      "하우징",
+      "플레이타임",
+      "FPS"
+    ],
+    "formats": [
+      "개조 인증",
+      "게임 경험",
+      "세팅 문의"
+    ],
+    "assets": [
+      "기기 사진",
+      "OS 버전",
+      "게임별 설정표"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "공통 운영 기준에서 광고, 상업적 홍보, 가입 유도, 추천인 링크, 반복 게시를 삭제·이용 제한 대상으로 정한다. 제품부서는 수요 관측과 승인된 외부 테스트에 활용할 수 있다.",
+    "url": "https://nstatic.dcinside.com/dc/m/useinfo/use.html",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/lists/?id=steamdeck",
+      "kind": "board",
+      "note": "첫 페이지 비고정 공개 표본 41건. 분류와 반응 수치 확인."
+    },
+    {
+      "url": "https://nstatic.dcinside.com/dc/m/useinfo/use.html",
+      "kind": "rules",
+      "note": "공식 이용·운영규칙. 캠페인 전 최신 공지와 자격을 다시 확인."
+    },
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204077",
+      "kind": "post",
+      "note": "하우징 색과 실제 완성품 사진으로 관심을 끌고 특정 스티커의 출처를 물었다."
+    },
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204071",
+      "kind": "post",
+      "note": "특정 게임의 대화·서브퀘스트 습관을 밝히며 플레이 시간이 길게 느껴짐을 말한다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204077",
+      "title": "나도 핑팀덱 하우징",
+      "group": "high",
+      "format": "일반",
+      "published_at": "2026-12-03T23:53:46+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 11,
+        "조회": 228,
+        "추천": 2
+      },
+      "notes": "하우징 색과 실제 완성품 사진으로 관심을 끌고 특정 스티커의 출처를 물었다.",
+      "media": {
+        "inline_images": 2,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "게시판 목록/원문 대조"
+    },
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=steamdeck&no=204071",
+      "title": "스팀덱으로 하궤1st 돌리고있는데 플레이타임 기네ㄷㄷ",
+      "group": "ordinary",
+      "format": "일반",
+      "published_at": "2026-12-03T22:02:39+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 4,
+        "조회": 126,
+        "추천": 0
+      },
+      "notes": "특정 게임의 대화·서브퀘스트 습관을 밝히며 플레이 시간이 길게 느껴짐을 말한다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "게시판 목록/원문 대조"
+    }
+  ],
+  "analysis": {
+    "performance": "현재 첫 페이지의 같은 일반 분류에 대한 댓글 비교다. 상위 11건, 보통 4건으로, 시기가 가까운 다른 후보 22건의 중앙 댓글 값은 4건이었다. 하우징 색과 실제 완성품 사진으로 관심을 끌고 특정 스티커의 출처를 물었다. 특정 게임의 대화·서브퀘스트 습관을 밝히며 플레이 시간이 길게 느껴짐을 말한다.",
+    "timing": "상위 2026-12-03 23:53, 보통 2026-12-03 22:02. 한국 게시판 표시 기준이며 시간대가 생략된 값은 KST로 해석했다. 한 차례 관측이므로 요일별·시간대별 우위는 미확인이다.",
+    "test": "휴대용 게임 도구면 동일 게임과 옵션으로 프레임·배터리 장면을 기록한다. 사진 먼저/조건표 먼저를 비교해 호환성 질문을 확인한다.",
+    "limitations": "누적 목록 수치는 게시 후 경과 시간이나 노출을 통제하지 않았다. 같은 분류 안에도 글의 실제 목적이 다르다. 구매, 전환, 홍보 허용 및 인과를 이 표본으로 확인할 수 없다."
+  }
+}

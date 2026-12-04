@@ -1,0 +1,118 @@
+{
+  "id": "jp-ideavalu-launch",
+  "region": "jp",
+  "name": "IDEAVALU Launch 新着ローンチ",
+  "platform": "IDEAVALU",
+  "url": "https://www.ideavalu.com/launch",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "신규 일본어 앱과 서비스의 첫 사용자가 되고 싶은 독자, 피드백을 받을 개인·학생·스타트업 제작자.",
+    "topics": [
+      "모바일 앱",
+      "웹 서비스",
+      "AI 도구",
+      "무료 체험",
+      "공개 피드백"
+    ],
+    "history": "공식 제작자 페이지가 공개 론치와 Boost, 댓글을 제공한다고 설명한다. 런치 페이지와 다른 분류 페이지, 행사와 가이드가 함께 있다."
+  },
+  "culture": {
+    "voice": "제목 한 줄에서 해결할 상황을 설명하고 본문에 대상, 무료 범위, 링크, 실제 스크린샷을 명확히 한다.",
+    "native_terms": [
+      "ローンチ",
+      "作品URL",
+      "応援する",
+      "Boost",
+      "無料掲載"
+    ],
+    "formats": [
+      "앱 론치 카드",
+      "첫인상 피드백",
+      "베타 모집"
+    ],
+    "assets": [
+      "핵심 사용 1~3장",
+      "스토어/데모 링크",
+      "무료·유료 조건 표"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "본인이 만든 앱, 웹 서비스, AI 도구를 공식 양식으로 소개할 수 있다. 소개 한 문장과 실제 작품 주소를 준비하고 관리 정책 및 중복 등록 기준을 사전 확인한다.",
+    "url": "https://www.ideavalu.com/for-makers"
+  },
+  "sources": [
+    {
+      "url": "https://www.ideavalu.com/launch",
+      "kind": "board",
+      "note": "공식 목록"
+    },
+    {
+      "url": "https://www.ideavalu.com/for-makers",
+      "kind": "rules",
+      "note": "공식 등록 조건"
+    },
+    {
+      "url": "https://www.ideavalu.com/for-makers",
+      "kind": "about",
+      "note": "작성자 대상 소개와 Boost, 댓글"
+    },
+    {
+      "url": "https://www.ideavalu.com/launch",
+      "kind": "board",
+      "note": "공개 최신 출시와 순위"
+    },
+    {
+      "url": "https://www.ideavalu.com/p/moodgo",
+      "kind": "post",
+      "note": "실제 사례의 설명과 공개 지표"
+    },
+    {
+      "url": "https://www.ideavalu.com/p/planit",
+      "kind": "post",
+      "note": "실제 사례의 설명과 공개 지표"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.ideavalu.com/p/moodgo",
+      "title": "MoodGo",
+      "group": "high",
+      "format": "자가 작품 공개 카드",
+      "published_at": "2026-12-01T08:51:10.709000+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "boosts": 5,
+        "comments": 1
+      },
+      "notes": "도착한 뒤 무엇을 먹고 어디 갈지 모르는 장면을 짚고 지금 기분에 따라 갈 곳을 고르는 무료 iOS 사용을 소개한다."
+    },
+    {
+      "url": "https://www.ideavalu.com/p/planit",
+      "title": "Planit",
+      "group": "ordinary",
+      "format": "자가 작품 공개 카드",
+      "published_at": "2026-12-03T06:21:40.942000+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "boosts": 2,
+        "comments": 1
+      },
+      "notes": "지도와 메모 사이를 왕복하는 여행 계획을 지도 위에 장소 놓기로 바꾼다. 거리·이동 시간 계산을 첫 결과로 약속한다."
+    }
+  ],
+  "analysis": {
+    "performance": "여행 도구 두 편에서 감정 상태를 첫 입력으로 보여 주는 글의 Boost가 높았으나 댓글은 같았다. 기존 순위 노출, 등록 이틀 차이와 앱·웹 환경을 통제하지 못했다.",
+    "timing": "표본 게시 시각 또는 날짜는 2026-12-01T08:51:10.709+00:00 및 2026-12-03T06:21:40.942+00:00. 한국과 같은 UTC+9 현지 시간을 실험 기록에 사용할 수 있으나 요일 또는 시각 우열은 확인하지 못했다.",
+    "test": "여행 계획 제품이라면 장소를 아직 모르는 장면형 태그라인과 이동 시간 계산을 먼저 말하는 효용형 태그라인을 같은 체험으로 비교한다. 첫 장소를 추가한 비율이 기준이다.",
+    "limitations": "Boost와 댓글은 설치나 결제와 다르고, 처리된 출처 데이터의 정확도와 광고 유입은 이 표본에서 확인할 수 없다.",
+    "draft_examples": {
+      "variable": "태그라인의 사용 동기",
+      "control": "移動時間を自動で計算できる旅のしおり",
+      "variant": "寄り道したい場所を置くだけで、帰りの時間がわかる旅のしおり",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

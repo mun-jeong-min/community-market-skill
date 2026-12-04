@@ -1,0 +1,168 @@
+{
+  "id": "tw-mobile01-nas",
+  "region": "tw",
+  "name": "網路儲存裝置",
+  "platform": "Mobile01",
+  "url": "https://www.mobile01.com/topiclist.php?f=494",
+  "locale": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "가정·홈랩 NAS 소유자와 구매자가 공유 저장소, 파일 이동·백업, 앱 호환과 서비스를 검토한다.",
+    "topics": [
+      "網路儲存",
+      "群暉/華芸/綠聯",
+      "NAS開箱",
+      "容量"
+    ],
+    "history": "열람한 공개 보드 첫 페이지에서 2015-02-27 게시 글이 최근 회신으로 다시 나타난다. 해당 글은 게시판이 과거에도 활동했음을 보여 주며 개설일은 확인되지 않았다."
+  },
+  "culture": {
+    "voice": "모델·베이 구조, 기존 장비와 비교 시작 조건을 밝혔다가 이동성·기능의 장단점을 기술한다.",
+    "native_terms": [
+      "硬碟",
+      "網路儲存",
+      "遠端",
+      "相簿",
+      "套件"
+    ],
+    "formats": [
+      "장비 선택·전환 회고",
+      "개봉 사진",
+      "백업 테스트"
+    ],
+    "assets": [
+      "동일 파일 전송 조건",
+      "포트·베이 사진",
+      "복구 성공 기준",
+      "장비 버전"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "Mobile01 공개 회원 약관과 공식 ‘合作與廣告’ 창구를 확인했다. 허위·권리 침해 행위를 금지하고 정식 광고 문의를 받는다. 일반 회원의 제품 홍보·자동 게시 허용은 확인되지 않아 게시판 공지와 운영진 판단을 먼저 확인한다.",
+    "url": "https://www.mobile01.com/tos.php"
+  },
+  "sources": [
+    {
+      "url": "https://www.mobile01.com/topiclist.php?f=494",
+      "kind": "board",
+      "note": "공개 게시판 첫 페이지의 발행 시각·답글·고정/편집 추천 표지. 웹 관측 시 캐시 표기 today."
+    },
+    {
+      "url": "https://www.mobile01.com/tos.php",
+      "kind": "rules",
+      "note": "Mobile01 서비스 약관 및 사용자 의무."
+    },
+    {
+      "url": "https://www.mobile01.com/proposal.php",
+      "kind": "other",
+      "note": "공식 제휴·광고 연락 창구."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=494&t=7070188",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=494&t=7191068",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=494&t=7314152",
+      "kind": "post",
+      "note": "추가 날짜·포맷 짝의 공개 원문 유무 및 서사 검토."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=494&t=7315045",
+      "kind": "post",
+      "note": "추가 날짜·포맷 짝의 공개 원문 유무 및 서사 검토."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=494&t=7070188",
+      "title": "我的NAS新選擇---綠聯DXP4800 Plus",
+      "group": "unclassified",
+      "format": "NAS 하드웨어 사용·개봉기",
+      "published_at": "2025-01-11",
+      "published_site_time": "2025-01-11 11:30",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 238
+      },
+      "notes": "기존 NAS의 교체 기준에서 시작하는 선택기다. 오래된 글의 누적 회신과 재유입을 분리할 필요가 있다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=494&t=7191068",
+      "title": "綠聯DH4300 Plus NAS 開箱分享",
+      "group": "unclassified",
+      "format": "NAS 하드웨어 사용·개봉기",
+      "published_at": "2025-11-09",
+      "published_site_time": "2025-11-09 14:14",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 9
+      },
+      "notes": "특정 베이 모델의 사진 개봉·기능 경험을 제공한다. 다른 모델을 찾는 독자 기반의 차이를 통제하지 못했다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=494&t=7314152",
+      "title": "路由器可外接硬碟推薦",
+      "group": "high",
+      "format": "가정용 파일 공유 저장소 선택 질문",
+      "published_at": "2026-11-08",
+      "published_site_time": "2026-11-08 8:33",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 25
+      },
+      "notes": "NAS 대신 기존 공유기에 외장하드를 붙일 수 있는지 묻는다. 댓글에 대안 장비와 실사용 속도 조건이 나타난다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=494&t=7315045",
+      "title": "家用nas請益",
+      "group": "ordinary",
+      "format": "가정용 파일 공유 저장소 선택 질문",
+      "published_at": "2026-11-11",
+      "published_site_time": "2026-11-11 13:31",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 3
+      },
+      "notes": "가정에서 바로 적용할 NAS 선택을 묻고 로컬 장비·클라우드 사용 계획을 덧붙였다. 단순 파일 공유와 운영 복잡도가 다르다."
+    }
+  ],
+  "analysis": {
+    "performance": "2건 답글 238 대 9건(게시일 간격 302일). 같은 회사의 서로 다른 모델 중 선택을 길게 설명한 글은 답글이 훨씬 많다. 게시연도 및 모델 인기가 달라 현재 루틴의 성과 판단에는 사용하지 않는다. 추기 비교 3일 간격의 답글 25 대 3건. 추가 표본에서는 이미 가진 공유기를 활용하는 대안 제안형 질문에 더 많은 회신이 있었다. 저비용 선택이 공감을 얻는지 검증할 수 있다.",
+    "timing": "게시판의 발행 화면 시각은 2025-01-11 11:30 / 2025-11-09 14:14이다. 화면에 UTC 오프셋은 드러나지 않아 로컬 표시값만 보관했다. Asia/Taipei 기준으로 게시 효과를 판단하려면 유사 요일·주제의 발행 후 동일 시점 수치가 필요하다.",
+    "test": "로컬 백업 제품이면 동일 예시 폴더의 시간·복원 확인 절차를 보여 주고 ‘三個月後找得到嗎？’ 질문형과 버전별 표 안을 비교한다. 사설 주소, 파일명, 계정 이름을 가린다.",
+    "limitations": "공개 첫 페이지 30개 일반 행에서 유사 주제의 예시를 골랐다. 목록은 마지막 회신의 영향을 받고 답글은 게시 후 누적이다. high/ordinary는 분류한 경우에도 이 선택 범위의 상대 사례다. 조회수·고유 작성자 수·전환과 같은 노출 분모 및 삭제 기록은 통제하지 못했다."
+  },
+  "sample_context": {
+    "metric_source": "공개 게시판 목록의 回應. 게시 시각과 관측 날짜는 별도 보관함.",
+    "comparison": "동일 게시판의 유사한 글 구조·주제 사례. 고정 및 편집 추천은 표본에서 제외.",
+    "board_render_freshness": "today",
+    "eligible_rows": 30,
+    "board_page_metric": {
+      "metric": "replies",
+      "rows": 30,
+      "median": 6.5,
+      "min": 1,
+      "max": 597,
+      "selection": "열람된 공개 첫 페이지의 발행 시각·답글이 모두 표시된 비고정 행에서 편집 추천 중복을 제외했다. 오래된 글도 최근 회신의 영향으로 포함되므로 모집단의 반응 분포로 해석하지 않는다."
+    },
+    "publication_month_metric": {
+      "months": [
+        "2025-01",
+        "2025-11"
+      ],
+      "rows": 2,
+      "median": 123.5,
+      "min": 9,
+      "max": 238,
+      "selection": "같은 보드 첫 페이지 표본 중 비교 글의 발행 연월과 하나라도 같은 행의 대조용 누적 답글. 주제, 포맷, 관측후 경과일이 고정된 대조군은 아니다."
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "en-cooking",
+  "region": "en",
+  "name": "Seasoned Advice",
+  "platform": "Stack Exchange",
+  "url": "https://cooking.stackexchange.com",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Experienced home cooks and food-preparation practitioners discussing ingredients, techniques and equipment behaviour. English-language readers are geographically mixed.",
+    "topics": [
+      "baking materials",
+      "heat and adhesion",
+      "food preparation",
+      "ingredient behaviour"
+    ],
+    "history": "Listed by Stack Exchange with a launch date of 2010-10-14. Posts and replies remain indexed as a cumulative public Q&A archive."
+  },
+  "culture": {
+    "voice": "Give ingredients, surface, heat and the observed outcome. Readers need a repeatable test, rather than adjectives alone.",
+    "native_terms": [
+      "parchment",
+      "GSM",
+      "silicone coating",
+      "baking temperature"
+    ],
+    "formats": [
+      "cause-and-effect question",
+      "technique comparison",
+      "equipment behaviour"
+    ],
+    "assets": [
+      "recipe or material table",
+      "temperature and duration",
+      "identical surfaces",
+      "side-by-side batch photo"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "Stay inside cooking technique and equipment scope. An answer should explain the evidence before any relevant attributed product reference. The local promotion policy expects answers to solve the question independently, with disclosure of affiliation for a product or site mention. Use the board for research or to answer a genuinely relevant question. Do not submit an announcement, unsolicited campaign post, or a question created to insert a link. Check the current local Meta and network attribution rules before using assisted content.",
+    "url": "https://cooking.stackexchange.com/help/promotion",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://cooking.stackexchange.com/questions?tab=Newest",
+      "kind": "board",
+      "note": "Public Questions list and tagging structure."
+    },
+    {
+      "url": "https://cooking.stackexchange.com/help/on-topic",
+      "kind": "rules",
+      "note": "Local definitions, examples, and exclusions for on-topic questions."
+    },
+    {
+      "url": "https://cooking.stackexchange.com/help/promotion",
+      "kind": "rules",
+      "note": "Affiliation disclosure and spam/promotion policy."
+    },
+    {
+      "url": "https://stackexchange.com/sites",
+      "kind": "about",
+      "note": "Stack Exchange public site directory. Creation/launch date extracted from the public /sites API record."
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions?site=cooking&sort=creation&order=desc&pagesize=100&fromdate=1790640000&todate=1795737600&filter=withbody",
+      "kind": "other",
+      "note": "Captured pool: 32 open questions dated 2026-10-04 to 2026-11-21 UTC, retrieved by creation date. Median net score was 2, with an empirical 75th percentile threshold of 4."
+    },
+    {
+      "url": "https://api.stackexchange.com/docs/dates",
+      "kind": "other",
+      "note": "Official API timestamp interpretation."
+    },
+    {
+      "url": "https://cooking.stackexchange.com/questions/137382/what-should-i-look-for-when-choosing-a-baking-paper-manufacturer-for-high-temper",
+      "kind": "post",
+      "note": "Higher net score in the recent pool, with source metrics and post structure."
+    },
+    {
+      "url": "https://cooking.stackexchange.com/questions/137389/why-does-food-sometimes-stick-to-parchment-paper-even-when-it-is-labeled-non-sti",
+      "kind": "post",
+      "note": "Ordinary or lower net score in the recent pool, selected to match date and topic where possible."
+    },
+    {
+      "url": "https://cooking.meta.stackexchange.com/questions/3783/policy-on-chatgpt-generated-posts",
+      "kind": "rules",
+      "note": "Reference for verifying the current local AI content policy."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://cooking.stackexchange.com/questions/137382/what-should-i-look-for-when-choosing-a-baking-paper-manufacturer-for-high-temper",
+      "title": "What should I look for when choosing a baking paper manufacturer for high-temperature baking?",
+      "group": "high",
+      "format": "Q&A question",
+      "published_at": "2026-11-12T06:36:35+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 7,
+        "answers": 1,
+        "views": 564
+      },
+      "notes": "The high-temperature paper question defines a commercial use case and gives separate material properties that readers can compare.",
+      "evidence": {
+        "tags": [
+          "baking"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [],
+        "has_accepted_answer": false
+      }
+    },
+    {
+      "url": "https://cooking.stackexchange.com/questions/137389/why-does-food-sometimes-stick-to-parchment-paper-even-when-it-is-labeled-non-sti",
+      "title": "Why Does Food Sometimes Stick to Parchment Paper Even When It Is Labeled Non-Stick?",
+      "group": "ordinary",
+      "format": "Q&A question",
+      "published_at": "2026-11-16T12:01:04+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 1,
+        "answers": 1,
+        "views": 128
+      },
+      "notes": "The ordinary question starts from the observable contradiction between a non-stick label and actual sticking during baking.",
+      "evidence": {
+        "tags": [
+          "baking",
+          "parchment"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [],
+        "has_accepted_answer": false
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "7 vs 1 net score, 1 vs 1 answers, and 564 vs 128 views. Both posts ask about baking paper and have the same answer count. One targets sourcing and the other diagnosis, so wider usefulness and audience size remain confounders.",
+    "timing": "The higher-score question was published Thu 06:36 UTC. The comparison was published Mon 12:01 UTC. No audience timezone or duration-matched timing series was available.",
+    "test": "For a kitchen product, test a side-by-side surface and temperature table against a single preparation story. Measure reader recall of the conditions that mattered, not agreement with a sales claim.",
+    "limitations": "Captured pool: 32 open questions dated 2026-10-04 to 2026-11-21 UTC, retrieved by creation date. Median net score was 2, with an empirical 75th percentile threshold of 4. One pair is exploratory. Raw views and answers have accumulated uneven exposure. Search referrals, Hot Network Questions exposure, ranking, closure/deletion survivor effects and existing author reputation were not controlled."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "id": "en-openstreetmap",
+  "region": "en",
+  "name": "OpenStreetMap Community Forum · Help and support",
+  "platform": "Discourse",
+  "url": "https://community.openstreetmap.org/c/help-and-support/7",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "OpenStreetMap contributors comparing mapping tags, local evidence and data-consumer behaviour in English. The sampled audience uses English and has no evidenced single location.",
+    "topics": [
+      "mapping conventions",
+      "routing consequences",
+      "tagging",
+      "map and data use"
+    ],
+    "history": "The public About metadata records the present forum instance's creation on 2021-07-14. The linked category description establishes its current scope."
+  },
+  "culture": {
+    "voice": "Show the observed feature and the proposed tagging decision. Narrow geography or direction where relevant and cite wiki/docs.",
+    "native_terms": [
+      "tagging",
+      "oneway",
+      "yield",
+      "routing",
+      "helipad",
+      "changeset"
+    ],
+    "formats": [
+      "tagging question",
+      "mapping edge case",
+      "data use support"
+    ],
+    "assets": [
+      "anonymised intersection sketch",
+      "wiki tag link",
+      "public example object",
+      "plain tag table"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "Help and support is for mapping and data use. Guideline anti-spam rules apply and no promotional permission was identified for this category. Discuss tools only when directly relevant with role disclosed and consider appropriate category approval.",
+    "url": "https://community.openstreetmap.org/guidelines",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://community.openstreetmap.org/c/help-and-support/7",
+      "kind": "board",
+      "note": "Exact category, activity and topic guide."
+    },
+    {
+      "url": "https://community.openstreetmap.org/guidelines",
+      "kind": "rules",
+      "note": "Locally published forum rules. Apply category-specific limits too."
+    },
+    {
+      "url": "https://community.openstreetmap.org/about.json",
+      "kind": "about",
+      "note": "Public About metadata for the forum instance."
+    },
+    {
+      "url": "https://community.openstreetmap.org/latest.json?order=created&per_page=50",
+      "kind": "other",
+      "note": "Public forum-wide creation-sorted topic listing, filtered locally to this category for sampling. Observed 7 unpinned topics from this category in the sampled newest forum page(s), with a median of 4 topic likes."
+    },
+    {
+      "url": "https://community.openstreetmap.org/latest.json?order=created&per_page=50&page=1",
+      "kind": "other",
+      "note": "Second recent listing page used to identify comparable earlier topics."
+    },
+    {
+      "url": "https://community.openstreetmap.org/t/stop-yield-signs-direction-on-one-way-highways-is-it-redundant/150870",
+      "kind": "post",
+      "note": "Higher cumulative topic likes in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    },
+    {
+      "url": "https://community.openstreetmap.org/t/how-to-add-mapp-red-lights-for-flight-safety-of-helicopters-close-to-helipads-of-hospitals/150862",
+      "kind": "post",
+      "note": "Lower or typical reactions in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://community.openstreetmap.org/t/stop-yield-signs-direction-on-one-way-highways-is-it-redundant/150870",
+      "title": "STOP/Yield signs' direction on one way highways. Is it redundant?",
+      "group": "high",
+      "format": "Mapping and tagging help",
+      "published_at": "2026-12-01T12:18:50.498Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 32,
+        "replies": 15,
+        "views": 251
+      },
+      "notes": "The STOP/Yield topic isolates a potentially redundant direction tag on one-way roads and references that the concern was considered previously.",
+      "evidence": {
+        "category_id": 7,
+        "body_features": [
+          "hyperlink"
+        ],
+        "source": "https://community.openstreetmap.org/t/150870.json",
+        "pinned": false,
+        "public": true
+      }
+    },
+    {
+      "url": "https://community.openstreetmap.org/t/how-to-add-mapp-red-lights-for-flight-safety-of-helicopters-close-to-helipads-of-hospitals/150862",
+      "title": "How to add/mapp red lights for flight safety of Helicopters close to Helipads of Hospitals",
+      "group": "ordinary",
+      "format": "Mapping and tagging help",
+      "published_at": "2026-12-01T10:06:13.199Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 2,
+        "replies": 3,
+        "views": 115
+      },
+      "notes": "The comparison describes genuine obstacle lights nearby hospital helipads and asks how to map a specific physical case, with multiple components.",
+      "evidence": {
+        "category_id": 7,
+        "body_features": [],
+        "source": "https://community.openstreetmap.org/t/150862.json",
+        "pinned": false,
+        "public": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "32 vs 2 cumulative topic likes, 15 vs 3 replies, and 251 vs 115 views. Both are Help and support tagging questions published just over two hours apart. Redundancy on one-way roads is a widespread decision compared with a niche obstacle light. Thread feedback may reflect effects on routing or map standards rather than narrative style.",
+    "timing": "Published Tue 12:18 UTC and Tue 10:06 UTC. API timestamps are UTC. No mixed-audience timezone or enough matched captures to identify a best slot.",
+    "test": "For a map-data validation tool, compare an intersection diagram plus tag table against text-only description using a non-sensitive example. Measure agreement on interpretation and which official semantic constraint reviewers request.",
+    "limitations": "Observed 7 unpinned topics from this category in the sampled newest forum page(s), with a median of 4 topic likes. Post pairs are exploratory and classification is relative to this slice. Topic likes can aggregate reactions across replies. Captures include different exposure, account histories and feed positions. They cannot establish conversion or a causal media/timing rule."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

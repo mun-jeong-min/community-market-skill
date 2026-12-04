@@ -1,0 +1,117 @@
+{
+  "id": "kr-quasar-qf-cmr",
+  "region": "kr",
+  "name": "퀘이사존 CPU/메인보드/램",
+  "platform": "퀘이사존",
+  "url": "https://quasarzone.com/bbs/qf_cmr",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "observed_at": "2026-12-04T12:17:26.975826+09:00",
+  "audience": {
+    "description": "CPU·보드·메모리 조합과 안정성을 논의하는 부품 구매자",
+    "topics": [
+      "CPU",
+      "메인보드",
+      "램",
+      "업그레이드",
+      "냉각"
+    ],
+    "history": "공식 2025년 공통 규정과 공지에 표시된 CPU 벤치마크 링크를 확인했다."
+  },
+  "culture": {
+    "voice": "세대·모델명·용도와 이미 시도한 조치를 적고 실제 조합이나 진단 순서를 묻는다.",
+    "native_terms": [
+      "AM4",
+      "DDR5",
+      "공랭",
+      "램 RGB"
+    ],
+    "formats": [
+      "조합 추천",
+      "호환 문제",
+      "정보 공유"
+    ],
+    "assets": [
+      "비교 사양표",
+      "부팅 상태 화면",
+      "조건별 테스트"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "공통 규정은 사적 홍보, 수익 활동, 도배와 중복 게시를 제재한다. 하드웨어 질문은 해당 질문/토론 게시판, 체험단은 공식 리뷰/체험기 절차를 따른다.",
+    "url": "https://quasarzone.com/bbs/qf_cmr/views/1660239",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://quasarzone.com/bbs/qf_cmr",
+      "kind": "board",
+      "note": "첫 페이지 비고정 공개 표본 30건. 분류와 반응 수치 확인."
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_cmr/views/1660239",
+      "kind": "rules",
+      "note": "공식 이용·운영규칙. 캠페인 전 최신 공지와 자격을 다시 확인."
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_cmr/views/2992862",
+      "kind": "post",
+      "note": "고장에 따른 업무 중단 경험이 있고, 충분한 세대와 공랭 조합이라는 제품 선택 제약이 구체적이다."
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_cmr/views/2992890",
+      "kind": "post",
+      "note": "램이 인식되지만 RGB만 간헐적으로 꺼지는 증상에 프로그램·부품 정보를 제공했다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://quasarzone.com/bbs/qf_cmr/views/2992862",
+      "title": "12세대 수준 i7공랭  문의",
+      "group": "high",
+      "format": "질문",
+      "published_at": "2026-12-03T17:12:20+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 17,
+        "조회": 257,
+        "추천": 3
+      },
+      "notes": "고장에 따른 업무 중단 경험이 있고, 충분한 세대와 공랭 조합이라는 제품 선택 제약이 구체적이다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "원문 구조화 시각과 목록 시각 대조"
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_cmr/views/2992890",
+      "title": "램 RGB가 가끔식 안켜집니다",
+      "group": "ordinary",
+      "format": "질문",
+      "published_at": "2026-12-03T18:58:01+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 4,
+        "조회": 176,
+        "추천": 1
+      },
+      "notes": "램이 인식되지만 RGB만 간헐적으로 꺼지는 증상에 프로그램·부품 정보를 제공했다.",
+      "media": {
+        "inline_images": 1,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "원문 구조화 시각과 목록 시각 대조"
+    }
+  ],
+  "analysis": {
+    "performance": "현재 첫 페이지의 같은 질문 분류에 대한 댓글 비교다. 상위 17건, 보통 4건으로, 시기가 가까운 다른 후보 24건의 중앙 댓글 값은 4건이었다. 고장에 따른 업무 중단 경험이 있고, 충분한 세대와 공랭 조합이라는 제품 선택 제약이 구체적이다. 램이 인식되지만 RGB만 간헐적으로 꺼지는 증상에 프로그램·부품 정보를 제공했다.",
+    "timing": "상위 2026-12-03 17:12, 보통 2026-12-03 18:58. 한국 게시판 표시 기준이며 시간대가 생략된 값은 KST로 해석했다. 한 차례 관측이므로 요일별·시간대별 우위는 미확인이다.",
+    "test": "호환성 제품이면 냉각 방식과 사용 목적을 고정해 두 조합을 비교한다. 질문이 있는 단계부터 나오게 한 안과 호환표를 먼저 둔 안으로 이해도를 본다.",
+    "limitations": "누적 목록 수치는 게시 후 경과 시간이나 노출을 통제하지 않았다. 같은 분류 안에도 글의 실제 목적이 다르다. 구매, 전환, 홍보 허용 및 인과를 이 표본으로 확인할 수 없다."
+  }
+}

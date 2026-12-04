@@ -1,0 +1,143 @@
+{
+  "id": "en-obsidian",
+  "region": "en",
+  "name": "Obsidian Forum · Knowledge management",
+  "platform": "Discourse",
+  "url": "https://forum.obsidian.md/c/knowledge-management/6",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Obsidian users comparing personal knowledge-management methods that can survive day-to-day use. The sampled audience uses English and has no evidenced single location.",
+    "topics": [
+      "lightweight vaults",
+      "notes and links",
+      "folder structure",
+      "periodic review"
+    ],
+    "history": "The public About metadata records the present forum instance's creation on 2020-05-19. The linked category description establishes its current scope."
+  },
+  "culture": {
+    "voice": "Use the everyday breakdown that motivated the change. Show the smallest usable folder or note example, and name the cost of maintaining it.",
+    "native_terms": [
+      "vault",
+      "PKM",
+      "daily notes",
+      "weekly index",
+      "frontmatter"
+    ],
+    "formats": [
+      "personal workflow change",
+      "trade-off discussion",
+      "workflow diagram"
+    ],
+    "assets": [
+      "sanitised note tree",
+      "short markdown excerpt",
+      "before/after navigation"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "This category explicitly concerns PKM methodologies. Its forum guidelines prohibit spam and encourage reading prior threads. They do not expressly authorise third-party promotion in this category. Treat it as research unless the category moderators confirm fit.",
+    "url": "https://forum.obsidian.md/guidelines",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://forum.obsidian.md/c/knowledge-management/6",
+      "kind": "board",
+      "note": "Exact category, activity and topic guide."
+    },
+    {
+      "url": "https://forum.obsidian.md/guidelines",
+      "kind": "rules",
+      "note": "Locally published forum rules. Apply category-specific limits too."
+    },
+    {
+      "url": "https://forum.obsidian.md/about.json",
+      "kind": "about",
+      "note": "Public About metadata for the forum instance."
+    },
+    {
+      "url": "https://forum.obsidian.md/latest.json?order=created&per_page=50",
+      "kind": "other",
+      "note": "Public forum-wide creation-sorted topic listing, filtered locally to this category for sampling. Observed 2 unpinned topics from this category in the sampled newest forum page(s), with a median of 1 topic likes."
+    },
+    {
+      "url": "https://forum.obsidian.md/latest.json?order=created&per_page=50&page=1",
+      "kind": "other",
+      "note": "Second recent listing page used to identify comparable earlier topics."
+    },
+    {
+      "url": "https://forum.obsidian.md/t/keeping-a-personal-vault-lightweight-with-fewer-folders-and-clear-note-titles/122296",
+      "kind": "post",
+      "note": "Higher cumulative topic likes in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    },
+    {
+      "url": "https://forum.obsidian.md/t/keeping-daily-notes-practical-with-a-lightweight-weekly-index/122401",
+      "kind": "post",
+      "note": "Lower or typical reactions in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://forum.obsidian.md/t/keeping-a-personal-vault-lightweight-with-fewer-folders-and-clear-note-titles/122296",
+      "title": "Keeping a Personal Vault Lightweight With Fewer Folders and Clear Note Titles",
+      "group": "high",
+      "format": "Personal workflow essay",
+      "published_at": "2026-11-27T21:59:49.396Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 2,
+        "replies": 0,
+        "views": 151
+      },
+      "notes": "The personal vault example anchors folder simplification in the author's reluctance to open a system that demanded too much metadata, before describing a revised approach.",
+      "evidence": {
+        "category_id": 6,
+        "body_features": [],
+        "source": "https://forum.obsidian.md/t/122296.json",
+        "pinned": false,
+        "public": true
+      }
+    },
+    {
+      "url": "https://forum.obsidian.md/t/keeping-daily-notes-practical-with-a-lightweight-weekly-index/122401",
+      "title": "Keeping Daily Notes Practical With a Lightweight Weekly Index",
+      "group": "ordinary",
+      "format": "Personal workflow essay",
+      "published_at": "2026-12-01T04:35:34.878Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 0,
+        "replies": 0,
+        "views": 98
+      },
+      "notes": "The weekly-index example separates capture and synthesis and explains a general technique. It opens with a generic note-taking situation rather than a personal decision.",
+      "evidence": {
+        "category_id": 6,
+        "body_features": [],
+        "source": "https://forum.obsidian.md/t/122401.json",
+        "pinned": false,
+        "public": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "2 vs 0 cumulative topic likes, 0 vs 0 replies, and 151 vs 98 views. Both concern lightweight personal vault structure. Two likes versus zero is thin and no one replied to either. This supports exploring the framing contrast without assuming users prefer first-person posts.",
+    "timing": "Published Fri 21:59 UTC and Tue 04:35 UTC. API timestamps are UTC. No mixed-audience timezone or enough matched captures to identify a best slot.",
+    "test": "For a Markdown notebook product, test a real note-capture failure story against a method-first introduction, holding the same example tree and features fixed. Ask users to locate a note after a week and record points of confusion.",
+    "limitations": "Observed 2 unpinned topics from this category in the sampled newest forum page(s), with a median of 1 topic likes. Post pairs are exploratory and classification is relative to this slice. Topic likes can aggregate reactions across replies. Captures include different exposure, account histories and feed positions. They cannot establish conversion or a causal media/timing rule."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

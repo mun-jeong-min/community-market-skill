@@ -1,0 +1,167 @@
+{
+  "id": "en-stackoverflow",
+  "region": "en",
+  "name": "Stack Overflow",
+  "platform": "Stack Overflow",
+  "url": "https://stackoverflow.com",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Developers debugging a concrete defect in existing code or trying to understand a language/library contract. English-language readers are geographically mixed.",
+    "topics": [
+      "language and library behaviour",
+      "minimal reproductions",
+      "database queries",
+      "runtime errors"
+    ],
+    "history": "Listed by Stack Exchange with a launch date of 2008-09-15. Posts and replies remain indexed as a cumulative public Q&A archive."
+  },
+  "culture": {
+    "voice": "Put the observed behaviour and exact version up front. Show the smallest failing input and the closest working case.",
+    "native_terms": [
+      "minimal reproducible example",
+      "expected vs actual",
+      "PyMilvus",
+      "schema"
+    ],
+    "formats": [
+      "tagged debugging question",
+      "minimal example",
+      "version comparison"
+    ],
+    "assets": [
+      "code blocks",
+      "small synthetic records",
+      "full error text",
+      "dependency versions"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "Questions about tools genuinely used in software development and demonstrable problems fit. Broad recommendation requests and launch announcements do not supply a scoped programming question. The local promotion policy expects answers to solve the question independently, with disclosure of affiliation for a product or site mention. Use the board for research or to answer a genuinely relevant question. Do not submit an announcement, unsolicited campaign post, or a question created to insert a link. Stack Overflow forbids drafting any site content with a generative tool. A human must write any eligible original answer.",
+    "url": "https://stackoverflow.com/help/promotion",
+    "agent_draft": "prohibited",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://stackoverflow.com/questions?tab=Newest",
+      "kind": "board",
+      "note": "Public Questions list and tagging structure."
+    },
+    {
+      "url": "https://stackoverflow.com/help/on-topic",
+      "kind": "rules",
+      "note": "Local definitions, examples, and exclusions for on-topic questions."
+    },
+    {
+      "url": "https://stackoverflow.com/help/promotion",
+      "kind": "rules",
+      "note": "Affiliation disclosure and spam/promotion policy."
+    },
+    {
+      "url": "https://stackexchange.com/sites",
+      "kind": "about",
+      "note": "Stack Exchange public site directory. Creation/launch date extracted from the public /sites API record."
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions?site=stackoverflow&sort=creation&order=desc&pagesize=100&fromdate=1790640000&todate=1795737600&filter=withbody",
+      "kind": "other",
+      "note": "Captured pool: 52 open questions dated 2026-11-23 to 2026-11-26 UTC, retrieved by creation date. Median net score was 1, with an empirical 75th percentile threshold of 3."
+    },
+    {
+      "url": "https://api.stackexchange.com/docs/dates",
+      "kind": "other",
+      "note": "Official API timestamp interpretation."
+    },
+    {
+      "url": "https://stackoverflow.com/questions/80018588/why-does-array-length-reject-greater-than-comparisons-in-milvus-2-3-3",
+      "kind": "post",
+      "note": "Higher net score in the recent pool, with source metrics and post structure."
+    },
+    {
+      "url": "https://stackoverflow.com/questions/80018747/why-does-milvus-2-4-4-reject-a-scalar-only-collection-that-worked-in-2-4-1",
+      "kind": "post",
+      "note": "Ordinary or lower net score in the recent pool, selected to match date and topic where possible."
+    },
+    {
+      "url": "https://stackoverflow.com/help/gen-ai-policy",
+      "kind": "rules",
+      "note": "Site-specific AI content restriction."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://stackoverflow.com/questions/80018588/why-does-array-length-reject-greater-than-comparisons-in-milvus-2-3-3",
+      "title": "Why does array_length() reject greater-than comparisons in Milvus 2.3.3?",
+      "group": "high",
+      "format": "Q&A question",
+      "published_at": "2026-11-25T06:24:53+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 5,
+        "answers": 1,
+        "views": 229
+      },
+      "notes": "The higher-scored Milvus question names an operator, versions, exact-match behaviour and the threshold failure. A reader can see the narrow boundary that needs explanation.",
+      "evidence": {
+        "tags": [
+          "python",
+          "arrays",
+          "filter",
+          "boolean-expression",
+          "milvus"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [
+          "preformatted block"
+        ],
+        "has_accepted_answer": false
+      }
+    },
+    {
+      "url": "https://stackoverflow.com/questions/80018747/why-does-milvus-2-4-4-reject-a-scalar-only-collection-that-worked-in-2-4-1",
+      "title": "Why does Milvus 2.4.4 reject a scalar-only collection that worked in 2.4.1?",
+      "group": "ordinary",
+      "format": "Q&A question",
+      "published_at": "2026-11-26T03:44:59+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 1,
+        "answers": 0,
+        "views": 214
+      },
+      "notes": "The comparison is also a PyMilvus version problem, but the change spans a scalar-only schema and collection validation. It gives constraints and asks why an earlier version behaved differently.",
+      "evidence": {
+        "tags": [
+          "python",
+          "database-schema",
+          "vector-database",
+          "milvus"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [
+          "preformatted block",
+          "block quote"
+        ],
+        "has_accepted_answer": false
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "5 vs 1 net score, 1 vs 0 answers, and 229 vs 214 views. This pair shares Python and Milvus and captures neighbouring creation dates. A narrow operator comparison may be easier to reproduce than a version-upgrade question. More answers and score apply to that pair only.",
+    "timing": "The higher-score question was published Wed 06:24 UTC. The comparison was published Thu 03:44 UTC. No audience timezone or duration-matched timing series was available.",
+    "test": "For a database validation product, privately test an operator-level example against a schema-first explanation. Ask a developer to reproduce within five minutes and log the first missing input. Only contribute the standalone fix to a genuine existing question, with affiliation if the product is relevant.",
+    "limitations": "Captured pool: 52 open questions dated 2026-11-23 to 2026-11-26 UTC, retrieved by creation date. Median net score was 1, with an empirical 75th percentile threshold of 3. One pair is exploratory. Raw views and answers have accumulated uneven exposure. Search referrals, Hot Network Questions exposure, ranking, closure/deletion survivor effects and existing author reputation were not controlled."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

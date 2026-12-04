@@ -1,0 +1,164 @@
+{
+  "id": "en-travel",
+  "region": "en",
+  "name": "Travel",
+  "platform": "Stack Exchange",
+  "url": "https://travel.stackexchange.com",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Travellers asking itinerary, transit and entry-process questions across countries, with unusually high dependence on local rules. English-language readers are geographically mixed.",
+    "topics": [
+      "ports and inspections",
+      "public transport",
+      "entry documents",
+      "international itinerary planning"
+    ],
+    "history": "Listed by Stack Exchange with a launch date of 2013-01-22. Posts and replies remain indexed as a cumulative public Q&A archive."
+  },
+  "culture": {
+    "voice": "State the route, dates and relevant jurisdiction. Quote or link a primary operator or authority for claims that change.",
+    "native_terms": [
+      "Compact of Free Association",
+      "customs and immigration",
+      "repatriation fee",
+      "port of entry"
+    ],
+    "formats": [
+      "specific travel procedure question",
+      "route how-to",
+      "official requirement interpretation"
+    ],
+    "assets": [
+      "dated authority link",
+      "route map",
+      "departure/arrival table",
+      "document checklist without IDs"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "Use moderated travel Q&A for concrete conditions. An answer with a tool link still has to provide the destination-specific answer and disclose affiliation. The local promotion policy expects answers to solve the question independently, with disclosure of affiliation for a product or site mention. Use the board for research or to answer a genuinely relevant question. Do not submit an announcement, unsolicited campaign post, or a question created to insert a link. Check the current local Meta and network attribution rules before using assisted content.",
+    "url": "https://travel.stackexchange.com/help/promotion",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://travel.stackexchange.com/questions?tab=Newest",
+      "kind": "board",
+      "note": "Public Questions list and tagging structure."
+    },
+    {
+      "url": "https://travel.stackexchange.com/help/on-topic",
+      "kind": "rules",
+      "note": "Local definitions, examples, and exclusions for on-topic questions."
+    },
+    {
+      "url": "https://travel.stackexchange.com/help/promotion",
+      "kind": "rules",
+      "note": "Affiliation disclosure and spam/promotion policy."
+    },
+    {
+      "url": "https://stackexchange.com/sites",
+      "kind": "about",
+      "note": "Stack Exchange public site directory. Creation/launch date extracted from the public /sites API record."
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions?site=travel&sort=creation&order=desc&pagesize=100&fromdate=1790640000&todate=1795737600&filter=withbody",
+      "kind": "other",
+      "note": "Captured pool: 47 open questions dated 2026-09-29 to 2026-11-26 UTC, retrieved by creation date. Median net score was 2, with an empirical 75th percentile threshold of 7."
+    },
+    {
+      "url": "https://api.stackexchange.com/docs/dates",
+      "kind": "other",
+      "note": "Official API timestamp interpretation."
+    },
+    {
+      "url": "https://travel.stackexchange.com/questions/205756/does-us-homeland-security-operate-at-the-border-of-the-compact-of-free-associati",
+      "kind": "post",
+      "note": "Higher net score in the recent pool, with source metrics and post structure."
+    },
+    {
+      "url": "https://travel.stackexchange.com/questions/204706/indian-citizen-with-us-l1b-visa-traveling-to-belize-in-november-clarification",
+      "kind": "post",
+      "note": "Ordinary or lower net score in the recent pool, selected to match date and topic where possible."
+    },
+    {
+      "url": "https://travel.meta.stackexchange.com/questions/8437/chatgpt-on-travel-stackexchange",
+      "kind": "rules",
+      "note": "Reference for verifying the current local AI content policy."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://travel.stackexchange.com/questions/205756/does-us-homeland-security-operate-at-the-border-of-the-compact-of-free-associati",
+      "title": "Does US Homeland Security operate at the border of the Compact of Free Association states?",
+      "group": "high",
+      "format": "Q&A question",
+      "published_at": "2026-10-24T15:56:49+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 14,
+        "answers": 1,
+        "views": 1006
+      },
+      "notes": "The Pacific island border post asks whether a public agency is present across several jurisdictions and makes the institutional relationship part of the hook.",
+      "evidence": {
+        "tags": [
+          "usa",
+          "customs-and-immigration",
+          "marshall-islands",
+          "palau"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [
+          "hyperlink"
+        ],
+        "has_accepted_answer": true
+      }
+    },
+    {
+      "url": "https://travel.stackexchange.com/questions/204706/indian-citizen-with-us-l1b-visa-traveling-to-belize-in-november-clarification",
+      "title": "Indian Citizen with US L1B Visa traveling to Belize in November – Clarification on Repatriation Fee & Border Taxes?",
+      "group": "ordinary",
+      "format": "Q&A question",
+      "published_at": "2026-10-14T07:47:01+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 1,
+        "answers": 0,
+        "views": 69
+      },
+      "notes": "The Belize post gives a specific visa, month and trip, then asks about taxes and a fee. That narrower traveller situation is less comparable to an institutional curiosity question.",
+      "evidence": {
+        "tags": [
+          "customs-and-immigration",
+          "indian-citizens",
+          "fees-and-charges",
+          "taxes",
+          "belize"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [],
+        "has_accepted_answer": false
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "14 vs 1 net score, 1 vs 0 answers, and 1006 vs 69 views. Both posts use the same customs tag within ten days. Citizenship, destination, external searches and broad curiosity can all change reach. The visible votes are no evidence for any actual entry rule.",
+    "timing": "The higher-score question was published Sat 15:56 UTC. The comparison was published Wed 07:47 UTC. No audience timezone or duration-matched timing series was available.",
+    "test": "For a transit or itinerary product, compare a date-stamped official-source route table with an itinerary narrative. Verify whether reviewers can find the latest official requirement without handing over documents.",
+    "limitations": "Captured pool: 47 open questions dated 2026-09-29 to 2026-11-26 UTC, retrieved by creation date. Median net score was 2, with an empirical 75th percentile threshold of 7. One pair is exploratory. Raw views and answers have accumulated uneven exposure. Search referrals, Hot Network Questions exposure, ranking, closure/deletion survivor effects and existing author reputation were not controlled."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "jp-wordpress-how-to-and-troubleshooting",
+  "region": "jp",
+  "name": "WordPress.org 日本語 使い方全般 フォーラム",
+  "platform": "WordPress.org 日本語",
+  "url": "https://ja.wordpress.org/support/forum/how-to-and-troubleshooting/",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "WordPress 사이트의 설정·편집·관리 페이지 접근 같은 업무를 복구하려는 일반 운영자.",
+    "topics": [
+      "관리 화면 접근",
+      "갤러리",
+      "링크 표시",
+      "오류 복구"
+    ],
+    "history": "공식 일본어 지원 포럼의 독립 분류. 자원봉사자 운영과 개발 기여를 연결하는 구조이며 분류 개설일은 확인하지 못했다."
+  },
+  "culture": {
+    "voice": "실제 오류나 재현 작업을 먼저 정확하게 적고 테스트한 것과 환경을 제목 또는 항목으로 정돈한다.",
+    "native_terms": [
+      "管理画面",
+      "ログイン",
+      "再現手順",
+      "試したこと"
+    ],
+    "formats": [
+      "원인 탐색 질문",
+      "사용 설정 확인",
+      "복구 후 상태 공유"
+    ],
+    "assets": [
+      "오류 원문",
+      "익명화 환경표",
+      "전후 조치 순서"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "url": "https://ja.wordpress.org/support/article/guidelines/",
+    "detail": "자신 또는 타인의 사이트·서비스·플러그인·테마 광고는 금지. 상용 지원은 해당 공식 지원 채널로 안내한다. 표본은 제품 문제 조사와 자사 자료 개선에 한해 활용한다."
+  },
+  "sources": [
+    {
+      "url": "https://ja.wordpress.org/support/forum/how-to-and-troubleshooting/",
+      "kind": "board",
+      "note": "공식 포럼의 주제별 답글·참여자 목록"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/forums/",
+      "kind": "about",
+      "note": "분류 명칭과 운영 범위"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/article/guidelines/",
+      "kind": "rules",
+      "note": "공식 게시 규칙"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/",
+      "kind": "post",
+      "note": "개별 글 본문 및 메타데이터의 게시 시각 확인"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/",
+      "kind": "post",
+      "note": "개별 글 본문 및 메타데이터의 게시 시각 확인"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/",
+      "title": "WordPressにログインしようとしたら、「このページにアクセスする権限がありません。」と出てきました。",
+      "published_at": "2026-11-10T01:44:17+00:00",
+      "metrics": {
+        "replies": 23,
+        "voices": 4
+      },
+      "group": "high",
+      "format": "기술 지원 질문",
+      "observed_on": "2026-12-04",
+      "notes": "권한 오류로 관리자 화면에 접근하지 못한 상황에서 쿠키, 플러그인, 테마 등 이미 해 본 조치와 OS·브라우저를 분리했다."
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/",
+      "title": "ログインできない",
+      "published_at": "2026-11-16T04:21:56+00:00",
+      "metrics": {
+        "replies": 3,
+        "voices": 3
+      },
+      "group": "ordinary",
+      "format": "기술 지원 질문",
+      "observed_on": "2026-12-04",
+      "notes": "중대한 오류가 뜬다는 점과 관리자 메일을 확인하라는 원문만 간단히 전달한다."
+    }
+  ],
+  "analysis": {
+    "performance": "같은 로그인 실패 두 건 중 도움을 주려는 사람이 즉시 검토할 진단 정보가 많은 쪽에서 답글이 길게 이어졌다. 해결 여부나 만족도를 댓글 수로 대체할 수 없다. 공개 목록의 최근 활동 일반 스레드 30개에서 답글 중앙값은 4.5개다.",
+    "timing": "관측 표본의 원문 공개 시각: 2026-11-10T01:44:17+00:00, 2026-11-16T04:21:56+00:00. 경과 시간과 노출량을 맞춘 시간대별 자료는 없다.",
+    "test": "사이트 지원 도구의 자사 문의 양식에서 즉시 복사하는 오류 항목과 이미 시도한 조치를 구분한 버전을 테스트해 첫 진단 응답 시간을 본다.",
+    "limitations": "답글에는 같은 사람이 여러 번 게시한 글과 작성자 후속 글이 섞인다. 최신 활동으로 정렬되는 목록이고 표본이 수개월 이상 걸칠 수 있어 반응 속도와 대표성을 판단하기 어렵다.",
+    "draft_examples": {
+      "variable": "지원 양식 질문의 재현 조건",
+      "control": "管理画面にログインできないときの確認",
+      "variant": "ログイン直後に権限エラーが出たら、試した操作を記録する",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

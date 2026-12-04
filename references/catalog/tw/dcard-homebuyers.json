@@ -1,0 +1,125 @@
+{
+  "id": "tw-dcard-homebuyers",
+  "region": "tw",
+  "name": "購屋",
+  "platform": "Dcard",
+  "url": "https://www.dcard.tw/f/house_purchase",
+  "locale": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "분양·구매부터 입주와 인테리어까지 큰 지출을 검토하는 대만 예비 구매자 및 실거주자.",
+    "topics": [
+      "預售屋",
+      "驗屋/交屋",
+      "統包",
+      "小宅裝修"
+    ],
+    "history": null
+  },
+  "culture": {
+    "voice": "평수와 가구 형태, 예산 제약, 선택 과정, 완공 사진을 명확히 드러내는 공간별 기록. 업체 연계는 민감하다.",
+    "native_terms": [
+      "坪數",
+      "預售屋",
+      "交屋",
+      "統包",
+      "開箱"
+    ],
+    "formats": [
+      "인테리어 전후 기록",
+      "입주 예산·일정 회고",
+      "작은 집 수납 사례"
+    ],
+    "assets": [
+      "개인정보와 층 도면을 가린 전후 사진",
+      "공사 항목표",
+      "동선 스케치"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "Dcard 공식 상업 공지는 홍보 링크, 앱 다운로드, 외부 가입 유도, 리워드·시장조사, 사적 판매 유도 및 일반 이용자처럼 꾸미는 입소문 운영을 금지한다. 일반 보드에서는 제품 마케팅 연구와 비공개 초안을 진행하고, 공식 협업 승인 경로를 확인한다.",
+    "url": "https://www.dcard.tw/f/announcement/p/234243656.dcard"
+  },
+  "sources": [
+    {
+      "url": "https://www.dcard.tw/f/house_purchase",
+      "kind": "board",
+      "note": "공개 토론 보드 / 최신성과 상업 승인 여부는 캠페인마다 재확인한다."
+    },
+    {
+      "url": "https://www.dcard.tw/f/announcement/p/234243656.dcard",
+      "kind": "rules",
+      "note": "Dcard 상업 콘텐츠 정의 및 공식 협업·일부 보드 예외 공지."
+    },
+    {
+      "url": "https://www.dcard.tw/f/house_purchase/p/260016359",
+      "kind": "post",
+      "note": "실거주 인테리어 개봉기 / 원문과 가시 반응 비교 근거"
+    },
+    {
+      "url": "https://www.dcard.tw/f/house_purchase/p/262264538",
+      "kind": "post",
+      "note": "인테리어 개봉기 / 원문과 가시 반응 비교 근거"
+    },
+    {
+      "url": "https://www.dcard.tw/f/house_purchase/p/259609283",
+      "kind": "post",
+      "note": "신규 입주 개봉기 / 원문과 가시 반응 비교 근거"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.dcard.tw/f/house_purchase/p/260016359",
+      "title": "#分享 #新屋裝潢#開箱分享 20坪小宅北歐風裝修",
+      "group": "high",
+      "format": "실거주 인테리어 개봉기",
+      "published_at": null,
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "reactions": 96,
+        "comments": 40
+      },
+      "notes": "잔금 이후 예산 제약을 제시하고 범위, 공정 날짜, 공간 구성의 실제 선택을 설명한다."
+    },
+    {
+      "url": "https://www.dcard.tw/f/house_purchase/p/262264538",
+      "title": "#裝潢 #新家開箱 #裝修分享 #26坪簡約黑白風格 冷氣口藏進天花溝縫，完工後挺滿意的設計。",
+      "group": "ordinary",
+      "format": "인테리어 개봉기",
+      "published_at": null,
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "views_lower_bound": 7000,
+        "reactions": 7,
+        "comments": 1
+      },
+      "notes": "완성 사진의 미감과 설계 디테일을 중심으로 구성한다. 업체·규모·게시 시점 차가 있다."
+    },
+    {
+      "url": "https://www.dcard.tw/f/house_purchase/p/259609283",
+      "title": "#分享 新家開箱",
+      "group": "unclassified",
+      "format": "신규 입주 개봉기",
+      "published_at": null,
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "reactions": 313,
+        "comments": 57
+      },
+      "notes": "가시 반응이 크지만 비교 글과 게시 시간이 달라 동일 노출 표본으로 쓰지 않는다."
+    }
+  ],
+  "analysis": {
+    "performance": "관찰 표본 3건의 공개 반응/댓글 순서값 96/40, 7/1, 313/57. 주거 인테리어 개봉기 사례에서 시공 과정과 공간별 선택 이유를 담은 글이 외관 결과물 중심 글보다 댓글이 많았다. 오래된 글의 노출 이점과 업체 관심을 통제하지 못했다.",
+    "timing": "독자 가설의 시간대는 Asia/Taipei. 열람 페이지에서 원글의 절대 게시 시각을 분리해 검증하지 못했다. 표본의 댓글 시각으로 게시 시각을 대신하지 않으며, 게시 가능 시 신선도와 요일을 맞춰 2개 시간대를 비교한다.",
+    "test": "인테리어 예산 도구라면 H/W와 인건비를 분리한 ‘20坪，先留哪三筆錢？’ 표와 순수 공간 사진을 포함한 안으로 견적 누락률을 패널에서 측정한다.",
+    "limitations": "목적 검색으로 고른 소수 표본의 누적 화면 수치다. 매체 노출량, 팔로워, 후속 업데이트, 글별 경과시간을 통제하지 못했다. high/ordinary는 분류한 경우에도 아래 표본 안의 상대 사례다. 조회수는 웹이 표시한 하한만 보관했다. 게시판 개설 연도·현행 개별 규칙·게시 API 권한은 확인 범위 밖이다."
+  },
+  "sample_context": {
+    "cohort": "renovation-reveal",
+    "metric_source": "공개 글 본문의 반응과 댓글 표시, 조회수는 K+ 하한",
+    "comparison": "목적 검색으로 찾은 동일 보드의 문맥 비교"
+  }
+}

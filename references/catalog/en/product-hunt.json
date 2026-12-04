@@ -1,0 +1,169 @@
+{
+  "id": "en-product-hunt",
+  "region": "en",
+  "name": "Product Hunt · Launches",
+  "platform": "Product Hunt",
+  "url": "https://www.producthunt.com/leaderboard",
+  "locale": "en",
+  "timezone": "America/Los_Angeles",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Global, English-language makers, product users and early adopters testing new releases on a public, curated daily leaderboard.",
+    "topics": [
+      "working launches",
+      "major version releases",
+      "consumer apps",
+      "productivity",
+      "developer tools",
+      "early user feedback"
+    ],
+    "history": "Product Hunt started in 2013. Each launch has a durable page, with editorial selection into the featured leaderboard and an evolving ranking per day."
+  },
+  "culture": {
+    "voice": "The tagline makes one job easy to picture. The maker comment can show a real scene, explain why it matters, and ask for substantive feedback on the working product.",
+    "native_terms": [
+      "maker",
+      "hunter",
+      "launch tag",
+      "gallery",
+      "maker comment",
+      "featured",
+      "Product of the Day",
+      "points"
+    ],
+    "formats": [
+      "first launch",
+      "major update relaunch",
+      "short interactive product demo",
+      "launch-day maker comment"
+    ],
+    "assets": [
+      "logo and at least one gallery image",
+      "product URL",
+      "task-level screenshots",
+      "video or interactive demo",
+      "verified availability"
+    ]
+  },
+  "rules": {
+    "promotion": "allowed",
+    "agent_draft": "permitted",
+    "automation": "permitted",
+    "url": "https://help.producthunt.com/en/articles/17734384-5-how-to-promote-your-launch-and-what-to-avoid",
+    "detail": "Launch the product with an eligible verified personal account. The official OAuth MCP supports preparing a draft, attaching images and previewing. Confirm the exact preview with the user before submission, edits or scheduling. Seek feedback without soliciting votes, buying engagement, bulk messaging strangers, or using multiple/fake accounts. For relaunches within two months, use the platform review process."
+  },
+  "sources": [
+    {
+      "url": "https://www.producthunt.com/leaderboard",
+      "kind": "board",
+      "note": "Public community surface and format."
+    },
+    {
+      "url": "https://help.producthunt.com/en/articles/17734384-5-how-to-promote-your-launch-and-what-to-avoid",
+      "kind": "rules",
+      "note": "Official policy."
+    },
+    {
+      "url": "https://www.producthunt.com/products/producthunt",
+      "kind": "about",
+      "note": "Product Hunt describes its origin and global audience."
+    },
+    {
+      "url": "https://www.producthunt.com/leaderboard/daily/2026/12/2",
+      "kind": "other",
+      "note": "Public same-date featured ranking and common source for both snapshots."
+    },
+    {
+      "url": "https://help.producthunt.com/en/articles/17734355-3-set-your-goals-and-pick-your-launch-date",
+      "kind": "rules",
+      "note": "Launch window starts at 00:01 Pacific Time."
+    },
+    {
+      "url": "https://help.producthunt.com/en/articles/17734411-7-relaunch-your-product",
+      "kind": "rules",
+      "note": "Genuine updates and recently launched products."
+    },
+    {
+      "url": "https://www.producthunt.com/mcp/install",
+      "kind": "rules",
+      "note": "Official OAuth and exact-preview-assisted publishing procedures."
+    },
+    {
+      "url": "https://www.producthunt.com/products/readywhen/launches/readywhen-5",
+      "kind": "post",
+      "note": "Higher-engagement reference."
+    },
+    {
+      "url": "https://www.producthunt.com/products/willow-voice/launches/willow-for-android",
+      "kind": "post",
+      "note": "Lower or ordinary comparison with matched format."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.producthunt.com/products/readywhen/launches/readywhen-5",
+      "title": "readywhen",
+      "group": "high",
+      "format": "Featured launch page",
+      "published_at": "2026-12-02",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "leaderboard_points": 279,
+        "day_rank": 2
+      },
+      "notes": "The maker comment builds a recognisable day of work around things promised on the phone and forgotten later. It uses simple tasks to make the assistant tangible. The page shows eight gallery assets, iOS tags and a free download. Users ask practical questions about availability and data.",
+      "evidence": {
+        "tags": [
+          "iOS",
+          "Productivity",
+          "Apple"
+        ],
+        "same_day_source": "https://www.producthunt.com/leaderboard/daily/2026/12/2",
+        "supporting_product_page": "https://www.producthunt.com/products/readywhen"
+      }
+    },
+    {
+      "url": "https://www.producthunt.com/products/willow-voice/launches/willow-for-android",
+      "title": "Willow for Android",
+      "group": "ordinary",
+      "format": "Featured launch page",
+      "published_at": "2026-12-02",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "leaderboard_points": 106,
+        "day_rank": 9
+      },
+      "notes": "The launch focuses on a small repeated gesture: tap the floating mic, dictate, get text in the current app. Six gallery assets illustrate a specific Android expansion and the featured description adds concrete language and editing capability.",
+      "evidence": {
+        "tags": [
+          "Android",
+          "Productivity",
+          "Artificial Intelligence"
+        ],
+        "same_day_source": "https://www.producthunt.com/leaderboard/daily/2026/12/2",
+        "supporting_product_page": "https://www.producthunt.com/products/willow-voice"
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "279 displayed leaderboard points at #2 versus 106 at #9 in the same daily featured list. Both are consumer mobile and productivity launches. The broad reminder scenario and narrower dictation task give two distinct ways to make a benefit legible.",
+    "timing": "Both were launched on 2026-12-02. Product Hunt documents an official 00:01 Pacific start and a daily Pacific window. Pacific time is the scheduling rule, even though audience geography is global.",
+    "test": "For a real productivity launch, show the same first gallery image and product link to consenting testers. Compare a story about failing to capture a commitment with a task-first demonstration. Measure whether people can describe the value and complete the same first action. Choose one launch. The official connector must present it for approval.",
+    "limitations": "This is a featured-leaderboard pair, so the comparison is a lower-ranked launch in a selected cohort. Points include weighted engagement. Existing followers, editing and editorial promotion can affect rank. Ranks are not equivalent to installs or activation."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "platform schedule verified"
+  },
+  "connection": {
+    "mode": "official_mcp_oauth",
+    "server": "https://mcp.producthunt.com/mcp",
+    "source": "https://www.producthunt.com/mcp/install",
+    "preview_then_confirm": true
+  }
+}

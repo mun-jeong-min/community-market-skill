@@ -1,0 +1,126 @@
+{
+  "id": "tw-dcard-tech-job",
+  "region": "tw",
+  "name": "科技業",
+  "platform": "Dcard",
+  "url": "https://www.dcard.tw/f/tech_job",
+  "locale": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "대만 기술업계에 지원하는 대학원생·경력 전환자들이 직무별 채용 과정, 공수와 처우를 검토한다.",
+    "topics": [
+      "竹科",
+      "面試流程",
+      "敘薪",
+      "加班/on-call"
+    ],
+    "history": null
+  },
+  "culture": {
+    "voice": "익명이어도 경력 범위와 직무를 먼저 밝힌다. 회사·직무별로 면접 단계와 결과를 써서 찾기 쉽다.",
+    "native_terms": [
+      "上岸",
+      "內推",
+      "敘薪",
+      "白板題",
+      "報到"
+    ],
+    "formats": [
+      "복수 기업 면접 회고",
+      "오퍼 비교 질문",
+      "D+N 타임라인"
+    ],
+    "assets": [
+      "기밀 제거한 채용 단계 표",
+      "자기 입력값으로 만든 면접 회고 템플릿"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "Dcard 공식 상업 공지는 홍보 링크, 앱 다운로드, 외부 가입 유도, 리워드·시장조사, 사적 판매 유도 및 일반 이용자처럼 꾸미는 입소문 운영을 금지한다. 일반 보드에서는 제품 마케팅 연구와 비공개 초안을 진행하고, 공식 협업 승인 경로를 확인한다. 대행 모집과 리크루팅은 게시판 게시 권한과 공식 협력을 먼저 확인해야 한다.",
+    "url": "https://www.dcard.tw/f/announcement/p/234243656.dcard"
+  },
+  "sources": [
+    {
+      "url": "https://www.dcard.tw/f/tech_job",
+      "kind": "board",
+      "note": "공개 토론 보드 / 최신성과 상업 승인 여부는 캠페인마다 재확인한다."
+    },
+    {
+      "url": "https://www.dcard.tw/f/announcement/p/234243656.dcard",
+      "kind": "rules",
+      "note": "Dcard 상업 콘텐츠 정의 및 공식 협업·일부 보드 예외 공지."
+    },
+    {
+      "url": "https://www.dcard.tw/f/tech_job/p/262369959",
+      "kind": "post",
+      "note": "다직무 면접 회고 / 원문과 가시 반응 비교 근거"
+    },
+    {
+      "url": "https://www.dcard.tw/f/tech_job/p/262445135",
+      "kind": "post",
+      "note": "복수 기업 면접 회고 / 원문과 가시 반응 비교 근거"
+    },
+    {
+      "url": "https://www.dcard.tw/f/tech_job/p/261712021",
+      "kind": "post",
+      "note": "반기 면접 회고 / 원문과 가시 반응 비교 근거"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.dcard.tw/f/tech_job/p/262369959",
+      "title": "2026面試分享",
+      "group": "high",
+      "format": "다직무 면접 회고",
+      "published_at": null,
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "views_lower_bound": 100000,
+        "reactions": 313,
+        "comments": 79
+      },
+      "notes": "면접에 도달한 배경, 회사별 평가, 근무조건 및 결과를 연결한다. 게시판에서 찾기 어려웠던 직무 경험이란 글의 동기가 있다."
+    },
+    {
+      "url": "https://www.dcard.tw/f/tech_job/p/262445135",
+      "title": "2026面試分享 (GGIT, P, S)",
+      "group": "ordinary",
+      "format": "복수 기업 면접 회고",
+      "published_at": null,
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "views_lower_bound": 40000,
+        "reactions": 67,
+        "comments": 38
+      },
+      "notes": "일정은 D+N 방식으로 촘촘히 공개하고 직무별 평가 방식을 적는다. 같은 형식의 양질 반례로 읽어, 글의 길이만으로 반응 차이를 설명하지 않는다."
+    },
+    {
+      "url": "https://www.dcard.tw/f/tech_job/p/261712021",
+      "title": "2026 上半年面試分享",
+      "group": "unclassified",
+      "format": "반기 면접 회고",
+      "published_at": null,
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "views_lower_bound": 100000,
+        "reactions": 249,
+        "comments": 68
+      },
+      "notes": "반기 회고는 관측 창 차가 커서 보조 레퍼런스로 둔다."
+    }
+  ],
+  "analysis": {
+    "performance": "관찰 표본 3건의 공개 반응/댓글 순서값 313/79, 67/38, 249/68. 두 글 모두 2026년 면접 서사를 단계별로 제공한다. 희소한 직무 정보와 근무조건 판단이 함께 있는 글은 댓글 수가 더 높았다. 학력·직무·기업 인지도, 열람 기간이 다르다.",
+    "timing": "독자 가설의 시간대는 Asia/Taipei. 열람 페이지에서 원글의 절대 게시 시각을 분리해 검증하지 못했다. 표본의 댓글 시각으로 게시 시각을 대신하지 않으며, 게시 가능 시 신선도와 요일을 맞춰 2개 시간대를 비교한다.",
+    "test": "면접 관리 제품이면 ‘從投遞到核薪花了幾天？’ 질문과 D+N 표를 동의한 지역 구직자에게 보여 준다. 서술형과 비교하여 누락 없는 다음 단계 선택률을 확인한다.",
+    "limitations": "목적 검색으로 고른 소수 표본의 누적 화면 수치다. 매체 노출량, 팔로워, 후속 업데이트, 글별 경과시간을 통제하지 못했다. high/ordinary는 분류한 경우에도 아래 표본 안의 상대 사례다. 조회수는 웹이 표시한 하한만 보관했다. 게시판 개설 연도·현행 개별 규칙·게시 API 권한은 확인 범위 밖이다."
+  },
+  "sample_context": {
+    "cohort": "interview-recap",
+    "metric_source": "공개 글 본문의 반응과 댓글 표시, 조회수는 K+ 하한",
+    "comparison": "목적 검색으로 찾은 동일 보드의 문맥 비교"
+  }
+}

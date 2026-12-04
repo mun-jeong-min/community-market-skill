@@ -1,0 +1,117 @@
+{
+  "id": "kr-quasar-qf-dp",
+  "region": "kr",
+  "name": "퀘이사존 모니터",
+  "platform": "퀘이사존",
+  "url": "https://quasarzone.com/bbs/qf_dp",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "observed_at": "2026-12-04T12:17:33.427316+09:00",
+  "audience": {
+    "description": "패널과 해상도 성능, HDR 이상, 게임·업무 업그레이드를 비교하는 이용자",
+    "topics": [
+      "모니터",
+      "4K",
+      "QHD",
+      "HDR",
+      "디스플레이"
+    ],
+    "history": "질문·토론 그룹의 모니터 카테고리다. 개설일 미확인이다."
+  },
+  "culture": {
+    "voice": "현재 화면·GPU·하는 게임·예산을 구체적으로 적고 체감 가치나 고장 진단을 묻는다.",
+    "native_terms": [
+      "HDR",
+      "주사율",
+      "QHD",
+      "4K"
+    ],
+    "formats": [
+      "구매 비교",
+      "화면 이상 진단",
+      "세팅 팁"
+    ],
+    "assets": [
+      "HDR 화면 증상 재현",
+      "같은 거리 사진",
+      "해상도 표"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "공통 규정은 사적 홍보, 수익 활동, 도배와 중복 게시를 제재한다. 하드웨어 질문은 해당 질문/토론 게시판, 체험단은 공식 리뷰/체험기 절차를 따른다.",
+    "url": "https://quasarzone.com/bbs/qf_cmr/views/1660239",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://quasarzone.com/bbs/qf_dp",
+      "kind": "board",
+      "note": "첫 페이지 비고정 공개 표본 30건. 분류와 반응 수치 확인."
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_cmr/views/1660239",
+      "kind": "rules",
+      "note": "공식 이용·운영규칙. 캠페인 전 최신 공지와 자격을 다시 확인."
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_dp/views/593692",
+      "kind": "post",
+      "note": "기존 모니터와 시스템 업그레이드, 실제 게임 유형, 구입 목표가 구체적인 비교 질문이다."
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_dp/views/593726",
+      "kind": "post",
+      "note": "HDR·케이블·그래픽카드 조건을 적고 화면이 변하는 두 장의 사진을 첨부했다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://quasarzone.com/bbs/qf_dp/views/593692",
+      "title": "32인치 qhd -> 4k 모니터  가면 체감이 많이 좋은가요? 그리고 기타질문 있습니다.",
+      "group": "high",
+      "format": "질문",
+      "published_at": "2026-12-02T12:35:27+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 13,
+        "조회": 307,
+        "추천": 1
+      },
+      "notes": "기존 모니터와 시스템 업그레이드, 실제 게임 유형, 구입 목표가 구체적인 비교 질문이다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "원문 구조화 시각과 목록 시각 대조"
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_dp/views/593726",
+      "title": "모니터가 노랗게되었다 밝아졌다를 반복합니다",
+      "group": "ordinary",
+      "format": "질문",
+      "published_at": "2026-12-02T21:26:25+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 2,
+        "조회": 98,
+        "추천": 1
+      },
+      "notes": "HDR·케이블·그래픽카드 조건을 적고 화면이 변하는 두 장의 사진을 첨부했다.",
+      "media": {
+        "inline_images": 2,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "원문 구조화 시각과 목록 시각 대조"
+    }
+  ],
+  "analysis": {
+    "performance": "현재 첫 페이지의 같은 질문 분류에 대한 댓글 비교다. 상위 13건, 보통 2건으로, 시기가 가까운 다른 후보 18건의 중앙 댓글 값은 2건이었다. 기존 모니터와 시스템 업그레이드, 실제 게임 유형, 구입 목표가 구체적인 비교 질문이다. HDR·케이블·그래픽카드 조건을 적고 화면이 변하는 두 장의 사진을 첨부했다.",
+    "timing": "상위 2026-12-02 12:35, 보통 2026-12-02 21:26. 한국 게시판 표시 기준이며 시간대가 생략된 값은 KST로 해석했다. 한 차례 관측이므로 요일별·시간대별 우위는 미확인이다.",
+    "test": "디스플레이 도구라면 같은 GPU와 앱을 써서 32인치 환경에서 읽는 거리와 주사율의 영향을 비교한다. 작업 공간과 화면 체감 중 한 측정치를 첫 자료로 올린다.",
+    "limitations": "누적 목록 수치는 게시 후 경과 시간이나 노출을 통제하지 않았다. 같은 분류 안에도 글의 실제 목적이 다르다. 구매, 전환, 홍보 허용 및 인과를 이 표본으로 확인할 수 없다."
+  }
+}

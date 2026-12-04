@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.community-market/
+community-campaigns/
+.env
+.env.*
+.DS_Store

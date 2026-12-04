@@ -1,0 +1,147 @@
+{
+  "id": "jp-wordpress-multisite",
+  "region": "jp",
+  "name": "WordPress.org 日本語 マルチサイト フォーラム",
+  "platform": "WordPress.org 日本語",
+  "url": "https://ja.wordpress.org/support/forum/multisite/",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "다중 사이트와 도메인을 공유 호스팅 또는 자체 서버에서 운영·이전하는 관리자.",
+    "topics": [
+      "도메인 변경",
+      "네트워크 관리",
+      "WP 다중 설치",
+      "데이터 복구"
+    ],
+    "history": "공식 일본어 지원 포럼의 독립 분류. 자원봉사자 운영과 개발 기여를 연결하는 구조이며 분류 개설일은 확인하지 못했다."
+  },
+  "culture": {
+    "voice": "사이트 계층, 바꾼 설정 파일, 유지되는 화면과 깨진 화면을 함께 제시한다.",
+    "native_terms": [
+      "移行",
+      "マルチサイト",
+      "サブドメイン",
+      "サイトネットワーク"
+    ],
+    "formats": [
+      "서브도메인 설계",
+      "다중 사이트 관리 장애",
+      "이전 복구"
+    ],
+    "assets": [
+      "도메인 계층도",
+      "가명화된 테이블과 설정",
+      "백업 상태 기록"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "url": "https://ja.wordpress.org/support/article/guidelines/",
+    "detail": "자신 또는 타인의 사이트·서비스·플러그인·테마 광고는 금지. 상용 지원은 해당 공식 지원 채널로 안내한다. 표본은 제품 문제 조사와 자사 자료 개선에 한해 활용한다."
+  },
+  "sources": [
+    {
+      "url": "https://ja.wordpress.org/support/forum/multisite/",
+      "kind": "board",
+      "note": "공식 포럼의 주제별 답글·참여자 목록"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/forums/",
+      "kind": "about",
+      "note": "분류 명칭과 운영 범위"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/article/guidelines/",
+      "kind": "rules",
+      "note": "공식 게시 규칙"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/%e3%83%9e%e3%83%ab%e3%83%81%e3%82%b5%e3%82%a4%e3%83%88%e5%8c%96%e3%81%ab%e5%a4%b1%e6%95%97%e3%81%97%e3%81%a6%e5%be%a9%e6%97%a7%e4%b8%8d%e8%83%bd/",
+      "kind": "post",
+      "note": "개별 글 본문 및 메타데이터의 게시 시각 확인"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/%e3%82%b5%e3%82%a4%e3%83%88%e3%83%8d%e3%83%83%e3%83%88%e3%83%af%e3%83%bc%e3%82%af%e7%ae%a1%e7%90%86%e3%81%8c%e8%a1%a8%e7%a4%ba%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%8f%e3%81%aa%e3%81%a3%e3%81%a6%e3%81%97/",
+      "kind": "post",
+      "note": "개별 글 본문 및 메타데이터의 게시 시각 확인"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-4/",
+      "kind": "post",
+      "note": "공식 지원 글과 최초 게시 메타데이터"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/%e3%83%87%e3%82%a3%e3%82%b9%e3%82%ab%e3%83%83%e3%82%b7%e3%83%a7%e3%83%b3%e3%81%ae%e8%a8%ad%e5%ae%9a%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/",
+      "kind": "post",
+      "note": "공식 지원 글과 최초 게시 메타데이터"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://ja.wordpress.org/support/topic/%e3%83%9e%e3%83%ab%e3%83%81%e3%82%b5%e3%82%a4%e3%83%88%e5%8c%96%e3%81%ab%e5%a4%b1%e6%95%97%e3%81%97%e3%81%a6%e5%be%a9%e6%97%a7%e4%b8%8d%e8%83%bd/",
+      "title": "マルチサイト化に失敗して復旧不能",
+      "published_at": "2024-12-05T04:50:31+00:00",
+      "metrics": {
+        "replies": 3,
+        "voices": 2
+      },
+      "group": "high",
+      "format": "기술 지원 질문",
+      "observed_on": "2026-12-04",
+      "notes": "다중 사이트 전환 실패 뒤 복구를 시도하니 여러 테이블이 없고 원래 사이트에도 로그인이 안 되는 긴급 상황이다."
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/%e3%82%b5%e3%82%a4%e3%83%88%e3%83%8d%e3%83%83%e3%83%88%e3%83%af%e3%83%bc%e3%82%af%e7%ae%a1%e7%90%86%e3%81%8c%e8%a1%a8%e7%a4%ba%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%8f%e3%81%aa%e3%81%a3%e3%81%a6%e3%81%97/",
+      "title": "サイトネットワーク管理が表示できなくなってしまった。",
+      "published_at": "2024-05-16T02:33:58+00:00",
+      "metrics": {
+        "replies": 2,
+        "voices": 2
+      },
+      "group": "ordinary",
+      "format": "기술 지원 질문",
+      "observed_on": "2026-12-04",
+      "notes": "주소를 바꾼 뒤 메인 사이트는 열리지만 네트워크 관리자 화면이 이전 주소로 리다이렉트된다. 변경한 파일과 테이블을 열거한다."
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-4/",
+      "title": "WordPressにログインできない",
+      "published_at": "2023-10-31T09:26:22+00:00",
+      "metrics": {
+        "replies": 14,
+        "voices": 2
+      },
+      "group": "high",
+      "format": "기술 지원 질문",
+      "observed_on": "2026-12-04",
+      "notes": "공식 다중 사이트 분류의 관리자 로그인 장애. 첫 본문은 제목을 반복했고 이후 답글에서 진단이 이어졌다."
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/%e3%83%87%e3%82%a3%e3%82%b9%e3%82%ab%e3%83%83%e3%82%b7%e3%83%a7%e3%83%b3%e3%81%ae%e8%a8%ad%e5%ae%9a%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/",
+      "title": "ディスカッションの設定ができない",
+      "published_at": "2023-11-09T14:40:06+00:00",
+      "metrics": {
+        "replies": 1,
+        "voices": 2
+      },
+      "group": "ordinary",
+      "format": "기술 지원 질문",
+      "observed_on": "2026-12-04",
+      "notes": "사이트 토론 설정의 이름과 이메일 입력의 필수 여부를 바꿔도 저장되지 않아 관리자 화면, FTP, 캐시 및 플러그인 영향 여부를 문의했다."
+    }
+  ],
+  "analysis": {
+    "performance": "두 전환 장애의 답글이 1개 차이로 비슷하며, 게시 시점도 멀다. 다중 사이트 전환 작업은 도메인·DB·관리 로그를 함께 보여 주는 자료가 필요하다. 공개 목록의 최근 활동 일반 스레드 30개에서 답글 중앙값은 2개다. 가까운 게시 시점의 추가 비교에서는 2023년 가을의 관리 페이지 로그인 장애에서 14건, 댓글 설정을 저장하지 못하는 문제에서 1건의 답글을 확인했다. 두 기능의 장애 긴급도가 다른 데다 시기상 최신 현황으로 해석할 수 없다.",
+    "timing": "관측 표본의 원문 공개 시각: 2024-12-05T04:50:31+00:00, 2024-05-16T02:33:58+00:00. 경과 시간과 노출량을 맞춘 시간대별 자료는 없다.",
+    "test": "멀티사이트 관리 제품의 자사 설치 안내에서 단계 스크린샷과 원상 복구 결정 지점이 표시된 상태도를 비교한다. 실습 후 복원 성공률을 본다.",
+    "limitations": "답글에는 같은 사람이 여러 번 게시한 글과 작성자 후속 글이 섞인다. 최신 활동으로 정렬되는 목록이고 표본이 수개월 이상 걸칠 수 있어 반응 속도와 대표성을 판단하기 어렵다.",
+    "draft_examples": {
+      "variable": "전환 문서의 되돌리기 안내",
+      "control": "マルチサイト化の準備と設定",
+      "variant": "マルチサイト化の途中で管理画面が開かないとき、どこまで戻すか",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

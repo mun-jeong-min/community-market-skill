@@ -1,0 +1,176 @@
+{
+  "id": "tw-mobile01-e-reading",
+  "region": "tw",
+  "name": "電子閱讀趣",
+  "platform": "Mobile01",
+  "url": "https://www.mobile01.com/topiclist.php?f=806",
+  "locale": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "대만 전자책·전자종이 기기 사용자. 독서 플랫폼과 텍스트·만화·PDF 지원 및 글자 작업 방식을 점검한다.",
+    "topics": [
+      "電子閱讀器",
+      "彩色電子紙",
+      "PDF",
+      "辭典筆"
+    ],
+    "history": "열람한 공개 보드 첫 페이지에서 2020-01-06 게시 글이 최근 회신으로 다시 나타난다. 해당 글은 게시판이 과거에도 활동했음을 보여 주며 개설일은 확인되지 않았다."
+  },
+  "culture": {
+    "voice": "왜 기기를 바꿨는지 설명하고 폰·태블릿·전자책 사이의 체감과 한계를 비교한다.",
+    "native_terms": [
+      "電子紙",
+      "翻頁",
+      "雙語",
+      "手寫",
+      "註記"
+    ],
+    "formats": [
+      "전자책 기기 장기 사용",
+      "언어 보조 액세서리 실측",
+      "형식 호환 문의"
+    ],
+    "assets": [
+      "직접 만든 시험 PDF·epub",
+      "같은 글꼴 화면",
+      "사전 조회 실사용 영상"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "Mobile01 공개 회원 약관과 공식 ‘合作與廣告’ 창구를 확인했다. 허위·권리 침해 행위를 금지하고 정식 광고 문의를 받는다. 일반 회원의 제품 홍보·자동 게시 허용은 확인되지 않아 게시판 공지와 운영진 판단을 먼저 확인한다.",
+    "url": "https://www.mobile01.com/tos.php"
+  },
+  "sources": [
+    {
+      "url": "https://www.mobile01.com/topiclist.php?f=806",
+      "kind": "board",
+      "note": "공개 게시판 첫 페이지의 발행 시각·답글·고정/편집 추천 표지. 웹 관측 시 캐시 표기 today."
+    },
+    {
+      "url": "https://www.mobile01.com/tos.php",
+      "kind": "rules",
+      "note": "Mobile01 서비스 약관 및 사용자 의무."
+    },
+    {
+      "url": "https://www.mobile01.com/proposal.php",
+      "kind": "other",
+      "note": "공식 제휴·광고 연락 창구."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=806&t=7123095",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=806&t=7303362",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=806&t=6967226",
+      "kind": "post",
+      "note": "같은 유형의 추가 날짜 비교에 사용한 글 원문."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=806&t=6955476",
+      "kind": "post",
+      "note": "같은 유형의 추가 날짜 비교에 사용한 글 원문."
+    },
+    {
+      "url": "https://www.mobile01.com/topiclist.php?f=806&p=3",
+      "kind": "board",
+      "note": "추가 날짜 비교의 두 글이 함께 보이는 게시판 페이지. 검색 캐시 상태 3 months ago."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=806&t=7123095",
+      "title": "「心得」一年三台電子閱讀器！BOOX Go Color 7 開箱與我的數位閱讀體驗",
+      "group": "unclassified",
+      "format": "독서 기기·도구 실사용",
+      "published_at": "2025-05-21",
+      "published_site_time": "2025-05-21 19:44",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 27
+      },
+      "notes": "한 해 여러 기기를 쓴 경험을 정리하고 컬러 전자책을 기존 설정과 비교한다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=806&t=7303362",
+      "title": "〖開箱實測〗這款翻譯辭典筆讓我重新找回英文閱讀效率！",
+      "group": "unclassified",
+      "format": "독서 기기·도구 실사용",
+      "published_at": "2026-09-28",
+      "published_site_time": "2026-09-28 23:22",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 20
+      },
+      "notes": "영문 읽기 중 번역·검색의 마찰을 사전 펜 실측으로 설명한다. 전자책 기기와 니즈가 일부 겹치지만 분류는 다르다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=806&t=6967226",
+      "title": "Kobo libra Colour 電子書閱讀器開箱試用 多了彩色顯示讓閱讀筆記體驗更豐富",
+      "group": "high",
+      "format": "Kobo 컬러 전자책 기기 직접 사용 평가",
+      "published_at": "2024-05-29",
+      "published_site_time": "2024-05-29 10:30",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 18
+      },
+      "notes": "컬러 화면과 메모 경험을 제품 사진으로 보여 준다. 기기 사용기에서 읽기와 메모의 관계가 제목에 있다.",
+      "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=806&p=3",
+      "metrics_source_freshness": "3 months ago"
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=806&t=6955476",
+      "title": "Kobo Clara Colour 現時最便宜彩色 eink 閱讀器",
+      "group": "ordinary",
+      "format": "Kobo 컬러 전자책 기기 직접 사용 평가",
+      "published_at": "2024-05-05",
+      "published_site_time": "2024-05-05 9:22",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 3
+      },
+      "notes": "실제 컬러 표현과 만화·사진에서의 한계를 사진으로 설명한다. 기종과 주 사용 독서 과업이 다르다.",
+      "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=806&p=3",
+      "metrics_source_freshness": "3 months ago"
+    }
+  ],
+  "analysis": {
+    "performance": "2건 답글 27 대 20건(게시일 간격 495일). 여러 기기를 바꿔 본 긴 회고와 번역 펜 사용기는 비교 과업과 관측 연도가 달라 높은 글로 분류하지 않았다. 두 글에서 생활 과업과 실측 화면은 일치하는 패턴이다. 별도 Kobo 컬러 전자책 기기 직접 사용 평가 두 글은 게시일 간격 24일, 관찰 답글 18 대 3건이었다. 같은 브랜드 컬러 기기 비교에서 화면 효과에 메모 과업까지 부각한 글이 회신을 더 받았다. 기종·출시 시점 차를 통제하지 못했다.",
+    "timing": "게시판의 발행 화면 시각은 2025-05-21 19:44 / 2026-09-28 23:22이다. 화면에 UTC 오프셋은 드러나지 않아 로컬 표시값만 보관했다. Asia/Taipei 기준으로 게시 효과를 판단하려면 유사 요일·주제의 발행 후 동일 시점 수치가 필요하다.",
+    "test": "전자책 제품이라면 같은 샘플 페이지에서 ‘長句看不懂，查一次要幾步？’ 조회를 전면에 둔 안과 독서 전환 서사를 패널에서 비교한다. 첫 페이지를 읽은 사람의 주석 및 검색 완료율을 잰다.",
+    "limitations": "공개 첫 페이지 30개 일반 행에서 유사 주제의 예시를 골랐다. 목록은 마지막 회신의 영향을 받고 답글은 게시 후 누적이다. high/ordinary는 분류한 경우에도 이 선택 범위의 상대 사례다. 조회수·고유 작성자 수·전환과 같은 노출 분모 및 삭제 기록은 통제하지 못했다. 추가 비교 두 건은 동일 목록을 열람해 발행일·답글을 읽었으며 검색 캐시 표시와 실제 열람일이 다를 수 있다."
+  },
+  "sample_context": {
+    "metric_source": "공개 게시판 목록의 回應. 게시 시각과 관측 날짜는 별도 보관함.",
+    "comparison": "동일 게시판의 유사한 글 구조·주제 사례. 고정 및 편집 추천은 표본에서 제외.",
+    "board_render_freshness": "today",
+    "eligible_rows": 30,
+    "board_page_metric": {
+      "metric": "replies",
+      "rows": 30,
+      "median": 7.5,
+      "min": 0,
+      "max": 395,
+      "selection": "열람된 공개 첫 페이지의 발행 시각·답글이 모두 표시된 비고정 행에서 편집 추천 중복을 제외했다. 오래된 글도 최근 회신의 영향으로 포함되므로 모집단의 반응 분포로 해석하지 않는다."
+    },
+    "publication_month_metric": {
+      "months": [
+        "2025-05",
+        "2026-09"
+      ],
+      "rows": 3,
+      "median": 20,
+      "min": 1,
+      "max": 27,
+      "selection": "같은 보드 첫 페이지 표본 중 비교 글의 발행 연월과 하나라도 같은 행의 대조용 누적 답글. 주제, 포맷, 관측후 경과일이 고정된 대조군은 아니다."
+    }
+  }
+}

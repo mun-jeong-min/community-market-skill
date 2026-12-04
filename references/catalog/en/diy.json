@@ -1,0 +1,162 @@
+{
+  "id": "en-diy",
+  "region": "en",
+  "name": "Home Improvement",
+  "platform": "Stack Exchange",
+  "url": "https://diy.stackexchange.com",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Home-improvement readers troubleshooting practical repair methods and comparing materials or tools. English-language readers are geographically mixed.",
+    "topics": [
+      "paint identification",
+      "surface preparation",
+      "home repairs",
+      "diagnostics"
+    ],
+    "history": "Listed by Stack Exchange with a launch date of 2011-03-03. Posts and replies remain indexed as a cumulative public Q&A archive."
+  },
+  "culture": {
+    "voice": "Explain the visible symptom and what has already failed. Identify material, age and relevant property constraints.",
+    "native_terms": [
+      "touch-up",
+      "paint match",
+      "radiator",
+      "sheen",
+      "substrate"
+    ],
+    "formats": [
+      "repair diagnosis",
+      "materials comparison",
+      "step-specific improvement question"
+    ],
+    "assets": [
+      "cropped surface photo",
+      "material list",
+      "daylight comparison",
+      "manufacturer or local code source"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "Scope is home improvement. A repair answer must stand on its own and include appropriate sources where local requirements matter. The local promotion policy expects answers to solve the question independently, with disclosure of affiliation for a product or site mention. Use the board for research or to answer a genuinely relevant question. Do not submit an announcement, unsolicited campaign post, or a question created to insert a link. Home Improvement enabled the no-AI answer banner. Any eligible answer must be human-written.",
+    "url": "https://diy.stackexchange.com/help/promotion",
+    "agent_draft": "prohibited",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://diy.stackexchange.com/questions?tab=Newest",
+      "kind": "board",
+      "note": "Public Questions list and tagging structure."
+    },
+    {
+      "url": "https://diy.stackexchange.com/help/on-topic",
+      "kind": "rules",
+      "note": "Local definitions, examples, and exclusions for on-topic questions."
+    },
+    {
+      "url": "https://diy.stackexchange.com/help/promotion",
+      "kind": "rules",
+      "note": "Affiliation disclosure and spam/promotion policy."
+    },
+    {
+      "url": "https://stackexchange.com/sites",
+      "kind": "about",
+      "note": "Stack Exchange public site directory. Creation/launch date extracted from the public /sites API record."
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions?site=diy&sort=creation&order=desc&pagesize=100&fromdate=1790640000&todate=1795737600&filter=withbody",
+      "kind": "other",
+      "note": "Captured pool: 88 open questions dated 2026-10-27 to 2026-11-26 UTC, retrieved by creation date. Median net score was 1, with an empirical 75th percentile threshold of 3."
+    },
+    {
+      "url": "https://api.stackexchange.com/docs/dates",
+      "kind": "other",
+      "note": "Official API timestamp interpretation."
+    },
+    {
+      "url": "https://diy.stackexchange.com/questions/333791/how-can-i-identify-an-unknown-wall-paint-color-for-touch-ups-without-cutting-out",
+      "kind": "post",
+      "note": "Higher net score in the recent pool, with source metrics and post structure."
+    },
+    {
+      "url": "https://diy.stackexchange.com/questions/333751/painting-over-an-old-radiator-that-probably-has-lead-paint",
+      "kind": "post",
+      "note": "Ordinary or lower net score in the recent pool, selected to match date and topic where possible."
+    },
+    {
+      "url": "https://diy.meta.stackexchange.com/questions/1786/can-we-get-the-no-ai-banner-enabled",
+      "kind": "rules",
+      "note": "Site-specific AI content restriction."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://diy.stackexchange.com/questions/333791/how-can-i-identify-an-unknown-wall-paint-color-for-touch-ups-without-cutting-out",
+      "title": "How can I identify an unknown wall paint color for touch-ups without cutting out a sample?",
+      "group": "high",
+      "format": "Q&A question",
+      "published_at": "2026-11-16T13:52:33+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 10,
+        "answers": 4,
+        "views": 1417
+      },
+      "notes": "The unknown paint colour post reports an attempted match that still shows in daylight and explains why the common sample-cutting approach is unavailable.",
+      "evidence": {
+        "tags": [
+          "painting",
+          "paint"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [],
+        "has_accepted_answer": false
+      }
+    },
+    {
+      "url": "https://diy.stackexchange.com/questions/333751/painting-over-an-old-radiator-that-probably-has-lead-paint",
+      "title": "Painting over an old radiator (that probably has lead paint)",
+      "group": "ordinary",
+      "format": "Q&A question",
+      "published_at": "2026-11-12T20:29:33+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 1,
+        "answers": 1,
+        "views": 131
+      },
+      "notes": "The radiator post starts with paint that is already failing and a rental/property constraint, then asks about a specific restoration need.",
+      "evidence": {
+        "tags": [
+          "painting",
+          "paint",
+          "radiator",
+          "lead"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [
+          "inline image"
+        ],
+        "has_accepted_answer": false
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "10 vs 1 net score, 4 vs 1 answers, and 1417 vs 131 views. The posts share painting and paint and were published four days apart. The touch-up post applies to a broader range of rooms and saw more exposure. It cannot isolate proof format effects.",
+    "timing": "The higher-score question was published Mon 13:52 UTC. The comparison was published Thu 20:29 UTC. No audience timezone or duration-matched timing series was available.",
+    "test": "For a home-maintenance app, privately compare a daylight side-by-side against written colour notes. Check whether users can describe the mismatch and decide whether to consult a professional or request another sample.",
+    "limitations": "Captured pool: 88 open questions dated 2026-10-27 to 2026-11-26 UTC, retrieved by creation date. Median net score was 1, with an empirical 75th percentile threshold of 3. One pair is exploratory. Raw views and answers have accumulated uneven exposure. Search referrals, Hot Network Questions exposure, ranking, closure/deletion survivor effects and existing author reputation were not controlled."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

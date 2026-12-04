@@ -1,0 +1,114 @@
+{
+  "id": "jp-zenn-flutter",
+  "region": "jp",
+  "name": "Zenn Flutter トピック",
+  "platform": "Zenn",
+  "url": "https://zenn.dev/topics/flutter",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Flutter 앱 규모가 커지면서 상태·오프라인 동기화·플래그·배포를 관리하려는 모바일 개발자.",
+    "topics": [
+      "상태 관리",
+      "오프라인",
+      "Remote Config",
+      "렌더링"
+    ],
+    "history": "Zenn의 주제별 글·책·스크랩 목록 중 공개 기술 글 섹션이다. 개별 토픽 시작 시점은 확인하지 않았다."
+  },
+  "culture": {
+    "voice": "운영 중에 생긴 문제를 짧은 질문으로 꺼내고 기존 운영 방법과 바꾼 부분을 단계별로 쓴다.",
+    "native_terms": [
+      "切り戻し",
+      "棚卸し",
+      "オフライン対応",
+      "状態管理",
+      "再現"
+    ],
+    "formats": [
+      "팀 운영 사례",
+      "오프라인 설계 회고",
+      "UI 재현"
+    ],
+    "assets": [
+      "상태 전이도",
+      "배포 조건·플래그 표",
+      "다시 실행한 결과"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "url": "https://zenn.dev/guideline",
+    "detail": "개발 지식, 재현 가능한 경험과 자기 관점을 중심에 둔다. 광고만 목적인 글과 검증 없는 대량 생성은 제외한다. 관련 제품이 있는 경우 실제 작성 관계와 방법을 명확히 한다."
+  },
+  "sources": [
+    {
+      "url": "https://zenn.dev/topics/flutter",
+      "kind": "board",
+      "note": "공개 토픽 문서에서 글 형식·시각·좋아요·저장·댓글 관측"
+    },
+    {
+      "url": "https://zenn.dev/guideline",
+      "kind": "rules",
+      "note": "기술 전문 콘텐츠 및 대량 생성 기준"
+    },
+    {
+      "url": "https://zenn.dev/zenn/articles/connect-to-github",
+      "kind": "other",
+      "note": "공식 GitHub 초안 연동 문서"
+    },
+    {
+      "url": "https://zenn.dev/team_soda/articles/remote-config-toggle-cleanup",
+      "kind": "post",
+      "note": "본문 구조·소재 확인"
+    },
+    {
+      "url": "https://zenn.dev/sipfernapp/articles/12aef2ebb075a2",
+      "kind": "post",
+      "note": "본문 구조·소재 확인"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://zenn.dev/team_soda/articles/remote-config-toggle-cleanup",
+      "title": "Remote Config棚卸してますか？",
+      "published_at": "2026-12-02T07:00:05.219000+09:00",
+      "metrics": {
+        "likes": 15,
+        "comments": 0,
+        "bookmarks": 0
+      },
+      "group": "high",
+      "format": "기술 구현·경험 기사",
+      "observed_on": "2026-12-04",
+      "notes": "팀이 기능 플래그를 유지해야 하는 기간과 방치된 플래그의 비용 사이 문제를 소개하고 정리 자동화 결과를 보여 준다."
+    },
+    {
+      "url": "https://zenn.dev/sipfernapp/articles/12aef2ebb075a2",
+      "title": "Flutterのオフライン対応で考えた、操作履歴を再生するときの注意点",
+      "published_at": "2026-12-03T18:11:28.308000+09:00",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "bookmarks": 0
+      },
+      "group": "ordinary",
+      "format": "기술 구현·경험 기사",
+      "observed_on": "2026-12-04",
+      "notes": "물 기록 앱의 동작 로그를 오프라인에 남기고 재생할 때 이미 굳어진 랜덤 결과를 다시 바꾸지 않는 짧은 설계 메모다."
+    }
+  ],
+  "analysis": {
+    "performance": "한 주의 앱 운영 설계 글에서 코드베이스의 실제 문제를 팀 사례와 도구 흐름으로 풀어낸 글이 도달이 컸다. 회사 발행·Advent Calendar 유입과 글 길이가 다르다. 11월 27일 이후 공개 토픽 목록에 표시된 기술 글 24건의 좋아요 중앙값은 1개였다. 고정 글로 표시된 사례는 제외했다.",
+    "timing": "관측 표본의 원문 공개 시각: 2026-12-02T07:00:05.219+09:00, 2026-12-03T18:11:28.308+09:00. 경과 시간과 노출량을 맞춘 시간대별 자료는 없다.",
+    "test": "동기화 제품이라면 개발 사례에서 일반 상태도와 오프라인→재접속→충돌 해결의 이벤트 타임라인을 비교한다. 동일 예제의 충돌 상태 예측 정확도를 잰다.",
+    "limitations": "표시된 목록만 비교해 모집단 순위를 보장하지 않는다. 문서 업데이트, 세션·검색 유입, 발행 유형과 게시 경과 시간의 영향은 통제하지 못했다.",
+    "draft_examples": {
+      "variable": "첫 기술 설명에 포함할 마찰 장면",
+      "control": "Flutterで操作履歴を同期する",
+      "variant": "圏外で記録した操作が、再接続後に巻き戻らないようにした",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

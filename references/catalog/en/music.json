@@ -1,0 +1,168 @@
+{
+  "id": "en-music",
+  "region": "en",
+  "name": "Music: Practice & Theory",
+  "platform": "Stack Exchange",
+  "url": "https://music.stackexchange.com",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Musicians asking notation, performance and analysis questions with technical examples from real scores. English-language readers are geographically mixed.",
+    "topics": [
+      "notation and clefs",
+      "performance practice",
+      "chord progressions",
+      "arrangement"
+    ],
+    "history": "Listed by Stack Exchange with a launch date of 2015-09-09. Posts and replies remain indexed as a cumulative public Q&A archive."
+  },
+  "culture": {
+    "voice": "Name the score element and provide the minimal excerpt necessary to interpret it. Distinguish identifier, hypothesis and source.",
+    "native_terms": [
+      "Piae Cantiones",
+      "clef",
+      "IMSLP",
+      "lead sheet",
+      "chord progression"
+    ],
+    "formats": [
+      "score identification",
+      "practice question",
+      "theory terminology"
+    ],
+    "assets": [
+      "licensed or public-domain score snippet",
+      "audio excerpt with rights",
+      "measure number"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "Use underlying musical practice or reading as the focus. Confirm rights for any replicated score and disclose affiliation if a cited tool is yours. The local promotion policy expects answers to solve the question independently, with disclosure of affiliation for a product or site mention. Use the board for research or to answer a genuinely relevant question. Do not submit an announcement, unsolicited campaign post, or a question created to insert a link. Check the current local Meta and network attribution rules before using assisted content.",
+    "url": "https://music.stackexchange.com/help/promotion",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://music.stackexchange.com/questions?tab=Newest",
+      "kind": "board",
+      "note": "Public Questions list and tagging structure."
+    },
+    {
+      "url": "https://music.stackexchange.com/help/on-topic",
+      "kind": "rules",
+      "note": "Local definitions, examples, and exclusions for on-topic questions."
+    },
+    {
+      "url": "https://music.stackexchange.com/help/promotion",
+      "kind": "rules",
+      "note": "Affiliation disclosure and spam/promotion policy."
+    },
+    {
+      "url": "https://stackexchange.com/sites",
+      "kind": "about",
+      "note": "Stack Exchange public site directory. Creation/launch date extracted from the public /sites API record."
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions?site=music&sort=creation&order=desc&pagesize=100&fromdate=1790640000&todate=1795737600&filter=withbody",
+      "kind": "other",
+      "note": "Captured pool: 63 open questions dated 2026-09-29 to 2026-11-25 UTC, retrieved by creation date. Median net score was 3, with an empirical 75th percentile threshold of 6."
+    },
+    {
+      "url": "https://api.stackexchange.com/docs/dates",
+      "kind": "other",
+      "note": "Official API timestamp interpretation."
+    },
+    {
+      "url": "https://music.stackexchange.com/questions/145451/what-is-this-clef-symbol-from-piae-cantiones",
+      "kind": "post",
+      "note": "Higher net score in the recent pool, with source metrics and post structure."
+    },
+    {
+      "url": "https://music.stackexchange.com/questions/145417/search-term-for-chord-progression-only-charts-for-songs",
+      "kind": "post",
+      "note": "Ordinary or lower net score in the recent pool, selected to match date and topic where possible."
+    },
+    {
+      "url": "https://meta.stackexchange.com/questions/384922/is-there-a-list-of-chatgpt-or-other-ai-related-discussions-and-policies-for-our",
+      "kind": "rules",
+      "note": "Reference for verifying the current local AI content policy."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://music.stackexchange.com/questions/145451/what-is-this-clef-symbol-from-piae-cantiones",
+      "title": "What is this clef symbol from Piae Cantiones?",
+      "group": "high",
+      "format": "Q&A question",
+      "published_at": "2026-11-03T23:50:49+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 8,
+        "answers": 2,
+        "views": 483
+      },
+      "notes": "The Piae Cantiones question names the piece, identifies the public scan and explains which plausible interpretation seems visually wrong.",
+      "evidence": {
+        "tags": [
+          "notation",
+          "terminology",
+          "time-signatures",
+          "clefs"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [
+          "inline image",
+          "hyperlink"
+        ],
+        "has_accepted_answer": false
+      }
+    },
+    {
+      "url": "https://music.stackexchange.com/questions/145417/search-term-for-chord-progression-only-charts-for-songs",
+      "title": "Search Term for Chord Progression (only) Charts for songs",
+      "group": "ordinary",
+      "format": "Q&A question",
+      "published_at": "2026-10-27T05:08:44+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 2,
+        "answers": 1,
+        "views": 546
+      },
+      "notes": "The chord-chart question narrows its terminology need to chord-progression-only formats and explains where the author has already searched.",
+      "evidence": {
+        "tags": [
+          "notation",
+          "sheet-music",
+          "chord-progressions",
+          "terminology",
+          "jazz"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [
+          "inline image",
+          "hyperlink"
+        ],
+        "has_accepted_answer": false
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "8 vs 2 net score, 2 vs 1 answers, and 483 vs 546 views. Both posts ask notation terminology, with 7.8 days between them. The stronger-scoring symbol question has slightly fewer views. Visual evidence and historic curiosity are plausible alternatives to a reach story.",
+    "timing": "The higher-score question was published Tue 23:50 UTC. The comparison was published Tue 05:08 UTC. No audience timezone or duration-matched timing series was available.",
+    "test": "For a notation app, compare a public-domain one-bar annotated excerpt against a floating feature label. Measure whether musicians can correctly identify the symbol or reproduce the same chart without more directions.",
+    "limitations": "Captured pool: 63 open questions dated 2026-09-29 to 2026-11-25 UTC, retrieved by creation date. Median net score was 3, with an empirical 75th percentile threshold of 6. One pair is exploratory. Raw views and answers have accumulated uneven exposure. Search referrals, Hot Network Questions exposure, ranking, closure/deletion survivor effects and existing author reputation were not controlled."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

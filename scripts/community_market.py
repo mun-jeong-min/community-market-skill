@@ -1,0 +1,127 @@
+#!/usr/bin/env python3
+"""CLI for the community-market-skill. Run with Python 3.9 or newer."""
+
+import argparse
+import json
+from pathlib import Path
+import sys
+
+import campaign
+import cohort
+import oauth
+from catalog import CATALOG, REGIONS, coverage, find_pairs, load_catalog, read_json, require, shortlist
+import providers
+
+
+def parser():
+    main = argparse.ArgumentParser(description=__doc__)
+    main.add_argument("--catalog", type=Path, default=CATALOG, help="alternate catalog root with region directories")
+    sub = main.add_subparsers(dest="command", required=True)
+    audit = sub.add_parser("audit", help="audit evidence coverage and catalog structure")
+    audit.add_argument("--minimum-per-region", type=int, default=0)
+    audit.add_argument("--minimum-pairs-per-region", type=int, default=0)
+    listing = sub.add_parser("list", help="search audience, native vocabulary and topics")
+    listing.add_argument("--region", choices=REGIONS, action="append")
+    listing.add_argument("--term", action="append", default=[])
+    listing.add_argument("--limit", type=int, default=20)
+    for command, help_text in (
+        ("show", "show the full board profile"),
+        ("compare", "show measured sample candidates"),
+        ("capabilities", "show documented account and publishing options for one board"),
+    ):
+        child = sub.add_parser(command, help=help_text)
+        child.add_argument("profile_id")
+        if command == "compare":
+            child.add_argument("--maximum-days", type=int, default=30)
+    init = sub.add_parser("init", help="initialize a campaign from a product brief")
+    init.add_argument("folder", type=Path)
+    init.add_argument("brief", type=Path)
+    check = sub.add_parser("check-account", help="verify identity using a read-only provider call")
+    check.add_argument("connection", type=Path)
+    login = sub.add_parser("oauth-login", help="connect via browser consent and a loopback OAuth callback")
+    login.add_argument("connection", type=Path)
+    login.add_argument("--port", type=int, default=8765)
+    login.add_argument("--approved-reddit-app", action="store_true")
+    for command, label in (("preview", "build a review package without sending"),
+                           ("dispatch", "execute a single expressly approved review package")):
+        child = sub.add_parser(command, help=label)
+        child.add_argument("plan", type=Path)
+        child.add_argument("connection", type=Path)
+        if command == "dispatch":
+            child.add_argument("--approve", required=True)
+            child.add_argument("--state", type=Path, required=True)
+    reconcile = sub.add_parser("reconcile", help="record a manually verified receipt after an uncertain result")
+    reconcile.add_argument("--state", type=Path, required=True)
+    reconcile.add_argument("digest")
+    reconcile.add_argument("receipt", type=Path)
+    evaluate = sub.add_parser("evaluate", help="compare observed metrics at a common post age")
+    evaluate.add_argument("observations", type=Path)
+    evaluate.add_argument("--metric", required=True)
+    evaluate.add_argument("--hours", type=float, required=True)
+    evaluate.add_argument("--tolerance", type=float, default=1)
+    cohort_cmd = sub.add_parser("cohort", help="find same-format high and ordinary references at equal post age")
+    cohort_cmd.add_argument("observations", type=Path)
+    cohort_cmd.add_argument("--metric", required=True)
+    cohort_cmd.add_argument("--hours", type=float, required=True)
+    cohort_cmd.add_argument("--tolerance", type=float, default=1)
+    cohort_cmd.add_argument("--timezone", help="IANA zone confirmed for these posts")
+    cohort_cmd.add_argument("--minimum", type=int, default=5)
+    return main
+
+
+def execute(args):
+    command = args.command
+    if command == "init":
+        return campaign.init_campaign(args.folder, read_json(args.brief)), False
+    if command == "cohort":
+        return cohort.compare(read_json(args.observations), args.metric, args.hours, args.tolerance,
+                              args.timezone, args.minimum), False
+    if command == "evaluate":
+        return campaign.evaluate(read_json(args.observations), args.metric, args.hours, args.tolerance), False
+    if command == "reconcile":
+        return campaign.reconcile(args.state, args.digest, read_json(args.receipt)), False
+    profiles, issues = load_catalog(args.catalog)
+    if command == "audit":
+        require(min(args.minimum_per_region, args.minimum_pairs_per_region) >= 0, "minimums must be nonnegative")
+        result = coverage(profiles)
+        failure = any(row["profiles"] < args.minimum_per_region or
+                      row["profiles_with_matched_pair"] < args.minimum_pairs_per_region for row in result.values())
+        return {"regions": result, "catalog_issues": issues}, bool(issues) or failure
+    require(not issues, "catalog errors found; run audit")
+    if command == "list":
+        require(args.limit >= 0, "limit must be nonnegative")
+        return shortlist(profiles, args.region or REGIONS, args.term, args.limit), False
+    if command in ("show", "compare", "capabilities"):
+        profile = profiles[args.profile_id]
+        if command == "show":
+            return profile, False
+        if command == "capabilities":
+            return providers.capabilities(profile), False
+        require(args.maximum_days >= 0, "maximum days must be nonnegative")
+        return {"profile_id": profile["id"], "pairs": find_pairs(profile, args.maximum_days),
+                "samples": profile["samples"], "analysis": profile["analysis"]}, False
+    connection = read_json(args.connection)
+    profile = profiles[connection["profile_id"]]
+    if command in ("check-account", "oauth-login"):
+        providers.validate_destination(profile, connection["provider"], connection["target"])
+        if command == "oauth-login":
+            return oauth.oauth_login(connection, args.port, args.approved_reddit_app), False
+        return providers.verify_identity(connection), False
+    preview = campaign.verify_plan(read_json(args.plan), connection, profile)
+    if command == "preview":
+        return preview, False
+    return campaign.dispatch(args.state, preview, connection, args.approve), False
+
+
+def main():
+    try:
+        result, failed = execute(parser().parse_args())
+    except (OSError, ValueError, KeyError, TypeError, RuntimeError, AttributeError) as error:
+        print(f"community-market: {error}", file=sys.stderr)
+        return 1
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+    return int(failed)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

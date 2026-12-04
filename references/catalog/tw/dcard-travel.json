@@ -1,0 +1,128 @@
+{
+  "id": "tw-dcard-travel",
+  "region": "tw",
+  "name": "旅遊",
+  "platform": "Dcard",
+  "url": "https://www.dcard.tw/f/travel",
+  "locale": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "대만 출발 해외 개별 여행객. 비용, 보험, 모바일 데이터, 현지 교통, 숙소를 한 여행에서 함께 비교한다.",
+    "topics": [
+      "國外遊記",
+      "自由行開銷",
+      "行程表",
+      "交通卡"
+    ],
+    "history": null
+  },
+  "culture": {
+    "voice": "지역·동행·박수·비용을 제목이나 첫 단락에 밝힌다. 초보자 시선의 시행착오와 직접 써 본 서비스 조건을 쓴다.",
+    "native_terms": [
+      "自由行",
+      "機加酒",
+      "旅平險",
+      "托運",
+      "行程表"
+    ],
+    "formats": [
+      "일정표를 포함한 국외 여행기",
+      "예산 보고",
+      "초행자 안내"
+    ],
+    "assets": [
+      "시간·교통 동선표",
+      "대만달러 비용표",
+      "경로 지도",
+      "개인 바코드 제거한 사진"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "Dcard 공식 상업 공지는 홍보 링크, 앱 다운로드, 외부 가입 유도, 리워드·시장조사, 사적 판매 유도 및 일반 이용자처럼 꾸미는 입소문 운영을 금지한다. 일반 보드에서는 제품 마케팅 연구와 비공개 초안을 진행하고, 공식 협업 승인 경로를 확인한다.",
+    "url": "https://www.dcard.tw/f/announcement/p/234243656.dcard"
+  },
+  "sources": [
+    {
+      "url": "https://www.dcard.tw/f/travel",
+      "kind": "board",
+      "note": "공개 토론 보드 / 최신성과 상업 승인 여부는 캠페인마다 재확인한다."
+    },
+    {
+      "url": "https://www.dcard.tw/f/announcement/p/234243656.dcard",
+      "kind": "rules",
+      "note": "Dcard 상업 콘텐츠 정의 및 공식 협업·일부 보드 예외 공지."
+    },
+    {
+      "url": "https://www.dcard.tw/f/travel/p/261986657",
+      "kind": "post",
+      "note": "국외 자유여행기 / 원문과 가시 반응 비교 근거"
+    },
+    {
+      "url": "https://www.dcard.tw/f/travel/p/262438828",
+      "kind": "post",
+      "note": "국외 자유여행기 / 원문과 가시 반응 비교 근거"
+    },
+    {
+      "url": "https://www.dcard.tw/f/travel/p/260885709",
+      "kind": "post",
+      "note": "비용·교통카드 중심 여행기 / 원문과 가시 반응 비교 근거"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.dcard.tw/f/travel/p/261986657",
+      "title": "#國外遊記 第一次東京自由行，6天5夜花多少錢？《🇯🇵旅遊日記》行程分享",
+      "group": "high",
+      "format": "국외 자유여행기",
+      "published_at": null,
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "views_lower_bound": 20000,
+        "reactions": 43,
+        "comments": 5
+      },
+      "notes": "첫 도쿄 일정의 날별 구성과 지출 정보를 함께 제공한다. 사진이 많아 지도·장소 예시를 일상 흐름 속에서 이해하기 쉽다."
+    },
+    {
+      "url": "https://www.dcard.tw/f/travel/p/262438828",
+      "title": "#國外遊記 北京自由行8天7夜 心得紀錄📝",
+      "group": "ordinary",
+      "format": "국외 자유여행기",
+      "published_at": null,
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "views_lower_bound": 6000,
+        "reactions": 19,
+        "comments": 2
+      },
+      "notes": "베이징 여행의 항공, 숙소, 네트워크, 여행자보험 등 항목별 비용과 일정을 제시한다. 도시별 관심도와 동행 차이가 있다."
+    },
+    {
+      "url": "https://www.dcard.tw/f/travel/p/260885709",
+      "title": "#國外遊記 2026韓國首爾自由行行程5天4夜花費❤️挑戰台幣1萬4！氣候同行卡實測與行程分享",
+      "group": "unclassified",
+      "format": "비용·교통카드 중심 여행기",
+      "published_at": null,
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "views_lower_bound": 10000,
+        "reactions": 15,
+        "comments": 4
+      },
+      "notes": "구체적 비용 목표와 교통카드 결제 제약이 강점이다. 이전 여행기와 출발 기간, 도시를 맞추기 어렵다."
+    }
+  ],
+  "analysis": {
+    "performance": "관찰 표본 3건의 공개 반응/댓글 순서값 43/5, 19/2, 15/4. 도쿄 첫 자유여행기는 베이징 장기 자유여행기보다 반응이 컸다. 둘 다 실제 일정과 비용을 공개하지만 도시 수요·휴일·글의 노출 길이가 개입한다.",
+    "timing": "독자 가설의 시간대는 Asia/Taipei. 열람 페이지에서 원글의 절대 게시 시각을 분리해 검증하지 못했다. 표본의 댓글 시각으로 게시 시각을 대신하지 않으며, 게시 가능 시 신선도와 요일을 맞춰 2개 시간대를 비교한다.",
+    "test": "일정 앱이라면 오래 걸린 환승 1개와 오류 전후 일정표를 공개 패널에 제시한다. ‘6天花多少錢？’ 예산 질문과 ‘第一天怎麼不踩雷？’ 이동 질문을 같은 지역·같은 기간 예시에서 비교한다.",
+    "limitations": "목적 검색으로 고른 소수 표본의 누적 화면 수치다. 매체 노출량, 팔로워, 후속 업데이트, 글별 경과시간을 통제하지 못했다. high/ordinary는 분류한 경우에도 아래 표본 안의 상대 사례다. 조회수는 웹이 표시한 하한만 보관했다. 게시판 개설 연도·현행 개별 규칙·게시 API 권한은 확인 범위 밖이다."
+  },
+  "sample_context": {
+    "cohort": "international-trip-log",
+    "metric_source": "공개 글 본문의 반응과 댓글 표시, 조회수는 K+ 하한",
+    "comparison": "목적 검색으로 찾은 동일 보드의 문맥 비교"
+  }
+}

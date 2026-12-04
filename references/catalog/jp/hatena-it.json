@@ -1,0 +1,115 @@
+{
+  "id": "jp-hatena-it",
+  "region": "jp",
+  "name": "はてなブックマーク テクノロジー",
+  "platform": "はてなブックマーク",
+  "url": "https://b.hatena.ne.jp/entrylist/it",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "개발·IT 도구와 운영 사례를 저장하거나 댓글로 토론하는 엔지니어와 기술 독자. 기업 개발일지, 개인 블로그, 기술 뉴스가 섞인다.",
+    "topics": [
+      "개발 워크플로",
+      "AI 운영",
+      "설치 팁",
+      "기술 산업"
+    ],
+    "history": "2005년 서비스를 시작한 일본 소셜 북마크의 주제 구역이다. 카테고리별 최초 분류일은 확인하지 못했다."
+  },
+  "culture": {
+    "voice": "어떤 문제를 만나 작업이 달라졌는지 구체적으로 쓰고 예상치 못했던 조건이나 재현 경로를 보여 준다.",
+    "native_terms": [
+      "検証",
+      "放置サイト",
+      "運用",
+      "開発基盤",
+      "失敗談"
+    ],
+    "formats": [
+      "도구를 적용한 운영 사례",
+      "엔지니어 회고",
+      "기술 공지"
+    ],
+    "assets": [
+      "실행 결과",
+      "전후 시간·비용",
+      "문제의 경계 도해"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "홍보 목적 저장, 순위를 위한 공동 저장, 대가를 주는 저장 요청은 규정상 제한한다. 여기서는 독자 수요를 관측하고 자사 발행물에 적용한다.",
+    "url": "https://b.hatena.ne.jp/help/entry/spam"
+  },
+  "sources": [
+    {
+      "url": "https://b.hatena.ne.jp/entrylist/it",
+      "kind": "board",
+      "note": "카테고리 신착 표본 및 공개 users 수 관측"
+    },
+    {
+      "url": "https://b.hatena.ne.jp/help/entry/spam",
+      "kind": "rules",
+      "note": "광고 목적 저장·보상·대량 등록 금지"
+    },
+    {
+      "url": "https://b.hatena.ne.jp/guide/guideline",
+      "kind": "rules",
+      "note": "의도적 순위 조작과 표시 검증 금지"
+    },
+    {
+      "url": "https://hatena.co.jp/information/history",
+      "kind": "about",
+      "note": "2005년 베타와 정식 개시"
+    },
+    {
+      "url": "https://blog.hamachiya.jp/entry/muse",
+      "kind": "other",
+      "note": "Hatena에서 연결하는 원문 주소. 게시 맥락 확인에 사용"
+    },
+    {
+      "url": "https://tech.speee.jp/entry/ai-speed-failures-engineer-value",
+      "kind": "other",
+      "note": "Hatena에서 연결하는 원문 주소. 게시 맥락 확인에 사용"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://b.hatena.ne.jp/entry/s/blog.hamachiya.jp/entry/muse",
+      "title": "放置サイトはMuseにまかせよう - ぼくはまちちゃん！",
+      "group": "high",
+      "format": "외부 원문 북마크 엔트리",
+      "published_at": "2026-12-02T08:05:53Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "bookmarks": 173
+      },
+      "notes": "오랫동안 방치한 서버와 웹사이트를 다시 다루는 장면을 보여 주며 AI 도구가 서버 관리에 쓰이는 과정을 소개한다."
+    },
+    {
+      "url": "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/ai-speed-failures-engineer-value",
+      "title": "AIの速さにやり方が追いつかなかった失敗から考える、これからのエンジニアの価値 - Speee DEVELOPER BLOG",
+      "group": "ordinary",
+      "format": "외부 원문 북마크 엔트리",
+      "published_at": "2026-12-04T02:30:00Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "bookmarks": 18
+      },
+      "notes": "AI로 구현 속도가 빨라졌지만 조직의 방식이 따라가지 못한 실패를 회사 개발 블로그에서 회고한다."
+    }
+  ],
+  "analysis": {
+    "performance": "근접 일자의 AI 실무 사례 중 독자가 자신의 방치 사이트를 떠올리고 도구가 할 일을 구체적으로 그릴 수 있는 글의 저장이 많았다. 상위 글에는 이틀 가까이 더 관측 시간이 있다.",
+    "timing": "카테고리 목록에 표기된 엔트리 시각은 2026/12/02 17:55 및 2026/12/04 11:31이다. 원문 발행 시각과 같다고 보지 않으며 게시 시간 추천 근거로 쓰지 않는다. 공개한 원문의 날짜 또는 시각은 출판사 메타데이터에서 따로 확인해 기록했다.",
+    "test": "개발 도구라면 자사 기술 글의 첫 문단에 실제 가지고 있는 오래된 프로젝트의 초기 상태를 넣고 작업 목표만 제시한 초안과 비교한다. 테스트 프로젝트의 1단계 완료율을 본다.",
+    "limitations": "공개 북마크 횟수는 댓글 수, 전환, 원문 조회수와 다르다. 카테고리 내 개별 리스트 표본의 비교이며 선정 기준, 바깥 홍보, 노출 기간을 통제하지 못했다.",
+    "draft_examples": {
+      "variable": "기술 사례 도입의 문제 장면",
+      "control": "古いプロジェクトをAIで調べた記録",
+      "variant": "1年ぶりに開いたプロジェクトで、最初に確認したこと",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "커뮤니티 마케팅"
+  short_description: "4개 시장의 커뮤니티 조사와 제품별 게시 실험"
+  default_prompt: "$community-market-skill로 이 제품에 어울리는 커뮤니티를 찾아 근거와 현지어 실험안을 만들어줘."

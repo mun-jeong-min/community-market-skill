@@ -1,0 +1,176 @@
+{
+  "id": "tw-mobile01-android-apps",
+  "region": "tw",
+  "name": "Android軟體分享",
+  "platform": "Mobile01",
+  "url": "https://www.mobile01.com/topiclist.php?f=423",
+  "locale": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "안드로이드 사용자와 개인 앱 제작자가 앱의 한 가지 사용상 문제를 진단하고 간단한 도구를 소개한다.",
+    "topics": [
+      "自製App",
+      "Android軟體",
+      "食材提醒",
+      "日用工具"
+    ],
+    "history": "열람한 공개 보드 첫 페이지에서 2016-12-06 게시 글이 최근 회신으로 다시 나타난다. 해당 글은 게시판이 과거에도 활동했음을 보여 주며 개설일은 확인되지 않았다."
+  },
+  "culture": {
+    "voice": "생활 속 구체 상황에서 시작해 1회 사용 흐름부터 설명한다. 제작자 관계, 가격, iOS 차이를 분리하며 댓글에는 추가 사용처가 나온다.",
+    "native_terms": [
+      "自製App",
+      "掃條碼",
+      "到期提醒",
+      "圖資",
+      "上架"
+    ],
+    "formats": [
+      "개인 앱 소개",
+      "기능 업데이트",
+      "대체 앱 추천"
+    ],
+    "assets": [
+      "예시 데이터로 찍은 화면 흐름",
+      "오프라인 여부",
+      "광고·가입 요구",
+      "지원 안드로이드 버전"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "Mobile01 공개 회원 약관과 공식 ‘合作與廣告’ 창구를 확인했다. 허위·권리 침해 행위를 금지하고 정식 광고 문의를 받는다. 일반 회원의 제품 홍보·자동 게시 허용은 확인되지 않아 게시판 공지와 운영진 판단을 먼저 확인한다.",
+    "url": "https://www.mobile01.com/tos.php"
+  },
+  "sources": [
+    {
+      "url": "https://www.mobile01.com/topiclist.php?f=423",
+      "kind": "board",
+      "note": "공개 게시판 첫 페이지의 발행 시각·답글·고정/편집 추천 표지. 웹 관측 시 캐시 표기 today."
+    },
+    {
+      "url": "https://www.mobile01.com/tos.php",
+      "kind": "rules",
+      "note": "Mobile01 서비스 약관 및 사용자 의무."
+    },
+    {
+      "url": "https://www.mobile01.com/proposal.php",
+      "kind": "other",
+      "note": "공식 제휴·광고 연락 창구."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=423&t=7316404",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=423&t=7319321",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=423&t=7229956",
+      "kind": "post",
+      "note": "같은 유형의 추가 날짜 비교에 사용한 글 원문."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=423&t=7235476",
+      "kind": "post",
+      "note": "같은 유형의 추가 날짜 비교에 사용한 글 원문."
+    },
+    {
+      "url": "https://www.mobile01.com/topiclist.php?f=423&p=3",
+      "kind": "board",
+      "note": "추가 날짜 비교의 두 글이 함께 보이는 게시판 페이지. 검색 캐시 상태 3 months ago."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=423&t=7316404",
+      "title": "〖自製App分享〗Wonder Fridge：掃條碼＋到期提醒的冰箱食材管理（Android、iOS 都有）",
+      "group": "unclassified",
+      "format": "자작 일상 앱 공유",
+      "published_at": "2026-11-17",
+      "published_site_time": "2026-11-17 9:02",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 1
+      },
+      "notes": "냉장고 깊숙한 재료를 남기는 장면을 온보딩보다 먼저 제시한다. 바코드와 영수증, 알림, 유·무료 경계를 설명하고 대만 영수증 유형 피드백을 요청한다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=423&t=7319321",
+      "title": "〖分享〗健康紀錄散在手錶、手機、筆記本？我們做了個放在一起的 App，上架了",
+      "group": "unclassified",
+      "format": "자작 일상 앱 공유",
+      "published_at": "2026-11-27",
+      "published_site_time": "2026-11-27 11:27",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 0
+      },
+      "notes": "여러 기록 화면을 한 곳에 모으는 문제를 제시한다. 건강 결과의 변화나 서비스 우월성은 댓글 수로 검증할 수 없다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=423&t=7229956",
+      "title": "〖分享〗老手機回春！自製 GPS 語音氣象美型時鐘（含農曆、12/24H切換、防烙印設計）",
+      "group": "high",
+      "format": "직접 만든 안드로이드 생활 앱 공개",
+      "published_at": "2026-02-28",
+      "published_site_time": "2026-02-28 20:53",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 5
+      },
+      "notes": "쓰지 않는 기기를 음성 기상과 시계로 전환한 활용이 첫눈에 보이고 GPS·달력·번인 방지 등 기능을 실제 환경과 연결한다.",
+      "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=423&p=3",
+      "metrics_source_freshness": "3 months ago"
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=423&t=7235476",
+      "title": "📍 Android 開發分享：連結鄰里的地圖社群 LifeHere 📍",
+      "group": "ordinary",
+      "format": "직접 만든 안드로이드 생활 앱 공개",
+      "published_at": "2026-03-15",
+      "published_site_time": "2026-03-15 21:43",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 0
+      },
+      "notes": "위치 기반 동네 교류 문제를 지도 형태로 소개한다. 일회성 도구 대 지속적인 지역 네트워크라는 쓰임새 차이가 있다.",
+      "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=423&p=3",
+      "metrics_source_freshness": "3 months ago"
+    }
+  ],
+  "analysis": {
+    "performance": "2건 답글 1 대 0건(게시일 간격 10일). 둘 모두 제작자 표시가 있는 일상 기록 앱 소개다. 가시 반응 1건과 0건 차이로 인기 패턴을 판정할 수 없다. 한 댓글의 새로운 사용처 제안은 개선 근거로만 쓴다. 별도 직접 만든 안드로이드 생활 앱 공개 두 글은 게시일 간격 15일, 관찰 답글 5 대 0건이었다. 낡은 기기의 두 번째 용도라는 구체 장면이 지역 지도 서비스 소개보다 반응을 얻었다는 가설을 덧붙인다. 절대 수는 5에 머물러 확신은 낮다.",
+    "timing": "게시판의 발행 화면 시각은 2026-11-17 9:02 / 2026-11-27 11:27이다. 화면에 UTC 오프셋은 드러나지 않아 로컬 표시값만 보관했다. Asia/Taipei 기준으로 게시 효과를 판단하려면 유사 요일·주제의 발행 후 동일 시점 수치가 필요하다.",
+    "test": "앱이라면 ‘買菜前忘了家裡有沒有’처럼 한 순간으로 열고, 공통 스토리의 2종 데모로 핵심 작업 성공률을 비교한다. 지역 재료와 영수증 예시는 실제 지원 여부를 검증한다.",
+    "limitations": "공개 첫 페이지 30개 일반 행에서 유사 주제의 예시를 골랐다. 목록은 마지막 회신의 영향을 받고 답글은 게시 후 누적이다. high/ordinary는 분류한 경우에도 이 선택 범위의 상대 사례다. 조회수·고유 작성자 수·전환과 같은 노출 분모 및 삭제 기록은 통제하지 못했다. 추가 비교 두 건은 동일 목록을 열람해 발행일·답글을 읽었으며 검색 캐시 표시와 실제 열람일이 다를 수 있다."
+  },
+  "sample_context": {
+    "metric_source": "공개 게시판 목록의 回應. 게시 시각과 관측 날짜는 별도 보관함.",
+    "comparison": "동일 게시판의 유사한 글 구조·주제 사례. 고정 및 편집 추천은 표본에서 제외.",
+    "board_render_freshness": "today",
+    "eligible_rows": 30,
+    "board_page_metric": {
+      "metric": "replies",
+      "rows": 30,
+      "median": 2.5,
+      "min": 0,
+      "max": 72,
+      "selection": "열람된 공개 첫 페이지의 발행 시각·답글이 모두 표시된 비고정 행에서 편집 추천 중복을 제외했다. 오래된 글도 최근 회신의 영향으로 포함되므로 모집단의 반응 분포로 해석하지 않는다."
+    },
+    "publication_month_metric": {
+      "months": [
+        "2026-11"
+      ],
+      "rows": 19,
+      "median": 1,
+      "min": 0,
+      "max": 18,
+      "selection": "같은 보드 첫 페이지 표본 중 비교 글의 발행 연월과 하나라도 같은 행의 대조용 누적 답글. 주제, 포맷, 관측후 경과일이 고정된 대조군은 아니다."
+    }
+  }
+}

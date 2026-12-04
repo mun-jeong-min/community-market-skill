@@ -1,0 +1,160 @@
+{
+  "id": "en-photo",
+  "region": "en",
+  "name": "Photography",
+  "platform": "Stack Exchange",
+  "url": "https://photo.stackexchange.com",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Photographers and imaging practitioners asking about capture, editing, optics and archives. English-language readers are geographically mixed.",
+    "topics": [
+      "file organisation",
+      "contact sheets",
+      "metadata workflows",
+      "lenses and lighting"
+    ],
+    "history": "Listed by Stack Exchange with a launch date of 2010-10-28. Posts and replies remain indexed as a cumulative public Q&A archive."
+  },
+  "culture": {
+    "voice": "Explain the shot or production workflow in terms of what a photographer sees and which output they need.",
+    "native_terms": [
+      "digital contact sheet",
+      "Lightroom",
+      "metadata",
+      "thumbnail",
+      "export"
+    ],
+    "formats": [
+      "workflow how-to",
+      "visible artifact diagnosis",
+      "comparison of capture conditions"
+    ],
+    "assets": [
+      "cropped examples",
+      "EXIF summary",
+      "contact sheet",
+      "cleaned settings screenshot"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "Pure software shopping is distinct from a photography application problem. Keep any answer concrete enough to complete the photographic workflow. The local promotion policy expects answers to solve the question independently, with disclosure of affiliation for a product or site mention. Use the board for research or to answer a genuinely relevant question. Do not submit an announcement, unsolicited campaign post, or a question created to insert a link. Check the current local Meta and network attribution rules before using assisted content.",
+    "url": "https://photo.stackexchange.com/help/promotion",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://photo.stackexchange.com/questions?tab=Newest",
+      "kind": "board",
+      "note": "Public Questions list and tagging structure."
+    },
+    {
+      "url": "https://photo.stackexchange.com/help/on-topic",
+      "kind": "rules",
+      "note": "Local definitions, examples, and exclusions for on-topic questions."
+    },
+    {
+      "url": "https://photo.stackexchange.com/help/promotion",
+      "kind": "rules",
+      "note": "Affiliation disclosure and spam/promotion policy."
+    },
+    {
+      "url": "https://stackexchange.com/sites",
+      "kind": "about",
+      "note": "Stack Exchange public site directory. Creation/launch date extracted from the public /sites API record."
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions?site=photo&sort=creation&order=desc&pagesize=100&fromdate=1782864000&todate=1795737600&filter=withbody",
+      "kind": "other",
+      "note": "Captured pool: 31 open questions dated 2026-07-05 to 2026-11-23 UTC, retrieved by creation date. Median net score was 1, with an empirical 75th percentile threshold of 1."
+    },
+    {
+      "url": "https://api.stackexchange.com/docs/dates",
+      "kind": "other",
+      "note": "Official API timestamp interpretation."
+    },
+    {
+      "url": "https://photo.stackexchange.com/questions/138639/how-to-create-a-digital-contact-sheet",
+      "kind": "post",
+      "note": "Higher net score in the recent pool, with source metrics and post structure."
+    },
+    {
+      "url": "https://photo.stackexchange.com/questions/138632/how-to-merge-metadata-changes-in-lightroom-5",
+      "kind": "post",
+      "note": "Ordinary or lower net score in the recent pool, selected to match date and topic where possible."
+    },
+    {
+      "url": "https://meta.stackexchange.com/questions/384922/is-there-a-list-of-chatgpt-or-other-ai-related-discussions-and-policies-for-our",
+      "kind": "rules",
+      "note": "Reference for verifying the current local AI content policy."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://photo.stackexchange.com/questions/138639/how-to-create-a-digital-contact-sheet",
+      "title": "How to create a digital contact sheet?",
+      "group": "high",
+      "format": "Q&A question",
+      "published_at": "2026-09-19T14:31:02+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 9,
+        "answers": 3,
+        "views": 1076
+      },
+      "notes": "The contact-sheet post names a familiar photographic output that can be implemented with multiple tools and describes the desired workflow.",
+      "evidence": {
+        "tags": [
+          "software",
+          "thumbnails"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [],
+        "has_accepted_answer": false
+      }
+    },
+    {
+      "url": "https://photo.stackexchange.com/questions/138632/how-to-merge-metadata-changes-in-lightroom-5",
+      "title": "How to merge metadata changes in Lightroom 5?",
+      "group": "ordinary",
+      "format": "Q&A question",
+      "published_at": "2026-09-14T22:41:38+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 0,
+        "answers": 2,
+        "views": 88
+      },
+      "notes": "The narrower Lightroom post asks to merge metadata in a named older release. It contains a real production concern but needs product-specific knowledge.",
+      "evidence": {
+        "tags": [
+          "metadata",
+          "lightroom-5"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [
+          "hyperlink"
+        ],
+        "has_accepted_answer": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "9 vs 0 net score, 3 vs 2 answers, and 1076 vs 88 views. The pair shares imaging software workflow and a five-day posting gap. The tags differ and the tool versions and search demand can explain a large part of the views gap.",
+    "timing": "The higher-score question was published Sat 14:31 UTC. The comparison was published Mon 22:41 UTC. No audience timezone or duration-matched timing series was available.",
+    "test": "For a photographer workflow product, compare a miniature contact sheet that shows file labels with a prose setup. Measure whether a photographer can reconstruct the export on an independent set of assets.",
+    "limitations": "Captured pool: 31 open questions dated 2026-07-05 to 2026-11-23 UTC, retrieved by creation date. Median net score was 1, with an empirical 75th percentile threshold of 1. One pair is exploratory. Raw views and answers have accumulated uneven exposure. Search referrals, Hot Network Questions exposure, ranking, closure/deletion survivor effects and existing author reputation were not controlled."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

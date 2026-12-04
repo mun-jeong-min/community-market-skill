@@ -1,0 +1,149 @@
+{
+  "id": "en-docker",
+  "region": "en",
+  "name": "Docker Community Forums · Docker Desktop",
+  "platform": "Discourse",
+  "url": "https://forums.docker.com/c/docker-desktop/48",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Docker Desktop users troubleshooting installation, version upgrades and local container/WSL state on their machines. The sampled audience uses English and has no evidenced single location.",
+    "topics": [
+      "Desktop releases",
+      "Windows WSL 2",
+      "builder issues",
+      "container data persistence"
+    ],
+    "history": "The public About metadata records the present forum instance's creation on 2016-03-14. The linked category description establishes its current scope."
+  },
+  "culture": {
+    "voice": "State the OS, Docker Desktop/engine version, exact error and what data must survive. Open with the recurring failure or smallest reproduction.",
+    "native_terms": [
+      "Docker Desktop",
+      "Windows builder",
+      "WSL 2",
+      "per-user install",
+      "containers"
+    ],
+    "formats": [
+      "version regression report",
+      "install recovery question",
+      "desktop support"
+    ],
+    "assets": [
+      "version matrix",
+      "anonymised logs",
+      "recovery constraints",
+      "small repro project"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "Docker Desktop is for substantive Docker Desktop questions. Forum guidelines prohibit spam and AI-generated content. No general commercial or automated publishing permission was identified for this support category.",
+    "url": "https://forums.docker.com/guidelines",
+    "agent_draft": "prohibited",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://forums.docker.com/c/docker-desktop/48",
+      "kind": "board",
+      "note": "Exact category, activity and topic guide."
+    },
+    {
+      "url": "https://forums.docker.com/guidelines",
+      "kind": "rules",
+      "note": "Locally published forum rules. Apply category-specific limits too."
+    },
+    {
+      "url": "https://forums.docker.com/about.json",
+      "kind": "about",
+      "note": "Public About metadata for the forum instance."
+    },
+    {
+      "url": "https://forums.docker.com/latest.json?order=created&per_page=50",
+      "kind": "other",
+      "note": "Public forum-wide creation-sorted topic listing, filtered locally to this category for sampling. Observed 28 unpinned topics from this category in the sampled newest forum page(s), with a median of 0 topic likes."
+    },
+    {
+      "url": "https://forums.docker.com/latest.json?order=created&per_page=50&page=1",
+      "kind": "other",
+      "note": "Second recent listing page used to identify comparable earlier topics."
+    },
+    {
+      "url": "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426",
+      "kind": "post",
+      "note": "Higher cumulative topic likes in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    },
+    {
+      "url": "https://forums.docker.com/t/docker-desktop-4-93-0-per-user-install-won-t-start-missing-registry-key/152505",
+      "kind": "post",
+      "note": "Lower or typical reactions in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426",
+      "title": "Each Docker Desktop update makes Windows builder fatal error",
+      "group": "high",
+      "format": "Windows Desktop troubleshooting",
+      "published_at": "2026-09-22T05:08:45.616Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 6,
+        "replies": 15,
+        "views": 541
+      },
+      "notes": "The higher-reaction thread describes a failure that recurs after upgrades and frames the stakes as loss of local container state.",
+      "evidence": {
+        "category_id": 48,
+        "body_features": [
+          "inline image",
+          "hyperlink"
+        ],
+        "source": "https://forums.docker.com/t/152426.json",
+        "pinned": false,
+        "public": true
+      }
+    },
+    {
+      "url": "https://forums.docker.com/t/docker-desktop-4-93-0-per-user-install-won-t-start-missing-registry-key/152505",
+      "title": "Docker Desktop 4.93.0 per-user install won’t start: missing registry key",
+      "group": "ordinary",
+      "format": "Windows Desktop troubleshooting",
+      "published_at": "2026-10-04T17:07:32.090Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 0,
+        "replies": 1,
+        "views": 338
+      },
+      "notes": "The comparison names a per-user install, custom WSL data path and a missing registration key. It narrows the recovery question to preserving that existing state.",
+      "evidence": {
+        "category_id": 48,
+        "body_features": [
+          "hyperlink"
+        ],
+        "source": "https://forums.docker.com/t/152505.json",
+        "pinned": false,
+        "public": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "6 vs 0 cumulative topic likes, 15 vs 1 replies, and 541 vs 338 views. Both address Windows Docker Desktop recovery. The recurring-upgrade account has a 12-day time advantage and broader applicability, making it difficult to assign more activity to title or format.",
+    "timing": "Published Tue 05:08 UTC and Sun 17:07 UTC. API timestamps are UTC. No mixed-audience timezone or enough matched captures to identify a best slot.",
+    "test": "For a developer environment utility, privately test whether a clear preservation checklist helps users distinguish volume state from an installer problem. If contributing to Docker Forums, follow its requirement for human-authored content and answer a real need.",
+    "limitations": "Observed 28 unpinned topics from this category in the sampled newest forum page(s), with a median of 0 topic likes. Post pairs are exploratory and classification is relative to this slice. Topic likes can aggregate reactions across replies. Captures include different exposure, account histories and feed positions. They cannot establish conversion or a causal media/timing rule."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

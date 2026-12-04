@@ -1,0 +1,163 @@
+{
+  "id": "en-ux",
+  "region": "en",
+  "name": "User Experience",
+  "platform": "Stack Exchange",
+  "url": "https://ux.stackexchange.com",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Designers, product managers and researchers comparing user research methods and interaction design trade-offs. English-language readers are geographically mixed.",
+    "topics": [
+      "usability metrics",
+      "research operations",
+      "study design",
+      "evidence quality"
+    ],
+    "history": "Listed by Stack Exchange with a launch date of 2012-01-03. Posts and replies remain indexed as a cumulative public Q&A archive."
+  },
+  "culture": {
+    "voice": "Frame the real decision, constraints and measure of success. Show the task under test and language users would actually see.",
+    "native_terms": [
+      "baseline",
+      "moderated test",
+      "unmoderated test",
+      "usability testing",
+      "prototype"
+    ],
+    "formats": [
+      "research method question",
+      "trade-off discussion",
+      "interface behaviour question"
+    ],
+    "assets": [
+      "study plan",
+      "de-identified measure table",
+      "wireframe with context"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "Tie the question to a user-experience problem. Product promotion does not stand in for an evidence-backed UX decision. The local promotion policy expects answers to solve the question independently, with disclosure of affiliation for a product or site mention. Use the board for research or to answer a genuinely relevant question. Do not submit an announcement, unsolicited campaign post, or a question created to insert a link. Check the current local Meta and network attribution rules before using assisted content.",
+    "url": "https://ux.stackexchange.com/help/promotion",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://ux.stackexchange.com/questions?tab=Newest",
+      "kind": "board",
+      "note": "Public Questions list and tagging structure."
+    },
+    {
+      "url": "https://ux.stackexchange.com/help/on-topic",
+      "kind": "rules",
+      "note": "Local definitions, examples, and exclusions for on-topic questions."
+    },
+    {
+      "url": "https://ux.stackexchange.com/help/promotion",
+      "kind": "rules",
+      "note": "Affiliation disclosure and spam/promotion policy."
+    },
+    {
+      "url": "https://stackexchange.com/sites",
+      "kind": "about",
+      "note": "Stack Exchange public site directory. Creation/launch date extracted from the public /sites API record."
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions?site=ux&sort=creation&order=desc&pagesize=100&fromdate=1790640000&todate=1795737600&filter=withbody",
+      "kind": "other",
+      "note": "Captured pool: 10 open questions dated 2026-10-02 to 2026-11-22 UTC, retrieved by creation date. Median net score was 1, with an empirical 75th percentile threshold of 2."
+    },
+    {
+      "url": "https://api.stackexchange.com/docs/dates",
+      "kind": "other",
+      "note": "Official API timestamp interpretation."
+    },
+    {
+      "url": "https://ux.stackexchange.com/questions/155771/method-for-baseline-the-metrics-for-the-product-usability",
+      "kind": "post",
+      "note": "Higher net score in the recent pool, with source metrics and post structure."
+    },
+    {
+      "url": "https://ux.stackexchange.com/questions/155785/how-do-i-keep-research-quality-high-when-designers-and-pms-run-usability-and-con",
+      "kind": "post",
+      "note": "Ordinary or lower net score in the recent pool, selected to match date and topic where possible."
+    },
+    {
+      "url": "https://meta.stackexchange.com/questions/384922/is-there-a-list-of-chatgpt-or-other-ai-related-discussions-and-policies-for-our",
+      "kind": "rules",
+      "note": "Reference for verifying the current local AI content policy."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://ux.stackexchange.com/questions/155771/method-for-baseline-the-metrics-for-the-product-usability",
+      "title": "Method for baseline the metrics for the product usability",
+      "group": "high",
+      "format": "Q&A question",
+      "published_at": "2026-11-14T18:59:56+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 2,
+        "answers": 1,
+        "views": 60
+      },
+      "notes": "The baseline question names the before/after redesign goal and enumerates candidate methods the author has already considered.",
+      "evidence": {
+        "tags": [
+          "usability",
+          "usability-testing",
+          "ux-research"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [
+          "preformatted block"
+        ],
+        "has_accepted_answer": true
+      }
+    },
+    {
+      "url": "https://ux.stackexchange.com/questions/155785/how-do-i-keep-research-quality-high-when-designers-and-pms-run-usability-and-con",
+      "title": "How do I keep research quality high when designers and PMs run usability and concept tests themselves?",
+      "group": "ordinary",
+      "format": "Q&A question",
+      "published_at": "2026-11-16T10:17:00+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 0,
+        "answers": 2,
+        "views": 90
+      },
+      "notes": "The comparison makes the team's staffing constraints explicit and asks how non-research specialists can run sound studies.",
+      "evidence": {
+        "tags": [
+          "usability",
+          "website-design",
+          "gui-design",
+          "user-research",
+          "usability-testing"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [],
+        "has_accepted_answer": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "2 vs 0 net score, 1 vs 2 answers, and 60 vs 90 views. Both ask about research operations and share usability tags within two days. The baseline question has more votes, while the second has more answers and views. Treat usefulness ratings and discussion as independent.",
+    "timing": "The higher-score question was published Sat 18:59 UTC. The comparison was published Mon 10:17 UTC. No audience timezone or duration-matched timing series was available.",
+    "test": "For a research workflow product, contrast a seven-step study sequence with a decision table that maps constraints to method. Ask users to produce a usable baseline plan, then count unresolved methodological choices.",
+    "limitations": "Captured pool: 10 open questions dated 2026-10-02 to 2026-11-22 UTC, retrieved by creation date. Median net score was 1, with an empirical 75th percentile threshold of 2. One pair is exploratory. Raw views and answers have accumulated uneven exposure. Search referrals, Hot Network Questions exposure, ranking, closure/deletion survivor effects and existing author reputation were not controlled."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

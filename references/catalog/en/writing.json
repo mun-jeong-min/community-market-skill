@@ -1,0 +1,160 @@
+{
+  "id": "en-writing",
+  "region": "en",
+  "name": "Writing",
+  "platform": "Stack Exchange",
+  "url": "https://writing.stackexchange.com",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Fiction and nonfiction writers discussing technique, craft, audience and publication process. English-language readers are geographically mixed.",
+    "topics": [
+      "rhetorical devices",
+      "sentence style",
+      "revision",
+      "fiction craft"
+    ],
+    "history": "Listed by Stack Exchange with a launch date of 2019-08-01. Posts and replies remain indexed as a cumulative public Q&A archive."
+  },
+  "culture": {
+    "voice": "Supply a short intent or passage and name the effect the technique should produce.",
+    "native_terms": [
+      "rhetorical device",
+      "prose cadence",
+      "bound modifier",
+      "syntax"
+    ],
+    "formats": [
+      "craft technique question",
+      "revision trade-off",
+      "publishing process question"
+    ],
+    "assets": [
+      "short original excerpt",
+      "annotated revision",
+      "constraint checklist"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "Contribute to craft questions with concrete reasoning. Do not submit product releases, solicitations or generic requests to critique a whole text. The local promotion policy expects answers to solve the question independently, with disclosure of affiliation for a product or site mention. Use the board for research or to answer a genuinely relevant question. Do not submit an announcement, unsolicited campaign post, or a question created to insert a link. Writing SE prohibits AI-generated answers. Do not use agent-written copy as a response.",
+    "url": "https://writing.stackexchange.com/help/promotion",
+    "agent_draft": "prohibited",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://writing.stackexchange.com/questions?tab=Newest",
+      "kind": "board",
+      "note": "Public Questions list and tagging structure."
+    },
+    {
+      "url": "https://writing.stackexchange.com/help/on-topic",
+      "kind": "rules",
+      "note": "Local definitions, examples, and exclusions for on-topic questions."
+    },
+    {
+      "url": "https://writing.stackexchange.com/help/promotion",
+      "kind": "rules",
+      "note": "Affiliation disclosure and spam/promotion policy."
+    },
+    {
+      "url": "https://stackexchange.com/sites",
+      "kind": "about",
+      "note": "Stack Exchange public site directory. Creation/launch date extracted from the public /sites API record."
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions?site=writing&sort=creation&order=desc&pagesize=100&fromdate=1790640000&todate=1795737600&filter=withbody",
+      "kind": "other",
+      "note": "Captured pool: 32 open questions dated 2026-09-30 to 2026-11-26 UTC, retrieved by creation date. Median net score was 0, with an empirical 75th percentile threshold of 2."
+    },
+    {
+      "url": "https://api.stackexchange.com/docs/dates",
+      "kind": "other",
+      "note": "Official API timestamp interpretation."
+    },
+    {
+      "url": "https://writing.stackexchange.com/questions/72945/what-is-a-quick-way-to-learn-numerous-rhetorical-devices",
+      "kind": "post",
+      "note": "Higher net score in the recent pool, with source metrics and post structure."
+    },
+    {
+      "url": "https://writing.stackexchange.com/questions/72954/how-to-complexify-a-clause-effectively-by-using-bound-modifiers",
+      "kind": "post",
+      "note": "Ordinary or lower net score in the recent pool, selected to match date and topic where possible."
+    },
+    {
+      "url": "https://writing.meta.stackexchange.com/questions/2545/ai-generated-answers-are-no-longer-allowed-on-writing-se",
+      "kind": "rules",
+      "note": "Site-specific AI content restriction."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://writing.stackexchange.com/questions/72945/what-is-a-quick-way-to-learn-numerous-rhetorical-devices",
+      "title": "What is a quick way to learn numerous rhetorical devices?",
+      "group": "high",
+      "format": "Q&A question",
+      "published_at": "2026-11-02T05:24:08+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 3,
+        "answers": 3,
+        "views": 741
+      },
+      "notes": "The rhetorical-device post separates collecting techniques from a specific immediate goal and states where the author wants to apply them.",
+      "evidence": {
+        "tags": [
+          "style",
+          "technique",
+          "prose",
+          "learning",
+          "rhetorical-devices"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [],
+        "has_accepted_answer": true
+      }
+    },
+    {
+      "url": "https://writing.stackexchange.com/questions/72954/how-to-complexify-a-clause-effectively-by-using-bound-modifiers",
+      "title": "How to Complexify a Clause Effectively by Using Bound Modifiers",
+      "group": "ordinary",
+      "format": "Q&A question",
+      "published_at": "2026-11-05T16:38:43+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 0,
+        "answers": 0,
+        "views": 89
+      },
+      "notes": "The bound-modifier post names a specialised syntax problem and explains where the writer already has a workable technique.",
+      "evidence": {
+        "tags": [
+          "style",
+          "technique",
+          "syntax"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [],
+        "has_accepted_answer": false
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "3 vs 0 net score, 3 vs 0 answers, and 741 vs 89 views. Both posts carry style and technique tags within four days. The higher score may reflect breadth of the learning problem. It does not show that an automated writing tool would be welcome.",
+    "timing": "The higher-score question was published Mon 05:24 UTC. The comparison was published Thu 16:38 UTC. No audience timezone or duration-matched timing series was available.",
+    "test": "For an editing or writing product, privately compare annotated revision of an original paragraph with a terminology-first explanation. Score whether readers can apply the technique independently on new text.",
+    "limitations": "Captured pool: 32 open questions dated 2026-09-30 to 2026-11-26 UTC, retrieved by creation date. Median net score was 0, with an empirical 75th percentile threshold of 2. One pair is exploratory. Raw views and answers have accumulated uneven exposure. Search referrals, Hot Network Questions exposure, ranking, closure/deletion survivor effects and existing author reputation were not controlled."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

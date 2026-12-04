@@ -1,0 +1,176 @@
+{
+  "id": "tw-mobile01-home-repair",
+  "region": "tw",
+  "name": "居家修繕",
+  "platform": "Mobile01",
+  "url": "https://www.mobile01.com/topiclist.php?f=335",
+  "locale": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "직접 고치거나 시공을 의뢰하는 대만 주택 거주자. 누수, 문·잠금, 배수 조건, 견적 범위를 검토한다.",
+    "topics": [
+      "漏水",
+      "防水",
+      "抓漏",
+      "修繕報價"
+    ],
+    "history": "열람한 공개 보드 첫 페이지에서 2010-03-16 게시 글이 최근 회신으로 다시 나타난다. 해당 글은 게시판이 과거에도 활동했음을 보여 주며 개설일은 확인되지 않았다."
+  },
+  "culture": {
+    "voice": "건물 연식과 증상이 생긴 위치, 오랜 시행착오를 밝히고 보증 범위와 가격 기준을 물어본다.",
+    "native_terms": [
+      "老屋",
+      "抓漏",
+      "頂樓",
+      "報價",
+      "保固"
+    ],
+    "formats": [
+      "시간 순 누수 회고",
+      "공사 견적 질문",
+      "증상 사진"
+    ],
+    "assets": [
+      "날짜가 붙은 전후 사진",
+      "시공 전후 증상 기록",
+      "보증 조건표"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "Mobile01 공개 회원 약관과 공식 ‘合作與廣告’ 창구를 확인했다. 허위·권리 침해 행위를 금지하고 정식 광고 문의를 받는다. 일반 회원의 제품 홍보·자동 게시 허용은 확인되지 않아 게시판 공지와 운영진 판단을 먼저 확인한다.",
+    "url": "https://www.mobile01.com/tos.php"
+  },
+  "sources": [
+    {
+      "url": "https://www.mobile01.com/topiclist.php?f=335",
+      "kind": "board",
+      "note": "공개 게시판 첫 페이지의 발행 시각·답글·고정/편집 추천 표지. 웹 관측 시 캐시 표기 today."
+    },
+    {
+      "url": "https://www.mobile01.com/tos.php",
+      "kind": "rules",
+      "note": "Mobile01 서비스 약관 및 사용자 의무."
+    },
+    {
+      "url": "https://www.mobile01.com/proposal.php",
+      "kind": "other",
+      "note": "공식 제휴·광고 연락 창구."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=335&t=7299979",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=335&t=7320050",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=335&t=7313038",
+      "kind": "post",
+      "note": "같은 유형의 추가 날짜 비교에 사용한 글 원문."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=335&t=7314015",
+      "kind": "post",
+      "note": "같은 유형의 추가 날짜 비교에 사용한 글 원문."
+    },
+    {
+      "url": "https://www.mobile01.com/topiclist.php?f=335&p=2",
+      "kind": "board",
+      "note": "추가 날짜 비교의 두 글이 함께 보이는 게시판 페이지. 검색 캐시 상태 last week."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=335&t=7299979",
+      "title": "快40年的老屋樓上樓下都在漏，修了一年半的心路歷程",
+      "group": "unclassified",
+      "format": "누수 관리·공사 사례",
+      "published_at": "2026-09-15",
+      "published_site_time": "2026-09-15 12:23",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 57
+      },
+      "notes": "오래된 건물의 위아래층 증상으로 공사 과정과 시간 소요를 펼치는 회고다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=335&t=7320050",
+      "title": "防水報價一家保固一年、一家保十年，價錢差很多，多的錢能買到什麼？",
+      "group": "unclassified",
+      "format": "누수 관리·공사 사례",
+      "published_at": "2026-11-30",
+      "published_site_time": "2026-11-30 16:32",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 4
+      },
+      "notes": "보증 1년과 10년의 가격 차를 두고 실제로 무엇이 다른지 묻는다. 동일 업체·작업 범위는 통제되지 않았다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=335&t=7313038",
+      "title": "求助：9公分嵌燈，有辦法不挖孔加強照明嗎？",
+      "group": "high",
+      "format": "가정 실내 조명·스위치 문제 해결 질문",
+      "published_at": "2026-11-03",
+      "published_site_time": "2026-11-03 22:19",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 18
+      },
+      "notes": "구멍 크기와 공사 불가 조건을 수치로 제시해 기존 설비를 살리는 선택지를 요청한다.",
+      "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=335&p=2",
+      "metrics_source_freshness": "last week"
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=335&t=7314015",
+      "title": "國際牌星光系列雙切開關,什麼原因開關不會亮燈",
+      "group": "ordinary",
+      "format": "가정 실내 조명·스위치 문제 해결 질문",
+      "published_at": "2026-11-07",
+      "published_site_time": "2026-11-07 13:22",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 2
+      },
+      "notes": "특정 스위치가 점등하지 않는 문제를 브랜드·제품군과 함께 요청한다. 공사의 제한과 원하는 결과 설명이 더 좁다.",
+      "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=335&p=2",
+      "metrics_source_freshness": "last week"
+    }
+  ],
+  "analysis": {
+    "performance": "2건 답글 57 대 4건(게시일 간격 76일). 장기 누수 고생담은 보증 가격 비교 질문보다 답글이 많았고 발행 간격과 진척 상태가 다르다. 실수와 교훈의 서사적 가치만 가설로 사용한다. 별도 가정 실내 조명·스위치 문제 해결 질문 두 글은 게시일 간격 4일, 관찰 답글 18 대 2건이었다. 사진이나 수치·작업 제한을 제시하는 질문은 문의 답변에 필요한 추가 왕복을 줄일 가능성이 있다. 안전한 확인만 다루고 실제 배선 시공은 전문 절차에 따른다.",
+    "timing": "게시판의 발행 화면 시각은 2026-09-15 12:23 / 2026-11-30 16:32이다. 화면에 UTC 오프셋은 드러나지 않아 로컬 표시값만 보관했다. Asia/Taipei 기준으로 게시 효과를 판단하려면 유사 요일·주제의 발행 후 동일 시점 수치가 필요하다.",
+    "test": "집수리 의뢰 도구라면 ‘漏水又回來，報價單哪欄沒寫？’ 증상부터 시간표에 넣은 안과 업체 견적 비교표를 갖춘 안을 비공개 테스트한다. 독자가 이해한 보증 제외항목 수를 잰다.",
+    "limitations": "공개 첫 페이지 30개 일반 행에서 유사 주제의 예시를 골랐다. 목록은 마지막 회신의 영향을 받고 답글은 게시 후 누적이다. high/ordinary는 분류한 경우에도 이 선택 범위의 상대 사례다. 조회수·고유 작성자 수·전환과 같은 노출 분모 및 삭제 기록은 통제하지 못했다. 추가 비교 두 건은 동일 목록을 열람해 발행일·답글을 읽었으며 검색 캐시 표시와 실제 열람일이 다를 수 있다."
+  },
+  "sample_context": {
+    "metric_source": "공개 게시판 목록의 回應. 게시 시각과 관측 날짜는 별도 보관함.",
+    "comparison": "동일 게시판의 유사한 글 구조·주제 사례. 고정 및 편집 추천은 표본에서 제외.",
+    "board_render_freshness": "today",
+    "eligible_rows": 30,
+    "board_page_metric": {
+      "metric": "replies",
+      "rows": 30,
+      "median": 6,
+      "min": 0,
+      "max": 377,
+      "selection": "열람된 공개 첫 페이지의 발행 시각·답글이 모두 표시된 비고정 행에서 편집 추천 중복을 제외했다. 오래된 글도 최근 회신의 영향으로 포함되므로 모집단의 반응 분포로 해석하지 않는다."
+    },
+    "publication_month_metric": {
+      "months": [
+        "2026-09",
+        "2026-11"
+      ],
+      "rows": 14,
+      "median": 5,
+      "min": 0,
+      "max": 57,
+      "selection": "같은 보드 첫 페이지 표본 중 비교 글의 발행 연월과 하나라도 같은 행의 대조용 누적 답글. 주제, 포맷, 관측후 경과일이 고정된 대조군은 아니다."
+    }
+  }
+}

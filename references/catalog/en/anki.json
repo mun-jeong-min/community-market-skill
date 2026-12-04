@@ -1,0 +1,144 @@
+{
+  "id": "en-anki",
+  "region": "en",
+  "name": "Anki Forums · Help",
+  "platform": "Discourse",
+  "url": "https://forums.ankiweb.net/c/anki/help/9",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Anki users asking about desktop settings and cross-client behaviours such as retention scheduling and import/export. The sampled audience uses English and has no evidenced single location.",
+    "topics": [
+      "FSRS review scheduling",
+      "deck and note identity",
+      "spreadsheet imports",
+      "sync"
+    ],
+    "history": "The public About metadata records the present forum instance's creation on 2020-06-10. The linked category description establishes its current scope."
+  },
+  "culture": {
+    "voice": "Describe reproducible behaviour by client, version, deck settings, and the action that preceded it. Explain whether review history is at risk.",
+    "native_terms": [
+      "FSRS",
+      "preset",
+      "review history",
+      "CSV",
+      "Front/Back",
+      "note type"
+    ],
+    "formats": [
+      "desktop support question",
+      "import workflow",
+      "reproducible bug report"
+    ],
+    "assets": [
+      "two-row CSV with fake values",
+      "exact error",
+      "client version",
+      "clean test profile"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "The Help category covers the desktop client and shared features across clients. General forum rules prohibit spam and off-category posting. They do not give permission to advertise a paid third-party study tool in Help.",
+    "url": "https://forums.ankiweb.net/guidelines",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://forums.ankiweb.net/c/anki/help/9",
+      "kind": "board",
+      "note": "Exact category, activity and topic guide."
+    },
+    {
+      "url": "https://forums.ankiweb.net/guidelines",
+      "kind": "rules",
+      "note": "Locally published forum rules. Apply category-specific limits too."
+    },
+    {
+      "url": "https://forums.ankiweb.net/about.json",
+      "kind": "about",
+      "note": "Public About metadata for the forum instance."
+    },
+    {
+      "url": "https://forums.ankiweb.net/latest.json?order=created&per_page=50",
+      "kind": "other",
+      "note": "Public forum-wide creation-sorted topic listing, filtered locally to this category for sampling. Observed 12 unpinned topics from this category in the sampled newest forum page(s), with a median of 1 topic likes."
+    },
+    {
+      "url": "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767",
+      "kind": "post",
+      "note": "Higher cumulative topic likes in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    },
+    {
+      "url": "https://forums.ankiweb.net/t/how-can-i-rename-flashcards-in-a-csv-without-losing-their-review-history/74783",
+      "kind": "post",
+      "note": "Lower or typical reactions in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://forums.ankiweb.net/t/fsrs-optimisation-fails-the-provided-fsrs-parameters-are-invalid/74767",
+      "title": "FSRS optimisation fails - \"The provided FSRS parameters are invalid\"",
+      "group": "high",
+      "format": "Desktop support question",
+      "published_at": "2026-11-27T07:00:39.517Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 14,
+        "replies": 12,
+        "views": 143
+      },
+      "notes": "The FSRS failure reports two computers and Anki versions, a specific action and exact message, then explains why two obvious recovery paths did not help.",
+      "evidence": {
+        "category_id": 9,
+        "body_features": [
+          "preformatted block",
+          "block quote",
+          "hyperlink"
+        ],
+        "source": "https://forums.ankiweb.net/t/74767.json",
+        "pinned": false,
+        "public": true
+      }
+    },
+    {
+      "url": "https://forums.ankiweb.net/t/how-can-i-rename-flashcards-in-a-csv-without-losing-their-review-history/74783",
+      "title": "How can I rename flashcards in a CSV without losing their review history?",
+      "group": "ordinary",
+      "format": "Desktop support question",
+      "published_at": "2026-11-28T01:24:20.582Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 0,
+        "replies": 0,
+        "views": 20
+      },
+      "notes": "The CSV case gives the original two columns and a sample rename, anchored in preserving review history. It is a narrower identity/import issue.",
+      "evidence": {
+        "category_id": 9,
+        "body_features": [],
+        "source": "https://forums.ankiweb.net/t/74783.json",
+        "pinned": false,
+        "public": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "14 vs 0 cumulative topic likes, 12 vs 0 replies, and 143 vs 20 views. Public Help category and same-day UTC/adjacent-day date give a useful comparison of concrete proof. A common scheduling issue may drive more attention than a particular import format. Runtime error and workflow question differ.",
+    "timing": "Published Fri 07:00 UTC and Sat 01:24 UTC. API timestamps are UTC. No mixed-audience timezone or enough matched captures to identify a best slot.",
+    "test": "For a study or flashcard product, compare a two-row migration demonstration with a narrative explanation. Score preservation of review states on a fresh test profile. Use private testing and seek explicit forum permission for any third-party promotion.",
+    "limitations": "Observed 12 unpinned topics from this category in the sampled newest forum page(s), with a median of 1 topic likes. Post pairs are exploratory and classification is relative to this slice. Topic likes can aggregate reactions across replies. Captures include different exposure, account histories and feed positions. They cannot establish conversion or a causal media/timing rule."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

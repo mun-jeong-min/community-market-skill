@@ -1,0 +1,113 @@
+{
+  "id": "jp-qiita-typescript",
+  "region": "jp",
+  "name": "Qiita #TypeScript",
+  "platform": "Qiita",
+  "url": "https://qiita.com/tags/typescript",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "TS로 애플리케이션과 UI를 설계하고 타입으로 변경 비용을 낮추려는 프런트엔드·풀스택 개발자.",
+    "topics": [
+      "상태 모델링",
+      "컴포넌트",
+      "런타임 검증",
+      "브라우저 도구"
+    ],
+    "history": "공개 기술 글에 붙는 태그이며 팔로우한 태그를 타임라인에서 구독할 수 있다. 태그 자체의 생성일과 소속 이용자 지역은 확인하지 못했다."
+  },
+  "culture": {
+    "voice": "어떤 버전·화면에서 판단이 어려웠는지 시작하고 구현 전후를 코드와 함께 설명한다.",
+    "native_terms": [
+      "型安全",
+      "状態管理",
+      "設計パターン",
+      "コンポーネント"
+    ],
+    "formats": [
+      "실무 패턴",
+      "실패한 UI 수정 회고",
+      "버전 이동 가이드"
+    ],
+    "assets": [
+      "타입 시그니처",
+      "컴포넌트 관계도",
+      "검증 환경 파일"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "url": "https://help.qiita.com/ja/articles/qiita-community-guideline",
+    "detail": "광고·판매를 주목적으로 한 기사는 제한한다. 자사·자작 기술을 설명하고 기록하는 행위는 가이드라인에서 허용한다. 실제 기술 제약, 재현 방법과 제작 관계를 명시하고 판매 유도보다 지식 전달을 앞세운다."
+  },
+  "sources": [
+    {
+      "url": "https://qiita.com/tags/typescript",
+      "kind": "board",
+      "note": "태그 구독 및 공개 기술 글 목록"
+    },
+    {
+      "url": "https://qiita.com/api/v2/items?page=1&per_page=35&query=tag%3ATypeScript+created%3A%3E%3D2026-11-19+created%3A%3C%3D2026-12-02",
+      "kind": "other",
+      "note": "공식 API의 날짜·태그 필터 단일 페이지. 공개 게시물 본문·좋아요·스톡·댓글 관측"
+    },
+    {
+      "url": "https://help.qiita.com/ja/articles/qiita-community-guideline",
+      "kind": "rules",
+      "note": "광고·판매와 기술 설명의 구분"
+    },
+    {
+      "url": "https://help.qiita.com/ja/articles/qiita-feed",
+      "kind": "about",
+      "note": "태그와 트렌드 노출 방식"
+    },
+    {
+      "url": "https://qiita.com/api/v2/docs",
+      "kind": "other",
+      "note": "인증·게시 API 공식 문서"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://qiita.com/takuya035035/items/ab7664767613926920a3",
+      "title": "React 19.3とTypeScriptで学び直す、コンポーネント設計パターン12選",
+      "group": "high",
+      "format": "기술 구현·경험 기사",
+      "published_at": "2026-12-02T10:26:15+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "likes": 2,
+        "stocks": 3,
+        "comments": 0
+      },
+      "notes": "개인 상태 관리 혼란에서 출발해 예전 React 메모와 최신 버전을 비교하고 확인 환경과 패턴을 명시한다."
+    },
+    {
+      "url": "https://qiita.com/Maku-Inc/items/6b1aaa95e29356fc8d18",
+      "title": "脱・スパゲッティコード！JS/TSで「変更に強い」アプリケーションを構築するデザインパターン実践術",
+      "group": "ordinary",
+      "format": "기술 구현·경험 기사",
+      "published_at": "2026-12-01T20:01:16+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "likes": 0,
+        "stocks": 0,
+        "comments": 0
+      },
+      "notes": "온라인 스토어 주문 처리 한 사례에 일반적인 Factory·Observer 등의 패턴을 적용해 선택 기준을 설명한다."
+    }
+  ],
+  "analysis": {
+    "performance": "같은 주간의 설계 패턴 글 두 편에서 구체 버전과 화면 선택 상황을 고정한 쪽이 근소하게 앞섰다. 반응 절대량이 작다. 같은 태그 API의 35개 공개 글에서 좋아요 중앙값은 0개다. 상위는 동일 표본의 상대적 관측값이다.",
+    "timing": "상위 2026-12-02T10:26:15+09:00, 보통 2026-12-01T20:01:16+09:00. 공개 시각 자체를 기록했다. 모집 기간과 노출 경로를 통제한 게시 시각별 자료는 없다.",
+    "test": "TS 라이브러리라면 기능 이름을 강조한 제목과 실제 에디터의 상태·타입 문제를 제목에 넣은 초안을 비교한다. 코드 샌드박스 재현 성공을 평가한다.",
+    "limitations": "API 단일 페이지와 선택한 유사 사례를 비교했다. 표본에 같은 작성자의 반복 게재, 뉴스·Advent Calendar 노출, 회사와 개인 팔로워 차이가 섞일 수 있다. 같은 경과 시간과 조회수로 보정하지 못했다.",
+    "draft_examples": {
+      "variable": "제목에서 실제 UI 문제를 선택",
+      "control": "TypeScriptで状態を型にする",
+      "variant": "編集中と保存済みを取り違えないよう、エディタの状態を型にする",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

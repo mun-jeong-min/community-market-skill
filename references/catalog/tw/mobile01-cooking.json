@@ -1,0 +1,131 @@
+{
+  "id": "tw-mobile01-cooking",
+  "region": "tw",
+  "name": "料理與食譜",
+  "platform": "Mobile01",
+  "url": "https://www.mobile01.com/topiclist.php?f=602",
+  "locale": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "대만 집밥 이용자와 취미 요리사가 현지 재료·시장 용어와 여러 조리법을 주고받는 보드.",
+    "topics": [
+      "食譜",
+      "台灣市場",
+      "自煮",
+      "家常菜"
+    ],
+    "history": "열람한 공개 보드 첫 페이지에서 2026-08-15 게시 글이 최근 회신으로 다시 나타난다. 해당 글은 게시판이 과거에도 활동했음을 보여 주며 개설일은 확인되지 않았다."
+  },
+  "culture": {
+    "voice": "무슨 식사를 왜 골랐는지 설명해 일상 공감을 만들고 날것의 재료와 완성 모습을 보인다. 지역 언어·식재료를 구체화한다.",
+    "native_terms": [
+      "家常",
+      "切阿麵",
+      "調味",
+      "好上手",
+      "便當"
+    ],
+    "formats": [
+      "조리과정 사진",
+      "지역 재료 설명",
+      "요리 과업 사례"
+    ],
+    "assets": [
+      "직접 촬영된 단계 사진",
+      "계량 단위",
+      "대만 장보기 대체 재료",
+      "음식 손질 시간"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "Mobile01 공개 회원 약관과 공식 ‘合作與廣告’ 창구를 확인했다. 허위·권리 침해 행위를 금지하고 정식 광고 문의를 받는다. 일반 회원의 제품 홍보·자동 게시 허용은 확인되지 않아 게시판 공지와 운영진 판단을 먼저 확인한다.",
+    "url": "https://www.mobile01.com/tos.php"
+  },
+  "sources": [
+    {
+      "url": "https://www.mobile01.com/topiclist.php?f=602",
+      "kind": "board",
+      "note": "공개 게시판 첫 페이지의 발행 시각·답글·고정/편집 추천 표지. 웹 관측 시 캐시 표기 2 days ago."
+    },
+    {
+      "url": "https://www.mobile01.com/tos.php",
+      "kind": "rules",
+      "note": "Mobile01 서비스 약관 및 사용자 의무."
+    },
+    {
+      "url": "https://www.mobile01.com/proposal.php",
+      "kind": "other",
+      "note": "공식 제휴·광고 연락 창구."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=602&t=7314821",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=602&t=7317836",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=602&t=7314821",
+      "title": "韓式雜菜",
+      "group": "high",
+      "format": "동아시아 가정식 요리 실물 기록",
+      "published_at": "2026-11-10",
+      "published_site_time": "2026-11-10 16:16",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 18
+      },
+      "notes": "한국식 잡채의 음식 레퍼런스를 커뮤니티 집밥 맥락에 가져온 짧은 구조다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=602&t=7317836",
+      "title": "摵仔麵（臺羅：tshi̍k-á-mī）切阿麵",
+      "group": "ordinary",
+      "format": "동아시아 가정식 요리 실물 기록",
+      "published_at": "2026-11-22",
+      "published_site_time": "2026-11-22 13:12",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 3
+      },
+      "notes": "대만식 면의 현지 이름·로마자 식별을 제시한다. 메뉴 친숙도와 댓글의 민족음식 관심이 통제되지 않는다."
+    }
+  ],
+  "analysis": {
+    "performance": "2건 답글 18 대 3건(게시일 간격 12일). 같은 달의 동아시아 면·잡채 요리 글에서 답글 차가 났다. 학교·집밥의 친숙한 메뉴와 지역명 정보의 효과는 대상 메뉴를 고정해 다시 확인해야 한다.",
+    "timing": "게시판의 발행 화면 시각은 2026-11-10 16:16 / 2026-11-22 13:12이다. 화면에 UTC 오프셋은 드러나지 않아 로컬 표시값만 보관했다. Asia/Taipei 기준으로 게시 효과를 판단하려면 유사 요일·주제의 발행 후 동일 시점 수치가 필요하다.",
+    "test": "레시피 도구면 ‘市場買得到的三樣，煮一鍋下班麵’ 제목으로 동일 조리법을 조리 사진 카드와 재료 대체 표로 비교한다. 준비재료 누락과 첫 완성 시간을 잰다.",
+    "limitations": "공개 첫 페이지 28개 일반 행에서 유사 주제의 예시를 골랐다. 목록은 마지막 회신의 영향을 받고 답글은 게시 후 누적이다. high/ordinary는 분류한 경우에도 이 선택 범위의 상대 사례다. 조회수·고유 작성자 수·전환과 같은 노출 분모 및 삭제 기록은 통제하지 못했다."
+  },
+  "sample_context": {
+    "metric_source": "공개 게시판 목록의 回應. 게시 시각과 관측 날짜는 별도 보관함.",
+    "comparison": "동일 게시판의 유사한 글 구조·주제 사례. 고정 및 편집 추천은 표본에서 제외.",
+    "board_render_freshness": "2 days ago",
+    "eligible_rows": 28,
+    "board_page_metric": {
+      "metric": "replies",
+      "rows": 28,
+      "median": 9.5,
+      "min": 0,
+      "max": 39,
+      "selection": "열람된 공개 첫 페이지의 발행 시각·답글이 모두 표시된 비고정 행에서 편집 추천 중복을 제외했다. 오래된 글도 최근 회신의 영향으로 포함되므로 모집단의 반응 분포로 해석하지 않는다."
+    },
+    "publication_month_metric": {
+      "months": [
+        "2026-11"
+      ],
+      "rows": 20,
+      "median": 5.5,
+      "min": 0,
+      "max": 39,
+      "selection": "같은 보드 첫 페이지 표본 중 비교 글의 발행 연월과 하나라도 같은 행의 대조용 누적 답글. 주제, 포맷, 관측후 경과일이 고정된 대조군은 아니다."
+    }
+  }
+}

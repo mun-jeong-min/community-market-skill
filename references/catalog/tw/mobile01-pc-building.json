@@ -1,0 +1,130 @@
+{
+  "id": "tw-mobile01-pc-building",
+  "region": "tw",
+  "name": "自組電腦分享",
+  "platform": "Mobile01",
+  "url": "https://www.mobile01.com/topiclist.php?f=174",
+  "locale": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "대만 PC 견적, 자체 조립, 용도별 부품 선택을 검토하는 독자. 게임·영상 편집과 AI 워크스테이션 비용이 모두 나타난다.",
+    "topics": [
+      "電腦菜單",
+      "原價屋預算",
+      "GPU/顯示卡",
+      "遊戲主機"
+    ],
+    "history": "열람한 공개 보드 첫 페이지에서 2026-03-12 게시 글이 최근 회신으로 다시 나타난다. 해당 글은 게시판이 과거에도 활동했음을 보여 주며 개설일은 확인되지 않았다."
+  },
+  "culture": {
+    "voice": "예산은 NT$, 목표는 게임·화질·편집 프로그램으로 구체화하고, 01의 版友에게 변경 이유를 묻는다.",
+    "native_terms": [
+      "菜單",
+      "原價屋",
+      "顯卡",
+      "配單",
+      "請益"
+    ],
+    "formats": [
+      "조립 견적 질문",
+      "부품 교체 피드백",
+      "실물 세팅 기록"
+    ],
+    "assets": [
+      "가격 확인일을 적은 견적표",
+      "게임 해상도·프레임 조건",
+      "산정 제외 항목"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "Mobile01 공개 회원 약관과 공식 ‘合作與廣告’ 창구를 확인했다. 허위·권리 침해 행위를 금지하고 정식 광고 문의를 받는다. 일반 회원의 제품 홍보·자동 게시 허용은 확인되지 않아 게시판 공지와 운영진 판단을 먼저 확인한다.",
+    "url": "https://www.mobile01.com/tos.php"
+  },
+  "sources": [
+    {
+      "url": "https://www.mobile01.com/topiclist.php?f=174",
+      "kind": "board",
+      "note": "공개 게시판 첫 페이지의 발행 시각·답글·고정/편집 추천 표지. 웹 관측 시 캐시 표기 today."
+    },
+    {
+      "url": "https://www.mobile01.com/tos.php",
+      "kind": "rules",
+      "note": "Mobile01 서비스 약관 및 사용자 의무."
+    },
+    {
+      "url": "https://www.mobile01.com/proposal.php",
+      "kind": "other",
+      "note": "공식 제휴·광고 연락 창구."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=174&t=7314809",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=174&t=7315973",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=174&t=7314809",
+      "title": "遊戲電腦請益",
+      "group": "high",
+      "format": "게임/예산의 조립 견적 문의",
+      "published_at": "2026-11-10",
+      "published_site_time": "2026-11-10 15:18",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 38
+      },
+      "notes": "게임 용도에서 구성 변경 기준을 묻고 독자가 실제 부품 추천으로 답할 여지가 있다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=174&t=7315973",
+      "title": "求原價屋菜單",
+      "group": "ordinary",
+      "format": "게임/예산의 조립 견적 문의",
+      "published_at": "2026-11-15",
+      "published_site_time": "2026-11-15 12:30",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 24
+      },
+      "notes": "대만 현지 견적 출처가 제목에 분명하다. 예산·게임·부품 조건은 글 안에서 읽어야 한다."
+    }
+  ],
+  "analysis": {
+    "performance": "2건 답글 38 대 24건(게시일 간격 5일). 게임 요구와 업그레이드의 선택지를 한정한 질문이 보통 견적 요청보다 답글을 더 받았다. 두 글 모두 일반 질문에서 높은 토론이 나올 수 있음을 보여 주며 판매 의도 효과를 측정하지 않는다.",
+    "timing": "게시판의 발행 화면 시각은 2026-11-10 15:18 / 2026-11-15 12:30이다. 화면에 UTC 오프셋은 드러나지 않아 로컬 표시값만 보관했다. Asia/Taipei 기준으로 게시 효과를 판단하려면 유사 요일·주제의 발행 후 동일 시점 수치가 필요하다.",
+    "test": "견적 도구라면 ‘4萬含螢幕，顯卡預算到底多少？’처럼 비용·게임·모니터를 고정하고 용도별 분기표의 완성률과 범용 구성 설명의 완성률을 비교한다.",
+    "limitations": "공개 첫 페이지 30개 일반 행에서 유사 주제의 예시를 골랐다. 목록은 마지막 회신의 영향을 받고 답글은 게시 후 누적이다. high/ordinary는 분류한 경우에도 이 선택 범위의 상대 사례다. 조회수·고유 작성자 수·전환과 같은 노출 분모 및 삭제 기록은 통제하지 못했다."
+  },
+  "sample_context": {
+    "metric_source": "공개 게시판 목록의 回應. 게시 시각과 관측 날짜는 별도 보관함.",
+    "comparison": "동일 게시판의 유사한 글 구조·주제 사례. 고정 및 편집 추천은 표본에서 제외.",
+    "board_render_freshness": "today",
+    "eligible_rows": 30,
+    "board_page_metric": {
+      "metric": "replies",
+      "rows": 30,
+      "median": 21,
+      "min": 1,
+      "max": 38,
+      "selection": "열람된 공개 첫 페이지의 발행 시각·답글이 모두 표시된 비고정 행에서 편집 추천 중복을 제외했다. 오래된 글도 최근 회신의 영향으로 포함되므로 모집단의 반응 분포로 해석하지 않는다."
+    },
+    "publication_month_metric": {
+      "months": [
+        "2026-11"
+      ],
+      "rows": 13,
+      "median": 23,
+      "min": 2,
+      "max": 38,
+      "selection": "같은 보드 첫 페이지 표본 중 비교 글의 발행 연월과 하나라도 같은 행의 대조용 누적 답글. 주제, 포맷, 관측후 경과일이 고정된 대조군은 아니다."
+    }
+  }
+}

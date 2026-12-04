@@ -1,0 +1,113 @@
+{
+  "id": "jp-qiita-python",
+  "region": "jp",
+  "name": "Qiita #Python",
+  "platform": "Qiita",
+  "url": "https://qiita.com/tags/python",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "파이썬을 자동화·데이터·교육·창작에 적용하며 실제 동작 예제와 실패 이유를 찾는 개발자.",
+    "topics": [
+      "자동화",
+      "데이터 변환",
+      "이미지 처리",
+      "교육"
+    ],
+    "history": "공개 기술 글에 붙는 태그이며 팔로우한 태그를 타임라인에서 구독할 수 있다. 태그 자체의 생성일과 소속 이용자 지역은 확인하지 못했다."
+  },
+  "culture": {
+    "voice": "용도와 기술을 한 문장으로 말하고 작동 단계를 작은 코드 단위로 쪼갠다.",
+    "native_terms": [
+      "画像処理",
+      "自動化",
+      "試してみた",
+      "検証環境"
+    ],
+    "formats": [
+      "실제 프로젝트 회고",
+      "처리 방식 비교",
+      "간단한 구현 실습"
+    ],
+    "assets": [
+      "입력·출력 예제",
+      "작동 GIF",
+      "패키지 버전과 코드"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "url": "https://help.qiita.com/ja/articles/qiita-community-guideline",
+    "detail": "광고·판매를 주목적으로 한 기사는 제한한다. 자사·자작 기술을 설명하고 기록하는 행위는 가이드라인에서 허용한다. 실제 기술 제약, 재현 방법과 제작 관계를 명시하고 판매 유도보다 지식 전달을 앞세운다."
+  },
+  "sources": [
+    {
+      "url": "https://qiita.com/tags/python",
+      "kind": "board",
+      "note": "태그 구독 및 공개 기술 글 목록"
+    },
+    {
+      "url": "https://qiita.com/api/v2/items?page=1&per_page=35&query=tag%3APython+created%3A%3E%3D2026-11-19+created%3A%3C%3D2026-12-02",
+      "kind": "other",
+      "note": "공식 API의 날짜·태그 필터 단일 페이지. 공개 게시물 본문·좋아요·스톡·댓글 관측"
+    },
+    {
+      "url": "https://help.qiita.com/ja/articles/qiita-community-guideline",
+      "kind": "rules",
+      "note": "광고·판매와 기술 설명의 구분"
+    },
+    {
+      "url": "https://help.qiita.com/ja/articles/qiita-feed",
+      "kind": "about",
+      "note": "태그와 트렌드 노출 방식"
+    },
+    {
+      "url": "https://qiita.com/api/v2/docs",
+      "kind": "other",
+      "note": "인증·게시 API 공식 문서"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://qiita.com/minmmmin/items/9be91891236901b668de",
+      "title": "学祭で作ったお絵描きレースゲームの画像周りの話",
+      "group": "high",
+      "format": "기술 구현·경험 기사",
+      "published_at": "2026-12-02T15:32:27+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "likes": 5,
+        "stocks": 0,
+        "comments": 0
+      },
+      "notes": "학제 게임을 만든 장면으로 시작해 사진에서 그림 영역을 떼는 OpenCV와 의미를 읽는 Gemini의 역할을 나눴다. 코드 블록을 여러 단계로 제공한다."
+    },
+    {
+      "url": "https://qiita.com/x02bat/items/9524bb1554ed50ae93df",
+      "title": "子ども向けPython欄をブラウザに作った：PyodideをWeb Workerで動かし「動きの記録」で6本脚ロボットを動かす",
+      "group": "ordinary",
+      "format": "기술 구현·경험 기사",
+      "published_at": "2026-12-02T19:54:30+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "likes": 0,
+        "stocks": 0,
+        "comments": 0
+      },
+      "notes": "6족 로봇의 브라우저 체험을 직접 제공하고 Pyodide에서 스크립트 실행과 동작 기록을 분리했다."
+    }
+  ],
+  "analysis": {
+    "performance": "같은 날 올라온 Python 응용 개발기에서 동아리 공동 작업과 두 Advent Calendar 유입이 있는 글에 반응이 많았다. 기회만 맞으면 소규모 프로젝트에 대해서도 재현 가능한 설명을 쓸 수 있다. 같은 태그 API의 35개 공개 글에서 좋아요 중앙값은 0개다. 상위는 동일 표본의 상대적 관측값이다.",
+    "timing": "상위 2026-12-02T15:32:27+09:00, 보통 2026-12-02T19:54:30+09:00. 공개 시각 자체를 기록했다. 모집 기간과 노출 경로를 통제한 게시 시각별 자료는 없다.",
+    "test": "교육용 앱이나 Python SDK라면 튜토리얼 도입부의 첫 실습을 일반 구문에서 아이가 직접 바꾸는 실물 동작으로 바꿔 본다. 제출된 실습 또는 1단계 완료가 기준이다.",
+    "limitations": "API 단일 페이지와 선택한 유사 사례를 비교했다. 표본에 같은 작성자의 반복 게재, 뉴스·Advent Calendar 노출, 회사와 개인 팔로워 차이가 섞일 수 있다. 같은 경과 시간과 조회수로 보정하지 못했다.",
+    "draft_examples": {
+      "variable": "독자가 실행하는 첫 단계",
+      "control": "ブラウザでPythonの基礎を試す",
+      "variant": "ブラウザのPythonで、ロボットの前足を片方だけ動かす",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

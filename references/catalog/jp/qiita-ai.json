@@ -1,0 +1,114 @@
+{
+  "id": "jp-qiita-ai",
+  "region": "jp",
+  "name": "Qiita #AI",
+  "platform": "Qiita",
+  "url": "https://qiita.com/tags/ai",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "AI 도구를 사내 작업·학습·제품 기능에 넣고 같은 반복 수정과 판단 비용을 줄이려는 기술 실무자.",
+    "topics": [
+      "업무 워크플로",
+      "도구 사용 실험",
+      "모델 선택",
+      "품질 검증"
+    ],
+    "history": "공개 기술 글에 붙는 태그이며 팔로우한 태그를 타임라인에서 구독할 수 있다. 태그 자체의 생성일과 소속 이용자 지역은 확인하지 못했다."
+  },
+  "culture": {
+    "voice": "일상의 반복 마찰을 대화 형식으로 보여주고 어떻게 검증했는지와 남은 선택을 붙인다.",
+    "native_terms": [
+      "ダメ出し",
+      "実測",
+      "コンテキスト",
+      "運用",
+      "再現"
+    ],
+    "formats": [
+      "업무 도입 후기",
+      "채택·폐기 회고",
+      "비용 비교"
+    ],
+    "assets": [
+      "작업 전후 재현 화면",
+      "기준 지표 정의",
+      "한계 사례"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "url": "https://help.qiita.com/ja/articles/qiita-community-guideline",
+    "detail": "광고·판매를 주목적으로 한 기사는 제한한다. 자사·자작 기술을 설명하고 기록하는 행위는 가이드라인에서 허용한다. 실제 기술 제약, 재현 방법과 제작 관계를 명시하고 판매 유도보다 지식 전달을 앞세운다."
+  },
+  "sources": [
+    {
+      "url": "https://qiita.com/tags/ai",
+      "kind": "board",
+      "note": "태그 구독 및 공개 기술 글 목록"
+    },
+    {
+      "url": "https://qiita.com/api/v2/items?page=1&per_page=35&query=tag%3AAI+created%3A%3E%3D2026-11-19+created%3A%3C%3D2026-12-02",
+      "kind": "other",
+      "note": "공식 API의 날짜·태그 필터 단일 페이지. 공개 게시물 본문·좋아요·스톡·댓글 관측"
+    },
+    {
+      "url": "https://help.qiita.com/ja/articles/qiita-community-guideline",
+      "kind": "rules",
+      "note": "광고·판매와 기술 설명의 구분"
+    },
+    {
+      "url": "https://help.qiita.com/ja/articles/qiita-feed",
+      "kind": "about",
+      "note": "태그와 트렌드 노출 방식"
+    },
+    {
+      "url": "https://qiita.com/api/v2/docs",
+      "kind": "other",
+      "note": "인증·게시 API 공식 문서"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://qiita.com/yuyanz/items/157311f02ee40910fc22",
+      "title": "Microsoft Copilotへのダメ出しを、次の仕事に活かす仕組みがとてもよかった",
+      "group": "high",
+      "format": "기술 구현·경험 기사",
+      "published_at": "2026-12-02T23:39:27+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "likes": 33,
+        "stocks": 31,
+        "comments": 0
+      },
+      "notes": "일정조율 문구에 요일을 넣으라는 수정이 다음 채팅에서 사라지는 장면으로 시작하고 이를 누적해 재사용하는 실험을 설명했다."
+    },
+    {
+      "url": "https://qiita.com/ryuji_kokawa_otori-eng/items/f0eee3a7a85ee573a9c3",
+      "title": "AIリライト機能を作って、捨てた話",
+      "group": "ordinary",
+      "format": "기술 구현·경험 기사",
+      "published_at": "2026-12-02T19:12:53+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "likes": 0,
+        "stocks": 0,
+        "comments": 0
+      },
+      "notes": "기업 리뷰에서 자동 리라이트 기능을 시제품까지 만들고 폐기한 이유를 밝히는 제작 회고다."
+    }
+  ],
+  "analysis": {
+    "performance": "같은 날 비교에서 누구나 반복 마찰을 떠올릴 수 있고 다음 업무에 옮길 수 있는 방법을 준 글의 좋아요가 높았다. Microsoft 생태계 유입과 스크린샷 수 차이가 있다. 같은 태그 API의 35개 공개 글에서 좋아요 중앙값은 0개다. 상위는 동일 표본의 상대적 관측값이다.",
+    "timing": "상위 2026-12-02T23:39:27+09:00, 보통 2026-12-02T19:12:53+09:00. 공개 시각 자체를 기록했다. 모집 기간과 노출 경로를 통제한 게시 시각별 자료는 없다.",
+    "test": "회의록 도구라면 평소 피드백이 다음 문서에서 사라지는 장면과 기능 목록형 도입을 비교해 실제 원칙 저장 성공과 잘못 저장한 비율을 확인한다.",
+    "limitations": "API 단일 페이지와 선택한 유사 사례를 비교했다. 표본에 같은 작성자의 반복 게재, 뉴스·Advent Calendar 노출, 회사와 개인 팔로워 차이가 섞일 수 있다. 같은 경과 시간과 조회수로 보정하지 못했다.",
+    "draft_examples": {
+      "variable": "실무 회고의 반복 상황",
+      "control": "AIへの指示を再利用する方法",
+      "variant": "毎回「曜日も入れて」と頼むので、その指摘を次の会話に残した",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

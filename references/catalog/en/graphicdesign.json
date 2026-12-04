@@ -1,0 +1,160 @@
+{
+  "id": "en-graphicdesign",
+  "region": "en",
+  "name": "Graphic Design",
+  "platform": "Stack Exchange",
+  "url": "https://graphicdesign.stackexchange.com",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Print, layout and digital designers asking about the craft or the visible output of a specific design tool. English-language readers are geographically mixed.",
+    "topics": [
+      "print production",
+      "layout exports",
+      "Adobe InDesign",
+      "vector paths"
+    ],
+    "history": "Listed by Stack Exchange with a launch date of 2014-04-02. Posts and replies remain indexed as a cumulative public Q&A archive."
+  },
+  "culture": {
+    "voice": "Name the artifact and the defect visible in it before describing the selected software commands.",
+    "native_terms": [
+      "InDesign spread",
+      "stroke",
+      "paths",
+      "PDF export",
+      "facing pages"
+    ],
+    "formats": [
+      "artifact troubleshooting",
+      "document setup",
+      "print production question"
+    ],
+    "assets": [
+      "small cropped before/after",
+      "export settings",
+      "anonymised sample file"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "Frame contributions around specific graphic-design problems. Use tool names descriptively and disclose ties before a product mention. The local promotion policy expects answers to solve the question independently, with disclosure of affiliation for a product or site mention. Use the board for research or to answer a genuinely relevant question. Do not submit an announcement, unsolicited campaign post, or a question created to insert a link. Check the current local Meta and network attribution rules before using assisted content.",
+    "url": "https://graphicdesign.stackexchange.com/help/promotion",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://graphicdesign.stackexchange.com/questions?tab=Newest",
+      "kind": "board",
+      "note": "Public Questions list and tagging structure."
+    },
+    {
+      "url": "https://graphicdesign.stackexchange.com/help/on-topic",
+      "kind": "rules",
+      "note": "Local definitions, examples, and exclusions for on-topic questions."
+    },
+    {
+      "url": "https://graphicdesign.stackexchange.com/help/promotion",
+      "kind": "rules",
+      "note": "Affiliation disclosure and spam/promotion policy."
+    },
+    {
+      "url": "https://stackexchange.com/sites",
+      "kind": "about",
+      "note": "Stack Exchange public site directory. Creation/launch date extracted from the public /sites API record."
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions?site=graphicdesign&sort=creation&order=desc&pagesize=100&fromdate=1790640000&todate=1795737600&filter=withbody",
+      "kind": "other",
+      "note": "Captured pool: 17 open questions dated 2026-09-29 to 2026-11-26 UTC, retrieved by creation date. Median net score was 0, with an empirical 75th percentile threshold of 1."
+    },
+    {
+      "url": "https://api.stackexchange.com/docs/dates",
+      "kind": "other",
+      "note": "Official API timestamp interpretation."
+    },
+    {
+      "url": "https://graphicdesign.stackexchange.com/questions/171312/how-to-combine-paths-in-indesign",
+      "kind": "post",
+      "note": "Higher net score in the recent pool, with source metrics and post structure."
+    },
+    {
+      "url": "https://graphicdesign.stackexchange.com/questions/171302/in-indesign-spreads-black-line-down-center-on-export-to-pdf-how-remove-the",
+      "kind": "post",
+      "note": "Ordinary or lower net score in the recent pool, selected to match date and topic where possible."
+    },
+    {
+      "url": "https://meta.stackexchange.com/questions/384922/is-there-a-list-of-chatgpt-or-other-ai-related-discussions-and-policies-for-our",
+      "kind": "rules",
+      "note": "Reference for verifying the current local AI content policy."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://graphicdesign.stackexchange.com/questions/171312/how-to-combine-paths-in-indesign",
+      "title": "How to combine paths in indesign",
+      "group": "high",
+      "format": "Q&A question",
+      "published_at": "2026-11-18T23:43:42+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 1,
+        "answers": 1,
+        "views": 60
+      },
+      "notes": "The combined-outline question includes a visual composition, defines the desired exterior stroke and explains where an individual outline would be wrong.",
+      "evidence": {
+        "tags": [
+          "adobe-indesign"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [
+          "inline image",
+          "hyperlink"
+        ],
+        "has_accepted_answer": false
+      }
+    },
+    {
+      "url": "https://graphicdesign.stackexchange.com/questions/171302/in-indesign-spreads-black-line-down-center-on-export-to-pdf-how-remove-the",
+      "title": "in indesign spreads.....black line down center on export to pdf...How remove the line - I want a pdf of the spread without the center line",
+      "group": "ordinary",
+      "format": "Q&A question",
+      "published_at": "2026-11-12T17:32:19+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 0,
+        "answers": 1,
+        "views": 48
+      },
+      "notes": "The PDF export question identifies the central seam and the facing-page condition that creates it. Its setup is specific to one document configuration.",
+      "evidence": {
+        "tags": [
+          "adobe-indesign",
+          "pdf",
+          "images"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [],
+        "has_accepted_answer": false
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "1 vs 0 net score, 1 vs 1 answers, and 60 vs 48 views. Same tool and a similar output-troubleshooting format, several days apart. One vote separates the examples and both drew one answer. Wider sampling is needed before inferring a preferred presentation style from the image.",
+    "timing": "The higher-score question was published Wed 23:43 UTC. The comparison was published Thu 17:32 UTC. No audience timezone or duration-matched timing series was available.",
+    "test": "For a design-export tool, show a redacted input crop and a correctly exported result, then compare with steps-only documentation. Test whether designers identify the same expected edge artifact.",
+    "limitations": "Captured pool: 17 open questions dated 2026-09-29 to 2026-11-26 UTC, retrieved by creation date. Median net score was 0, with an empirical 75th percentile threshold of 1. One pair is exploratory. Raw views and answers have accumulated uneven exposure. Search referrals, Hot Network Questions exposure, ranking, closure/deletion survivor effects and existing author reputation were not controlled."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

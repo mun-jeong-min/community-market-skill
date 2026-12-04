@@ -1,0 +1,117 @@
+{
+  "id": "jp-appvillage-lifestyle",
+  "region": "jp",
+  "name": "AppVillage ライフスタイル",
+  "platform": "AppVillage",
+  "url": "https://www.app-village.jp/apps/category/lifestyle",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "일기, 습관, 예산 및 여행 정산을 위한 개인 앱을 발견하고 저장해 두는 일본어 사용자.",
+    "topics": [
+      "일기",
+      "습관 기록",
+      "공동 정산",
+      "생활 관리"
+    ],
+    "history": "공식 카테고리 설명이 기록·습관·금전·건강 관리 도구를 하나의 독립 피드에 모은다. 초기 공개 시점은 확인하지 못했다."
+  },
+  "culture": {
+    "voice": "여행에서 남긴 작은 기억이나 모임을 끝내고 정산하기 같은 실제 장면을 먼저 적는다.",
+    "native_terms": [
+      "日々の記録",
+      "手帳",
+      "家計簿",
+      "習慣づくり",
+      "割り勘"
+    ],
+    "formats": [
+      "생활 앱 출시 카드",
+      "실제 입력 흐름 소개",
+      "팀·개인 사용 사례"
+    ],
+    "assets": [
+      "가입 없이 가능한 첫 작업 안내",
+      "가명 데이터 캡처",
+      "iOS와 웹 비교 화면"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "개인 제작 앱을 생활 카테고리로 등록할 수 있다. GitHub·Google 계정 로그인과 앱의 본인 소유 조건, 후기 화면에서 보이는 즐겨찾기·응원 구분을 확인한다.",
+    "url": "https://www.app-village.jp/"
+  },
+  "sources": [
+    {
+      "url": "https://www.app-village.jp/apps/category/lifestyle",
+      "kind": "board",
+      "note": "공식 목록"
+    },
+    {
+      "url": "https://www.app-village.jp/",
+      "kind": "rules",
+      "note": "공식 등록 조건"
+    },
+    {
+      "url": "https://www.app-village.jp/apps/new",
+      "kind": "other",
+      "note": "공식 앱 작성 진입점"
+    },
+    {
+      "url": "https://www.app-village.jp/",
+      "kind": "about",
+      "note": "계정과 카테고리 범위"
+    },
+    {
+      "url": "https://www.app-village.jp/apps/0ac20fe6-f1d5-43b9-ab72-9211c4195ab6-cluero-journal",
+      "kind": "post",
+      "note": "실제 사례의 설명과 공개 지표"
+    },
+    {
+      "url": "https://www.app-village.jp/apps/19b90db8-16dc-48f5-a1df-150e5dec49ce-",
+      "kind": "post",
+      "note": "실제 사례의 설명과 공개 지표"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.app-village.jp/apps/0ac20fe6-f1d5-43b9-ab72-9211c4195ab6-cluero-journal",
+      "title": "Cluero Journal｜手書きと写真で綴るデジタル手帳",
+      "group": "high",
+      "format": "자가 작품 공개 카드",
+      "published_at": "2026-12-04T02:02:09.446306+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "favorites": 1,
+        "cheers": 0
+      },
+      "notes": "여행 사진, 다시 듣고 싶은 목소리를 모아 iPhone·iPad에서 한 권에 붙이는 실제 사용 장면으로 출발한다."
+    },
+    {
+      "url": "https://www.app-village.jp/apps/19b90db8-16dc-48f5-a1df-150e5dec49ce-",
+      "title": "割り勘 タテカリ｜旅行・同棲・飲み会の立て替え精算",
+      "group": "ordinary",
+      "format": "자가 작품 공개 카드",
+      "published_at": "2026-12-03T16:23:11.215099+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "favorites": 0,
+        "cheers": 0
+      },
+      "notes": "모임 주최자가 LINE으로 공유하면 참가자가 설치나 회원 가입 없이 웹으로 비용을 확인한다고 작업을 구체화했다."
+    }
+  ],
+  "analysis": {
+    "performance": "게시 시점이 가까운 두 글 중 기록의 감각을 앞세운 카드가 즐겨찾기 하나를 받았다. 두 제품은 정산과 회고로 목적이 다르고 일차 결과의 차이는 근소하다.",
+    "timing": "표본 게시 시각 또는 날짜는 2026-12-04T02:02:09.446306+00:00 및 2026-12-03T16:23:11.215099+00:00. 한국과 같은 UTC+9 현지 시간을 실험 기록에 사용할 수 있으나 요일 또는 시각 우열은 확인하지 못했다.",
+    "test": "생활 계획 앱이라면 협업 초대 장면을 감상형 사진 첫 화면과 첫 작업을 보여주는 안내로 비교한다. 링크 방문자가 첫 기록을 남기기까지의 시간, 공동 사용자의 초대 완료율을 확인한다.",
+    "limitations": "하나의 현재 스냅샷이며 즐겨찾기 숫자가 매우 작다. 원문 UTC 시각을 저장했으며 사용자 지역의 조회시각은 보이지 않는다.",
+    "draft_examples": {
+      "variable": "첫 문장의 결과 제시",
+      "control": "みんなで予定と旅の記録を残せる手帳です",
+      "variant": "旅行の写真と次の集合時間を、一つの手帳に残せます",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "id": "en-ukpersonalfinance",
+  "region": "en",
+  "name": "Reddit · r/UKPersonalFinance",
+  "platform": "Reddit",
+  "url": "https://www.reddit.com/r/UKPersonalFinance/",
+  "locale": "en-GB",
+  "timezone": "Europe/London",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "UK-focused readers discussing personal accounts, savings, budgeting and pensions using an active volunteer wiki and moderated discussion.",
+    "topics": [
+      "cash savings and emergency funds",
+      "ISAs and pensions",
+      "household budgeting",
+      "credit and debt",
+      "UK tax rules and benefits"
+    ],
+    "history": "Reddit’s About information dates the subreddit to 2013-03-08. The community also publishes a wiki and a standard decision flowchart."
+  },
+  "culture": {
+    "voice": "Name one real UK finance decision and show which wiki or flowchart guidance you checked. The glossary and local account mechanics matter. Respond with reasons and reliable sources.",
+    "native_terms": [
+      "UKPF",
+      "!thanks",
+      "cash ISA",
+      "S&S ISA",
+      "HMRC",
+      "flowchart",
+      "FOS",
+      "AER"
+    ],
+    "formats": [
+      "specific personal-finance question",
+      "firsthand consumer experience",
+      "moderated practical discussion"
+    ],
+    "assets": [
+      "de-identified hypothetical examples for private work",
+      "dated official sources",
+      "account type and eligibility labels",
+      "flowchart links"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "agent_draft": "prohibited",
+    "automation": "prohibited",
+    "url": "https://www.reddit.com/r/UKPersonalFinance/comments/1t9xntc/selfpromotion_on_ukpf_posting_your_website_tool/",
+    "detail": "No ads, self-promotion, product feedback fishing, referrals, unsolicited DMs, market-research surveys, bots or AI-generated posts/comments. Certain non-commercial surveys/AMAs require prior moderator approval. Research publicly visible aggregate language only. Reddit requires explicit approval for Data API access and written approval for commercial data use."
+  },
+  "sources": [
+    {
+      "url": "https://www.reddit.com/r/UKPersonalFinance/",
+      "kind": "board",
+      "note": "Public community surface and format."
+    },
+    {
+      "url": "https://www.reddit.com/r/UKPersonalFinance/comments/1t9xntc/selfpromotion_on_ukpf_posting_your_website_tool/",
+      "kind": "rules",
+      "note": "Official policy."
+    },
+    {
+      "url": "https://www.reddit.com/r/UKPersonalFinance/",
+      "kind": "rules",
+      "note": "Sidebar rules 12 and 13 cover promotion, bots and generated posts."
+    },
+    {
+      "url": "https://ukpersonal.finance/community/",
+      "kind": "about",
+      "note": "Community-maintained wiki, home and discussion venues."
+    },
+    {
+      "url": "https://ukpersonal.finance/help-us-help-you/",
+      "kind": "rules",
+      "note": "Details expected in specific UK questions."
+    },
+    {
+      "url": "https://support.reddithelp.com/hc/en-us/articles/42728983564564-Responsible-Builder-Policy",
+      "kind": "rules",
+      "note": "Reddit API access, automation and commercial use restrictions."
+    },
+    {
+      "url": "https://www.reddit.com/r/UKPersonalFinance/comments/1w3mgrt/should_i_put_my_emergency_fund_in_a_cash_isa_or/",
+      "kind": "post",
+      "note": "Higher-engagement reference."
+    },
+    {
+      "url": "https://www.reddit.com/r/UKPersonalFinance/comments/1w132so/isas_vs_stocks_bonds_best_way_to_grow_my_savings/",
+      "kind": "post",
+      "note": "Lower or ordinary comparison with matched format."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.reddit.com/r/UKPersonalFinance/comments/1w3mgrt/should_i_put_my_emergency_fund_in_a_cash_isa_or/",
+      "title": "Should I put my emergency fund in a cash ISA or high interest savings account?",
+      "group": "high",
+      "format": "Personal-finance question",
+      "published_at": "2026-08-31",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "displayed_score": 17
+      },
+      "notes": "A narrow cash-access decision with exactly two options, clear purpose for the money and enough contribution context to distinguish emergency savings from investments. Replies debate different assumptions about flexibility and tax treatment.",
+      "evidence": {
+        "capture": "Public search rendering labelled crawled 3 months before the 2026-12-04 observation."
+      }
+    },
+    {
+      "url": "https://www.reddit.com/r/UKPersonalFinance/comments/1w132so/isas_vs_stocks_bonds_best_way_to_grow_my_savings/",
+      "title": "ISA's vs Stocks / Bonds - Best way to grow my savings?",
+      "group": "ordinary",
+      "format": "Personal-finance question",
+      "published_at": "2026-08-28",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "displayed_score": 2
+      },
+      "notes": "The question starts with a maturing ISA, then combines investment risk, goal-setting and credit-card rewards. Readers first have to separate the concepts before answering the various questions.",
+      "evidence": {
+        "capture": "Public search rendering labelled crawled 3 months before the 2026-12-04 observation."
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "17 vs 2 displayed Reddit score in cached public renderings with the same coarse crawl-age label. The focused question frames an actionable savings trade-off. The wider post combines savings and reward cards. Both are from the same subreddit and separated by three days.",
+    "timing": "Only calendar dates were confirmed from the cached snapshots. The publication-day comparison spans Friday to Monday. A precise publication hour or best time is unsupported. Europe/London is a UK market planning reference.",
+    "test": "For a budget app, test a synthetic one-use-case walkthrough against a multi-topic tour using consenting users outside this subreddit. Hold the dummy account figures constant and measure whether reviewers can tell which step preserves access to a planned amount. Do not recruit or pitch inside this board.",
+    "limitations": "The cached snapshots have an approximate crawl age and vote fuzzing. No consistent public count of impressions or replies was captured. Compare scores descriptively, do not infer sensitive individual attributes or reuse any participant’s financial details."
+  },
+  "geography": {
+    "market": "United Kingdom · English",
+    "uses_audience_zone": true
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory cached observation",
+    "timing": "insufficient"
+  }
+}

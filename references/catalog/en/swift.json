@@ -1,0 +1,155 @@
+{
+  "id": "en-swift",
+  "region": "en",
+  "name": "Swift Forums · Community Showcase",
+  "platform": "Discourse",
+  "url": "https://forums.swift.org/c/community-showcase/66",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Swift developers following public community releases, runnable demos and packages for Apple, server and embedded workflows. The sampled audience uses English and has no evidenced single location.",
+    "topics": [
+      "language packages",
+      "embedded Swift",
+      "servers and WebAssembly",
+      "application developer tools"
+    ],
+    "history": "The public About metadata records the present forum instance's creation on 2018-01-18. The linked category description establishes its current scope."
+  },
+  "culture": {
+    "voice": "Explain the Swift-specific capability immediately. Lead readers to a repository or demo, naming platform dependencies and relevant limitations.",
+    "native_terms": [
+      "SwiftPM",
+      "distributed actor",
+      "Embedded Swift",
+      "Wasm",
+      "Foundation",
+      "Codable"
+    ],
+    "formats": [
+      "project showcase",
+      "package announcement",
+      "interactive demo",
+      "release note"
+    ],
+    "assets": [
+      "small no-login example",
+      "Package.swift or repository",
+      "installation constraints",
+      "API snippet"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "Community Showcase explicitly welcomes announcements of Swift-related content, projects and products. Read its specific scope and general forum rules. Disclose your role and confirm any commercial or posting integration terms before using one.",
+    "url": "https://forums.swift.org/guidelines",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://forums.swift.org/c/community-showcase/66",
+      "kind": "board",
+      "note": "Exact category, activity and topic guide."
+    },
+    {
+      "url": "https://forums.swift.org/guidelines",
+      "kind": "rules",
+      "note": "Locally published forum rules. Apply category-specific limits too."
+    },
+    {
+      "url": "https://forums.swift.org/about.json",
+      "kind": "about",
+      "note": "Public About metadata for the forum instance."
+    },
+    {
+      "url": "https://forums.swift.org/latest.json?order=created&per_page=50",
+      "kind": "other",
+      "note": "Public forum-wide creation-sorted topic listing, filtered locally to this category for sampling. Observed 31 unpinned topics from this category in the sampled newest forum page(s), with a median of 1 topic likes."
+    },
+    {
+      "url": "https://forums.swift.org/latest.json?order=created&per_page=50&page=1",
+      "kind": "other",
+      "note": "Second recent listing page used to identify comparable earlier topics."
+    },
+    {
+      "url": "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044",
+      "kind": "post",
+      "note": "Higher cumulative topic likes in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    },
+    {
+      "url": "https://forums.swift.org/t/swift-civil-time-plaindate-plaintime-and-plaindatetime-for-swift-no-time-zone-no-foundation/90990",
+      "kind": "post",
+      "note": "Lower or typical reactions in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044",
+      "title": "CovalentRPC (was ActorRPC): distributed actors over HTTP, now playing in a browser near you",
+      "group": "high",
+      "format": "Package showcase",
+      "published_at": "2026-11-24T10:01:34.425Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 42,
+        "replies": 6,
+        "views": 873
+      },
+      "notes": "CovalentRPC couples distributed actors in the browser with a small playful treasure demo and source links. It turns an unusual target into an experience readers can try.",
+      "evidence": {
+        "category_id": 66,
+        "body_features": [
+          "inline image",
+          "preformatted block",
+          "block quote",
+          "hyperlink"
+        ],
+        "source": "https://forums.swift.org/t/91044.json",
+        "pinned": false,
+        "public": true
+      }
+    },
+    {
+      "url": "https://forums.swift.org/t/swift-civil-time-plaindate-plaintime-and-plaindatetime-for-swift-no-time-zone-no-foundation/90990",
+      "title": "Swift-civil-time: PlainDate, PlainTime and PlainDateTime for Swift — no time zone, no Foundation",
+      "group": "ordinary",
+      "format": "Package showcase",
+      "published_at": "2026-11-22T16:02:09.783Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 5,
+        "replies": 4,
+        "views": 259
+      },
+      "notes": "Swift-civil-time offers a narrow model of calendar and wall-clock types. The first post makes scope legible through named types, dependency exclusions and repository link.",
+      "evidence": {
+        "category_id": 66,
+        "body_features": [
+          "inline image",
+          "preformatted block",
+          "hyperlink"
+        ],
+        "source": "https://forums.swift.org/t/90990.json",
+        "pinned": false,
+        "public": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "42 vs 5 cumulative topic likes, 6 vs 4 replies, and 873 vs 259 views. Both are Community Showcase project posts within two days. Browser demo versus API example and breadth of domain are plausible drivers. Existing project recognition or visibility were not controlled.",
+    "timing": "Published Tue 10:01 UTC and Sun 16:02 UTC. API timestamps are UTC. No mixed-audience timezone or enough matched captures to identify a best slot.",
+    "test": "For a Swift package, test a runnable one-task browser/sample app against equivalent API snippets. Ask Swift developers to complete the same success criterion, then measure time to first working result.",
+    "limitations": "Observed 31 unpinned topics from this category in the sampled newest forum page(s), with a median of 1 topic likes. Post pairs are exploratory and classification is relative to this slice. Topic likes can aggregate reactions across replies. Captures include different exposure, account histories and feed positions. They cannot establish conversion or a causal media/timing rule."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

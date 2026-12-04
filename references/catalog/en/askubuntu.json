@@ -1,0 +1,164 @@
+{
+  "id": "en-askubuntu",
+  "region": "en",
+  "name": "Ask Ubuntu",
+  "platform": "Stack Exchange",
+  "url": "https://askubuntu.com",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Ubuntu and supported flavour users diagnosing install, update, graphics, kernel and device problems. English-language readers are geographically mixed.",
+    "topics": [
+      "Ubuntu flavours",
+      "kernel and drivers",
+      "desktop setup",
+      "logs after updates"
+    ],
+    "history": "Listed by Stack Exchange with a launch date of 2010-10-10. Posts and replies remain indexed as a cumulative public Q&A archive."
+  },
+  "culture": {
+    "voice": "Start with distribution release and hardware, then give the exact regression window and what changed. Quote relevant log lines rather than an unfiltered dump.",
+    "native_terms": [
+      "Kubuntu",
+      "LTS",
+      "kernel",
+      "recovery mode",
+      "drivers"
+    ],
+    "formats": [
+      "symptom and environment report",
+      "regression check",
+      "diagnostic Q&A"
+    ],
+    "assets": [
+      "kernel version",
+      "anonymised log excerpts",
+      "minimal hardware inventory",
+      "steps already tried"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "Ubuntu and supported derivatives fit here. Include applicable releases and scope. Product promotion needs the relevance and disclosure required by the Help Center. The local promotion policy expects answers to solve the question independently, with disclosure of affiliation for a product or site mention. Use the board for research or to answer a genuinely relevant question. Do not submit an announcement, unsolicited campaign post, or a question created to insert a link. Ask Ubuntu prohibits posting AI-generated content. Use this profile for research, with eligible participation written by a human.",
+    "url": "https://askubuntu.com/help/promotion",
+    "agent_draft": "prohibited",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://askubuntu.com/questions?tab=Newest",
+      "kind": "board",
+      "note": "Public Questions list and tagging structure."
+    },
+    {
+      "url": "https://askubuntu.com/help/on-topic",
+      "kind": "rules",
+      "note": "Local definitions, examples, and exclusions for on-topic questions."
+    },
+    {
+      "url": "https://askubuntu.com/help/promotion",
+      "kind": "rules",
+      "note": "Affiliation disclosure and spam/promotion policy."
+    },
+    {
+      "url": "https://stackexchange.com/sites",
+      "kind": "about",
+      "note": "Stack Exchange public site directory. Creation/launch date extracted from the public /sites API record."
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions?site=askubuntu&sort=creation&order=desc&pagesize=100&fromdate=1790640000&todate=1795737600&filter=withbody",
+      "kind": "other",
+      "note": "Captured pool: 79 open questions dated 2026-11-11 to 2026-11-26 UTC, retrieved by creation date. Median net score was 0, with an empirical 75th percentile threshold of 1."
+    },
+    {
+      "url": "https://api.stackexchange.com/docs/dates",
+      "kind": "other",
+      "note": "Official API timestamp interpretation."
+    },
+    {
+      "url": "https://askubuntu.com/questions/1570867/intermittent-complete-system-freezes-on-kubuntu-26-10-amd-ryzen-7-7800x3d-rx",
+      "kind": "post",
+      "note": "Higher net score in the recent pool, with source metrics and post structure."
+    },
+    {
+      "url": "https://askubuntu.com/questions/1570884/ubuntu-24-04-monitor-tv-from-samsung-works-fine-with-kernel-6-x-x-x",
+      "kind": "post",
+      "note": "Ordinary or lower net score in the recent pool, selected to match date and topic where possible."
+    },
+    {
+      "url": "https://meta.askubuntu.com/questions/20209/ai-generated-content-is-not-permitted-on-ask-ubuntu",
+      "kind": "rules",
+      "note": "Site-specific AI content restriction."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://askubuntu.com/questions/1570867/intermittent-complete-system-freezes-on-kubuntu-26-10-amd-ryzen-7-7800x3d-rx",
+      "title": "Intermittent Complete System Freezes on Kubuntu 26.10 (AMD Ryzen 7 7800X3D / RX 6700 XT)",
+      "group": "high",
+      "format": "Q&A question",
+      "published_at": "2026-11-11T16:36:45+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 2,
+        "answers": 1,
+        "views": 154
+      },
+      "notes": "The freeze report names hardware and Ubuntu flavour, labels the issue intermittent, and describes investigation already done.",
+      "evidence": {
+        "tags": [
+          "drivers",
+          "usb",
+          "kernel"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [],
+        "has_accepted_answer": false
+      }
+    },
+    {
+      "url": "https://askubuntu.com/questions/1570884/ubuntu-24-04-monitor-tv-from-samsung-works-fine-with-kernel-6-x-x-x",
+      "title": "Ubuntu 24.04 Monitor TV from Samsung works fine with kernel 6.x.x.x",
+      "group": "ordinary",
+      "format": "Q&A question",
+      "published_at": "2026-11-12T12:24:16+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 0,
+        "answers": 0,
+        "views": 98
+      },
+      "notes": "The Samsung external monitor question compares kernel releases and recovery mode. It gives the regression clue but the more specialised setup narrows comparability.",
+      "evidence": {
+        "tags": [
+          "drivers",
+          "kernel",
+          "graphics",
+          "radeon",
+          "external-monitor"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [
+          "preformatted block"
+        ],
+        "has_accepted_answer": false
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "2 vs 0 net score, 1 vs 0 answers, and 154 vs 98 views. Both questions concern the kernel and drivers with adjacent publication dates. Even at 2 vs 0 score the answered freeze report is a high observation within this slice, with a very small absolute difference.",
+    "timing": "The higher-score question was published Wed 16:36 UTC. The comparison was published Thu 12:24 UTC. No audience timezone or duration-matched timing series was available.",
+    "test": "For a Linux diagnostics product, test hardware-first against symptom-first ordering with Linux users. Compare whether they can pick a useful next diagnostic step. Never create a synthetic support question as a campaign tactic.",
+    "limitations": "Captured pool: 79 open questions dated 2026-11-11 to 2026-11-26 UTC, retrieved by creation date. Median net score was 0, with an empirical 75th percentile threshold of 1. One pair is exploratory. Raw views and answers have accumulated uneven exposure. Search referrals, Hot Network Questions exposure, ranking, closure/deletion survivor effects and existing author reputation were not controlled."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

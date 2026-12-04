@@ -1,0 +1,117 @@
+{
+  "id": "kr-quasar-qf-nb",
+  "region": "kr",
+  "name": "퀘이사존 노트북",
+  "platform": "퀘이사존",
+  "url": "https://quasarzone.com/bbs/qf_nb",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "observed_at": "2026-12-04T12:17:37.395514+09:00",
+  "audience": {
+    "description": "노트북 내장 그래픽, 램 구성과 외부 화면의 호환성을 검토하는 이용자",
+    "topics": [
+      "노트북",
+      "AMD",
+      "인텔",
+      "내장 그래픽",
+      "외장 모니터"
+    ],
+    "history": "하드웨어 질문 메뉴에 노트북 항목이 있다. 보드 최초 개설은 확인하지 못했다."
+  },
+  "culture": {
+    "voice": "CPU·GPU·메모리·화면 연결 같은 조건 뒤 게임에서 어떤 문제가 생겼는지 구체적으로 묻는다.",
+    "native_terms": [
+      "듀얼램",
+      "DP",
+      "프레임드랍",
+      "내장그래픽"
+    ],
+    "formats": [
+      "성능 문의",
+      "출력 문제",
+      "구매 상담"
+    ],
+    "assets": [
+      "포트 사양표",
+      "같은 옵션의 FPS",
+      "드라이버 버전"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "공통 규정은 사적 홍보, 수익 활동, 도배와 중복 게시를 제재한다. 하드웨어 질문은 해당 질문/토론 게시판, 체험단은 공식 리뷰/체험기 절차를 따른다.",
+    "url": "https://quasarzone.com/bbs/qf_cmr/views/1660239",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://quasarzone.com/bbs/qf_nb",
+      "kind": "board",
+      "note": "첫 페이지 비고정 공개 표본 30건. 분류와 반응 수치 확인."
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_cmr/views/1660239",
+      "kind": "rules",
+      "note": "공식 이용·운영규칙. 캠페인 전 최신 공지와 자격을 다시 확인."
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_nb/views/177712",
+      "kind": "post",
+      "note": "싱글·듀얼 구성에 따라 어떤 내장 그래픽으로 인식되고 필요한 게임이 돌아갈지 구체적으로 묻는다."
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_nb/views/177695",
+      "kind": "post",
+      "note": "전체화면에만 생기는 프레임 문제와 USB-C DP 연결 조건을 적었다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://quasarzone.com/bbs/qf_nb/views/177712",
+      "title": "노트북 내장 그래픽 관련 질문드립니다.",
+      "group": "high",
+      "format": "질문",
+      "published_at": "2026-11-30T14:46:50+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 12,
+        "조회": 145,
+        "추천": 2
+      },
+      "notes": "싱글·듀얼 구성에 따라 어떤 내장 그래픽으로 인식되고 필요한 게임이 돌아갈지 구체적으로 묻는다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "원문 구조화 시각과 목록 시각 대조"
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_nb/views/177695",
+      "title": "오멘 16 외장모니터프레임드립질문",
+      "group": "ordinary",
+      "format": "질문",
+      "published_at": "2026-11-29T21:19:02+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 3,
+        "조회": 119,
+        "추천": 0
+      },
+      "notes": "전체화면에만 생기는 프레임 문제와 USB-C DP 연결 조건을 적었다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "원문 구조화 시각과 목록 시각 대조"
+    }
+  ],
+  "analysis": {
+    "performance": "현재 첫 페이지의 같은 질문 분류에 대한 댓글 비교다. 상위 12건, 보통 3건으로, 시기가 가까운 다른 후보 8건의 중앙 댓글 값은 3건이었다. 싱글·듀얼 구성에 따라 어떤 내장 그래픽으로 인식되고 필요한 게임이 돌아갈지 구체적으로 묻는다. 전체화면에만 생기는 프레임 문제와 USB-C DP 연결 조건을 적었다.",
+    "timing": "상위 2026-11-30 14:46, 보통 2026-11-29 21:19. 한국 게시판 표시 기준이며 시간대가 생략된 값은 KST로 해석했다. 한 차례 관측이므로 요일별·시간대별 우위는 미확인이다.",
+    "test": "노트북 관리 제품이면 내장·외장 경로 및 메모리만 바꿔 똑같은 앱을 실행한다. 눈에 띄는 FPS 변화와 실제 작업 흐름 중 한 도입만 바꾼다.",
+    "limitations": "누적 목록 수치는 게시 후 경과 시간이나 노출을 통제하지 않았다. 같은 분류 안에도 글의 실제 목적이 다르다. 구매, 전환, 홍보 허용 및 인과를 이 표본으로 확인할 수 없다."
+  }
+}

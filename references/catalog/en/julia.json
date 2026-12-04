@@ -1,0 +1,147 @@
+{
+  "id": "en-julia",
+  "region": "en",
+  "name": "Julia Programming Language · Package Announcements",
+  "platform": "Discourse",
+  "url": "https://discourse.julialang.org/c/package-announcements/60",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Julia users and maintainers discovering packages, reading release notes and deciding whether a package fits their environment. The sampled audience uses English and has no evidenced single location.",
+    "topics": [
+      "package releases",
+      "scientific computing",
+      "Julia ecosystem tools",
+      "REPL developer workflows"
+    ],
+    "history": "The public About metadata records the present forum instance's creation on 2016-10-19. The linked category description establishes its current scope."
+  },
+  "culture": {
+    "voice": "Name one existing task the package changes. Show a short install or invocation path and call out platforms, Julia versions and caveats.",
+    "native_terms": [
+      "[ANN]",
+      "REPL",
+      "help mode",
+      "ccall",
+      "JLL",
+      "Yggdrasil"
+    ],
+    "formats": [
+      "package or version announcement",
+      "short usage demo",
+      "feature rationale"
+    ],
+    "assets": [
+      "REPL transcript",
+      "minimal project",
+      "plot or screenshot",
+      "repository with install instructions"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "The category invites new Julia packages and versions. Use the appropriate category, concrete package information and relevant tags. The forum guidelines prohibit spam and offer no general permission for unrelated commercial campaigns or automated posts.",
+    "url": "https://discourse.julialang.org/guidelines",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://discourse.julialang.org/c/package-announcements/60",
+      "kind": "board",
+      "note": "Exact category, activity and topic guide."
+    },
+    {
+      "url": "https://discourse.julialang.org/guidelines",
+      "kind": "rules",
+      "note": "Locally published forum rules. Apply category-specific limits too."
+    },
+    {
+      "url": "https://discourse.julialang.org/about.json",
+      "kind": "about",
+      "note": "Public About metadata for the forum instance."
+    },
+    {
+      "url": "https://discourse.julialang.org/latest.json?order=created&per_page=50",
+      "kind": "other",
+      "note": "Public forum-wide creation-sorted topic listing, filtered locally to this category for sampling. Observed 16 unpinned topics from this category in the sampled newest forum page(s), with a median of 10.5 topic likes."
+    },
+    {
+      "url": "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139",
+      "kind": "post",
+      "note": "Higher cumulative topic likes in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    },
+    {
+      "url": "https://discourse.julialang.org/t/ann-kiwikorean-jl-korean-morphological-analysis-for-julia/143158",
+      "kind": "post",
+      "note": "Lower or typical reactions in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139",
+      "title": "[ANN] DocBrowser - Extend help mode into a julia and package documentation browser",
+      "group": "high",
+      "format": "Package announcement",
+      "published_at": "2026-11-23T22:31:44.901Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 69,
+        "replies": 8,
+        "views": 784
+      },
+      "notes": "DocBrowser opens from a recognisable documentation-navigation problem and immediately shows an executable REPL interaction and a large visual of the result.",
+      "evidence": {
+        "category_id": 60,
+        "body_features": [
+          "inline image",
+          "preformatted block",
+          "hyperlink"
+        ],
+        "source": "https://discourse.julialang.org/t/143139.json",
+        "pinned": false,
+        "public": true
+      }
+    },
+    {
+      "url": "https://discourse.julialang.org/t/ann-kiwikorean-jl-korean-morphological-analysis-for-julia/143158",
+      "title": "[ANN] KiwiKorean.jl - Korean morphological analysis for Julia",
+      "group": "ordinary",
+      "format": "Package announcement",
+      "published_at": "2026-11-24T14:56:36.481Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 5,
+        "replies": 0,
+        "views": 128
+      },
+      "notes": "KiwiKorean.jl specifies the previous bridge via Python and the native C API boundary. It provides deployment baselines and technical justification for a focused language task.",
+      "evidence": {
+        "category_id": 60,
+        "body_features": [
+          "preformatted block",
+          "hyperlink"
+        ],
+        "source": "https://discourse.julialang.org/t/143158.json",
+        "pinned": false,
+        "public": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "69 vs 5 cumulative topic likes, 8 vs 0 replies, and 784 vs 128 views. Neighbouring package announcements and the same release tag make this a strong descriptive contrast. General documentation use is larger than Korean morphological analysis, and the screenshot cannot be isolated as a cause.",
+    "timing": "Published Mon 22:31 UTC and Tue 14:56 UTC. API timestamps are UTC. No mixed-audience timezone or enough matched captures to identify a best slot.",
+    "test": "For a Julia tool, contrast a ten-line install-and-run proof with an implementation-first announcement in a private check. Ask domain users to run the example and explain what supported platforms matter before launching once.",
+    "limitations": "Observed 16 unpinned topics from this category in the sampled newest forum page(s), with a median of 10.5 topic likes. Post pairs are exploratory and classification is relative to this slice. Topic likes can aggregate reactions across replies. Captures include different exposure, account histories and feed positions. They cannot establish conversion or a causal media/timing rule."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

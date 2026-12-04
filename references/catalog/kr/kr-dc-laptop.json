@@ -1,0 +1,117 @@
+{
+  "id": "kr-dc-laptop",
+  "region": "kr",
+  "name": "디시인사이드 노트북 마이너 갤러리",
+  "platform": "디시인사이드",
+  "url": "https://gall.dcinside.com/mgallery/board/lists/?id=laptop",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "observed_at": "2026-12-04T12:17:49.117639+09:00",
+  "audience": {
+    "description": "구매 전 사양 비교와 중고 상태 확인을 하는 노트북 구매자",
+    "topics": [
+      "노트북",
+      "중고",
+      "발열",
+      "GPU",
+      "영상 편집"
+    ],
+    "history": "질문·추천 분류가 있는 갤러리다. 창설 연혁은 확인되지 않았다."
+  },
+  "culture": {
+    "voice": "모델명과 쓰는 앱부터 말하고 가격·배터리·고장 우려를 바로 적는다.",
+    "native_terms": [
+      "네고",
+      "라이젠",
+      "외장그래픽",
+      "컷편집"
+    ],
+    "formats": [
+      "견적 질문",
+      "실사용 비교",
+      "거래 경험"
+    ],
+    "assets": [
+      "성능 흔적을 지운 진단 화면",
+      "상태 확인표",
+      "배터리와 발열 기록"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "공통 운영 기준에서 광고, 상업적 홍보, 가입 유도, 추천인 링크, 반복 게시를 삭제·이용 제한 대상으로 정한다. 제품부서는 수요 관측과 승인된 외부 테스트에 활용할 수 있다.",
+    "url": "https://nstatic.dcinside.com/dc/m/useinfo/use.html",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/lists/?id=laptop",
+      "kind": "board",
+      "note": "첫 페이지 비고정 공개 표본 47건. 분류와 반응 수치 확인."
+    },
+    {
+      "url": "https://nstatic.dcinside.com/dc/m/useinfo/use.html",
+      "kind": "rules",
+      "note": "공식 이용·운영규칙. 캠페인 전 최신 공지와 자격을 다시 확인."
+    },
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726433",
+      "kind": "post",
+      "note": "금액과 거래 순서, 상태 자료를 다룬 긴 거래 분쟁이다. 분쟁 반응을 제품 관심으로 읽을 수 없다."
+    },
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726446",
+      "kind": "post",
+      "note": "게임과 영상 컷편집이라는 작업 두 개를 두 CPU·GPU 조합에 연결한 짧은 질문이다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726433",
+      "title": "중고나라 노트북 거래 분쟁 상황",
+      "group": "high",
+      "format": "질문/ 질문/추천",
+      "published_at": "2026-12-04T07:42:01+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 15,
+        "조회": 337,
+        "추천": 0
+      },
+      "notes": "금액과 거래 순서, 상태 자료를 다룬 긴 거래 분쟁이다. 분쟁 반응을 제품 관심으로 읽을 수 없다.",
+      "media": {
+        "inline_images": 13,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "게시판 목록/원문 대조"
+    },
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=laptop&no=2726446",
+      "title": "라이젠7 + 내장그래픽 vs 라이젠5 + 외장그래픽",
+      "group": "ordinary",
+      "format": "질문/ 질문/추천",
+      "published_at": "2026-12-04T09:40:48+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 2,
+        "조회": 94,
+        "추천": 0
+      },
+      "notes": "게임과 영상 컷편집이라는 작업 두 개를 두 CPU·GPU 조합에 연결한 짧은 질문이다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "게시판 목록/원문 대조"
+    }
+  ],
+  "analysis": {
+    "performance": "현재 첫 페이지의 같은 질문/ 질문/추천 분류에 대한 댓글 비교다. 상위 15건, 보통 2건으로, 시기가 가까운 다른 후보 23건의 중앙 댓글 값은 2건이었다. 금액과 거래 순서, 상태 자료를 다룬 긴 거래 분쟁이다. 분쟁 반응을 제품 관심으로 읽을 수 없다. 게임과 영상 컷편집이라는 작업 두 개를 두 CPU·GPU 조합에 연결한 짧은 질문이다.",
+    "timing": "상위 2026-12-04 07:42, 보통 2026-12-04 09:40. 한국 게시판 표시 기준이며 시간대가 생략된 값은 KST로 해석했다. 한 차례 관측이므로 요일별·시간대별 우위는 미확인이다.",
+    "test": "노트북 비교 도구라면 실제 중고 거래 분쟁 내용을 재연하지 않고 공통 검수표를 설계한다. 제목에 배터리·상태 기준을 드러낸 안과 구매 단계로 표현한 안을 테스트한다.",
+    "limitations": "누적 목록 수치는 게시 후 경과 시간이나 노출을 통제하지 않았다. 같은 분류 안에도 글의 실제 목적이 다르다. 구매, 전환, 홍보 허용 및 인과를 이 표본으로 확인할 수 없다."
+  }
+}

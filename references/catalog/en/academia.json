@@ -1,0 +1,160 @@
+{
+  "id": "en-academia",
+  "region": "en",
+  "name": "Academia",
+  "platform": "Stack Exchange",
+  "url": "https://academia.stackexchange.com",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Graduate students and researchers discussing supervision, publication norms and practical research work across disciplines and institutions. English-language readers are geographically mixed.",
+    "topics": [
+      "supervision",
+      "doctoral training",
+      "research process",
+      "publication ethics"
+    ],
+    "history": "Listed by Stack Exchange with a launch date of 2014-04-23. Posts and replies remain indexed as a cumulative public Q&A archive."
+  },
+  "culture": {
+    "voice": "Provide academic role and relevant institution context, then isolate the real decision or norm in question.",
+    "native_terms": [
+      "PhD advisor",
+      "supervision",
+      "research process",
+      "formalization",
+      "transfer"
+    ],
+    "formats": [
+      "institutional dilemma",
+      "practical norm question",
+      "research methods discussion"
+    ],
+    "assets": [
+      "policy excerpt",
+      "anonymised timeline",
+      "workflow comparison",
+      "dated source"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "Use academic-life and research-norm scope. Keep both institutional identities and sensitive conversations out of promotional materials. The local promotion policy expects answers to solve the question independently, with disclosure of affiliation for a product or site mention. Use the board for research or to answer a genuinely relevant question. Do not submit an announcement, unsolicited campaign post, or a question created to insert a link. Academia bans automatically generated text on its main site. Use only original human contributions.",
+    "url": "https://academia.stackexchange.com/help/promotion",
+    "agent_draft": "prohibited",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://academia.stackexchange.com/questions?tab=Newest",
+      "kind": "board",
+      "note": "Public Questions list and tagging structure."
+    },
+    {
+      "url": "https://academia.stackexchange.com/help/on-topic",
+      "kind": "rules",
+      "note": "Local definitions, examples, and exclusions for on-topic questions."
+    },
+    {
+      "url": "https://academia.stackexchange.com/help/promotion",
+      "kind": "rules",
+      "note": "Affiliation disclosure and spam/promotion policy."
+    },
+    {
+      "url": "https://stackexchange.com/sites",
+      "kind": "about",
+      "note": "Stack Exchange public site directory. Creation/launch date extracted from the public /sites API record."
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions?site=academia&sort=creation&order=desc&pagesize=100&fromdate=1790640000&todate=1795737600&filter=withbody",
+      "kind": "other",
+      "note": "Captured pool: 85 open questions dated 2026-09-29 to 2026-11-26 UTC, retrieved by creation date. Median net score was 6, with an empirical 75th percentile threshold of 10."
+    },
+    {
+      "url": "https://api.stackexchange.com/docs/dates",
+      "kind": "other",
+      "note": "Official API timestamp interpretation."
+    },
+    {
+      "url": "https://academia.stackexchange.com/questions/228096/phd-advisor-using-ai-to-solve-research-problems",
+      "kind": "post",
+      "note": "Higher net score in the recent pool, with source metrics and post structure."
+    },
+    {
+      "url": "https://academia.stackexchange.com/questions/228119/how-to-tell-phd-advisor-i-want-to-transfer",
+      "kind": "post",
+      "note": "Ordinary or lower net score in the recent pool, selected to match date and topic where possible."
+    },
+    {
+      "url": "https://academia.meta.stackexchange.com/questions/5225/automatically-generated-text-is-banned-on-academia-se",
+      "kind": "rules",
+      "note": "Site-specific AI content restriction."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://academia.stackexchange.com/questions/228096/phd-advisor-using-ai-to-solve-research-problems",
+      "title": "PhD advisor using AI to solve research problems",
+      "group": "high",
+      "format": "Q&A question",
+      "published_at": "2026-11-14T20:24:37+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 38,
+        "answers": 7,
+        "views": 5676
+      },
+      "notes": "The supervisor AI question puts a current change inside a specific research practice: generating results and formalising them while a student was already working on a problem.",
+      "evidence": {
+        "tags": [
+          "phd",
+          "advisor",
+          "generative-ai"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [],
+        "has_accepted_answer": false
+      }
+    },
+    {
+      "url": "https://academia.stackexchange.com/questions/228119/how-to-tell-phd-advisor-i-want-to-transfer",
+      "title": "How to tell PhD advisor I want to transfer?",
+      "group": "ordinary",
+      "format": "Q&A question",
+      "published_at": "2026-11-17T17:19:24+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 5,
+        "answers": 0,
+        "views": 211
+      },
+      "notes": "The transfer question describes field and location, lists possible reasons and asks how to raise a specific conversation.",
+      "evidence": {
+        "tags": [
+          "phd",
+          "supervision",
+          "transfer-student"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [],
+        "has_accepted_answer": false
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "38 vs 5 net score, 7 vs 0 answers, and 5676 vs 211 views. Both concern PhD/advisor relations and appear three days apart. AI novelty and a broad professional dilemma can alter exposure independently of specificity, proof or publication hour.",
+    "timing": "The higher-score question was published Sat 20:24 UTC. The comparison was published Tue 17:19 UTC. No audience timezone or duration-matched timing series was available.",
+    "test": "For a research-assistance product, compare a reproducibility note against a general capability overview in private review. Count which disclosures readers need to evaluate a result before any public, relevant contribution.",
+    "limitations": "Captured pool: 85 open questions dated 2026-09-29 to 2026-11-26 UTC, retrieved by creation date. Median net score was 6, with an empirical 75th percentile threshold of 10. One pair is exploratory. Raw views and answers have accumulated uneven exposure. Search referrals, Hot Network Questions exposure, ranking, closure/deletion survivor effects and existing author reputation were not controlled."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

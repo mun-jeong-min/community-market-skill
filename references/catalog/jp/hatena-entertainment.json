@@ -1,0 +1,115 @@
+{
+  "id": "jp-hatena-entertainment",
+  "region": "jp",
+  "name": "はてなブックマーク エンタメ",
+  "platform": "はてなブックマーク",
+  "url": "https://b.hatena.ne.jp/entrylist/entertainment",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "예능·만화·음악·영상 등 날짜가 중요한 문화 소식을 발견하거나 공개 코멘트를 읽는 일본어 독자.",
+    "topics": [
+      "예능 행사",
+      "만화 연재",
+      "공연 홍보",
+      "쇼와·헤이세이 문화"
+    ],
+    "history": "2005년 서비스를 시작한 일본 소셜 북마크의 주제 구역이다. 카테고리별 최초 분류일은 확인하지 못했다."
+  },
+  "culture": {
+    "voice": "무엇이 새로 정해졌는지와 즐기는 장면을 앞에서 밝히고 공개일·출연진을 찾아보기 쉽게 쓴다.",
+    "native_terms": [
+      "決定",
+      "最新話",
+      "決勝",
+      "観覧",
+      "ネタバレ"
+    ],
+    "formats": [
+      "문화 일정 발표",
+      "플레이·감상 리뷰",
+      "제작 비하인드"
+    ],
+    "assets": [
+      "공연 일정 카드",
+      "권리를 확보한 예고 영상",
+      "한 장으로 읽는 참가 목록"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "홍보 목적 저장, 순위를 위한 공동 저장, 대가를 주는 저장 요청은 규정상 제한한다. 여기서는 독자 수요를 관측하고 자사 발행물에 적용한다.",
+    "url": "https://b.hatena.ne.jp/help/entry/spam"
+  },
+  "sources": [
+    {
+      "url": "https://b.hatena.ne.jp/entrylist/entertainment",
+      "kind": "board",
+      "note": "카테고리 신착 표본 및 공개 users 수 관측"
+    },
+    {
+      "url": "https://b.hatena.ne.jp/help/entry/spam",
+      "kind": "rules",
+      "note": "광고 목적 저장·보상·대량 등록 금지"
+    },
+    {
+      "url": "https://b.hatena.ne.jp/guide/guideline",
+      "kind": "rules",
+      "note": "의도적 순위 조작과 표시 검증 금지"
+    },
+    {
+      "url": "https://hatena.co.jp/information/history",
+      "kind": "about",
+      "note": "2005년 베타와 정식 개시"
+    },
+    {
+      "url": "https://natalie.mu/owarai/news/700921",
+      "kind": "other",
+      "note": "Hatena에서 연결하는 원문 주소. 게시 맥락 확인에 사용"
+    },
+    {
+      "url": "https://natalie.mu/owarai/news/701071",
+      "kind": "other",
+      "note": "Hatena에서 연결하는 원문 주소. 게시 맥락 확인에 사용"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://b.hatena.ne.jp/entry/s/natalie.mu/owarai/news/700921",
+      "title": "「M-1グランプリ2026」ファイナリスト決定　空前メテオ、しんみ、ダンビラムーチョ、アインシュタインら - お笑いナタリー",
+      "group": "high",
+      "format": "외부 원문 북마크 엔트리",
+      "published_at": "2026-12-03T21:41:00+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "bookmarks": 92
+      },
+      "notes": "M-1 본선 진출자 발표 기사다. 무대로 연결되는 구체 후보와 경쟁 맥락을 제목부터 제시한다."
+    },
+    {
+      "url": "https://b.hatena.ne.jp/entry/s/natalie.mu/owarai/news/701071",
+      "title": "「爆笑問題の検索ちゃんプラス」例年通りネタ合戦　若手芸人の新企画も予定 - お笑いナタリー",
+      "group": "ordinary",
+      "format": "외부 원문 북마크 엔트리",
+      "published_at": "2026-12-04T08:00:00+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "bookmarks": 4
+      },
+      "notes": "같은 출판사의 예능 뉴스로, 기존 네타 대결과 젊은 출연진의 신규 코너 및 관람 모집 일정을 소개한다."
+    }
+  ],
+  "analysis": {
+    "performance": "같은 코미디 매체의 일정성 뉴스에서 결과 확정·대회 수요가 있는 발표가 더 많이 저장됐다. 대회 팬덤 규모와 시간 차이가 핵심 교란 요인이다.",
+    "timing": "카테고리 목록에 표기된 엔트리 시각은 2026/12/03 21:44 및 2026/12/04 08:27이다. 원문 발행 시각과 같다고 보지 않으며 게시 시간 추천 근거로 쓰지 않는다. 공개한 원문의 날짜 또는 시각은 출판사 메타데이터에서 따로 확인해 기록했다.",
+    "test": "게임이나 취미 콘텐츠라면 허용된 발표 채널에서 출시 기능 나열과 실제 플레이·시청을 시작할 장면을 비교한다. 출시 페이지 도달 뒤 첫 데모 재생 비율을 본다.",
+    "limitations": "공개 북마크 횟수는 댓글 수, 전환, 원문 조회수와 다르다. 카테고리 내 개별 리스트 표본의 비교이며 선정 기준, 바깥 홍보, 노출 기간을 통제하지 못했다.",
+    "draft_examples": {
+      "variable": "첫 화면의 작품 소개 문장",
+      "control": "新しいブラウザパズルを公開しました",
+      "variant": "最初の1手で道がつながるブラウザパズルを公開しました",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

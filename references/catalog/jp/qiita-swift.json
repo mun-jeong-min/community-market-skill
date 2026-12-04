@@ -1,0 +1,114 @@
+{
+  "id": "jp-qiita-swift",
+  "region": "jp",
+  "name": "Qiita #Swift",
+  "platform": "Qiita",
+  "url": "https://qiita.com/tags/swift",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Swift와 Apple 프레임워크로 iOS·macOS 앱을 구현하고 실기기 제약과 출시 과정을 기록하는 개발자.",
+    "topics": [
+      "개인 macOS 앱",
+      "SwiftUI",
+      "OS 제약",
+      "화면과 미디어"
+    ],
+    "history": "공개 기술 글에 붙는 태그이며 팔로우한 태그를 타임라인에서 구독할 수 있다. 태그 자체의 생성일과 소속 이용자 지역은 확인하지 못했다."
+  },
+  "culture": {
+    "voice": "기존 앱이 막힌 계기 또는 본인 사용 습관으로 시작해 Swift API와 성능 선택을 서술한다.",
+    "native_terms": [
+      "個人開発",
+      "書き出し",
+      "検証",
+      "実装",
+      "ネイティブ"
+    ],
+    "formats": [
+      "macOS 기능 구현 회고",
+      "Swift API 비교",
+      "iOS UX 선택"
+    ],
+    "assets": [
+      "실제 조작 화면",
+      "기능 대응 표",
+      "재현 가능한 최소 코드"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "url": "https://help.qiita.com/ja/articles/qiita-community-guideline",
+    "detail": "광고·판매를 주목적으로 한 기사는 제한한다. 자사·자작 기술을 설명하고 기록하는 행위는 가이드라인에서 허용한다. 실제 기술 제약, 재현 방법과 제작 관계를 명시하고 판매 유도보다 지식 전달을 앞세운다."
+  },
+  "sources": [
+    {
+      "url": "https://qiita.com/tags/swift",
+      "kind": "board",
+      "note": "태그 구독 및 공개 기술 글 목록"
+    },
+    {
+      "url": "https://qiita.com/api/v2/items?page=1&per_page=35&query=tag%3ASwift+created%3A%3E%3D2026-11-19+created%3A%3C%3D2026-12-02",
+      "kind": "other",
+      "note": "공식 API의 날짜·태그 필터 단일 페이지. 공개 게시물 본문·좋아요·스톡·댓글 관측"
+    },
+    {
+      "url": "https://help.qiita.com/ja/articles/qiita-community-guideline",
+      "kind": "rules",
+      "note": "광고·판매와 기술 설명의 구분"
+    },
+    {
+      "url": "https://help.qiita.com/ja/articles/qiita-feed",
+      "kind": "about",
+      "note": "태그와 트렌드 노출 방식"
+    },
+    {
+      "url": "https://qiita.com/api/v2/docs",
+      "kind": "other",
+      "note": "인증·게시 API 공식 문서"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b",
+      "title": "さらば Skitch！Claude Code と10日で、AI からも使えるスクショ注釈アプリを作って公開した",
+      "group": "high",
+      "format": "기술 구현·경험 기사",
+      "published_at": "2026-11-24T08:39:11+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "likes": 1,
+        "stocks": 0,
+        "comments": 0
+      },
+      "notes": "기존에 쓰던 스크린샷 주석 앱의 향후 호환 문제를 계기로 대안을 만든 뒤 직접 찾을 조작과 코드·이미지를 보여준다."
+    },
+    {
+      "url": "https://qiita.com/hooosberg/items/8ff84d5a18465b4913b9",
+      "title": "【個人開発】4.1MBのSwift製macOS画面録画アプリ「LeanTake」を作った話（書き出し待ちゼロ・ScreenCaptureKit活用）",
+      "group": "ordinary",
+      "format": "기술 구현·경험 기사",
+      "published_at": "2026-11-22T21:15:46+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "likes": 0,
+        "stocks": 0,
+        "comments": 0
+      },
+      "notes": "녹화를 마친 뒤 기다리는 불편과 부족한 편집 도구를 이야기하고 ScreenCaptureKit 선택과 직접 만든 녹화기 화면으로 답한다."
+    }
+  ],
+  "analysis": {
+    "performance": "비슷한 시기의 화면 도구 개발기 둘 다 실제 마찰을 보여 줬다. 확인한 반응 차이는 1개라 우위를 판단할 수 없다. 같은 태그 API의 28개 공개 글에서 좋아요 중앙값은 0개다. 상위는 동일 표본의 상대적 관측값이다.",
+    "timing": "상위 2026-11-24T08:39:11+09:00, 보통 2026-11-22T21:15:46+09:00. 공개 시각 자체를 기록했다. 모집 기간과 노출 경로를 통제한 게시 시각별 자료는 없다.",
+    "test": "macOS 앱의 Swift 글이라면 실제 전환 계기 위에 기능표 대신 도구 전환 체크리스트 한 장을 더해 보는 테스트를 한다. 독자가 자신의 기존 동작을 새 앱에서 찾는 시간을 비교한다.",
+    "limitations": "API 단일 페이지와 선택한 유사 사례를 비교했다. 표본에 같은 작성자의 반복 게재, 뉴스·Advent Calendar 노출, 회사와 개인 팔로워 차이가 섞일 수 있다. 같은 경과 시간과 조회수로 보정하지 못했다.",
+    "draft_examples": {
+      "variable": "도입에서 교체 전 작업을 명시",
+      "control": "Swiftでスクリーンショットの注釈機能を作った",
+      "variant": "いつもの注釈ツールを替えるとき、矢印を書く手順から作り直した",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

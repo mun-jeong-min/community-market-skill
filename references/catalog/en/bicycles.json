@@ -1,0 +1,163 @@
+{
+  "id": "en-bicycles",
+  "region": "en",
+  "name": "Bicycles",
+  "platform": "Stack Exchange",
+  "url": "https://bicycles.stackexchange.com",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Cyclists, home mechanics and shop-experienced readers comparing components, geometry, maintenance and compatibility. English-language readers are geographically mixed.",
+    "topics": [
+      "handlebars and stems",
+      "cable routing",
+      "fit",
+      "component compatibility"
+    ],
+    "history": "Listed by Stack Exchange with a launch date of 2011-08-02. Posts and replies remain indexed as a cumulative public Q&A archive."
+  },
+  "culture": {
+    "voice": "Specify model, measurements and the proposed physical change. Separate the condition on this bike from the general compatibility question.",
+    "native_terms": [
+      "integrated cockpit",
+      "cable housing",
+      "stem",
+      "handlebar tape"
+    ],
+    "formats": [
+      "fit and compatibility question",
+      "component identification",
+      "mechanic diagnosis"
+    ],
+    "assets": [
+      "manufacturer diagram",
+      "photo of routing",
+      "model and measurements table"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "Point to manuals or measurements for genuine questions. Preserve the site's Q&A scope and avoid pushing purchase links. The local promotion policy expects answers to solve the question independently, with disclosure of affiliation for a product or site mention. Use the board for research or to answer a genuinely relevant question. Do not submit an announcement, unsolicited campaign post, or a question created to insert a link. Check the current local Meta and network attribution rules before using assisted content.",
+    "url": "https://bicycles.stackexchange.com/help/promotion",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://bicycles.stackexchange.com/questions?tab=Newest",
+      "kind": "board",
+      "note": "Public Questions list and tagging structure."
+    },
+    {
+      "url": "https://bicycles.stackexchange.com/help/on-topic",
+      "kind": "rules",
+      "note": "Local definitions, examples, and exclusions for on-topic questions."
+    },
+    {
+      "url": "https://bicycles.stackexchange.com/help/promotion",
+      "kind": "rules",
+      "note": "Affiliation disclosure and spam/promotion policy."
+    },
+    {
+      "url": "https://stackexchange.com/sites",
+      "kind": "about",
+      "note": "Stack Exchange public site directory. Creation/launch date extracted from the public /sites API record."
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions?site=bicycles&sort=creation&order=desc&pagesize=100&fromdate=1790640000&todate=1795737600&filter=withbody",
+      "kind": "other",
+      "note": "Captured pool: 28 open questions dated 2026-09-30 to 2026-11-23 UTC, retrieved by creation date. Median net score was 2.5, with an empirical 75th percentile threshold of 5."
+    },
+    {
+      "url": "https://api.stackexchange.com/docs/dates",
+      "kind": "other",
+      "note": "Official API timestamp interpretation."
+    },
+    {
+      "url": "https://bicycles.stackexchange.com/questions/100826/what-are-the-consequences-of-routing-integrated-cockpits-semi-externally",
+      "kind": "post",
+      "note": "Higher net score in the recent pool, with source metrics and post structure."
+    },
+    {
+      "url": "https://bicycles.stackexchange.com/questions/100790/is-it-safe-to-install-a-semi-integrated-stem-onto-a-non-integrated-bike-handleba",
+      "kind": "post",
+      "note": "Ordinary or lower net score in the recent pool, selected to match date and topic where possible."
+    },
+    {
+      "url": "https://meta.stackexchange.com/questions/384922/is-there-a-list-of-chatgpt-or-other-ai-related-discussions-and-policies-for-our",
+      "kind": "rules",
+      "note": "Reference for verifying the current local AI content policy."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://bicycles.stackexchange.com/questions/100826/what-are-the-consequences-of-routing-integrated-cockpits-semi-externally",
+      "title": "What are the consequences of routing integrated cockpits (semi-) externally?",
+      "group": "high",
+      "format": "Q&A question",
+      "published_at": "2026-10-15T12:11:16+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 5,
+        "answers": 1,
+        "views": 323
+      },
+      "notes": "The routing question compares old and integrated designs, then asks for consequences of re-routing cables. The trade-off is legible beyond a single make.",
+      "evidence": {
+        "tags": [
+          "handlebars",
+          "cable",
+          "cable-routing"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [
+          "inline image",
+          "hyperlink"
+        ],
+        "has_accepted_answer": false
+      }
+    },
+    {
+      "url": "https://bicycles.stackexchange.com/questions/100790/is-it-safe-to-install-a-semi-integrated-stem-onto-a-non-integrated-bike-handleba",
+      "title": "Is it safe to install a semi-integrated stem onto a non-integrated bike/handlebar",
+      "group": "ordinary",
+      "format": "Q&A question",
+      "published_at": "2026-10-04T04:11:41+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 2,
+        "answers": 1,
+        "views": 340
+      },
+      "notes": "The semi-integrated stem question names the component and explains the bike fitting motivation. Its exact pairing is more specialised.",
+      "evidence": {
+        "tags": [
+          "handlebars",
+          "stem"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [
+          "inline image",
+          "hyperlink"
+        ],
+        "has_accepted_answer": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "5 vs 2 net score, 1 vs 1 answers, and 323 vs 340 views. Both posts share handlebars, drew one answer and have similar views. Differences in votes may reflect general applicability. Their 11-day age difference or exposures are unmeasured.",
+    "timing": "The higher-score question was published Thu 12:11 UTC. The comparison was published Sun 04:11 UTC. No audience timezone or duration-matched timing series was available.",
+    "test": "For a bike-fit or maintenance tool, compare a component compatibility matrix with a one-bike narrative. Measure whether readers find the key measurement and whether they understand the uncertainty around fit.",
+    "limitations": "Captured pool: 28 open questions dated 2026-09-30 to 2026-11-23 UTC, retrieved by creation date. Median net score was 2.5, with an empirical 75th percentile threshold of 5. One pair is exploratory. Raw views and answers have accumulated uneven exposure. Search referrals, Hot Network Questions exposure, ranking, closure/deletion survivor effects and existing author reputation were not controlled."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

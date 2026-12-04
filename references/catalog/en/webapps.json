@@ -1,0 +1,154 @@
+{
+  "id": "en-webapps",
+  "region": "en",
+  "name": "Web Applications",
+  "platform": "Stack Exchange",
+  "url": "https://webapps.stackexchange.com",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "End users configuring browser-based services, collaboration permissions and data workflows. English-language readers are geographically mixed.",
+    "topics": [
+      "shared links",
+      "meeting roles",
+      "web app permissions",
+      "account settings"
+    ],
+    "history": "Listed by Stack Exchange with a launch date of 2010-09-30. Posts and replies remain indexed as a cumulative public Q&A archive."
+  },
+  "culture": {
+    "voice": "Use the application's exact labels and distinguish the roles of host, member and external visitor.",
+    "native_terms": [
+      "Google Meet",
+      "lobby",
+      "host",
+      "external guest",
+      "link sharing"
+    ],
+    "formats": [
+      "role-based settings Q&A",
+      "reproducible permissions scenario"
+    ],
+    "assets": [
+      "permissions matrix",
+      "annotated settings screenshot",
+      "version or workspace plan"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "Target interactions with web applications and verifiable settings. Do not post a service discovery request to promote a service. The local promotion policy expects answers to solve the question independently, with disclosure of affiliation for a product or site mention. Use the board for research or to answer a genuinely relevant question. Do not submit an announcement, unsolicited campaign post, or a question created to insert a link. Check the current local Meta and network attribution rules before using assisted content.",
+    "url": "https://webapps.stackexchange.com/help/promotion",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://webapps.stackexchange.com/questions?tab=Newest",
+      "kind": "board",
+      "note": "Public Questions list and tagging structure."
+    },
+    {
+      "url": "https://webapps.stackexchange.com/help/on-topic",
+      "kind": "rules",
+      "note": "Local definitions, examples, and exclusions for on-topic questions."
+    },
+    {
+      "url": "https://webapps.stackexchange.com/help/promotion",
+      "kind": "rules",
+      "note": "Affiliation disclosure and spam/promotion policy."
+    },
+    {
+      "url": "https://stackexchange.com/sites",
+      "kind": "about",
+      "note": "Stack Exchange public site directory. Creation/launch date extracted from the public /sites API record."
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions?site=webapps&sort=creation&order=desc&pagesize=100&fromdate=1790640000&todate=1795737600&filter=withbody",
+      "kind": "other",
+      "note": "Captured pool: 14 open questions dated 2026-10-02 to 2026-11-21 UTC, retrieved by creation date. Median net score was 1, with an empirical 75th percentile threshold of 1."
+    },
+    {
+      "url": "https://api.stackexchange.com/docs/dates",
+      "kind": "other",
+      "note": "Official API timestamp interpretation."
+    },
+    {
+      "url": "https://webapps.stackexchange.com/questions/182654/when-i-am-in-a-google-meet-how-can-i-allow-anyone-to-join-the-google-meet-meeti",
+      "kind": "post",
+      "note": "Higher net score in the recent pool, with source metrics and post structure."
+    },
+    {
+      "url": "https://webapps.stackexchange.com/questions/182630/how-to-allow-non-host-participants-to-admit-external-guests-from-the-google-meet",
+      "kind": "post",
+      "note": "Ordinary or lower net score in the recent pool, selected to match date and topic where possible."
+    },
+    {
+      "url": "https://meta.stackexchange.com/questions/384922/is-there-a-list-of-chatgpt-or-other-ai-related-discussions-and-policies-for-our",
+      "kind": "rules",
+      "note": "Reference for verifying the current local AI content policy."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://webapps.stackexchange.com/questions/182654/when-i-am-in-a-google-meet-how-can-i-allow-anyone-to-join-the-google-meet-meeti",
+      "title": "When I am in a Google Meet, how can I allow anyone to join the Google Meet meeting as long as they have the link meeting?",
+      "group": "high",
+      "format": "Q&A question",
+      "published_at": "2026-10-14T19:56:03+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 1,
+        "answers": 1,
+        "views": 35
+      },
+      "notes": "The broadly framed Meet link question asks for a simple rule that lets a link holder join a meeting.",
+      "evidence": {
+        "tags": [
+          "google-meet"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [],
+        "has_accepted_answer": false
+      }
+    },
+    {
+      "url": "https://webapps.stackexchange.com/questions/182630/how-to-allow-non-host-participants-to-admit-external-guests-from-the-google-meet",
+      "title": "How to allow non-host participants to admit external guests from the Google Meet lobby?",
+      "group": "ordinary",
+      "format": "Q&A question",
+      "published_at": "2026-10-02T23:59:38+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 0,
+        "answers": 1,
+        "views": 113
+      },
+      "notes": "The narrower post separates a normal participant from an external guest and asks who can admit whom from the lobby.",
+      "evidence": {
+        "tags": [
+          "google-meet"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [],
+        "has_accepted_answer": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "1 vs 0 net score, 1 vs 1 answers, and 35 vs 113 views. Exact product and overlapping task family provide a close match. The higher-score question has fewer views and the same answer count, so audience reach and usefulness receive separate interpretations.",
+    "timing": "The higher-score question was published Wed 19:56 UTC. The comparison was published Fri 23:59 UTC. No audience timezone or duration-matched timing series was available.",
+    "test": "For a meeting or permissions product, test a role matrix against a short sequence of steps. Score whether readers can predict access as host, participant and guest before considering a relevant answer.",
+    "limitations": "Captured pool: 14 open questions dated 2026-10-02 to 2026-11-21 UTC, retrieved by creation date. Median net score was 1, with an empirical 75th percentile threshold of 1. One pair is exploratory. Raw views and answers have accumulated uneven exposure. Search referrals, Hot Network Questions exposure, ranking, closure/deletion survivor effects and existing author reputation were not controlled."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": "jp-okiba",
+  "region": "jp",
+  "name": "OKIBA 個人開発アプリ",
+  "platform": "OKIBA",
+  "url": "https://okiba-dev.com/",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "개인 개발작을 직접 올리고 독자에게 어떤 도움을 받고 싶은지 고르는 제작자와 초기 사용자의 공간. 게임 표본은 설치·실행 가능한 상태를 설명하고 반응을 요청한다.",
+    "topics": [
+      "브라우저 게임",
+      "앱 테스트",
+      "수정 기록",
+      "초기 피드백"
+    ],
+    "history": "공식 창작자 안내에서 진행 상태, 의견·테스터 유형, 업데이트와 보관함을 지원한다. 개별 개설일은 확인하지 못했다."
+  },
+  "culture": {
+    "voice": "무엇을 만들고 어떤 반응을 원하는지 설명 앞에서 짧게 적고, 직접 실행 가능한 링크를 제공한다.",
+    "native_terms": [
+      "作者確認済み",
+      "フィードバック募集中",
+      "テスター募集",
+      "不具合の報告"
+    ],
+    "formats": [
+      "앱 상세 소개",
+      "베타 테스터 모집",
+      "업데이트 기록"
+    ],
+    "assets": [
+      "앱 링크",
+      "문제 장면 캡처",
+      "테스트 범위와 배포 플랫폼"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "자기 제작 앱을 올린다. 개발 진행 상태와 원하는 반응을 등록할 수 있고, URL 소유권을 공식 확인할 수 있다. 다른 사람의 작품이나 순수 광고, 반복 게시를 제한한다.",
+    "url": "https://okiba-dev.com/for-creators"
+  },
+  "sources": [
+    {
+      "url": "https://okiba-dev.com/",
+      "kind": "board",
+      "note": "공식 목록"
+    },
+    {
+      "url": "https://okiba-dev.com/for-creators",
+      "kind": "rules",
+      "note": "공식 등록 조건"
+    },
+    {
+      "url": "https://okiba-dev.com/?sort=popular",
+      "kind": "board",
+      "note": "좋아요 공개 인기순 렌더링"
+    },
+    {
+      "url": "https://okiba-dev.com/for-creators",
+      "kind": "about",
+      "note": "로그인, 작성자 확인, 공개 지표와 피드백 안내"
+    },
+    {
+      "url": "https://okiba-dev.com/apps/141",
+      "kind": "post",
+      "note": "실제 사례의 설명과 공개 지표"
+    },
+    {
+      "url": "https://okiba-dev.com/apps/263",
+      "kind": "post",
+      "note": "실제 사례의 설명과 공개 지표"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://okiba-dev.com/apps/141",
+      "title": "GraceForsaken",
+      "group": "high",
+      "format": "자가 작품 공개 카드",
+      "published_at": "2026-10-31",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "likes": 7
+      },
+      "notes": "4대4와 6칸 전장의 구체적인 규칙, 배치에 따른 공격 사거리, 베타 테스터 요청을 담았다."
+    },
+    {
+      "url": "https://okiba-dev.com/apps/263",
+      "title": "じゃんけん王国",
+      "group": "ordinary",
+      "format": "자가 작품 공개 카드",
+      "published_at": "2026-11-27",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "likes": 3
+      },
+      "notes": "가위바위보라는 익숙한 행동에 선언 후 카드 바꿔치기를 추가한 심리전 게임이다. iOS·Android와 웹 연결, 의견 요청을 남겼다."
+    }
+  ],
+  "analysis": {
+    "performance": "둘 다 바로 이해되는 게임 규칙을 제시한다. 6칸 전장과 테스트 부탁이 명확한 쪽이 더 오래 노출됐고 실제 좋아요도 많았다. 첫날·한 달 조회수나 게임 장르를 통제한 비교가 없다.",
+    "timing": "표본 게시 시각 또는 날짜는 2026-10-31 및 2026-11-27. 한국과 같은 UTC+9 현지 시간을 실험 기록에 사용할 수 있으나 요일 또는 시각 우열은 확인하지 못했다.",
+    "test": "브라우저 게임이면 리스트 첫 줄을 회고형 제작 사연과, 첫 턴에 실제 할 수 있는 선택을 명시한 소개로 만들어 사전 테스트한다. 첫 게임 세션 시작률과 규칙 이해도를 보고 정한 한 안을 올린다.",
+    "limitations": "게시자만 보는 조회 지표를 공개 좋아요로 대체할 수 없다. 실험은 동일 관측 창 및 유입 장부를 별도로 갖춘다.",
+    "draft_examples": {
+      "variable": "첫 줄에서 독자가 할 행동",
+      "control": "4対4のターン制ゲームを作りました",
+      "variant": "最初のターンで、4人をどこに立たせるか選ぶゲームです",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

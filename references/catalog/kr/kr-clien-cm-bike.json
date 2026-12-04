@@ -1,0 +1,116 @@
+{
+  "id": "kr-clien-cm-bike",
+  "region": "kr",
+  "name": "클리앙 자전거당",
+  "platform": "클리앙",
+  "url": "https://www.clien.net/service/board/cm_bike",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "observed_at": "2026-12-04T12:17:39.300451+09:00",
+  "audience": {
+    "description": "피팅, 장거리 주행, 부품을 두고 경험을 나누는 라이더",
+    "topics": [
+      "자전거",
+      "피팅",
+      "랜도너",
+      "사고 예방"
+    ],
+    "history": "주제별 소모임 공지 목록에서 자전거당으로 확인된다."
+  },
+  "culture": {
+    "voice": "차종, 휠 규격, 주행 거리 등 현장 단서를 먼저 쓴 뒤 개인 경험을 짧은 존댓말로 붙인다.",
+    "native_terms": [
+      "미니벨로",
+      "랜도너",
+      "피팅",
+      "DNF"
+    ],
+    "formats": [
+      "주행후기",
+      "부품 점검",
+      "교육 추천"
+    ],
+    "assets": [
+      "허가된 경로 재현",
+      "차종별 체크표",
+      "핏 치수"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "사이트 공통 규칙과 해당 소모임의 용도를 적용한다. 제품·제휴 홍보를 허용하는 독립 규칙 및 자동 발행 권한을 이 조사에서 확인하지 못했다. 공식 직접홍보 안내 또는 운영자 확인을 이용한다.",
+    "url": "https://www.clien.net/service/board/rule/10707403",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://www.clien.net/service/board/cm_bike",
+      "kind": "board",
+      "note": "첫 페이지 비고정 공개 표본 30건. 분류와 반응 수치 확인."
+    },
+    {
+      "url": "https://www.clien.net/service/board/rule/10707403",
+      "kind": "rules",
+      "note": "공식 이용·운영규칙. 캠페인 전 최신 공지와 자격을 다시 확인."
+    },
+    {
+      "url": "https://www.clien.net/service/board/cm_bike/19286062",
+      "kind": "post",
+      "note": "주말 전복이 일어난 노면과 휠 크기를 구체적으로 적은 안전 경험담이다."
+    },
+    {
+      "url": "https://www.clien.net/service/board/cm_bike/19286172",
+      "kind": "post",
+      "note": "랜도너스 경력과 400km 지점에서 중단한 뒤 피팅과 교육 문의로 좁힌다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.clien.net/service/board/cm_bike/19286062",
+      "title": "다들 사고 조심하세요. ㅜㅜ",
+      "group": "high",
+      "format": "잡담",
+      "published_at": "2026-11-02T10:37:59+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 18,
+        "조회": 2388,
+        "공감": 2
+      },
+      "notes": "주말 전복이 일어난 노면과 휠 크기를 구체적으로 적은 안전 경험담이다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "게시판 목록/원문 대조"
+    },
+    {
+      "url": "https://www.clien.net/service/board/cm_bike/19286172",
+      "title": "싸이클 아카데미 추천",
+      "group": "ordinary",
+      "format": "잡담",
+      "published_at": "2026-11-02T13:49:02+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 10,
+        "조회": 2026,
+        "공감": 0
+      },
+      "notes": "랜도너스 경력과 400km 지점에서 중단한 뒤 피팅과 교육 문의로 좁힌다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "게시판 목록/원문 대조"
+    }
+  ],
+  "analysis": {
+    "performance": "현재 첫 페이지의 같은 잡담 분류에 대한 댓글 비교다. 상위 18건, 보통 10건으로, 시기가 가까운 다른 후보 2건의 중앙 댓글 값은 10건이었다. 주말 전복이 일어난 노면과 휠 크기를 구체적으로 적은 안전 경험담이다. 랜도너스 경력과 400km 지점에서 중단한 뒤 피팅과 교육 문의로 좁힌다.",
+    "timing": "상위 2026-11-02 10:37, 보통 2026-11-02 13:49. 한국 게시판 표시 기준이며 시간대가 생략된 값은 KST로 해석했다. 한 차례 관측이므로 요일별·시간대별 우위는 미확인이다.",
+    "test": "라이딩 장비라면 가상 사고 서사를 피하고 실제로 측정한 노면·공기압 조합을 표로 정리한다. 부품 체크리스트와 주행 전 점검 사진 중 첫 자료만 바꾼다.",
+    "limitations": "누적 목록 수치는 게시 후 경과 시간이나 노출을 통제하지 않았다. 같은 분류 안에도 글의 실제 목적이 다르다. 구매, 전환, 홍보 허용 및 인과를 이 표본으로 확인할 수 없다."
+  }
+}

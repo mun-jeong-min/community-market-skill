@@ -1,0 +1,176 @@
+{
+  "id": "tw-mobile01-coffee",
+  "region": "tw",
+  "name": "就愛咖啡香",
+  "platform": "Mobile01",
+  "url": "https://www.mobile01.com/topiclist.php?f=640",
+  "locale": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "대만 홈카페와 사무실 커피 사용자. 수동·전동 그라인더와 방법에 맞는 분쇄도, 시간, 가격을 검토한다.",
+    "topics": [
+      "手磨/磨豆機",
+      "大刀盤",
+      "咖啡豆",
+      "義式與手沖"
+    ],
+    "history": "열람한 공개 보드 첫 페이지에서 2024-11-10 게시 글이 최근 회신으로 다시 나타난다. 해당 글은 게시판이 과거에도 활동했음을 보여 주며 개설일은 확인되지 않았다."
+  },
+  "culture": {
+    "voice": "그라인더를 살 때 실제 가격·재료와 환경, 잘 되는 추출 조건·실패를 구분한다. 발매·전시 이슈는 별개로 고려한다.",
+    "native_terms": [
+      "手磨",
+      "刀盤",
+      "手沖",
+      "細粉",
+      "開箱"
+    ],
+    "formats": [
+      "그라인더 개봉·실측",
+      "분쇄 적합성 문의",
+      "매장·박람회 관찰"
+    ],
+    "assets": [
+      "동일 원두 및 추출 조건",
+      "시간·분쇄도·용량 기록",
+      "세척 관찰"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "Mobile01 공개 회원 약관과 공식 ‘合作與廣告’ 창구를 확인했다. 허위·권리 침해 행위를 금지하고 정식 광고 문의를 받는다. 일반 회원의 제품 홍보·자동 게시 허용은 확인되지 않아 게시판 공지와 운영진 판단을 먼저 확인한다.",
+    "url": "https://www.mobile01.com/tos.php"
+  },
+  "sources": [
+    {
+      "url": "https://www.mobile01.com/topiclist.php?f=640",
+      "kind": "board",
+      "note": "공개 게시판 첫 페이지의 발행 시각·답글·고정/편집 추천 표지. 웹 관측 시 캐시 표기 today."
+    },
+    {
+      "url": "https://www.mobile01.com/tos.php",
+      "kind": "rules",
+      "note": "Mobile01 서비스 약관 및 사용자 의무."
+    },
+    {
+      "url": "https://www.mobile01.com/proposal.php",
+      "kind": "other",
+      "note": "공식 제휴·광고 연락 창구."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=640&t=7301228",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=640&t=7320075",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=640&t=7306110",
+      "kind": "post",
+      "note": "같은 유형의 추가 날짜 비교에 사용한 글 원문."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=640&t=7303916",
+      "kind": "post",
+      "note": "같은 유형의 추가 날짜 비교에 사용한 글 원문."
+    },
+    {
+      "url": "https://www.mobile01.com/topiclist.php?f=640&p=2",
+      "kind": "board",
+      "note": "추가 날짜 비교의 두 글이 함께 보이는 게시판 페이지. 검색 캐시 상태 3 days ago."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=640&t=7301228",
+      "title": "[開箱] MOKA 98 Ultra 丁U 98mm大刀盤磨豆機開箱 2999交個朋友",
+      "group": "unclassified",
+      "format": "가정용 그라인더 개봉",
+      "published_at": "2026-09-19",
+      "published_site_time": "2026-09-19 23:19",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 20
+      },
+      "notes": "칼날 크기와 저렴한 가격으로 독자 선택점이 분명하다. 최종 반응의 출판 유지 기간은 다른 샘플보다 길다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=640&t=7320075",
+      "title": "[開箱]1zpresso新品The X 手磨",
+      "group": "unclassified",
+      "format": "가정용 그라인더 개봉",
+      "published_at": "2026-11-30",
+      "published_site_time": "2026-11-30 18:25",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 6
+      },
+      "notes": "신형 손 그라인더의 개봉과 기기 설명이다. 본문 사진에서 도구의 실제 크기와 휴대성에 대한 실험 아이디어를 얻을 수 있다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=640&t=7306110",
+      "title": "[開箱] 飛利浦雲朵拿鐵旗艦機EP8557 + 使用心得分享",
+      "group": "high",
+      "format": "전자동 가정용 에스프레소 머신 개봉·사용",
+      "published_at": "2026-10-08",
+      "published_site_time": "2026-10-08 11:36",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 9
+      },
+      "notes": "한 달 사용 후 가격·청소·간단한 조리 경로를 여러 가족 구성원이 쓴 상황과 묶어 판단한다.",
+      "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=640&p=2",
+      "metrics_source_freshness": "3 days ago"
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=640&t=7303916",
+      "title": "〖小宅開箱〗Mdovia 2026 全新 X9 Elmore 聲控義式全自動咖啡機開箱：沖煮核心可拆、一鍵出杯到底實不實用？",
+      "group": "ordinary",
+      "format": "전자동 가정용 에스프레소 머신 개봉·사용",
+      "published_at": "2026-09-30",
+      "published_site_time": "2026-09-30 22:16",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 0
+      },
+      "notes": "분리되는 추출 모듈과 원터치·음성 제어 실용성을 개봉기에서 질문한다. 기계 구입 조건과 사용 기간이 다르다.",
+      "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=640&p=2",
+      "metrics_source_freshness": "3 days ago"
+    }
+  ],
+  "analysis": {
+    "performance": "2건 답글 20 대 6건(게시일 간격 72일). 저가 전동 그라인더와 신형 핸드 그라인더 개봉기의 회신 차이가 났다. 샘플 간 두 달 및 시장 세그먼트 차이라 반응 실험의 대조로 부적합하다. 별도 전자동 가정용 에스프레소 머신 개봉·사용 두 글은 게시일 간격 8일, 관찰 답글 9 대 0건이었다. 같은 가정용 에스프레소 기기 리뷰에서 산정 조건과 우유 청소를 연결한 글의 회신이 많았다. 가시 밑줄이 광고 집행이나 자동 홍보 허용을 뜻하지 않는다.",
+    "timing": "게시판의 발행 화면 시각은 2026-09-19 23:19 / 2026-11-30 18:25이다. 화면에 UTC 오프셋은 드러나지 않아 로컬 표시값만 보관했다. Asia/Taipei 기준으로 게시 효과를 판단하려면 유사 요일·주제의 발행 후 동일 시점 수치가 필요하다.",
+    "test": "홈카페 제품이면 ‘同一包豆，磨兩次差在哪？’라는 과업을 동일 세팅으로 구성한다. 한 컷 세척 경과 영상과 분쇄 조건 표가 구매 고유 질문에 답하는 정도를 비교한다.",
+    "limitations": "공개 첫 페이지 28개 일반 행에서 유사 주제의 예시를 골랐다. 목록은 마지막 회신의 영향을 받고 답글은 게시 후 누적이다. high/ordinary는 분류한 경우에도 이 선택 범위의 상대 사례다. 조회수·고유 작성자 수·전환과 같은 노출 분모 및 삭제 기록은 통제하지 못했다. 추가 비교 두 건은 동일 목록을 열람해 발행일·답글을 읽었으며 검색 캐시 표시와 실제 열람일이 다를 수 있다."
+  },
+  "sample_context": {
+    "metric_source": "공개 게시판 목록의 回應. 게시 시각과 관측 날짜는 별도 보관함.",
+    "comparison": "동일 게시판의 유사한 글 구조·주제 사례. 고정 및 편집 추천은 표본에서 제외.",
+    "board_render_freshness": "today",
+    "eligible_rows": 28,
+    "board_page_metric": {
+      "metric": "replies",
+      "rows": 28,
+      "median": 11.5,
+      "min": 0,
+      "max": 203,
+      "selection": "열람된 공개 첫 페이지의 발행 시각·답글이 모두 표시된 비고정 행에서 편집 추천 중복을 제외했다. 오래된 글도 최근 회신의 영향으로 포함되므로 모집단의 반응 분포로 해석하지 않는다."
+    },
+    "publication_month_metric": {
+      "months": [
+        "2026-09",
+        "2026-11"
+      ],
+      "rows": 15,
+      "median": 7,
+      "min": 0,
+      "max": 35,
+      "selection": "같은 보드 첫 페이지 표본 중 비교 글의 발행 연월과 하나라도 같은 행의 대조용 누적 답글. 주제, 포맷, 관측후 경과일이 고정된 대조군은 아니다."
+    }
+  }
+}

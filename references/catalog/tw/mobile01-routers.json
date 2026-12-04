@@ -1,0 +1,167 @@
+{
+  "id": "tw-mobile01-routers",
+  "region": "tw",
+  "name": "基地台與分享器",
+  "platform": "Mobile01",
+  "url": "https://www.mobile01.com/topiclist.php?f=110",
+  "locale": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "대만 주택의 층·벽·회선 조건에서 Wi‑Fi 음영, 공유기 교체·메시를 고민하는 홈 네트워크 독자.",
+    "topics": [
+      "透天厝",
+      "Mesh Wi‑Fi",
+      "分享器",
+      "家庭網路"
+    ],
+    "history": "열람한 공개 보드 첫 페이지에서 2013-02-14 게시 글이 최근 회신으로 다시 나타난다. 해당 글은 게시판이 과거에도 활동했음을 보여 주며 개설일은 확인되지 않았다."
+  },
+  "culture": {
+    "voice": "층수와 기존 기기를 먼저 적고 채널·설치 위치의 실제 값이나 바뀐 점을 나눈다. 리뷰 보강에는 벽 조건과 유선 백홀 여부가 중요하다.",
+    "native_terms": [
+      "透天",
+      "分享器",
+      "死角",
+      "基地台",
+      "走線"
+    ],
+    "formats": [
+      "홈 네트워크 구축기",
+      "공유기 교체 조언",
+      "속도 실측"
+    ],
+    "assets": [
+      "간단한 층별 도식",
+      "설치 전후의 같은 지점 속도",
+      "실제 노드 위치"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "Mobile01 공개 회원 약관과 공식 ‘合作與廣告’ 창구를 확인했다. 허위·권리 침해 행위를 금지하고 정식 광고 문의를 받는다. 일반 회원의 제품 홍보·자동 게시 허용은 확인되지 않아 게시판 공지와 운영진 판단을 먼저 확인한다.",
+    "url": "https://www.mobile01.com/tos.php"
+  },
+  "sources": [
+    {
+      "url": "https://www.mobile01.com/topiclist.php?f=110",
+      "kind": "board",
+      "note": "공개 게시판 첫 페이지의 발행 시각·답글·고정/편집 추천 표지. 웹 관측 시 캐시 표기 last week."
+    },
+    {
+      "url": "https://www.mobile01.com/tos.php",
+      "kind": "rules",
+      "note": "Mobile01 서비스 약관 및 사용자 의무."
+    },
+    {
+      "url": "https://www.mobile01.com/proposal.php",
+      "kind": "other",
+      "note": "공식 제휴·광고 연락 창구."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=110&t=7192472",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=110&t=6490156",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=110&t=7312519",
+      "kind": "post",
+      "note": "추가 날짜·포맷 짝의 공개 원문 유무 및 서사 검토."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=110&t=7318036",
+      "kind": "post",
+      "note": "추가 날짜·포맷 짝의 공개 원문 유무 및 서사 검토."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=110&t=7192472",
+      "title": "家庭網路成長最終曲：家庭常用的UniFi裝置（圖多慎入）",
+      "group": "unclassified",
+      "format": "가정 네트워크 구축기",
+      "published_at": "2025-11-12",
+      "published_site_time": "2025-11-12 17:31",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 10
+      },
+      "notes": "네트워크를 확장할 때 쓴 UniFi 장치를 사진과 구성 흐름으로 연결한다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=110&t=6490156",
+      "title": "透天厝全戶MESH WIFI TP-LINK DECO M4替換安裝紀錄",
+      "group": "unclassified",
+      "format": "가정 네트워크 구축기",
+      "published_at": "2021-11-12",
+      "published_site_time": "2021-11-12 10:42",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 13
+      },
+      "notes": "透天厝에서 메시 노드와 기존 장치 교체 과정을 기록한다. 건물 조건과 시스템이 달라 속도 우열 비교는 불가능하다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=110&t=7312519",
+      "title": "透天房子裝Mercusys目前有人能推薦哪款較合適嗎?",
+      "group": "high",
+      "format": "대만 다층 단독주택의 공유기 배치 질문",
+      "published_at": "2026-11-02",
+      "published_site_time": "2026-11-02 6:34",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 33
+      },
+      "notes": "장치 이름과 다층 집이라는 제약을 제시하고 어떤 구성이 맞는지 질문한다. 응답에서 실제 설치층과 무선 성능의 조합이 나타난다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=110&t=7318036",
+      "title": "透天mesh怎麼擺比較好",
+      "group": "ordinary",
+      "format": "대만 다층 단독주택의 공유기 배치 질문",
+      "published_at": "2026-11-23",
+      "published_site_time": "2026-11-23 10:40",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 12
+      },
+      "notes": "透天 다층 주택에서 메시를 어디에 놓을지 묻는다. 하드웨어 후보를 지정한 글과 답변 범위가 다르다."
+    }
+  ],
+  "analysis": {
+    "performance": "2건 답글 10 대 13건(게시일 간격 1461일). 서로 비슷한 기간에 게시된 홈 네트워크 설명글에서 10과 13의 답글 차가 작다. 다층 집 구조 자체가 핵심 주제임은 두 글의 독자 과업이 일치한다는 뜻이다. 추기 비교 21일 간격의 답글 33 대 12건. 추가 표본에서는 다층 공통 제약에 구체 구매 후보까지 둔 질문의 회신이 많았다. 주택 층수·벽과 게시 후 시간은 통제하지 못했다.",
+    "timing": "게시판의 발행 화면 시각은 2025-11-12 17:31 / 2021-11-12 10:42이다. 화면에 UTC 오프셋은 드러나지 않아 로컬 표시값만 보관했다. Asia/Taipei 기준으로 게시 효과를 판단하려면 유사 요일·주제의 발행 후 동일 시점 수치가 필요하다.",
+    "test": "홈 Wi‑Fi 제품이라면 실제 층간 벽·설치 모델을 고정하고 줄글 사용기와 ‘樓上又失聯？’ 층별 도식 안으로 올바른 배치 선택 비율을 잰다.",
+    "limitations": "공개 첫 페이지 30개 일반 행에서 유사 주제의 예시를 골랐다. 목록은 마지막 회신의 영향을 받고 답글은 게시 후 누적이다. high/ordinary는 분류한 경우에도 이 선택 범위의 상대 사례다. 조회수·고유 작성자 수·전환과 같은 노출 분모 및 삭제 기록은 통제하지 못했다."
+  },
+  "sample_context": {
+    "metric_source": "공개 게시판 목록의 回應. 게시 시각과 관측 날짜는 별도 보관함.",
+    "comparison": "동일 게시판의 유사한 글 구조·주제 사례. 고정 및 편집 추천은 표본에서 제외.",
+    "board_render_freshness": "last week",
+    "eligible_rows": 30,
+    "board_page_metric": {
+      "metric": "replies",
+      "rows": 30,
+      "median": 9,
+      "min": 1,
+      "max": 8706,
+      "selection": "열람된 공개 첫 페이지의 발행 시각·답글이 모두 표시된 비고정 행에서 편집 추천 중복을 제외했다. 오래된 글도 최근 회신의 영향으로 포함되므로 모집단의 반응 분포로 해석하지 않는다."
+    },
+    "publication_month_metric": {
+      "months": [
+        "2025-11",
+        "2021-11"
+      ],
+      "rows": 2,
+      "median": 11.5,
+      "min": 10,
+      "max": 13,
+      "selection": "같은 보드 첫 페이지 표본 중 비교 글의 발행 연월과 하나라도 같은 행의 대조용 누적 답글. 주제, 포맷, 관측후 경과일이 고정된 대조군은 아니다."
+    }
+  }
+}

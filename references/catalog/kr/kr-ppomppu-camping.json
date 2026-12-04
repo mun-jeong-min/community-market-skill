@@ -1,0 +1,106 @@
+{
+  "id": "kr-ppomppu-camping",
+  "region": "kr",
+  "name": "뽐뿌 캠핑포럼",
+  "platform": "뽐뿌",
+  "url": "https://m.ppomppu.co.kr/new/bbs_list.php?id=camping",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "캠핑을 시작하거나 다시 시작하며 예산, 공간, 계절, 운반 조건을 따지는 이용자.",
+    "topics": [
+      "캠핑",
+      "텐트",
+      "타프",
+      "캠핑 장비",
+      "동계",
+      "가격 비교"
+    ],
+    "history": "공식 포럼 목록에서 타프 설치 매뉴얼과 휴양림 데크 치수 정리가 공지로 유지된다. 상단에 최신과 인기 분류가 있다."
+  },
+  "culture": {
+    "voice": "비용과 사용 상황을 먼저 주고 캠포, 가성비 같은 용어를 자연스럽게 사용한다. 모델명을 제시할 때 실제 구입·사용 판단의 이유가 중요하다.",
+    "native_terms": [
+      "캠포",
+      "동계",
+      "가성비",
+      "타프",
+      "데크"
+    ],
+    "formats": [
+      "텐트 견적",
+      "장비 구매 정보",
+      "사용후기",
+      "현장 질문"
+    ],
+    "assets": [
+      "데크 치수",
+      "실제 결제 조건·시점",
+      "설치·수납 사진",
+      "계절별 장비 기준"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "뽐뿌 공통 규칙은 영업 목적의 제품·서비스 홍보와 가입 유도를 제재한다. 댓글에 글쓴이의 제품 링크를 끼워 넣거나 기사처럼 작성하는 방식은 쓰지 않는다.",
+    "url": "https://www.ppomppu.co.kr/zboard/view.php?id=faq&no=30&ppck=1",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://m.ppomppu.co.kr/new/bbs_list.php?id=camping",
+      "kind": "board",
+      "note": "카테고리 성격과 공개된 예시를 확인한 목록."
+    },
+    {
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=faq&no=30&ppck=1",
+      "kind": "rules",
+      "note": "운영 주체가 공개한 규칙 또는 공식 안내."
+    },
+    {
+      "url": "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291952&page=2",
+      "kind": "post",
+      "note": "가격이 바뀔 때 다시 확인하는 불편에서 출발해 장비 가격 비교 실물 화면을 여럿 보였다. 피드백 요청이 붙었다."
+    },
+    {
+      "url": "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291963&page=4",
+      "kind": "post",
+      "note": "구매 품목과 당시 가격, 제품을 실제 캠핑에 활용할 만한 상황을 사진과 함께 설명했다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291952&page=2",
+      "title": "캠핑 장비 가격 비교 사이트 제작",
+      "group": "high",
+      "format": "캠핑 구매 정보",
+      "published_at": "2026-07-02T14:48:00+09:00",
+      "metrics": {
+        "조회": 3820,
+        "댓글": 12
+      },
+      "notes": "가격이 바뀔 때 다시 확인하는 불편에서 출발해 장비 가격 비교 실물 화면을 여럿 보였다. 피드백 요청이 붙었다.",
+      "observed_on": "2026-12-04"
+    },
+    {
+      "url": "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291963&page=4",
+      "title": "오프라인 마감 세일에서 구매한 캠핑 용품",
+      "group": "ordinary",
+      "format": "캠핑 구매 정보",
+      "published_at": "2026-07-10T22:47:00+09:00",
+      "metrics": {
+        "조회": 4173,
+        "댓글": 9
+      },
+      "notes": "구매 품목과 당시 가격, 제품을 실제 캠핑에 활용할 만한 상황을 사진과 함께 설명했다.",
+      "observed_on": "2026-12-04"
+    }
+  ],
+  "analysis": {
+    "performance": "같은 구매 정보 주제에서 제작 도구 글이 댓글 12건, 오프라인 구입기가 9건이다. 조회는 후자가 더 높았다. 최신 피드에도 장비 및 상황 문의가 다양하므로 어떤 댓글이 제품 피드백인지 원문에서 다시 분리한다.",
+    "timing": "7월 평일 두 건의 원문 표시 시각만 확인했다. 조회가 어느 시점에 누적됐는지 자료가 없으며 계절별 수요가 크게 달라진다.",
+    "test": "캠핑 장비 비교 제품은 실제 1박 시나리오에서 가격 표와 차량 적재 제약을 동일하게 제공한다. 총비용과 설치 부피 중 하나를 제목에서 강조해 외부 이용자 패널의 장비 선택 과업 완료율을 비교한다.",
+    "limitations": "검색에서 확인된 게시판 원문 스냅샷이다. 수집 시점이 같다고 증명할 수 없어 반응 비교는 탐색용이다. 개별 후기 게시와 공식 광고·제휴는 별도다."
+  }
+}

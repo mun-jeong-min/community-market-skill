@@ -1,0 +1,143 @@
+{
+  "id": "en-mozilla",
+  "region": "en",
+  "name": "Mozilla Discourse · addons.mozilla.org",
+  "platform": "Discourse",
+  "url": "https://discourse.mozilla.org/c/add-ons/addons-mozilla-org/109",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Browser add-on maintainers troubleshooting validation, distribution and reviews in the official Mozilla community forum. The sampled audience uses English and has no evidenced single location.",
+    "topics": [
+      "Firefox extension reviews",
+      "public vs unlisted distribution",
+      "AMO validation",
+      "publishing workflow"
+    ],
+    "history": "The public About metadata records the present forum instance's creation on 2016-02-23. The linked category description establishes its current scope."
+  },
+  "culture": {
+    "voice": "Name the stage, status and steps already taken. Provide references to technical docs without copying identifying account information into campaign materials.",
+    "native_terms": [
+      "AMO",
+      "Awaiting Review",
+      "listed vs unlisted",
+      "validation",
+      "Developer Reply"
+    ],
+    "formats": [
+      "distribution troubleshooting",
+      "extension review process question",
+      "account workflow support"
+    ],
+    "assets": [
+      "issue timeline",
+      "validation report summary",
+      "status labels",
+      "version"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "Mozilla Discourse explicitly treats material selling something or linking to a third-party sales site as spam. The AMO subcategory is for add-on reviews and bugs. Keep marketing work to public evidence research here.",
+    "url": "https://discourse.mozilla.org/guidelines",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://discourse.mozilla.org/c/add-ons/addons-mozilla-org/109",
+      "kind": "board",
+      "note": "Exact category, activity and topic guide."
+    },
+    {
+      "url": "https://discourse.mozilla.org/guidelines",
+      "kind": "rules",
+      "note": "Locally published forum rules. Apply category-specific limits too."
+    },
+    {
+      "url": "https://discourse.mozilla.org/about.json",
+      "kind": "about",
+      "note": "Public About metadata for the forum instance."
+    },
+    {
+      "url": "https://discourse.mozilla.org/latest.json?order=created&per_page=50",
+      "kind": "other",
+      "note": "Public forum-wide creation-sorted topic listing, filtered locally to this category for sampling. Observed 6 unpinned topics from this category in the sampled newest forum page(s), with a median of 0 topic likes."
+    },
+    {
+      "url": "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326",
+      "kind": "post",
+      "note": "Higher cumulative topic likes in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    },
+    {
+      "url": "https://discourse.mozilla.org/t/unable-to-change-approved-unlisted-extension-to-publicly-listed/150382",
+      "kind": "post",
+      "note": "Lower or typical reactions in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326",
+      "title": "Stuck in a queue for 37 days, not sure what to do",
+      "group": "high",
+      "format": "Add-on review troubleshooting",
+      "published_at": "2026-11-19T10:57:51.794Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 4,
+        "replies": 7,
+        "views": 107
+      },
+      "notes": "The higher-response thread makes the unusual delay legible as 37 days and compares it with the author's previous review experience.",
+      "evidence": {
+        "category_id": 109,
+        "body_features": [
+          "inline image"
+        ],
+        "source": "https://discourse.mozilla.org/t/150326.json",
+        "pinned": false,
+        "public": true
+      }
+    },
+    {
+      "url": "https://discourse.mozilla.org/t/unable-to-change-approved-unlisted-extension-to-publicly-listed/150382",
+      "title": "Unable to change approved unlisted extension to publicly listed",
+      "group": "ordinary",
+      "format": "Add-on review troubleshooting",
+      "published_at": "2026-11-22T19:20:22.725Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 0,
+        "replies": 0,
+        "views": 31
+      },
+      "notes": "The other post documents a narrower transaction: changing distribution mode after passing automated validation, with version and status details.",
+      "evidence": {
+        "category_id": 109,
+        "body_features": [
+          "hyperlink"
+        ],
+        "source": "https://discourse.mozilla.org/t/150382.json",
+        "pinned": false,
+        "public": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "4 vs 0 cumulative topic likes, 7 vs 0 replies, and 107 vs 31 views. Both are AMO review/distribution topics from the same subforum, three days apart. More participants may have the same delay than need one unlisted-to-listed path. Engaged reactions do not validate review procedures.",
+    "timing": "Published Thu 10:57 UTC and Sun 19:20 UTC. API timestamps are UTC. No mixed-audience timezone or enough matched captures to identify a best slot.",
+    "test": "For an extension-release checklist, privately test an approval-state timeline versus a list of settings. Give testers a dummy extension record and measure whether they find the right official channel.",
+    "limitations": "Observed 6 unpinned topics from this category in the sampled newest forum page(s), with a median of 0 topic likes. Post pairs are exploratory and classification is relative to this slice. Topic likes can aggregate reactions across replies. Captures include different exposure, account histories and feed positions. They cannot establish conversion or a causal media/timing rule."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

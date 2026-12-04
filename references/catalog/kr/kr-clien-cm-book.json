@@ -1,0 +1,115 @@
+{
+  "id": "kr-clien-cm-book",
+  "region": "kr",
+  "name": "클리앙 활자중독당",
+  "platform": "클리앙",
+  "url": "https://www.clien.net/service/board/cm_book",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "observed_at": "2026-12-04T12:17:48.923595+09:00",
+  "audience": {
+    "description": "읽은 책을 현실 경험과 연결해 독서카드로 기록하는 독자",
+    "topics": [
+      "독서",
+      "책",
+      "서평",
+      "커리어"
+    ],
+    "history": "2023년 독서카드 원문 두 건과 소모임 운영 기록이 확인된다. 최근 활동 재확인이 필요하다."
+  },
+  "culture": {
+    "voice": "제목에 책과 읽기 전 질문을 제시하고 자전적 에피소드와 해석으로 잇는다.",
+    "native_terms": [
+      "독서카드",
+      "완독",
+      "서평"
+    ],
+    "formats": [
+      "독서카드",
+      "발췌 후 감상",
+      "주제 토론"
+    ],
+    "assets": [
+      "읽기 메모",
+      "출처가 명시된 표지",
+      "테마별 목록"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "사이트 공통 규칙과 해당 소모임의 용도를 적용한다. 제품·제휴 홍보를 허용하는 독립 규칙 및 자동 발행 권한을 이 조사에서 확인하지 못했다. 공식 직접홍보 안내 또는 운영자 확인을 이용한다.",
+    "url": "https://www.clien.net/service/board/rule/10707403",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://www.clien.net/service/board/cm_book",
+      "kind": "board",
+      "note": "첫 페이지 비고정 공개 표본 30건. 분류와 반응 수치 확인."
+    },
+    {
+      "url": "https://www.clien.net/service/board/rule/10707403",
+      "kind": "rules",
+      "note": "공식 이용·운영규칙. 캠페인 전 최신 공지와 자격을 다시 확인."
+    },
+    {
+      "url": "https://www.clien.net/service/board/cm_book/18301405",
+      "kind": "post",
+      "note": "책의 논지를 취업 지원과 면접 경험에 대입하고 제목부터 반문한다."
+    },
+    {
+      "url": "https://www.clien.net/service/board/cm_book/18303917",
+      "kind": "post",
+      "note": "한 인물의 태도와 책 이야기를 이미지 네 장으로 설명하고 개인 감상을 이어 간다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.clien.net/service/board/cm_book/18301405",
+      "title": "<보도 섀퍼 부의 레버리지> 입사지원서 100개 쓰면 부자될 수 있을까?",
+      "group": "high",
+      "format": "독서카드",
+      "published_at": "2023-09-13T09:24:45+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 6,
+        "조회": 6655,
+        "공감": 0
+      },
+      "notes": "책의 논지를 취업 지원과 면접 경험에 대입하고 제목부터 반문한다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 0,
+        "outbound_links": 1
+      },
+      "time_source": "게시판 목록/원문 대조"
+    },
+    {
+      "url": "https://www.clien.net/service/board/cm_book/18303917",
+      "title": "세이노가 추천하는 숨겨진 부자의 가르침, '노르웨이 라면왕 미스터 리 이야기'",
+      "group": "ordinary",
+      "format": "독서카드",
+      "published_at": "2023-09-14T12:05:38+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 0,
+        "조회": 5919,
+        "공감": 0
+      },
+      "notes": "한 인물의 태도와 책 이야기를 이미지 네 장으로 설명하고 개인 감상을 이어 간다.",
+      "media": {
+        "inline_images": 4,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "게시판 목록/원문 대조"
+    }
+  ],
+  "analysis": {
+    "performance": "현재 첫 페이지의 같은 독서카드 분류에 대한 댓글 비교다. 상위 6건, 보통 0건으로, 시기가 가까운 다른 후보 10건의 중앙 댓글 값은 0건이었다. 책의 논지를 취업 지원과 면접 경험에 대입하고 제목부터 반문한다. 한 인물의 태도와 책 이야기를 이미지 네 장으로 설명하고 개인 감상을 이어 간다.",
+    "timing": "상위 2023-09-13 09:24, 보통 2023-09-14 12:05. 한국 게시판 표시 기준이며 시간대가 생략된 값은 KST로 해석했다. 한 차례 관측이므로 요일별·시간대별 우위는 미확인이다.",
+    "test": "독서 기록 서비스라면 책 한 권을 고르고 실제로 달라진 질문을 제목 A에, 한 문장 독서 메모의 전후 화면을 제목 B에 약속한다. 서평을 유지하며 저장 의향을 패널에서 본다.",
+    "limitations": "누적 목록 수치는 게시 후 경과 시간이나 노출을 통제하지 않았다. 같은 분류 안에도 글의 실제 목적이 다르다. 구매, 전환, 홍보 허용 및 인과를 이 표본으로 확인할 수 없다. 이 카테고리에서 비교 가능한 공개 사례가 2026년 이전 글이므로 신규 캠페인 전에 최신 글과 활동 여부를 재수집한다."
+  }
+}

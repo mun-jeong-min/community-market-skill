@@ -1,0 +1,176 @@
+{
+  "id": "tw-mobile01-strength-training",
+  "region": "tw",
+  "name": "健身重訓",
+  "platform": "Mobile01",
+  "url": "https://www.mobile01.com/topiclist.php?f=697",
+  "locale": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "정기 운동 장소, 출퇴근 동선과 체육 시설 비용을 고민하는 대만 웨이트 트레이닝 독자.",
+    "topics": [
+      "健身房",
+      "重訓",
+      "月費/動線",
+      "器材"
+    ],
+    "history": "2017년 공지에서 회원권 양도·요청을 전용 집중 게시글로 모았다. 오랜 댓글 누적형 글이므로 일반 표본에서 제외했다."
+  },
+  "culture": {
+    "voice": "실제 운동 빈도와 거리, 계약 비용, 필요한 장비를 토론한다. 성장과 효과를 과장하는 문구보다 출석 또는 유지 조건이 더 구체적이다.",
+    "native_terms": [
+      "會籍",
+      "重訓",
+      "器材",
+      "暖身",
+      "教練課"
+    ],
+    "formats": [
+      "시설 선택 질문",
+      "이용 후기",
+      "훈련 환경 비교"
+    ],
+    "assets": [
+      "요금·이동거리 표",
+      "시설 실제 사진",
+      "사용 가능 시간",
+      "월 기준 출석 기록"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "Mobile01 공개 회원 약관과 공식 ‘合作與廣告’ 창구를 확인했다. 허위·권리 침해 행위를 금지하고 정식 광고 문의를 받는다. 일반 회원의 제품 홍보·자동 게시 허용은 확인되지 않아 게시판 공지와 운영진 판단을 먼저 확인한다. 회원권 양도·요청은 공지의 전용 글을 확인한다. 일반 정보·후기를 이유로 회원권 홍보를 할 수 있다고 단정하지 않는다.",
+    "url": "https://www.mobile01.com/topicdetail.php?f=697&t=5296571"
+  },
+  "sources": [
+    {
+      "url": "https://www.mobile01.com/topiclist.php?f=697",
+      "kind": "board",
+      "note": "공개 게시판 첫 페이지의 발행 시각·답글·고정/편집 추천 표지. 웹 관측 시 캐시 표기 today."
+    },
+    {
+      "url": "https://www.mobile01.com/tos.php",
+      "kind": "rules",
+      "note": "Mobile01 서비스 약관 및 사용자 의무."
+    },
+    {
+      "url": "https://www.mobile01.com/proposal.php",
+      "kind": "other",
+      "note": "공식 제휴·광고 연락 창구."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=697&t=5296571",
+      "kind": "rules",
+      "note": "세부 채널 운영·변경 공지."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=697&t=7305853",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=697&t=7309739",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=697&t=7307336",
+      "kind": "post",
+      "note": "같은 유형의 추가 날짜 비교에 사용한 글 원문."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=697&t=7315444",
+      "kind": "post",
+      "note": "같은 유형의 추가 날짜 비교에 사용한 글 원문."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=697&t=7305853",
+      "title": "健身房是不是離家近，比設備豪華更重要？",
+      "group": "unclassified",
+      "format": "헬스장 선택 기준 토론",
+      "published_at": "2026-10-07",
+      "published_site_time": "2026-10-07 13:26",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 18
+      },
+      "notes": "이동 거리와 장비의 인프라 조건을 대치시켜 독자가 실제 이동성을 설명하도록 한다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=697&t=7309739",
+      "title": "健身房選擇要穩定還是便宜好?",
+      "group": "unclassified",
+      "format": "헬스장 선택 기준 토론",
+      "published_at": "2026-10-22",
+      "published_site_time": "2026-10-22 11:57",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 15
+      },
+      "notes": "시설 유지·가격의 선택지에 집중한 이웃형 질문이다. 시간대별 출석 관찰은 제공하지 않는다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=697&t=7307336",
+      "title": "重訓前會做暖身組嗎？",
+      "group": "high",
+      "format": "운동 준비 루틴에 대한 질문",
+      "published_at": "2026-10-13",
+      "published_site_time": "2026-10-13 15:56",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 19
+      },
+      "notes": "워밍업 세트를 처음 배우고 본인의 루틴에 적용한 경험 뒤에 다른 이용자의 습관을 묻는다.",
+      "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=697",
+      "metrics_source_freshness": "today"
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=697&t=7315444",
+      "title": "運動前後的伸展哪個比較重要",
+      "group": "ordinary",
+      "format": "운동 준비 루틴에 대한 질문",
+      "published_at": "2026-11-12",
+      "published_site_time": "2026-11-12 20:12",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 9
+      },
+      "notes": "수업의 스트레칭 루틴과 혼자 할 때 자주 빼 먹는 행동 차이를 밝히고, 전후 중 우선순위를 묻는다.",
+      "metrics_source_url": "https://www.mobile01.com/topiclist.php?f=697",
+      "metrics_source_freshness": "today"
+    }
+  ],
+  "analysis": {
+    "performance": "2건 답글 18 대 15건(게시일 간격 15일). 10월 두 시설 선택 질문은 댓글 수가 18과 15로 가깝다. ‘집 근처’ 대 ‘장비’ 및 ‘안정’ 대 ‘가격’ 각각 다른 판단 축으로 쓰고 승자를 둘러싼 추정을 자제한다. 별도 운동 준비 루틴에 대한 질문 두 글은 게시일 간격 30일, 관찰 답글 19 대 9건이었다. 두 준비 질문에서 구체적인 워밍업 세트에 답글이 더 많았다. 30일 게시일 차와 운동별 사고 예방 정보는 통제되지 않았다.",
+    "timing": "게시판의 발행 화면 시각은 2026-10-07 13:26 / 2026-10-22 11:57이다. 화면에 UTC 오프셋은 드러나지 않아 로컬 표시값만 보관했다. Asia/Taipei 기준으로 게시 효과를 판단하려면 유사 요일·주제의 발행 후 동일 시점 수치가 필요하다.",
+    "test": "운동 일정 제품이라면 실제 같은 주별 달력에서 ‘離家近，比器材多更容易去嗎？’ 2안의 시간·비용 트레이드오프를 보여 주고 의도한 일주일 횟수의 실현 가능성 판단을 측정한다.",
+    "limitations": "공개 첫 페이지 31개 일반 행에서 유사 주제의 예시를 골랐다. 목록은 마지막 회신의 영향을 받고 답글은 게시 후 누적이다. high/ordinary는 분류한 경우에도 이 선택 범위의 상대 사례다. 조회수·고유 작성자 수·전환과 같은 노출 분모 및 삭제 기록은 통제하지 못했다. 추가 비교 두 건은 동일 목록을 열람해 발행일·답글을 읽었으며 검색 캐시 표시와 실제 열람일이 다를 수 있다."
+  },
+  "sample_context": {
+    "metric_source": "공개 게시판 목록의 回應. 게시 시각과 관측 날짜는 별도 보관함.",
+    "comparison": "동일 게시판의 유사한 글 구조·주제 사례. 고정 및 편집 추천은 표본에서 제외.",
+    "board_render_freshness": "today",
+    "eligible_rows": 31,
+    "board_page_metric": {
+      "metric": "replies",
+      "rows": 31,
+      "median": 9,
+      "min": 0,
+      "max": 6055,
+      "selection": "열람된 공개 첫 페이지의 발행 시각·답글이 모두 표시된 비고정 행에서 편집 추천 중복을 제외했다. 오래된 글도 최근 회신의 영향으로 포함되므로 모집단의 반응 분포로 해석하지 않는다."
+    },
+    "publication_month_metric": {
+      "months": [
+        "2026-10"
+      ],
+      "rows": 12,
+      "median": 8,
+      "min": 0,
+      "max": 19,
+      "selection": "같은 보드 첫 페이지 표본 중 비교 글의 발행 연월과 하나라도 같은 행의 대조용 누적 답글. 주제, 포맷, 관측후 경과일이 고정된 대조군은 아니다."
+    }
+  }
+}

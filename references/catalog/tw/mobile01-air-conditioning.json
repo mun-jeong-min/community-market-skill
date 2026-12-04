@@ -1,0 +1,166 @@
+{
+  "id": "tw-mobile01-air-conditioning",
+  "region": "tw",
+  "name": "空調家電",
+  "platform": "Mobile01",
+  "url": "https://www.mobile01.com/topiclist.php?f=731",
+  "locale": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "원룸·서향집·공용 거실 등에서 전기료, 습도, 난방 가전과 HVAC 선택을 고민하는 대만 거주자.",
+    "topics": [
+      "冷暖氣",
+      "除濕",
+      "冬季用電",
+      "西曬/坪數"
+    ],
+    "history": "열람한 공개 보드 첫 페이지에서 2020-06-26 게시 글이 최근 회신으로 다시 나타난다. 해당 글은 게시판이 과거에도 활동했음을 보여 주며 개설일은 확인되지 않았다."
+  },
+  "culture": {
+    "voice": "주택 조건과 기존 불편을 먼저 밝히고 기기 종류의 장단점을 선택지로 물어본다. 판매점 설명과 실제 소비 기록을 분리한다.",
+    "native_terms": [
+      "西曬",
+      "除濕機",
+      "坪數",
+      "電暖器",
+      "變頻"
+    ],
+    "formats": [
+      "계절난방 구매 선택 질문",
+      "습도·소음 이슈",
+      "장기 실사용"
+    ],
+    "assets": [
+      "공간 면적·기온·시간이 표시된 측정표",
+      "전기료 조건표",
+      "설치 이미지"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "Mobile01 공개 회원 약관과 공식 ‘合作與廣告’ 창구를 확인했다. 허위·권리 침해 행위를 금지하고 정식 광고 문의를 받는다. 일반 회원의 제품 홍보·자동 게시 허용은 확인되지 않아 게시판 공지와 운영진 판단을 먼저 확인한다.",
+    "url": "https://www.mobile01.com/tos.php"
+  },
+  "sources": [
+    {
+      "url": "https://www.mobile01.com/topiclist.php?f=731",
+      "kind": "board",
+      "note": "공개 게시판 첫 페이지의 발행 시각·답글·고정/편집 추천 표지. 웹 관측 시 캐시 표기 2 days ago."
+    },
+    {
+      "url": "https://www.mobile01.com/tos.php",
+      "kind": "rules",
+      "note": "Mobile01 서비스 약관 및 사용자 의무."
+    },
+    {
+      "url": "https://www.mobile01.com/proposal.php",
+      "kind": "other",
+      "note": "공식 제휴·광고 연락 창구."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7315342",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7317425",
+      "kind": "post",
+      "note": "원글 구조·자료·대화의 증거. 답글수는 보드 목록에서 고정 기록."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7315529",
+      "kind": "post",
+      "note": "추가 날짜·포맷 짝의 공개 원문 유무 및 서사 검토."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7318362",
+      "kind": "post",
+      "note": "추가 날짜·포맷 짝의 공개 원문 유무 및 서사 검토."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7315342",
+      "title": "冬天要換冷暖氣還是直接買一台電暖器?",
+      "group": "unclassified",
+      "format": "겨울 난방 방식 질문",
+      "published_at": "2026-11-12",
+      "published_site_time": "2026-11-12 14:25",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 32
+      },
+      "notes": "일체형 에어컨 사용과 전기 히터 구매 중 어떤 선택이 상황에 맞는지 묻는다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7317425",
+      "title": "冬天用冷暖空會比電暖器還不容易讓室內變乾燥嗎?",
+      "group": "unclassified",
+      "format": "겨울 난방 방식 질문",
+      "published_at": "2026-11-20",
+      "published_site_time": "2026-11-20 16:14",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 23
+      },
+      "notes": "난방 방식의 습도와 체감 건조 차이를 중심으로 한 질문. 열량 정규화나 습도 동시 관측으로 이어질 여지가 있다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7315529",
+      "title": "頂樓又西曬，要怎麼挑冷氣??",
+      "group": "high",
+      "format": "서향 주거 공간의 에어컨 구매 질문",
+      "published_at": "2026-11-13",
+      "published_site_time": "2026-11-13 8:49",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 32
+      },
+      "notes": "최상층이고 서향인 공간 제약을 제목에서 강조한다. 냉방능력을 스펙과 집 조건으로 연결하는 답변을 유도한다."
+    },
+    {
+      "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7318362",
+      "title": "秋冬換冷氣請益(內有選手)",
+      "group": "ordinary",
+      "format": "서향 주거 공간의 에어컨 구매 질문",
+      "published_at": "2026-11-24",
+      "published_site_time": "2026-11-24 10:47",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "replies": 8
+      },
+      "notes": "서향과 면적, 설치 포함 예산, 모델 후보를 공개하는 문의다. 실제 집의 단열과 사용자 요구가 다르며 후보 명시가 더 구체적이다."
+    }
+  ],
+  "analysis": {
+    "performance": "2건 답글 32 대 23건(게시일 간격 8일). 같은 겨울 난방 주제 두 질문의 답글 차이가 관찰됐다. 장비 구매 비교와 습도 차는 해결 과업이 다르고 양쪽 모두 누적 반응이 있어 단일 승자를 선언하지 않는다. 추기 비교 11일 간격의 답글 32 대 8건. 추가 표본에서는 제목에서 집의 불리한 조건을 먼저 말한 글의 회신이 많았다. 가전 제품·브랜드명보다 설치 문제를 앞세우는 가설이다.",
+    "timing": "게시판의 발행 화면 시각은 2026-11-12 14:25 / 2026-11-20 16:14이다. 화면에 UTC 오프셋은 드러나지 않아 로컬 표시값만 보관했다. Asia/Taipei 기준으로 게시 효과를 판단하려면 유사 요일·주제의 발행 후 동일 시점 수치가 필요하다.",
+    "test": "에너지 기록 제품이라면 ‘房間暖了，帳單也變厚了嗎？’라는 관찰로 같은 방에서 시간·기온을 고정한 가상 사용표를 보여 준다. 독자가 원가·설치비에 영향을 주는 값을 분리하는지 실험한다.",
+    "limitations": "공개 첫 페이지 29개 일반 행에서 유사 주제의 예시를 골랐다. 목록은 마지막 회신의 영향을 받고 답글은 게시 후 누적이다. high/ordinary는 분류한 경우에도 이 선택 범위의 상대 사례다. 조회수·고유 작성자 수·전환과 같은 노출 분모 및 삭제 기록은 통제하지 못했다."
+  },
+  "sample_context": {
+    "metric_source": "공개 게시판 목록의 回應. 게시 시각과 관측 날짜는 별도 보관함.",
+    "comparison": "동일 게시판의 유사한 글 구조·주제 사례. 고정 및 편집 추천은 표본에서 제외.",
+    "board_render_freshness": "2 days ago",
+    "eligible_rows": 29,
+    "board_page_metric": {
+      "metric": "replies",
+      "rows": 29,
+      "median": 14,
+      "min": 2,
+      "max": 450,
+      "selection": "열람된 공개 첫 페이지의 발행 시각·답글이 모두 표시된 비고정 행에서 편집 추천 중복을 제외했다. 오래된 글도 최근 회신의 영향으로 포함되므로 모집단의 반응 분포로 해석하지 않는다."
+    },
+    "publication_month_metric": {
+      "months": [
+        "2026-11"
+      ],
+      "rows": 20,
+      "median": 9,
+      "min": 2,
+      "max": 32,
+      "selection": "같은 보드 첫 페이지 표본 중 비교 글의 발행 연월과 하나라도 같은 행의 대조용 누적 답글. 주제, 포맷, 관측후 경과일이 고정된 대조군은 아니다."
+    }
+  }
+}

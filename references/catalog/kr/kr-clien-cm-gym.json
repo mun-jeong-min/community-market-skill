@@ -1,0 +1,116 @@
+{
+  "id": "kr-clien-cm-gym",
+  "region": "kr",
+  "name": "클리앙 땀흘린당",
+  "platform": "클리앙",
+  "url": "https://www.clien.net/service/board/cm_gym",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "observed_at": "2026-12-04T12:17:44.351799+09:00",
+  "audience": {
+    "description": "운동일지에서 종목, 중량, 루틴 진행도를 공유하는 이용자",
+    "topics": [
+      "근력 운동",
+      "운동 일지",
+      "헬스",
+      "루틴"
+    ],
+    "history": "2025년 운동일지와 클리앙 소모임 메뉴를 확인했다. 창설 시점은 확인되지 않았다."
+  },
+  "culture": {
+    "voice": "실행 종목과 횟수를 텍스트로 기록하고 페이스나 심경을 친근한 존댓말로 덧붙인다.",
+    "native_terms": [
+      "루마니안",
+      "근비대",
+      "세트",
+      "운동일지"
+    ],
+    "formats": [
+      "운동일지",
+      "반복 챌린지",
+      "루틴 점검"
+    ],
+    "assets": [
+      "중량·세트 표",
+      "실제 운동 화면",
+      "기간 기록"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "사이트 공통 규칙과 해당 소모임의 용도를 적용한다. 제품·제휴 홍보를 허용하는 독립 규칙 및 자동 발행 권한을 이 조사에서 확인하지 못했다. 공식 직접홍보 안내 또는 운영자 확인을 이용한다.",
+    "url": "https://www.clien.net/service/board/rule/10707403",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://www.clien.net/service/board/cm_gym",
+      "kind": "board",
+      "note": "첫 페이지 비고정 공개 표본 29건. 분류와 반응 수치 확인."
+    },
+    {
+      "url": "https://www.clien.net/service/board/rule/10707403",
+      "kind": "rules",
+      "note": "공식 이용·운영규칙. 캠페인 전 최신 공지와 자격을 다시 확인."
+    },
+    {
+      "url": "https://www.clien.net/service/board/cm_gym/19027621",
+      "kind": "post",
+      "note": "누적 도전 수치와 방송 링크의 조합이다. 본문은 링크 중심이다."
+    },
+    {
+      "url": "https://www.clien.net/service/board/cm_gym/19027925",
+      "kind": "post",
+      "note": "목표 중량, 선택한 종목, 루틴 변경의 이유를 다룬 연속 기록이다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.clien.net/service/board/cm_gym/19027621",
+      "title": "버치 831500개 완료",
+      "group": "high",
+      "format": "운동일지",
+      "published_at": "2025-07-20T23:19:43+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 3,
+        "조회": 5952,
+        "공감": 0
+      },
+      "notes": "누적 도전 수치와 방송 링크의 조합이다. 본문은 링크 중심이다.",
+      "media": {
+        "inline_images": 1,
+        "video_or_embed": 0,
+        "outbound_links": 1
+      },
+      "time_source": "게시판 목록/원문 대조"
+    },
+    {
+      "url": "https://www.clien.net/service/board/cm_gym/19027925",
+      "title": "0718, 0719, 0721",
+      "group": "ordinary",
+      "format": "운동일지",
+      "published_at": "2025-07-21T13:19:39+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 0,
+        "조회": 3705,
+        "공감": 0
+      },
+      "notes": "목표 중량, 선택한 종목, 루틴 변경의 이유를 다룬 연속 기록이다.",
+      "media": {
+        "inline_images": 3,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "게시판 목록/원문 대조"
+    }
+  ],
+  "analysis": {
+    "performance": "현재 첫 페이지의 같은 운동일지 분류에 대한 댓글 비교다. 상위 3건, 보통 0건으로, 시기가 가까운 다른 후보 11건의 중앙 댓글 값은 0건이었다. 누적 도전 수치와 방송 링크의 조합이다. 본문은 링크 중심이다. 목표 중량, 선택한 종목, 루틴 변경의 이유를 다룬 연속 기록이다.",
+    "timing": "상위 2025-07-20 23:19, 보통 2025-07-21 13:19. 한국 게시판 표시 기준이며 시간대가 생략된 값은 KST로 해석했다. 한 차례 관측이므로 요일별·시간대별 우위는 미확인이다.",
+    "test": "운동 기록 앱이라면 같은 사람의 일주일 운동에서 한 동작의 진척을 보여 준다. 요약 표와 시간대별 루틴 카드 중 한 소재만 바꾸고 과업 완료율을 비교한다.",
+    "limitations": "누적 목록 수치는 게시 후 경과 시간이나 노출을 통제하지 않았다. 같은 분류 안에도 글의 실제 목적이 다르다. 구매, 전환, 홍보 허용 및 인과를 이 표본으로 확인할 수 없다. 이 카테고리에서 비교 가능한 공개 사례가 2026년 이전 글이므로 신규 캠페인 전에 최신 글과 활동 여부를 재수집한다."
+  }
+}

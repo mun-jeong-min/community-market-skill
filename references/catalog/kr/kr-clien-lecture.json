@@ -1,0 +1,122 @@
+{
+  "id": "kr-clien-lecture",
+  "region": "kr",
+  "name": "클리앙 팁과강좌",
+  "platform": "클리앙",
+  "url": "https://www.clien.net/service/board/lecture",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "observed_at": "2026-12-04T12:17:27.971717+09:00",
+  "audience": {
+    "description": "다시 따라 할 수 있는 PC·모바일 팁과 작업 절차를 찾는 독자",
+    "topics": [
+      "팁",
+      "튜토리얼",
+      "PC",
+      "자동화",
+      "모바일"
+    ],
+    "history": "2019년 별도 규칙이 만들어졌고 2020년 작성 요건 강화 공지가 추가됐다."
+  },
+  "culture": {
+    "voice": "장비 제약이나 작업 불편을 먼저 적고 사용한 조건과 결과를 존댓말로 설명한다.",
+    "native_terms": [
+      "설치",
+      "조립",
+      "스킬",
+      "쿨러"
+    ],
+    "formats": [
+      "단계형 강좌",
+      "선택·조립 기록",
+      "작업 자동화 실험"
+    ],
+    "assets": [
+      "설치 위치 사진",
+      "설정 화면",
+      "동작 전후 비교"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "제품 홍보, 판매, 모집, 질문 목적이면 삭제 대상이 될 수 있다. 외부 링크가 있을 때는 링크를 열지 않아도 충분한 설명이 필요하다.",
+    "url": "https://www.clien.net/service/board/rule/13055623",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://www.clien.net/service/board/lecture",
+      "kind": "board",
+      "note": "첫 페이지 비고정 공개 표본 28건. 분류와 반응 수치 확인."
+    },
+    {
+      "url": "https://www.clien.net/service/board/rule/13055623",
+      "kind": "rules",
+      "note": "공식 이용·운영규칙. 캠페인 전 최신 공지와 자격을 다시 확인."
+    },
+    {
+      "url": "https://www.clien.net/service/board/annonce/15130181",
+      "kind": "rules",
+      "note": "2020년 두 게시판 글쓰기 요건 강화 운영 공지."
+    },
+    {
+      "url": "https://www.clien.net/service/board/lecture/19300037",
+      "kind": "post",
+      "note": "케이스·냉각 부품 규격과 직접 조립 사진 네 장을 제시하고 문제의 한계를 설명했다."
+    },
+    {
+      "url": "https://www.clien.net/service/board/lecture/19299876",
+      "kind": "post",
+      "note": "AI 질문 방법의 개인적 불편을 다루고 화면과 표, 밖의 참고 링크를 사용했다. 공감 수는 같은 표본이다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.clien.net/service/board/lecture/19300037",
+      "title": "DESKMINI X600 CPU쿨러 추천 (케이스 최대치)",
+      "group": "high",
+      "format": "PC/모바일",
+      "published_at": "2026-11-29T17:56:33+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 12,
+        "조회": 3493,
+        "공감": 3
+      },
+      "notes": "케이스·냉각 부품 규격과 직접 조립 사진 네 장을 제시하고 문제의 한계를 설명했다.",
+      "media": {
+        "inline_images": 4,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "게시판 목록/원문 대조"
+    },
+    {
+      "url": "https://www.clien.net/service/board/lecture/19299876",
+      "title": "AI에 질문 하면, 질문과 답 12쌍이 나오는 스킬(Codex·Claude Code)",
+      "group": "ordinary",
+      "format": "PC/모바일",
+      "published_at": "2026-11-29T09:26:51+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 5,
+        "조회": 3002,
+        "공감": 3
+      },
+      "notes": "AI 질문 방법의 개인적 불편을 다루고 화면과 표, 밖의 참고 링크를 사용했다. 공감 수는 같은 표본이다.",
+      "media": {
+        "inline_images": 6,
+        "video_or_embed": 0,
+        "outbound_links": 3
+      },
+      "time_source": "게시판 목록/원문 대조"
+    }
+  ],
+  "analysis": {
+    "performance": "현재 첫 페이지의 같은 PC/모바일 분류에 대한 댓글 비교다. 상위 12건, 보통 5건으로, 시기가 가까운 다른 후보 7건의 중앙 댓글 값은 5건이었다. 케이스·냉각 부품 규격과 직접 조립 사진 네 장을 제시하고 문제의 한계를 설명했다. AI 질문 방법의 개인적 불편을 다루고 화면과 표, 밖의 참고 링크를 사용했다. 공감 수는 같은 표본이다.",
+    "timing": "상위 2026-11-29 17:56, 보통 2026-11-29 09:26. 한국 게시판 표시 기준이며 시간대가 생략된 값은 KST로 해석했다. 한 차례 관측이므로 요일별·시간대별 우위는 미확인이다.",
+    "test": "업무 유틸리티라면 실제 입력부터 결과가 생기는 과정을 외부 링크 없이 재현 가능하게 설명한다. 오류를 먼저 보이는 A와 성공 화면을 먼저 보이는 B를 내부에서 비교한다.",
+    "limitations": "누적 목록 수치는 게시 후 경과 시간이나 노출을 통제하지 않았다. 같은 분류 안에도 글의 실제 목적이 다르다. 구매, 전환, 홍보 허용 및 인과를 이 표본으로 확인할 수 없다."
+  }
+}

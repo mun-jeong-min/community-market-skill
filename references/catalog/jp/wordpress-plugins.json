@@ -1,0 +1,112 @@
+{
+  "id": "jp-wordpress-plugins",
+  "region": "jp",
+  "name": "WordPress.org 日本語 プラグイン フォーラム",
+  "platform": "WordPress.org 日本語",
+  "url": "https://ja.wordpress.org/support/forum/plugins/",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "복수 플러그인을 설치한 WordPress 운영자와 확장 도구의 호환성을 관리하는 기술 담당자.",
+    "topics": [
+      "업데이트 오류",
+      "Contact Form 7",
+      "관리 설정",
+      "플러그인 간 충돌"
+    ],
+    "history": "공식 일본어 지원 포럼의 독립 분류. 자원봉사자 운영과 개발 기여를 연결하는 구조이며 분류 개설일은 확인하지 못했다."
+  },
+  "culture": {
+    "voice": "어떤 확장 버전을 언제 바꿨는지, 기능이 사라진 것인지 UI만 안 보이는 것인지 구분한다.",
+    "native_terms": [
+      "不具合",
+      "重大なエラー",
+      "併用",
+      "無効化",
+      "バージョン"
+    ],
+    "formats": [
+      "버전 간 충돌",
+      "플러그인 상태 사례",
+      "호환성 질의"
+    ],
+    "assets": [
+      "버전 조합 표",
+      "최소 플러그인 재현 환경",
+      "익명화한 로그"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "url": "https://ja.wordpress.org/support/article/guidelines/",
+    "detail": "자신 또는 타인의 사이트·서비스·플러그인·테마 광고는 금지. 상용 지원은 해당 공식 지원 채널로 안내한다. 표본은 제품 문제 조사와 자사 자료 개선에 한해 활용한다."
+  },
+  "sources": [
+    {
+      "url": "https://ja.wordpress.org/support/forum/plugins/",
+      "kind": "board",
+      "note": "공식 포럼의 주제별 답글·참여자 목록"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/forums/",
+      "kind": "about",
+      "note": "분류 명칭과 운영 범위"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/article/guidelines/",
+      "kind": "rules",
+      "note": "공식 게시 규칙"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/contact-form-7-%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3-6-1-7-%e3%81%8b%e3%82%896-2%e3%81%b8/",
+      "kind": "post",
+      "note": "개별 글 본문 및 메타데이터의 게시 시각 확인"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/contact-form-7%e3%81%a8search-everything%e3%82%92%e4%bd%b5%e7%94%a8%e3%81%99%e3%82%8b%e3%81%a8%e3%82%b3%e3%83%b3%e3%82%bf%e3%82%af%e3%83%88%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%e3%81%ae%e8%a8%ad/",
+      "kind": "post",
+      "note": "개별 글 본문 및 메타데이터의 게시 시각 확인"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://ja.wordpress.org/support/topic/contact-form-7-%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3-6-1-7-%e3%81%8b%e3%82%896-2%e3%81%b8/",
+      "title": "Contact Form 7 (バージョン 6.1.7 から6.2へ)",
+      "published_at": "2026-10-07T05:49:16+00:00",
+      "metrics": {
+        "replies": 8,
+        "voices": 4
+      },
+      "group": "high",
+      "format": "기술 지원 질문",
+      "observed_on": "2026-12-04",
+      "notes": "같은 폼 플러그인의 특정 버전으로 올릴 때 사이트가 안 보이는 문제를 적고 실패 뒤 복구와 업데이트 지연의 불안을 설명한다."
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/contact-form-7%e3%81%a8search-everything%e3%82%92%e4%bd%b5%e7%94%a8%e3%81%99%e3%82%8b%e3%81%a8%e3%82%b3%e3%83%b3%e3%82%bf%e3%82%af%e3%83%88%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%e3%81%ae%e8%a8%ad/",
+      "title": "Contact Form 7とSearch Everythingを併用するとコンタクトフォームの設定が見えなくなる",
+      "published_at": "2026-10-21T05:00:02+00:00",
+      "metrics": {
+        "replies": 2,
+        "voices": 2
+      },
+      "group": "ordinary",
+      "format": "기술 지원 질문",
+      "observed_on": "2026-12-04",
+      "notes": "같은 폼 플러그인과 오래된 검색 도구를 같이 쓰면 관리자 화면에서 폼 항목만 사라지며 검색 도구를 끄면 복구된다고 설명한다."
+    }
+  ],
+  "analysis": {
+    "performance": "같은 확장과 같은 달의 사례 중 전체 사이트를 막는 업데이트 장애가 관리자 UI에 국한된 현상보다 더 많은 답글을 받았다. 위험 소재와 제목 선택이 함께 달라진다. 공개 목록의 최근 활동 일반 스레드 30개에서 답글 중앙값은 4개다.",
+    "timing": "관측 표본의 원문 공개 시각: 2026-10-07T05:49:16+00:00, 2026-10-21T05:00:02+00:00. 경과 시간과 노출량을 맞춘 시간대별 자료는 없다.",
+    "test": "폼 관련 제품의 공식 문서에서 버전표 상단에 업데이트 실패 시 원상 복구 경로를 추가한다. 해당 버전 이용자의 자가 해결률과 롤백 오류를 추적한다.",
+    "limitations": "답글에는 같은 사람이 여러 번 게시한 글과 작성자 후속 글이 섞인다. 최신 활동으로 정렬되는 목록이고 표본이 수개월 이상 걸칠 수 있어 반응 속도와 대표성을 판단하기 어렵다.",
+    "draft_examples": {
+      "variable": "버전 문서 첫 화면의 실패 시나리오",
+      "control": "フォームプラグインの対応バージョンを確認する",
+      "variant": "フォームの更新で画面が消えたとき、対応バージョンと戻し方を確認する",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

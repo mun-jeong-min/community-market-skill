@@ -1,0 +1,140 @@
+{
+  "id": "en-posit",
+  "region": "en",
+  "name": "Posit Community · RStudio IDE",
+  "platform": "Discourse",
+  "url": "https://forum.posit.co/c/rstudio-ide/9",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "RStudio users resolving IDE and cloud-workspace issues while analysts work on data scripts and output. The sampled audience uses English and has no evidenced single location.",
+    "topics": [
+      "IDE files and sessions",
+      "RStudio Desktop/Server",
+      "Posit Cloud",
+      "code execution feedback"
+    ],
+    "history": "The public About metadata records the present forum instance's creation on 2016-09-25. The linked category description establishes its current scope."
+  },
+  "culture": {
+    "voice": "Describe what was running, where it ran, and which files or objects should have existed. Use demo data and exact versions.",
+    "native_terms": [
+      "RStudio IDE",
+      "Posit Cloud",
+      "source files",
+      "session",
+      "reprex",
+      "mtcars"
+    ],
+    "formats": [
+      "IDE troubleshooting",
+      "environment reproduction",
+      "workflow diagnosis"
+    ],
+    "assets": [
+      "demo data",
+      "session info",
+      "error message",
+      "sanitised file timeline"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "The RStudio IDE category covers IDE use. General rules ban spam and warn that discussions are public. The forum lists a separate Showcase category. Confirm specific venue and rules before sharing a product.",
+    "url": "https://forum.posit.co/guidelines",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://forum.posit.co/c/rstudio-ide/9",
+      "kind": "board",
+      "note": "Exact category, activity and topic guide."
+    },
+    {
+      "url": "https://forum.posit.co/guidelines",
+      "kind": "rules",
+      "note": "Locally published forum rules. Apply category-specific limits too."
+    },
+    {
+      "url": "https://forum.posit.co/about.json",
+      "kind": "about",
+      "note": "Public About metadata for the forum instance."
+    },
+    {
+      "url": "https://forum.posit.co/latest.json?order=created&per_page=50",
+      "kind": "other",
+      "note": "Public forum-wide creation-sorted topic listing, filtered locally to this category for sampling. Observed 7 unpinned topics from this category in the sampled newest forum page(s), with a median of 0 topic likes."
+    },
+    {
+      "url": "https://forum.posit.co/t/rstudio-lost-the-source-files-i-was-working-on/223621",
+      "kind": "post",
+      "note": "Higher cumulative topic likes in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    },
+    {
+      "url": "https://forum.posit.co/t/r-code-succeeded-silently-but-no-objects-were-created/223610",
+      "kind": "post",
+      "note": "Lower or typical reactions in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://forum.posit.co/t/rstudio-lost-the-source-files-i-was-working-on/223621",
+      "title": "Rstudio lost the source files I was working on",
+      "group": "high",
+      "format": "IDE troubleshooting",
+      "published_at": "2026-11-24T05:41:07.544Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 2,
+        "replies": 1,
+        "views": 113
+      },
+      "notes": "The lost-source question describes a familiar interruption to ongoing work and separates known unsaved changes from uncertainty about saved files.",
+      "evidence": {
+        "category_id": 9,
+        "body_features": [],
+        "source": "https://forum.posit.co/t/223621.json",
+        "pinned": false,
+        "public": true
+      }
+    },
+    {
+      "url": "https://forum.posit.co/t/r-code-succeeded-silently-but-no-objects-were-created/223610",
+      "title": "R Code succeeded silently but no objects were created",
+      "group": "ordinary",
+      "format": "IDE troubleshooting",
+      "published_at": "2026-11-23T19:06:40.502Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 0,
+        "replies": 0,
+        "views": 95
+      },
+      "notes": "The missing-object question includes concrete R commands against a built-in dataset and points to an error suppression hypothesis in Posit Cloud.",
+      "evidence": {
+        "category_id": 9,
+        "body_features": [],
+        "source": "https://forum.posit.co/t/223610.json",
+        "pinned": false,
+        "public": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "2 vs 0 cumulative topic likes, 1 vs 0 replies, and 113 vs 95 views. These posts share an IDE/workspace recovery concern and are six hours apart. The higher reaction count is only two and body proof may have been stronger on the baseline. Use this to generate hypotheses about relevance, not remove repros.",
+    "timing": "Published Tue 05:41 UTC and Mon 19:06 UTC. API timestamps are UTC. No mixed-audience timezone or enough matched captures to identify a best slot.",
+    "test": "For a notebook backup feature, test a redacted recovery timeline against explanation-only documentation. Ask reviewers to pinpoint what data can be recovered and how, on a fresh sample project.",
+    "limitations": "Observed 7 unpinned topics from this category in the sampled newest forum page(s), with a median of 0 topic likes. Post pairs are exploratory and classification is relative to this slice. Topic likes can aggregate reactions across replies. Captures include different exposure, account histories and feed positions. They cannot establish conversion or a causal media/timing rule."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

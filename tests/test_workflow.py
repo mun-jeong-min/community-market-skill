@@ -1,0 +1,224 @@
+import concurrent.futures
+import copy
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import threading
+import unittest
+from unittest.mock import patch
+from urllib.parse import parse_qs, urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+import campaign
+import catalog
+import cohort
+import oauth
+import providers
+
+
+PROFILE = {"id": "jp-qiita-python", "url": "https://qiita.com/tags/python",
+           "rules": {"promotion": "conditional"}}
+CONNECTION = {"profile_id": PROFILE["id"], "provider": "qiita", "account": "maker",
+              "target": {"tags": ["Python"]}, "token_env": "CM_TEST_TOKEN"}
+PLAN = {
+    "profile_id": PROFILE["id"], "experiment_id": "story-001", "variant": "A",
+    "draft": {"title": "Pythonの再現手順", "body": "このツールの開発者です。\n検証手順と結果です。",
+              "disclosure": "このツールの開発者です。", "assets": []},
+    "rule_review": {"decision": "permitted", "automation": "permitted", "checked_at": "2026-01-01T06:00:00Z",
+                    "url": "https://qiita.com/guidelines", "notes": "Test fixture for an allowed update."},
+}
+RECEIPT = {"post_id": "test-1", "url": "https://qiita.com/maker/items/test-1"}
+
+
+def confirmed_identity(connection):
+    return {"mode": "api", "account": connection["account"]}
+
+
+def success(_connection, _draft):
+    return RECEIPT
+
+
+class WorkflowTest(unittest.TestCase):
+    def test_catalog_coverage_and_cli_queries(self):
+        profiles, issues = catalog.load_catalog()
+        self.assertFalse(issues)
+        coverage = catalog.coverage(profiles)
+        self.assertEqual({region: summary["profiles"] for region, summary in coverage.items()},
+                         {region: 40 for region in catalog.REGIONS})
+        self.assertTrue(all(summary["profiles_with_samples"] == 40 for summary in coverage.values()))
+        self.assertGreaterEqual(sum(row["samples"] for row in coverage.values()), 320)
+        data = self.call("list", "--region", "jp", "--term", "Python")
+        self.assertIn("jp-qiita-python", {row["id"] for row in data})
+        profile = self.call("show", "kr-clien-use")
+        self.assertEqual(profile["timezone"], "Asia/Seoul")
+        self.assertTrue(self.call("compare", profile["id"])["pairs"])
+        self.assertEqual(self.call("capabilities", "en-product-hunt")["connector"], "product-hunt-mcp")
+        self.assertEqual(len({profile["url"].rstrip("/") for profile in profiles.values()}), 160)
+
+    def call(self, *args):
+        proc = subprocess.run([sys.executable, str(ROOT / "scripts/community_market.py"), *map(str, args)],
+                              cwd=ROOT, text=True, capture_output=True, check=True)
+        return json.loads(proc.stdout)
+
+    def test_preview_and_manual_use_normal_cli(self):
+        with tempfile.TemporaryDirectory() as dest:
+            folder = Path(dest)
+            connection = {"profile_id": "kr-okky-feedback", "provider": "manual", "account": "operator", "target": {}}
+            plan = {**PLAN, "profile_id": connection["profile_id"]}
+            paths = folder / "plan.json", folder / "connection.json"
+            for path, data in zip(paths, [plan, connection]):
+                path.write_text(json.dumps(data))
+            preview = self.call("preview", *paths)
+            receipt = self.call("dispatch", *paths, "--approve", preview["digest"], "--state", folder / "state.db")
+            self.assertEqual(receipt["state"], "manual_handoff")
+            self.assertEqual(receipt["draft"]["body"], plan["draft"]["body"])
+
+    def test_changed_post_cannot_reuse_approval(self):
+        plan = copy.deepcopy(PLAN)
+        original = campaign.verify_plan(plan, CONNECTION, PROFILE)
+        plan["draft"]["body"] += "\n追記"
+        changed = campaign.verify_plan(plan, CONNECTION, PROFILE)
+        with tempfile.TemporaryDirectory() as dest:
+            path = Path(dest) / "state.db"
+            with self.assertRaisesRegex(ValueError, "approval"):
+                campaign.dispatch(path, changed, CONNECTION, original["digest"],
+                                  identity=confirmed_identity, send=success)
+            self.assertFalse(path.exists())
+
+    def test_known_restrictions_block_dispatch(self):
+        blocked = {**PROFILE, "rules": {"promotion": "prohibited", "agent_draft": "prohibited"}}
+        with self.assertRaisesRegex(ValueError, "agent-authored"):
+            campaign.verify_plan(PLAN, CONNECTION, blocked)
+        plan = copy.deepcopy(PLAN)
+        plan["draft"]["authorship"] = "human"
+        preview = campaign.verify_plan(plan, CONNECTION, blocked)
+        with tempfile.TemporaryDirectory() as dest:
+            with self.assertRaisesRegex(ValueError, "prohibit promotion"):
+                campaign.dispatch(Path(dest) / "state.db", preview, CONNECTION, preview["digest"],
+                                  identity=confirmed_identity, send=success)
+
+    def test_delayed_and_preflight_failure_leave_no_lookup_record(self):
+        plan = {**PLAN, "scheduled_at_utc": "2999-04-01T06:00:00Z"}
+        preview = campaign.verify_plan(plan, CONNECTION, PROFILE)
+        with tempfile.TemporaryDirectory() as dest:
+            path = Path(dest) / "state.db"
+            with self.assertRaisesRegex(ValueError, "scheduled"):
+                campaign.dispatch(path, preview, CONNECTION, preview["digest"])
+            self.assertFalse(path.exists())
+            ready = campaign.verify_plan(PLAN, CONNECTION, PROFILE)
+            def failed_identity(_connection):
+                raise ValueError("wrong account")
+            with self.assertRaisesRegex(ValueError, "wrong account"):
+                campaign.dispatch(path, ready, CONNECTION, ready["digest"], identity=failed_identity, send=success)
+            result = campaign.dispatch(path, ready, CONNECTION, ready["digest"], identity=confirmed_identity, send=success)
+            self.assertEqual(result["receipt"], RECEIPT)
+
+    def test_simultaneous_dispatch_makes_only_one_write(self):
+        preview = campaign.verify_plan(PLAN, CONNECTION, PROFILE)
+        barrier = threading.Barrier(2, timeout=5)
+        calls = []
+        def verify(_connection):
+            barrier.wait()
+        def send(connection, draft):
+            calls.append((connection, draft))
+            return RECEIPT
+        with tempfile.TemporaryDirectory() as dest, concurrent.futures.ThreadPoolExecutor(2) as pool:
+            path = Path(dest) / "state.db"
+            def run(_):
+                return campaign.dispatch(path, preview, CONNECTION, preview["digest"], identity=verify, send=send)
+            results = list(pool.map(run, range(2)))
+            self.assertEqual(len(calls), 1)
+            self.assertTrue(all(result["state"] in ("sending", "published") for result in results))
+            final = campaign.dispatch(path, preview, CONNECTION, preview["digest"], identity=verify, send=send)
+            self.assertEqual(final["receipt"], RECEIPT)
+            self.assertEqual(len(calls), 1)
+
+    def test_uncertain_write_is_reconciled_without_sending_again(self):
+        preview = campaign.verify_plan(PLAN, CONNECTION, PROFILE)
+        def uncertain(_connection, _draft):
+            raise TimeoutError("no response after write")
+        with tempfile.TemporaryDirectory() as dest:
+            path = Path(dest) / "state.db"
+            with self.assertRaises(TimeoutError):
+                campaign.dispatch(path, preview, CONNECTION, preview["digest"],
+                                  identity=confirmed_identity, send=uncertain)
+            current = campaign.dispatch(path, preview, CONNECTION, preview["digest"],
+                                        identity=confirmed_identity, send=success)
+            self.assertEqual(current["state"], "needs_reconciliation")
+            verified = campaign.reconcile(path, preview["digest"], {**RECEIPT, "confirmed_by": "operator"})
+            self.assertEqual(verified["state"], "published")
+
+    def test_equal_age_evaluation_and_catalog_timestamps(self):
+        self.assertEqual(catalog.published_date("2026-01-01T06:30:00.12027Z").microsecond, 120270)
+        base = {"profile_id": PROFILE["id"], "experiment_id": "story-001", "posted_at": "2026-01-01T06:00:00Z"}
+        rows = [
+            {**base, "url": "https://example.com/a", "variant": "A", "observed_at": "2026-01-02T06:00:00Z", "metrics": {"clicks": 4}},
+            {**base, "url": "https://example.com/b", "variant": "B", "observed_at": "2026-01-02T06:20:00Z", "metrics": {"clicks": 7}},
+            {**base, "url": "https://example.com/c", "variant": "B", "observed_at": "2026-01-03T06:00:00Z", "metrics": {"clicks": 60}},
+        ]
+        self.assertEqual(campaign.evaluate(rows, "clicks", 24, 1)[0]["difference_b_minus_a"], 3)
+
+    def test_cohort_keeps_same_format_equal_age_and_observed_labels(self):
+        rows = [
+            {"profile_id": PROFILE["id"], "url": f"https://example.com/{n}", "format": "how-to",
+             "published_at": "2026-01-01T06:00:00Z", "observed_at": "2026-01-02T06:00:00Z",
+             "metrics": {"comments": n}, "features": {"hook": "question" if n < 5 else "demonstration"}}
+            for n in range(1, 7)
+        ]
+        rows.append({**rows[-1], "url": "https://example.com/pinned", "excluded": True, "exclusion_reason": "pinned"})
+        summary = cohort.compare(rows, "comments", 24, 1, "Asia/Tokyo", 5)[0]
+        self.assertEqual(summary["n"], 6)
+        self.assertEqual(summary["median"], 3.5)
+        self.assertEqual(summary["feature_counts"]["high"]["hook"], {"demonstration": 2})
+        self.assertTrue(summary["high"][0]["local_datetime"].endswith("+09:00"))
+
+    def test_oauth_callback_and_exchange_are_bound_to_provider(self):
+        self.assertIsNone(oauth.callback_params("/callback?code=a&state=wrong", "expected"))
+        self.assertIsNone(oauth.callback_params("/favicon.ico?code=a&state=expected", "expected"))
+        self.assertEqual(oauth.callback_params("/callback?code=a&state=expected", "expected"), {"code": "a"})
+        url = oauth.authorization_url("qiita", "client", "http://127.0.0.1:8765/callback", "state")
+        self.assertEqual(urlsplit(url).netloc, "qiita.com")
+        self.assertEqual(parse_qs(urlsplit(url).query)["scope"], ["read_qiita write_qiita"])
+        def request(method, url, headers, data, **_options):
+            self.assertEqual((method, url), ("POST", "https://qiita.com/api/v2/access_tokens"))
+            self.assertEqual(data["code"], "code")
+            return {"token": "test-token", "scopes": ["read_qiita", "write_qiita"]}
+        self.assertEqual(oauth.exchange("qiita", "code", "state", "id", "secret", "redirect", request), "test-token")
+
+    def test_official_adapter_contracts_with_mock_transport(self):
+        examples = {
+            "qiita": (CONNECTION["target"], "https://qiita.com/api/v2/items",
+                      {"id": "1", "url": "https://qiita.com/maker/items/1"}),
+            "naver-cafe": ({"club_id": 21, "menu_id": 4}, "https://openapi.naver.com/v1/cafe/21/menu/4/articles",
+                           {"message": {"result": {"articleId": 1, "articleUrl": "https://cafe.naver.com/sample/1"}}}),
+            "discourse": ({"origin": "https://forum.example.org", "category_id": 12},
+                          "https://forum.example.org/posts.json", {"id": 1, "topic_id": 2}),
+            "reddit": ({"subreddit": "Example"}, "https://oauth.reddit.com/api/submit",
+                       {"json": {"errors": [], "data": {"id": "1", "url": "https://www.reddit.com/r/Example/comments/1/"}}}),
+        }
+        with patch.dict(os.environ, {"CM_TEST_TOKEN": "fixture-token"}):
+            for provider, (target, expected_url, response) in examples.items():
+                with self.subTest(provider=provider):
+                    def request(method, url, headers, data, **_options):
+                        self.assertEqual((method, url), ("POST", expected_url))
+                        self.assertIn("fixture-token", " ".join(headers.values()))
+                        self.assertIn(PLAN["draft"]["title"], data.values())
+                        return response
+                    connection = {**CONNECTION, "provider": provider, "target": target}
+                    self.assertEqual(providers.publish(connection, PLAN["draft"], request)["post_id"], "1")
+
+    def test_provider_destination_requires_exact_board(self):
+        self.assertRaisesRegex(ValueError, "board tag", providers.validate_destination,
+                               PROFILE, "qiita", {"tags": ["Swift"]})
+        profile = {"url": "https://example.org/c/guides/tutorials/12"}
+        self.assertRaisesRegex(ValueError, "category ID", providers.validate_destination,
+                               profile, "discourse", {"origin": "https://example.org", "category_id": 13})
+        providers.validate_destination(profile, "discourse", {"origin": "https://example.org", "category_id": 12})
+
+
+if __name__ == "__main__":
+    unittest.main()

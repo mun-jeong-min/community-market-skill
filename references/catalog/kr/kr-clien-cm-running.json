@@ -1,0 +1,115 @@
+{
+  "id": "kr-clien-cm-running",
+  "region": "kr",
+  "name": "클리앙 달린당",
+  "platform": "클리앙",
+  "url": "https://www.clien.net/service/board/cm_running",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "observed_at": "2026-12-04T12:17:45.495108+09:00",
+  "audience": {
+    "description": "생활 러닝과 워치 기록·앱 경험을 나누는 러너",
+    "topics": [
+      "러닝",
+      "애플워치",
+      "운동 기록",
+      "웨어러블"
+    ],
+    "history": "2025년 게시물 두 건을 원문에서 확인했다. 현재 게시량은 별도 최신 관측이 필요하다."
+  },
+  "culture": {
+    "voice": "첫 글임을 밝히거나 거리·빈도·장비를 경어로 설명하고 경험자의 구체적 후기를 구한다.",
+    "native_terms": [
+      "달린당",
+      "셀룰러",
+      "러닝 기록",
+      "인앱 구매"
+    ],
+    "formats": [
+      "기기 사용 질문",
+      "가격 정보",
+      "훈련기"
+    ],
+    "assets": [
+      "개인 정보 삭제한 워치 화면",
+      "거리·배터리 표"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "사이트 공통 규칙과 해당 소모임의 용도를 적용한다. 제품·제휴 홍보를 허용하는 독립 규칙 및 자동 발행 권한을 이 조사에서 확인하지 못했다. 공식 직접홍보 안내 또는 운영자 확인을 이용한다.",
+    "url": "https://www.clien.net/service/board/rule/10707403",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://www.clien.net/service/board/cm_running",
+      "kind": "board",
+      "note": "첫 페이지 비고정 공개 표본 30건. 분류와 반응 수치 확인."
+    },
+    {
+      "url": "https://www.clien.net/service/board/rule/10707403",
+      "kind": "rules",
+      "note": "공식 이용·운영규칙. 캠페인 전 최신 공지와 자격을 다시 확인."
+    },
+    {
+      "url": "https://www.clien.net/service/board/cm_running/19075623",
+      "kind": "post",
+      "note": "주 3회와 3~5km라는 자신의 루틴을 공개하고 워치만 쓴 실제 후기 질문으로 끝낸다."
+    },
+    {
+      "url": "https://www.clien.net/service/board/cm_running/19084614",
+      "kind": "post",
+      "note": "앱 무료 기간과 클릭 순서를 공유한다. 가격 공지라 댓글 목적이 다를 수 있다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.clien.net/service/board/cm_running/19075623",
+      "title": "애플워치 셀룰러만 착용하고 런닝들 하시나요?",
+      "group": "high",
+      "format": "잡담",
+      "published_at": "2025-10-09T21:41:29+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 11,
+        "조회": 5172,
+        "공감": 1
+      },
+      "notes": "주 3회와 3~5km라는 자신의 루틴을 공개하고 워치만 쓴 실제 후기 질문으로 끝낸다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "게시판 목록/원문 대조"
+    },
+    {
+      "url": "https://www.clien.net/service/board/cm_running/19084614",
+      "title": "SRUN 인앱구매 평생 무료",
+      "group": "ordinary",
+      "format": "잡담",
+      "published_at": "2025-10-27T10:21:09+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 1,
+        "조회": 3444,
+        "공감": 0
+      },
+      "notes": "앱 무료 기간과 클릭 순서를 공유한다. 가격 공지라 댓글 목적이 다를 수 있다.",
+      "media": {
+        "inline_images": 3,
+        "video_or_embed": 0,
+        "outbound_links": 1
+      },
+      "time_source": "게시판 목록/원문 대조"
+    }
+  ],
+  "analysis": {
+    "performance": "현재 첫 페이지의 같은 잡담 분류에 대한 댓글 비교다. 상위 11건, 보통 1건으로, 시기가 가까운 다른 후보 7건의 중앙 댓글 값은 1건이었다. 주 3회와 3~5km라는 자신의 루틴을 공개하고 워치만 쓴 실제 후기 질문으로 끝낸다. 앱 무료 기간과 클릭 순서를 공유한다. 가격 공지라 댓글 목적이 다를 수 있다.",
+    "timing": "상위 2025-10-09 21:41, 보통 2025-10-27 10:21. 한국 게시판 표시 기준이며 시간대가 생략된 값은 KST로 해석했다. 한 차례 관측이므로 요일별·시간대별 우위는 미확인이다.",
+    "test": "러닝 기록 앱이면 휴대폰 없이 뛰는 같은 코스로 GPS 기록·배터리 소모를 비교한다. 첫 화면에 거리 정확도와 사용 편의를 각각 강조해 제품 평가 질문 수를 본다.",
+    "limitations": "누적 목록 수치는 게시 후 경과 시간이나 노출을 통제하지 않았다. 같은 분류 안에도 글의 실제 목적이 다르다. 구매, 전환, 홍보 허용 및 인과를 이 표본으로 확인할 수 없다. 이 카테고리에서 비교 가능한 공개 사례가 2026년 이전 글이므로 신규 캠페인 전에 최신 글과 활동 여부를 재수집한다."
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "kr-quasar-qf-case",
+  "region": "kr",
+  "name": "퀘이사존 케이스",
+  "platform": "퀘이사존",
+  "url": "https://quasarzone.com/bbs/qf_case",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "observed_at": "2026-12-04T12:17:46.033199+09:00",
+  "audience": {
+    "description": "PC 케이스의 발열·간섭·내구성과 A/S를 비교하는 조립자",
+    "topics": [
+      "PC 케이스",
+      "조립",
+      "AS",
+      "강화유리",
+      "냉각"
+    ],
+    "history": "게시판의 현행 공통 규정과 케이스 전용 분류를 확인했다."
+  },
+  "culture": {
+    "voice": "부품명·기간·간섭 부위를 먼저 밝히고 상세한 사진이나 실험 순서로 기록한다.",
+    "native_terms": [
+      "리버스 케이스",
+      "자파",
+      "라디에이터",
+      "A/S"
+    ],
+    "formats": [
+      "문제 상황 기록",
+      "배치 실험",
+      "케이스 선택"
+    ],
+    "assets": [
+      "모서리·간섭 부위 사진",
+      "시간별 온도",
+      "배치 방향"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "공통 규정은 사적 홍보, 수익 활동, 도배와 중복 게시를 제재한다. 하드웨어 질문은 해당 질문/토론 게시판, 체험단은 공식 리뷰/체험기 절차를 따른다.",
+    "url": "https://quasarzone.com/bbs/qf_cmr/views/1660239",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://quasarzone.com/bbs/qf_case",
+      "kind": "board",
+      "note": "첫 페이지 비고정 공개 표본 30건. 분류와 반응 수치 확인."
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_cmr/views/1660239",
+      "kind": "rules",
+      "note": "공식 이용·운영규칙. 캠페인 전 최신 공지와 자격을 다시 확인."
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_case/views/373424",
+      "kind": "post",
+      "note": "강화유리 문제의 시간 순서와 업체 답변 맥락을 13장의 이미지로 기록했다. 분쟁과 소재 수는 별개 변수다."
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_case/views/373445",
+      "kind": "post",
+      "note": "케이스 방향을 바꾼 뒤 30분 대기 온도와 펌프 소리를 사진으로 기록하고 부하 테스트는 예정으로 남겼다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://quasarzone.com/bbs/qf_case/views/373424",
+      "title": "(장문 주의 요약있음) 제이웍스 as보증 이거 맞나요? 쿠거 fv270사용중인데 as 엄청 난감하네요",
+      "group": "high",
+      "format": "잡담",
+      "published_at": "2026-11-27T13:30:37+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 29,
+        "조회": 551,
+        "추천": 3
+      },
+      "notes": "강화유리 문제의 시간 순서와 업체 답변 맥락을 13장의 이미지로 기록했다. 분쟁과 소재 수는 별개 변수다.",
+      "media": {
+        "inline_images": 13,
+        "video_or_embed": 0,
+        "outbound_links": 1
+      },
+      "time_source": "원문 구조화 시각과 목록 시각 대조"
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_case/views/373445",
+      "title": "케이스 세워봤습니다.",
+      "group": "ordinary",
+      "format": "잡담",
+      "published_at": "2026-11-27T21:49:52+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 5,
+        "조회": 328,
+        "추천": 0
+      },
+      "notes": "케이스 방향을 바꾼 뒤 30분 대기 온도와 펌프 소리를 사진으로 기록하고 부하 테스트는 예정으로 남겼다.",
+      "media": {
+        "inline_images": 4,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "원문 구조화 시각과 목록 시각 대조"
+    }
+  ],
+  "analysis": {
+    "performance": "현재 첫 페이지의 같은 잡담 분류에 대한 댓글 비교다. 상위 29건, 보통 5건으로, 시기가 가까운 다른 후보 4건의 중앙 댓글 값은 5건이었다. 강화유리 문제의 시간 순서와 업체 답변 맥락을 13장의 이미지로 기록했다. 분쟁과 소재 수는 별개 변수다. 케이스 방향을 바꾼 뒤 30분 대기 온도와 펌프 소리를 사진으로 기록하고 부하 테스트는 예정으로 남겼다.",
+    "timing": "상위 2026-11-27 13:30, 보통 2026-11-27 21:49. 한국 게시판 표시 기준이며 시간대가 생략된 값은 KST로 해석했다. 한 차례 관측이므로 요일별·시간대별 우위는 미확인이다.",
+    "test": "케이스 제품이면 동일 조건에서 GPU·펌프 방향과 공간을 측정한다. 온도 그래프와 장착 사진 중 자료 첫 순서만 바꿔 이해도를 패널로 확인한다.",
+    "limitations": "누적 목록 수치는 게시 후 경과 시간이나 노출을 통제하지 않았다. 같은 분류 안에도 글의 실제 목적이 다르다. 구매, 전환, 홍보 허용 및 인과를 이 표본으로 확인할 수 없다."
+  }
+}

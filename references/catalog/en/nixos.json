@@ -1,0 +1,145 @@
+{
+  "id": "en-nixos",
+  "region": "en",
+  "name": "NixOS Discourse · Announcements",
+  "platform": "Discourse",
+  "url": "https://discourse.nixos.org/c/announcements/8",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Nix and NixOS users who share reproducible setups, tools, versions and practical deployment stories. The sampled audience uses English and has no evidenced single location.",
+    "topics": [
+      "declarative systems",
+      "Nix packaging",
+      "release announcements",
+      "reproducible builds"
+    ],
+    "history": "The public About metadata records the present forum instance's creation on 2018-04-12. The linked category description establishes its current scope."
+  },
+  "culture": {
+    "voice": "Relate the practical use to reproducibility and give a link to inspect configurations, versions and limitations.",
+    "native_terms": [
+      "NixOS",
+      "flake",
+      "Tectonic",
+      "texlive",
+      "declarative configuration"
+    ],
+    "formats": [
+      "project announcement",
+      "community deployment story",
+      "build tooling release"
+    ],
+    "assets": [
+      "configuration repository",
+      "build or usage instructions",
+      "compatibility matrix",
+      "walkthrough"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "Announcements invites Nix-related projects and releases. The guidelines prohibit spam. Read any current community guidance on AI and disclosure before drafting publishable text. Unrelated sales outreach is outside the category.",
+    "url": "https://discourse.nixos.org/guidelines",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://discourse.nixos.org/c/announcements/8",
+      "kind": "board",
+      "note": "Exact category, activity and topic guide."
+    },
+    {
+      "url": "https://discourse.nixos.org/guidelines",
+      "kind": "rules",
+      "note": "Locally published forum rules. Apply category-specific limits too."
+    },
+    {
+      "url": "https://discourse.nixos.org/about.json",
+      "kind": "about",
+      "note": "Public About metadata for the forum instance."
+    },
+    {
+      "url": "https://discourse.nixos.org/latest.json?order=created&per_page=50",
+      "kind": "other",
+      "note": "Public forum-wide creation-sorted topic listing, filtered locally to this category for sampling. Observed 6 unpinned topics from this category in the sampled newest forum page(s), with a median of 19 topic likes."
+    },
+    {
+      "url": "https://discourse.nixos.org/t/biebos-a-nixos-configuration-for-a-library-the-kind-with-books/81538",
+      "kind": "post",
+      "note": "Higher cumulative topic likes in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    },
+    {
+      "url": "https://discourse.nixos.org/t/tectonix-latex-builds-with-tectonic-and-nix/81563",
+      "kind": "post",
+      "note": "Lower or typical reactions in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://discourse.nixos.org/t/biebos-a-nixos-configuration-for-a-library-the-kind-with-books/81538",
+      "title": "BiebOS - a NixOS configuration for a library (the kind with books ;-)",
+      "group": "high",
+      "format": "Project announcement",
+      "published_at": "2026-11-30T08:56:06.993Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 28,
+        "replies": 1,
+        "views": 335
+      },
+      "notes": "BiebOS leads with a library use case, describes an actual deployment on four laptops and shows what the volunteers use it for.",
+      "evidence": {
+        "category_id": 8,
+        "body_features": [
+          "hyperlink"
+        ],
+        "source": "https://discourse.nixos.org/t/81538.json",
+        "pinned": false,
+        "public": true
+      }
+    },
+    {
+      "url": "https://discourse.nixos.org/t/tectonix-latex-builds-with-tectonic-and-nix/81563",
+      "title": "Tectonix: LaTeX builds with Tectonic and Nix",
+      "group": "ordinary",
+      "format": "Project announcement",
+      "published_at": "2026-12-01T05:57:23.712Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 6,
+        "replies": 0,
+        "views": 174
+      },
+      "notes": "Tectonix leads with the integration of a LaTeX compiler and package management, with an inspectable repository and a narrower build task.",
+      "evidence": {
+        "category_id": 8,
+        "body_features": [
+          "inline image",
+          "preformatted block",
+          "hyperlink"
+        ],
+        "source": "https://discourse.nixos.org/t/81563.json",
+        "pinned": false,
+        "public": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "28 vs 6 cumulative topic likes, 1 vs 0 replies, and 335 vs 174 views. Both are closely dated project announcements. Library outreach and real-deployment proof offer a clear storytelling contrast, but printed context and product audience also differ.",
+    "timing": "Published Mon 08:56 UTC and Tue 05:57 UTC. API timestamps are UTC. No mixed-audience timezone or enough matched captures to identify a best slot.",
+    "test": "For a Nix-based build tool, test a small genuine deployment story against a command-first introduction. Keep the exact same public reproducible example and judge whether readers can rebuild it and name one limitation.",
+    "limitations": "Observed 6 unpinned topics from this category in the sampled newest forum page(s), with a median of 19 topic likes. Post pairs are exploratory and classification is relative to this slice. Topic likes can aggregate reactions across replies. Captures include different exposure, account histories and feed positions. They cannot establish conversion or a causal media/timing rule."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

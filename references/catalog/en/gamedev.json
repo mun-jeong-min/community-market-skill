@@ -1,0 +1,166 @@
+{
+  "id": "en-gamedev",
+  "region": "en",
+  "name": "Game Development",
+  "platform": "Stack Exchange",
+  "url": "https://gamedev.stackexchange.com",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Game programmers and technical designers diagnosing gameplay, engine lifecycle and rendering behaviour. English-language readers are geographically mixed.",
+    "topics": [
+      "Unity",
+      "scene lifecycle",
+      "gameplay collision",
+      "rendering and accessibility"
+    ],
+    "history": "Listed by Stack Exchange with a launch date of 2010-10-21. Posts and replies remain indexed as a cumulative public Q&A archive."
+  },
+  "culture": {
+    "voice": "State the engine, expected behaviour, lifecycle and a minimal scene. Use domain nouns in the title.",
+    "native_terms": [
+      "sceneLoaded",
+      "DontDestroyOnLoad",
+      "collision resolution",
+      "Unity"
+    ],
+    "formats": [
+      "engine how-to",
+      "minimal scene reproduction",
+      "implementation trade-off"
+    ],
+    "assets": [
+      "short code examples",
+      "event timeline",
+      "small scene",
+      "annotated GIF when movement matters"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "Give a concrete game-development problem. Do not use a product announcement, broad team finder or unsupported recommendation as a Q&A specimen. The local promotion policy expects answers to solve the question independently, with disclosure of affiliation for a product or site mention. Use the board for research or to answer a genuinely relevant question. Do not submit an announcement, unsolicited campaign post, or a question created to insert a link. Check the current local Meta and network attribution rules before using assisted content.",
+    "url": "https://gamedev.stackexchange.com/help/promotion",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://gamedev.stackexchange.com/questions?tab=Newest",
+      "kind": "board",
+      "note": "Public Questions list and tagging structure."
+    },
+    {
+      "url": "https://gamedev.stackexchange.com/help/on-topic",
+      "kind": "rules",
+      "note": "Local definitions, examples, and exclusions for on-topic questions."
+    },
+    {
+      "url": "https://gamedev.stackexchange.com/help/promotion",
+      "kind": "rules",
+      "note": "Affiliation disclosure and spam/promotion policy."
+    },
+    {
+      "url": "https://stackexchange.com/sites",
+      "kind": "about",
+      "note": "Stack Exchange public site directory. Creation/launch date extracted from the public /sites API record."
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions?site=gamedev&sort=creation&order=desc&pagesize=100&fromdate=1790640000&todate=1795737600&filter=withbody",
+      "kind": "other",
+      "note": "Captured pool: 12 open questions dated 2026-10-02 to 2026-11-25 UTC, retrieved by creation date. Median net score was 0, with an empirical 75th percentile threshold of 0."
+    },
+    {
+      "url": "https://api.stackexchange.com/docs/dates",
+      "kind": "other",
+      "note": "Official API timestamp interpretation."
+    },
+    {
+      "url": "https://gamedev.stackexchange.com/questions/217453/what-is-the-execution-order-of-scene-initialization-sceneloaded-calls-in-unity",
+      "kind": "post",
+      "note": "Higher net score in the recent pool, with source metrics and post structure."
+    },
+    {
+      "url": "https://gamedev.stackexchange.com/questions/217455/how-to-best-manage-collision-with-the-environment-when-fighting",
+      "kind": "post",
+      "note": "Ordinary or lower net score in the recent pool, selected to match date and topic where possible."
+    },
+    {
+      "url": "https://meta.stackexchange.com/questions/384922/is-there-a-list-of-chatgpt-or-other-ai-related-discussions-and-policies-for-our",
+      "kind": "rules",
+      "note": "Reference for verifying the current local AI content policy."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://gamedev.stackexchange.com/questions/217453/what-is-the-execution-order-of-scene-initialization-sceneloaded-calls-in-unity",
+      "title": "What is the execution order of scene initialization / sceneLoaded calls in Unity?",
+      "group": "high",
+      "format": "Q&A question",
+      "published_at": "2026-10-02T20:00:42+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 1,
+        "answers": 1,
+        "views": 154
+      },
+      "notes": "The Unity lifecycle question contrasts documented event order with observed persistent-object behaviour and describes the intended save-system use.",
+      "evidence": {
+        "tags": [
+          "unity",
+          "c#",
+          "serialization",
+          "scenemanager"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [
+          "preformatted block",
+          "hyperlink"
+        ],
+        "has_accepted_answer": true
+      }
+    },
+    {
+      "url": "https://gamedev.stackexchange.com/questions/217455/how-to-best-manage-collision-with-the-environment-when-fighting",
+      "title": "How to best manage collision with the environment when fighting",
+      "group": "ordinary",
+      "format": "Q&A question",
+      "published_at": "2026-10-05T08:02:53+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 0,
+        "answers": 1,
+        "views": 114
+      },
+      "notes": "The fighting-game question limits the problem to environmental collisions and describes the AI state machine. It focuses on a specific combat implementation.",
+      "evidence": {
+        "tags": [
+          "collision-detection",
+          "collision-resolution",
+          "fighting-game"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [
+          "inline image",
+          "hyperlink"
+        ],
+        "has_accepted_answer": false
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "1 vs 0 net score, 1 vs 1 answers, and 154 vs 114 views. Both target engine behaviour with code context, but share few direct topic tags. One vote versus zero and equal answers provide only a weak contrast. This is a candidate pair, not a stable ranking result.",
+    "timing": "The higher-score question was published Fri 20:00 UTC. The comparison was published Mon 08:02 UTC. No audience timezone or duration-matched timing series was available.",
+    "test": "For an engine tool, compare an event timeline against code-only documentation in a private sample scene. Have developers predict event order before running it, then count prediction mismatches.",
+    "limitations": "Captured pool: 12 open questions dated 2026-10-02 to 2026-11-25 UTC, retrieved by creation date. Median net score was 0, with an empirical 75th percentile threshold of 0. One pair is exploratory. Raw views and answers have accumulated uneven exposure. Search referrals, Hot Network Questions exposure, ranking, closure/deletion survivor effects and existing author reputation were not controlled."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

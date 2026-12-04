@@ -1,0 +1,116 @@
+{
+  "id": "kr-clien-cm-mac",
+  "region": "kr",
+  "name": "클리앙 MaClien",
+  "platform": "클리앙",
+  "url": "https://www.clien.net/service/board/cm_mac",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "observed_at": "2026-12-04T12:17:35.509627+09:00",
+  "audience": {
+    "description": "맥 앱을 발굴하고 호환 버전·영상 작업 흐름을 검토하는 사용자와 개발자",
+    "topics": [
+      "macOS",
+      "맥 앱",
+      "영상 편집",
+      "업데이트"
+    ],
+    "history": "2019년 작성된 클리앙 게시판 규정의 소모임 메뉴에 MaClien이 표시되며 현재도 앱 소식이 관측된다."
+  },
+  "culture": {
+    "voice": "직접 만든 제품과 버전을 먼저 밝히고 짧은 존댓말로 작업 과정을 설명한다.",
+    "native_terms": [
+      "맥당이야기",
+      "Sequoia",
+      "SwiftUI",
+      "평생 이용권"
+    ],
+    "formats": [
+      "앱 소개",
+      "릴리스 노트",
+      "호환성 질의"
+    ],
+    "assets": [
+      "조작 데모",
+      "지원 버전 표",
+      "오류 설명"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "사이트 공통 규칙과 해당 소모임의 용도를 적용한다. 제품·제휴 홍보를 허용하는 독립 규칙 및 자동 발행 권한을 이 조사에서 확인하지 못했다. 공식 직접홍보 안내 또는 운영자 확인을 이용한다.",
+    "url": "https://www.clien.net/service/board/rule/10707403",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://www.clien.net/service/board/cm_mac",
+      "kind": "board",
+      "note": "첫 페이지 비고정 공개 표본 30건. 분류와 반응 수치 확인."
+    },
+    {
+      "url": "https://www.clien.net/service/board/rule/10707403",
+      "kind": "rules",
+      "note": "공식 이용·운영규칙. 캠페인 전 최신 공지와 자격을 다시 확인."
+    },
+    {
+      "url": "https://www.clien.net/service/board/cm_mac/19301055",
+      "kind": "post",
+      "note": "영상 추적 도구를 운동·제품 영상 예로 보여주고 이용권 이벤트를 붙였다. 유인이 댓글을 부풀릴 수 있다."
+    },
+    {
+      "url": "https://www.clien.net/service/board/cm_mac/19301068",
+      "kind": "post",
+      "note": "파일 관리 앱의 호환성 변경과 테스트하지 못한 버전을 밝혔다. 이쪽 조회가 더 높다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.clien.net/service/board/cm_mac/19301055",
+      "title": "[리뷰이벤트] 움직이는 대상에 스티커를 붙이는 TrackPop (Pro 평생 이용권 나눔)",
+      "group": "high",
+      "format": "맥당이야기",
+      "published_at": "2026-12-01T20:22:25+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 18,
+        "조회": 712,
+        "공감": 1
+      },
+      "notes": "영상 추적 도구를 운동·제품 영상 예로 보여주고 이용권 이벤트를 붙였다. 유인이 댓글을 부풀릴 수 있다.",
+      "media": {
+        "inline_images": 1,
+        "video_or_embed": 1,
+        "outbound_links": 2
+      },
+      "time_source": "게시판 목록/원문 대조"
+    },
+    {
+      "url": "https://www.clien.net/service/board/cm_mac/19301068",
+      "title": "[무료] Master Commander 1.0.5 - macOS Sequoia 지원",
+      "group": "ordinary",
+      "format": "맥당이야기",
+      "published_at": "2026-12-01T20:57:39+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 6,
+        "조회": 981,
+        "공감": 0
+      },
+      "notes": "파일 관리 앱의 호환성 변경과 테스트하지 못한 버전을 밝혔다. 이쪽 조회가 더 높다.",
+      "media": {
+        "inline_images": 1,
+        "video_or_embed": 0,
+        "outbound_links": 2
+      },
+      "time_source": "게시판 목록/원문 대조"
+    }
+  ],
+  "analysis": {
+    "performance": "현재 첫 페이지의 같은 맥당이야기 분류에 대한 댓글 비교다. 상위 18건, 보통 6건으로, 시기가 가까운 다른 후보 6건의 중앙 댓글 값은 6건이었다. 영상 추적 도구를 운동·제품 영상 예로 보여주고 이용권 이벤트를 붙였다. 유인이 댓글을 부풀릴 수 있다. 파일 관리 앱의 호환성 변경과 테스트하지 못한 버전을 밝혔다. 이쪽 조회가 더 높다.",
+    "timing": "상위 2026-12-01 20:22, 보통 2026-12-01 20:57. 한국 게시판 표시 기준이며 시간대가 생략된 값은 KST로 해석했다. 한 차례 관측이므로 요일별·시간대별 우위는 미확인이다.",
+    "test": "맥 앱이라면 Finder 경로 또는 입력 파일 한 개로 재현할 수 있는 실용 과업을 제안한다. 데모 GIF와 같은 프레임의 정지 캡처 중 증거 형식만 비교한다.",
+    "limitations": "누적 목록 수치는 게시 후 경과 시간이나 노출을 통제하지 않았다. 같은 분류 안에도 글의 실제 목적이 다르다. 구매, 전환, 홍보 허용 및 인과를 이 표본으로 확인할 수 없다."
+  }
+}

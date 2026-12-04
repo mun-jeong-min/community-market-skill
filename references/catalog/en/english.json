@@ -1,0 +1,160 @@
+{
+  "id": "en-english",
+  "region": "en",
+  "name": "English Language & Usage",
+  "platform": "Stack Exchange",
+  "url": "https://english.stackexchange.com",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Linguists and experienced English users discussing usage, grammar and historical semantics with cited examples. English-language readers are geographically mixed.",
+    "topics": [
+      "syntax",
+      "grammar",
+      "register",
+      "English usage"
+    ],
+    "history": "Listed by Stack Exchange with a launch date of 2010-11-22. Posts and replies remain indexed as a cumulative public Q&A archive."
+  },
+  "culture": {
+    "voice": "Lead with a real specimen and the disputed construction. Show alternatives and link to dictionaries, grammars or corpora if needed.",
+    "native_terms": [
+      "syntactic analysis",
+      "grammaticality",
+      "legalese",
+      "clause"
+    ],
+    "formats": [
+      "linguistic analysis",
+      "register comparison",
+      "historical usage"
+    ],
+    "assets": [
+      "paired examples",
+      "dictionary or grammar excerpt",
+      "dated corpus reference"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "Support English usage claims with original examples and references. A product mention cannot replace an explanation that fits the asked construction. The local promotion policy expects answers to solve the question independently, with disclosure of affiliation for a product or site mention. Use the board for research or to answer a genuinely relevant question. Do not submit an announcement, unsolicited campaign post, or a question created to insert a link. The local English Language & Usage moderator announcement prohibits AI-generated answers. Use human-written, cited examples.",
+    "url": "https://english.stackexchange.com/help/promotion",
+    "agent_draft": "prohibited",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://english.stackexchange.com/questions?tab=Newest",
+      "kind": "board",
+      "note": "Public Questions list and tagging structure."
+    },
+    {
+      "url": "https://english.stackexchange.com/help/on-topic",
+      "kind": "rules",
+      "note": "Local definitions, examples, and exclusions for on-topic questions."
+    },
+    {
+      "url": "https://english.stackexchange.com/help/promotion",
+      "kind": "rules",
+      "note": "Affiliation disclosure and spam/promotion policy."
+    },
+    {
+      "url": "https://stackexchange.com/sites",
+      "kind": "about",
+      "note": "Stack Exchange public site directory. Creation/launch date extracted from the public /sites API record."
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions?site=english&sort=creation&order=desc&pagesize=100&fromdate=1790640000&todate=1795737600&filter=withbody",
+      "kind": "other",
+      "note": "Captured pool: 60 open questions dated 2026-09-29 to 2026-11-26 UTC, retrieved by creation date. Median net score was 3.5, with an empirical 75th percentile threshold of 6."
+    },
+    {
+      "url": "https://api.stackexchange.com/docs/dates",
+      "kind": "other",
+      "note": "Official API timestamp interpretation."
+    },
+    {
+      "url": "https://english.stackexchange.com/questions/641718/what-is-the-grammatical-structure-found-in-the-phrases-employing-it-satisfactor",
+      "kind": "post",
+      "note": "Higher net score in the recent pool, with source metrics and post structure."
+    },
+    {
+      "url": "https://english.stackexchange.com/questions/641739/and-the-like-following-clauses",
+      "kind": "post",
+      "note": "Ordinary or lower net score in the recent pool, selected to match date and topic where possible."
+    },
+    {
+      "url": "https://english.meta.stackexchange.com/questions/15500/announcement-ai-generated-answers-are-officially-banned-here",
+      "kind": "rules",
+      "note": "Site-specific AI content restriction."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://english.stackexchange.com/questions/641718/what-is-the-grammatical-structure-found-in-the-phrases-employing-it-satisfactor",
+      "title": "What is the grammatical structure found in the phrases employing \"it satisfactorily appearing to the court\"?",
+      "group": "high",
+      "format": "Q&A question",
+      "published_at": "2026-10-17T15:13:39+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 7,
+        "answers": 5,
+        "views": 877
+      },
+      "notes": "The legalese case supplies a court-style sentence and an abstracted version that exposes the syntactic boundary.",
+      "evidence": {
+        "tags": [
+          "grammar",
+          "grammaticality",
+          "syntactic-analysis",
+          "legalese"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [
+          "block quote"
+        ],
+        "has_accepted_answer": false
+      }
+    },
+    {
+      "url": "https://english.stackexchange.com/questions/641739/and-the-like-following-clauses",
+      "title": "\"And the like\" following clauses",
+      "group": "ordinary",
+      "format": "Q&A question",
+      "published_at": "2026-10-21T04:45:14+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 4,
+        "answers": 3,
+        "views": 426
+      },
+      "notes": "The ordinary post supplies an everyday list of clauses and asks about the range of an expression with parallel variants.",
+      "evidence": {
+        "tags": [
+          "grammar",
+          "grammaticality"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [],
+        "has_accepted_answer": false
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "7 vs 4 net score, 5 vs 3 answers, and 877 vs 426 views. Both carry grammar and grammaticality tags and draw several answers. Legal versus everyday register is a substantial difference, so the pair suggests contrasting evidence design rather than a universal language preference.",
+    "timing": "The higher-score question was published Sat 15:13 UTC. The comparison was published Wed 04:45 UTC. No audience timezone or duration-matched timing series was available.",
+    "test": "For a grammar product, compare two short contrasted contexts with a bare rule in a private test. Measure whether editors can identify the same construction in a third sentence and can explain their answer.",
+    "limitations": "Captured pool: 60 open questions dated 2026-09-29 to 2026-11-26 UTC, retrieved by creation date. Median net score was 3.5, with an empirical 75th percentile threshold of 6. One pair is exploratory. Raw views and answers have accumulated uneven exposure. Search referrals, Hot Network Questions exposure, ranking, closure/deletion survivor effects and existing author reputation were not controlled."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

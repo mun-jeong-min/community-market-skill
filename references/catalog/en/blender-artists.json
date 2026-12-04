@@ -1,0 +1,151 @@
+{
+  "id": "en-blender-artists",
+  "region": "en",
+  "name": "Blender Artists Community · Finished Projects",
+  "platform": "Discourse",
+  "url": "https://blenderartists.org/c/artwork/finished-projects/18",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Artists sharing finished Blender work and exchanging feedback about materials, lighting, modelling and rendering. The sampled audience uses English and has no evidenced single location.",
+    "topics": [
+      "architecture and interiors",
+      "stylised 3D art",
+      "texturing",
+      "lighting",
+      "finished renders"
+    ],
+    "history": "The public About metadata records the present forum instance's creation on 2018-04-20. The linked category description establishes its current scope."
+  },
+  "culture": {
+    "voice": "Let viewers see the finished visual immediately. Use short process notes to explain the shot and how materials or lighting support the intended effect.",
+    "native_terms": [
+      "render",
+      "texturing",
+      "orthographic",
+      "lighting",
+      "Finished Projects"
+    ],
+    "formats": [
+      "finished-render gallery",
+      "artwork showcase",
+      "process breakdown"
+    ],
+    "assets": [
+      "original high-resolution render",
+      "different camera views",
+      "wireframe",
+      "credit for sources"
+    ]
+  },
+  "rules": {
+    "promotion": "unknown",
+    "detail": "This category is for finished work and the forum prohibits spam. There is a separate Promotions area. Showing a finished original project does not establish permission to link a paid add-on in this category.",
+    "url": "https://blenderartists.org/guidelines",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://blenderartists.org/c/artwork/finished-projects/18",
+      "kind": "board",
+      "note": "Exact category, activity and topic guide."
+    },
+    {
+      "url": "https://blenderartists.org/guidelines",
+      "kind": "rules",
+      "note": "Locally published forum rules. Apply category-specific limits too."
+    },
+    {
+      "url": "https://blenderartists.org/about.json",
+      "kind": "about",
+      "note": "Public About metadata for the forum instance."
+    },
+    {
+      "url": "https://blenderartists.org/latest.json?order=created&per_page=50",
+      "kind": "other",
+      "note": "Public forum-wide creation-sorted topic listing, filtered locally to this category for sampling. Observed 25 unpinned topics from this category in the sampled newest forum page(s), with a median of 4 topic likes."
+    },
+    {
+      "url": "https://blenderartists.org/latest.json?order=created&per_page=50&page=1",
+      "kind": "other",
+      "note": "Second recent listing page used to identify comparable earlier topics."
+    },
+    {
+      "url": "https://blenderartists.org/t/japanese-style-wellness/1659269",
+      "kind": "post",
+      "note": "Higher cumulative topic likes in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    },
+    {
+      "url": "https://blenderartists.org/t/cloud-bakery/1659281",
+      "kind": "post",
+      "note": "Lower or typical reactions in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://blenderartists.org/t/japanese-style-wellness/1659269",
+      "title": "Japanese style wellness",
+      "group": "high",
+      "format": "Finished-project gallery",
+      "published_at": "2026-12-02T11:23:08.918Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 14,
+        "replies": 0,
+        "views": 61
+      },
+      "notes": "The Japanese-style wellness post opens with a concise setting and a simple audience invitation. Four views provide a complementary look at the visualisation.",
+      "evidence": {
+        "category_id": 18,
+        "body_features": [
+          "inline image",
+          "hyperlink"
+        ],
+        "source": "https://blenderartists.org/t/1659269.json",
+        "pinned": false,
+        "public": true
+      }
+    },
+    {
+      "url": "https://blenderartists.org/t/cloud-bakery/1659281",
+      "title": "Cloud Bakery",
+      "group": "ordinary",
+      "format": "Finished-project gallery",
+      "published_at": "2026-12-02T14:14:45.489Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 6,
+        "replies": 1,
+        "views": 38
+      },
+      "notes": "Cloud Bakery opens with an invented scene and supplies concrete creative rationale, including an orthographic composition and contrast between oven light and moonlight.",
+      "evidence": {
+        "category_id": 18,
+        "body_features": [
+          "inline image",
+          "hyperlink"
+        ],
+        "source": "https://blenderartists.org/t/1659281.json",
+        "pinned": false,
+        "public": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "14 vs 6 cumulative topic likes, 0 vs 1 replies, and 61 vs 38 views. Both show finished renders posted within three hours, sharing lighting/modeling/render tags. The second drew a reply while the first had more likes. Style, subject and apparent realism differ, so image count cannot explain the result alone.",
+    "timing": "Published Wed 11:23 UTC and Wed 14:14 UTC. API timestamps are UTC. No mixed-audience timezone or enough matched captures to identify a best slot.",
+    "test": "For a Blender lighting add-on, privately compare a final hero render against a process carousel while retaining the same subject and credits. Count critique specificity and whether reviewers understand what changed.",
+    "limitations": "Observed 25 unpinned topics from this category in the sampled newest forum page(s), with a median of 4 topic likes. Post pairs are exploratory and classification is relative to this slice. Topic likes can aggregate reactions across replies. Captures include different exposure, account histories and feed positions. They cannot establish conversion or a causal media/timing rule."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "id": "en-lobsters",
+  "region": "en",
+  "name": "Lobsters",
+  "platform": "Lobsters",
+  "url": "https://lobste.rs/newest",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Computing practitioners and enthusiasts discussing original work and technical links. Reader and contributor locations are mixed.",
+    "topics": [
+      "programming languages",
+      "systems engineering",
+      "networking",
+      "open-source tools",
+      "implementation trade-offs"
+    ],
+    "history": "Lobsters launched in July 2012 as a computing-focused, invite-tree community with user-defined tag governance and a public moderation log."
+  },
+  "culture": {
+    "voice": "A concise technical puzzle or concrete mechanism gives readers a starting point. Follow up with implementation detail, results and limitations in a human-authored discussion.",
+    "native_terms": [
+      "tags",
+      "story",
+      "invite tree",
+      "hats",
+      "active",
+      "newest"
+    ],
+    "formats": [
+      "original technical article",
+      "computing project discussion",
+      "release with nontrivial technical story",
+      "benchmark or build write-up"
+    ],
+    "assets": [
+      "public source",
+      "small reproduction or interactive illustration",
+      "measurement methodology",
+      "repository"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "agent_draft": "prohibited",
+    "automation": "unclear",
+    "url": "https://lobste.rs/about",
+    "detail": "Narrow computing relevance. Self-promotion is prohibited for first 70 days, then about a quarter or less of your stories and comments over the last year is the site’s rule of thumb. Commercial traffic pitches and content without meaningful human authorship count as spam. Use the original link, declared tags and an appropriately established human author."
+  },
+  "sources": [
+    {
+      "url": "https://lobste.rs/newest",
+      "kind": "board",
+      "note": "Public community surface and format."
+    },
+    {
+      "url": "https://lobste.rs/about",
+      "kind": "rules",
+      "note": "Official policy."
+    },
+    {
+      "url": "https://lobste.rs/about#tags",
+      "kind": "about",
+      "note": "History, purpose, tag governance and link moderation."
+    },
+    {
+      "url": "https://lobste.rs/active",
+      "kind": "other",
+      "note": "Active feed used to choose stories with overlapping networking tags. Uses last comment order."
+    },
+    {
+      "url": "https://lobste.rs/t/networking",
+      "kind": "other",
+      "note": "Network-related tags and context."
+    },
+    {
+      "url": "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome",
+      "kind": "post",
+      "note": "Higher-engagement reference."
+    },
+    {
+      "url": "https://lobste.rs/s/zuymji/tabnet_intranet_you_join_by_opening_tab",
+      "kind": "post",
+      "note": "Lower or ordinary comparison with matched format."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome",
+      "title": "1.1.1.1 is a palindrome",
+      "group": "high",
+      "format": "Technical link discussion",
+      "published_at": "2026-12-03",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 39,
+        "comments": 12
+      },
+      "notes": "A compact title hides a real byte-order lesson in a familiar IP-address example. Replies discuss endianness, testing and socket conventions.",
+      "evidence": {
+        "shown_time": "07:56:27",
+        "tags": [
+          "linux",
+          "networking",
+          "rust"
+        ],
+        "metric_source": "detail page snapshot"
+      }
+    },
+    {
+      "url": "https://lobste.rs/s/zuymji/tabnet_intranet_you_join_by_opening_tab",
+      "title": "tabnet: an intranet you join by opening a tab",
+      "group": "ordinary",
+      "format": "Technical link discussion",
+      "published_at": "2026-12-03",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 19,
+        "comments": 2
+      },
+      "notes": "A single-sentence premise proposes a browser-open intranet. Replies are a concise infrastructure question and the author’s protocol clarification.",
+      "evidence": {
+        "shown_time": "05:25:04",
+        "tags": [
+          "networking"
+        ],
+        "metric_source": "detail page snapshot"
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "Detail-page snapshots had 39 vs 19 scores and 12 vs 2 comments. Both are technical link discussions carrying the same networking tag. The palindrome turns a technical error into a compact puzzle, while the browser project invites architecture-level questions.",
+    "timing": "Both were displayed on December 3, at 07:56 and 05:25 as displayed. The rendered timezone was not independently audited. This one day and tag do not define a best slot.",
+    "test": "For a networking tool, use only a private test unless a genuinely original technical article fits all author and anti-promotion rules. Compare one counterintuitive but non-sensitive observed behaviour against an architecture diagram and measure technically specific questions about the implementation.",
+    "limitations": "Active-feed selection assumes some discussion already exists. The lower comparison is not an estimated median across all links. Article age, initial audience, tags, comment ranking and popularity change over time."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

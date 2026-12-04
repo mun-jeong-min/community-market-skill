@@ -1,0 +1,163 @@
+{
+  "id": "en-gardening",
+  "region": "en",
+  "name": "Gardening & Landscaping",
+  "platform": "Stack Exchange",
+  "url": "https://gardening.stackexchange.com",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Gardeners asking plant identification, cultivation and visible damage questions with close attention to environment and season. English-language readers are geographically mixed.",
+    "topics": [
+      "tree care",
+      "plant health",
+      "regional conditions",
+      "horticulture"
+    ],
+    "history": "Listed by Stack Exchange with a launch date of 2019-08-01. Posts and replies remain indexed as a cumulative public Q&A archive."
+  },
+  "culture": {
+    "voice": "Name the species or cultivar, symptom, time course and environmental context before offering a diagnosis.",
+    "native_terms": [
+      "willow",
+      "maple",
+      "tree care",
+      "sun scald",
+      "trunk"
+    ],
+    "formats": [
+      "plant-health diagnosis",
+      "visual identification",
+      "phenology question"
+    ],
+    "assets": [
+      "wide and close photos",
+      "growth history",
+      "approximate region",
+      "weather notes"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "Keep plant-care questions concrete and local details privacy-preserving. Attach some evidence of the actual issue before a correlated product example. The local promotion policy expects answers to solve the question independently, with disclosure of affiliation for a product or site mention. Use the board for research or to answer a genuinely relevant question. Do not submit an announcement, unsolicited campaign post, or a question created to insert a link. Check the current local Meta and network attribution rules before using assisted content.",
+    "url": "https://gardening.stackexchange.com/help/promotion",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://gardening.stackexchange.com/questions?tab=Newest",
+      "kind": "board",
+      "note": "Public Questions list and tagging structure."
+    },
+    {
+      "url": "https://gardening.stackexchange.com/help/on-topic",
+      "kind": "rules",
+      "note": "Local definitions, examples, and exclusions for on-topic questions."
+    },
+    {
+      "url": "https://gardening.stackexchange.com/help/promotion",
+      "kind": "rules",
+      "note": "Affiliation disclosure and spam/promotion policy."
+    },
+    {
+      "url": "https://stackexchange.com/sites",
+      "kind": "about",
+      "note": "Stack Exchange public site directory. Creation/launch date extracted from the public /sites API record."
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions?site=gardening&sort=creation&order=desc&pagesize=100&fromdate=1790640000&todate=1795737600&filter=withbody",
+      "kind": "other",
+      "note": "Captured pool: 14 open questions dated 2026-10-10 to 2026-11-20 UTC, retrieved by creation date. Median net score was 4.5, with an empirical 75th percentile threshold of 5."
+    },
+    {
+      "url": "https://api.stackexchange.com/docs/dates",
+      "kind": "other",
+      "note": "Official API timestamp interpretation."
+    },
+    {
+      "url": "https://gardening.stackexchange.com/questions/72019/can-i-save-my-willow",
+      "kind": "post",
+      "note": "Higher net score in the recent pool, with source metrics and post structure."
+    },
+    {
+      "url": "https://gardening.stackexchange.com/questions/72022/what-type-of-damage-is-this-on-a-young-tree",
+      "kind": "post",
+      "note": "Ordinary or lower net score in the recent pool, selected to match date and topic where possible."
+    },
+    {
+      "url": "https://meta.stackexchange.com/questions/384922/is-there-a-list-of-chatgpt-or-other-ai-related-discussions-and-policies-for-our",
+      "kind": "rules",
+      "note": "Reference for verifying the current local AI content policy."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://gardening.stackexchange.com/questions/72019/can-i-save-my-willow",
+      "title": "Can I save my willow",
+      "group": "high",
+      "format": "Q&A question",
+      "published_at": "2026-10-18T20:04:10+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 8,
+        "answers": 1,
+        "views": 923
+      },
+      "notes": "The willow post presents a large split, a practical intervention already contemplated and a plain question about whether the tree can recover.",
+      "evidence": {
+        "tags": [
+          "trees",
+          "tree-care",
+          "willow"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [],
+        "has_accepted_answer": false
+      }
+    },
+    {
+      "url": "https://gardening.stackexchange.com/questions/72022/what-type-of-damage-is-this-on-a-young-tree",
+      "title": "What type of damage is this on a young tree",
+      "group": "ordinary",
+      "format": "Q&A question",
+      "published_at": "2026-10-19T10:51:04+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 4,
+        "answers": 1,
+        "views": 577
+      },
+      "notes": "The maple comparison specifies tree age, cultivar and damage orientation, then gives a competing sun-scald interpretation.",
+      "evidence": {
+        "tags": [
+          "diagnosis",
+          "tree-care",
+          "maple"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [
+          "inline image",
+          "hyperlink"
+        ],
+        "has_accepted_answer": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "8 vs 4 net score, 1 vs 1 answers, and 923 vs 577 views. Both are tree-care diagnoses published 15 hours apart. The immediate high stakes of a large limb/tree can alter interest. One answer on either post gives limited evidence about photo or diagnostic detail.",
+    "timing": "The higher-score question was published Sun 20:04 UTC. The comparison was published Mon 10:51 UTC. No audience timezone or duration-matched timing series was available.",
+    "test": "For a plant journal, privately test a two-photo timeline against a text log. Ask for the missing observations a gardener would need before making any diagnosis and avoid suggesting hazardous tree work.",
+    "limitations": "Captured pool: 14 open questions dated 2026-10-10 to 2026-11-20 UTC, retrieved by creation date. Median net score was 4.5, with an empirical 75th percentile threshold of 5. One pair is exploratory. Raw views and answers have accumulated uneven exposure. Search referrals, Hot Network Questions exposure, ranking, closure/deletion survivor effects and existing author reputation were not controlled."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

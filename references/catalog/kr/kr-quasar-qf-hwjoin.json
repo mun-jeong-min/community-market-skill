@@ -1,0 +1,117 @@
+{
+  "id": "kr-quasar-qf-hwjoin",
+  "region": "kr",
+  "name": "퀘이사존 PC조립/견적",
+  "platform": "퀘이사존",
+  "url": "https://quasarzone.com/bbs/qf_hwjoin",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "observed_at": "2026-12-04T12:17:38.746959+09:00",
+  "audience": {
+    "description": "직접 조립 전 견적 검토와 조립 후 부팅·부품 문제를 묻는 사용자",
+    "topics": [
+      "PC조립",
+      "견적",
+      "부팅",
+      "컴린이",
+      "부품 호환"
+    ],
+    "history": "PC 조립/견적 전용 질문 분류 및 공통 규정 연결을 확인했다."
+  },
+  "culture": {
+    "voice": "전체 부품과 이미 한 진단을 먼저 적으면 도움을 받기 쉽다. 솔직하게 조립 횟수와 막힌 행동을 밝힌다.",
+    "native_terms": [
+      "컴린이",
+      "누드테스트",
+      "CPU LED",
+      "견적"
+    ],
+    "formats": [
+      "부팅 재현",
+      "부품 목록 검토",
+      "완성기"
+    ],
+    "assets": [
+      "실증된 전원 점검 플로우",
+      "진단 영상",
+      "부품표"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "공통 규정은 사적 홍보, 수익 활동, 도배와 중복 게시를 제재한다. 하드웨어 질문은 해당 질문/토론 게시판, 체험단은 공식 리뷰/체험기 절차를 따른다.",
+    "url": "https://quasarzone.com/bbs/qf_cmr/views/1660239",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://quasarzone.com/bbs/qf_hwjoin",
+      "kind": "board",
+      "note": "첫 페이지 비고정 공개 표본 30건. 분류와 반응 수치 확인."
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_cmr/views/1660239",
+      "kind": "rules",
+      "note": "공식 이용·운영규칙. 캠페인 전 최신 공지와 자격을 다시 확인."
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_hwjoin/views/2563584",
+      "kind": "post",
+      "note": "두 번 조립한 초보자가 교체·점검 이력, 부품 목록과 전원 증상 영상을 남겼다."
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_hwjoin/views/2563594",
+      "kind": "post",
+      "note": "견적 이미지와 변경할 부분을 묻는 한 문장이다. 실제 조건과 이미 시도한 과정이 짧다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://quasarzone.com/bbs/qf_hwjoin/views/2563584",
+      "title": "컴린이 2번째 조립인데 문제 생겨서 질문드려요ㅠㅠ(영상첨부)",
+      "group": "high",
+      "format": "질문",
+      "published_at": "2026-12-03T19:19:50+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 13,
+        "조회": 173,
+        "추천": 0
+      },
+      "notes": "두 번 조립한 초보자가 교체·점검 이력, 부품 목록과 전원 증상 영상을 남겼다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 1,
+        "outbound_links": 0
+      },
+      "time_source": "원문 구조화 시각과 목록 시각 대조"
+    },
+    {
+      "url": "https://quasarzone.com/bbs/qf_hwjoin/views/2563594",
+      "title": "983d 5070ti 견적좀봐주세요",
+      "group": "ordinary",
+      "format": "질문",
+      "published_at": "2026-12-03T19:28:39+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 5,
+        "조회": 199,
+        "추천": 1
+      },
+      "notes": "견적 이미지와 변경할 부분을 묻는 한 문장이다. 실제 조건과 이미 시도한 과정이 짧다.",
+      "media": {
+        "inline_images": 1,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "원문 구조화 시각과 목록 시각 대조"
+    }
+  ],
+  "analysis": {
+    "performance": "현재 첫 페이지의 같은 질문 분류에 대한 댓글 비교다. 상위 13건, 보통 5건으로, 시기가 가까운 다른 후보 29건의 중앙 댓글 값은 5건이었다. 두 번 조립한 초보자가 교체·점검 이력, 부품 목록과 전원 증상 영상을 남겼다. 견적 이미지와 변경할 부분을 묻는 한 문장이다. 실제 조건과 이미 시도한 과정이 짧다.",
+    "timing": "상위 2026-12-03 19:19, 보통 2026-12-03 19:28. 한국 게시판 표시 기준이며 시간대가 생략된 값은 KST로 해석했다. 한 차례 관측이므로 요일별·시간대별 우위는 미확인이다.",
+    "test": "조립 지원 제품이면 전원이 잠깐 들어왔다가 꺼지는 예를 동일한 부품에서 재현하고 안전한 점검을 단계별로 설명한다. 영상과 단계 요약 중 첫 자료 효과를 본다.",
+    "limitations": "누적 목록 수치는 게시 후 경과 시간이나 노출을 통제하지 않았다. 같은 분류 안에도 글의 실제 목적이 다르다. 구매, 전환, 홍보 허용 및 인과를 이 표본으로 확인할 수 없다."
+  }
+}

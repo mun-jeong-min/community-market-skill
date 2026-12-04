@@ -1,0 +1,161 @@
+{
+  "id": "en-superuser",
+  "region": "en",
+  "name": "Super User",
+  "platform": "Stack Exchange",
+  "url": "https://superuser.com",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "People who use and troubleshoot desktop computers, especially Windows and its applications, shells and hardware. English-language readers are geographically mixed.",
+    "topics": [
+      "operating-system configuration",
+      "file handling",
+      "desktop apps",
+      "PowerShell"
+    ],
+    "history": "Listed by Stack Exchange with a launch date of 2009-08-18. Posts and replies remain indexed as a cumulative public Q&A archive."
+  },
+  "culture": {
+    "voice": "Name the version, visible action and desired end state. Procedural wording works when another user can run the same steps.",
+    "native_terms": [
+      "Windows 11",
+      "PowerShell",
+      "Explorer",
+      "default app"
+    ],
+    "formats": [
+      "how-to question",
+      "OS troubleshooting",
+      "configuration"
+    ],
+    "assets": [
+      "sample folder tree",
+      "annotated screenshot",
+      "exact settings or commands"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "Keep replies useful for ordinary computer users. Check current scope for shopping or product recommendation questions before suggesting a tool at all. The local promotion policy expects answers to solve the question independently, with disclosure of affiliation for a product or site mention. Use the board for research or to answer a genuinely relevant question. Do not submit an announcement, unsolicited campaign post, or a question created to insert a link. Super User bans posting generated answers. Use only human-written contributions.",
+    "url": "https://superuser.com/help/promotion",
+    "agent_draft": "prohibited",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://superuser.com/questions?tab=Newest",
+      "kind": "board",
+      "note": "Public Questions list and tagging structure."
+    },
+    {
+      "url": "https://superuser.com/help/on-topic",
+      "kind": "rules",
+      "note": "Local definitions, examples, and exclusions for on-topic questions."
+    },
+    {
+      "url": "https://superuser.com/help/promotion",
+      "kind": "rules",
+      "note": "Affiliation disclosure and spam/promotion policy."
+    },
+    {
+      "url": "https://stackexchange.com/sites",
+      "kind": "about",
+      "note": "Stack Exchange public site directory. Creation/launch date extracted from the public /sites API record."
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions?site=superuser&sort=creation&order=desc&pagesize=100&fromdate=1790640000&todate=1795737600&filter=withbody",
+      "kind": "other",
+      "note": "Captured pool: 84 open questions dated 2026-11-05 to 2026-11-26 UTC, retrieved by creation date. Median net score was 0, with an empirical 75th percentile threshold of 1."
+    },
+    {
+      "url": "https://api.stackexchange.com/docs/dates",
+      "kind": "other",
+      "note": "Official API timestamp interpretation."
+    },
+    {
+      "url": "https://superuser.com/questions/1941527/how-to-move-a-nested-folders-contents-up-one-level-without-flattening-using-powe",
+      "kind": "post",
+      "note": "Higher net score in the recent pool, with source metrics and post structure."
+    },
+    {
+      "url": "https://superuser.com/questions/1941722/why-arent-windows-opening-the-default-app-for-jpg-files",
+      "kind": "post",
+      "note": "Ordinary or lower net score in the recent pool, selected to match date and topic where possible."
+    },
+    {
+      "url": "https://meta.superuser.com/questions/14862/use-of-chatgpt-is-now-banned-on-super-user",
+      "kind": "rules",
+      "note": "Site-specific AI content restriction."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://superuser.com/questions/1941527/how-to-move-a-nested-folders-contents-up-one-level-without-flattening-using-powe",
+      "title": "How to move a nested folders contents up one level without flattening using PowerShell?",
+      "group": "high",
+      "format": "Q&A question",
+      "published_at": "2026-11-12T19:21:19+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 6,
+        "answers": 2,
+        "views": 494
+      },
+      "notes": "The PowerShell question spells out the original directory hierarchy and the exact hierarchy it wants, retaining the inner folders.",
+      "evidence": {
+        "tags": [
+          "windows",
+          "command-line",
+          "powershell",
+          "windows-11",
+          "script"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [
+          "preformatted block"
+        ],
+        "has_accepted_answer": true
+      }
+    },
+    {
+      "url": "https://superuser.com/questions/1941722/why-arent-windows-opening-the-default-app-for-jpg-files",
+      "title": "Why aren't Windows opening the default app for JPG files?",
+      "group": "ordinary",
+      "format": "Q&A question",
+      "published_at": "2026-11-21T13:35:53+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "score": 0,
+        "answers": 1,
+        "views": 140
+      },
+      "notes": "The GIMP Windows question names Explorer activation and one concrete symptom. It supplies the workflow but has no equally explicit before/after structure.",
+      "evidence": {
+        "tags": [
+          "windows",
+          "windows-11"
+        ],
+        "origin": "Stack Exchange official API 2.3",
+        "body_features": [],
+        "has_accepted_answer": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "6 vs 0 net score, 2 vs 1 answers, and 494 vs 140 views. A shared Windows 11 troubleshooting frame gives a useful contrast in how precisely the target state is represented. PowerShell and file associations have different audiences, which limits the inference.",
+    "timing": "The higher-score question was published Thu 19:21 UTC. The comparison was published Sat 13:35 UTC. No audience timezone or duration-matched timing series was available.",
+    "test": "For a local file utility, compare a miniature before/after tree with a prose-only answer in private review. Measure whether readers can predict edge cases like a name collision before testing any genuine contribution.",
+    "limitations": "Captured pool: 84 open questions dated 2026-11-05 to 2026-11-26 UTC, retrieved by creation date. Median net score was 0, with an empirical 75th percentile threshold of 1. One pair is exploratory. Raw views and answers have accumulated uneven exposure. Search referrals, Hot Network Questions exposure, ranking, closure/deletion survivor effects and existing author reputation were not controlled."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

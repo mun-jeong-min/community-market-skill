@@ -1,0 +1,116 @@
+{
+  "id": "kr-dc-reading",
+  "region": "kr",
+  "name": "디시인사이드 독서 마이너 갤러리",
+  "platform": "디시인사이드",
+  "url": "https://gall.dcinside.com/mgallery/board/lists/?id=reading",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "observed_on": "2026-12-04",
+  "observed_at": "2026-12-04T12:17:42.632481+09:00",
+  "audience": {
+    "description": "입문 독서 순서와 저자·번역판을 탐색하는 이용자",
+    "topics": [
+      "독서",
+      "비문학",
+      "입문",
+      "책 추천"
+    ],
+    "history": "공지와 독립 독서 주제 피드를 확인했다. 최초 운영일은 미확인이다."
+  },
+  "culture": {
+    "voice": "읽기 수준을 스스로 밝히고 후보 묶음을 간단한 반말과 줄임말로 제시한다.",
+    "native_terms": [
+      "비문학",
+      "난이도",
+      "입문",
+      "추천"
+    ],
+    "formats": [
+      "추천과 순서 질문",
+      "책 사진",
+      "저자 자료"
+    ],
+    "assets": [
+      "판본표",
+      "독서 시간",
+      "주제별 코스"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "공통 운영 기준에서 광고, 상업적 홍보, 가입 유도, 추천인 링크, 반복 게시를 삭제·이용 제한 대상으로 정한다. 제품부서는 수요 관측과 승인된 외부 테스트에 활용할 수 있다.",
+    "url": "https://nstatic.dcinside.com/dc/m/useinfo/use.html",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/lists/?id=reading",
+      "kind": "board",
+      "note": "첫 페이지 비고정 공개 표본 46건. 분류와 반응 수치 확인."
+    },
+    {
+      "url": "https://nstatic.dcinside.com/dc/m/useinfo/use.html",
+      "kind": "rules",
+      "note": "공식 이용·운영규칙. 캠페인 전 최신 공지와 자격을 다시 확인."
+    },
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859257",
+      "kind": "post",
+      "note": "후보 목록과 자신의 독서량을 적어 독자가 순서를 고르게 했다."
+    },
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859262",
+      "kind": "post",
+      "note": "책 사진과 한 연구자의 저작을 소개했다. 한 가지 의견만 답하라고 한 구조는 없다."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859257",
+      "title": "비문학 많이 읽는 사람들한테 이 책들 난이도 질문좀",
+      "group": "high",
+      "format": "일반",
+      "published_at": "2026-12-04T09:04:30+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 10,
+        "조회": 197,
+        "추천": 0
+      },
+      "notes": "후보 목록과 자신의 독서량을 적어 독자가 순서를 고르게 했다.",
+      "media": {
+        "inline_images": 0,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "게시판 목록/원문 대조"
+    },
+    {
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=reading&no=859262",
+      "title": "한국에서 근대 독일사는 이분이 꽉잡고 있네",
+      "group": "ordinary",
+      "format": "일반",
+      "published_at": "2026-12-04T10:13:18+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "댓글": 3,
+        "조회": 165,
+        "추천": 2
+      },
+      "notes": "책 사진과 한 연구자의 저작을 소개했다. 한 가지 의견만 답하라고 한 구조는 없다.",
+      "media": {
+        "inline_images": 1,
+        "video_or_embed": 0,
+        "outbound_links": 0
+      },
+      "time_source": "게시판 목록/원문 대조"
+    }
+  ],
+  "analysis": {
+    "performance": "현재 첫 페이지의 같은 일반 분류에 대한 댓글 비교다. 상위 10건, 보통 3건으로, 시기가 가까운 다른 후보 38건의 중앙 댓글 값은 3건이었다. 후보 목록과 자신의 독서량을 적어 독자가 순서를 고르게 했다. 책 사진과 한 연구자의 저작을 소개했다. 한 가지 의견만 답하라고 한 구조는 없다.",
+    "timing": "상위 2026-12-04 09:04, 보통 2026-12-04 10:13. 한국 게시판 표시 기준이며 시간대가 생략된 값은 KST로 해석했다. 한 차례 관측이므로 요일별·시간대별 우위는 미확인이다.",
+    "test": "독서 추천 도구라면 같은 비문학 후보 여섯 권에서 입문 순서를 제안한다. 난이도 기준과 관심사 기준 중 하나만 바꿔 선택 완료율을 비교한다.",
+    "limitations": "누적 목록 수치는 게시 후 경과 시간이나 노출을 통제하지 않았다. 같은 분류 안에도 글의 실제 목적이 다르다. 구매, 전환, 홍보 허용 및 인과를 이 표본으로 확인할 수 없다."
+  }
+}

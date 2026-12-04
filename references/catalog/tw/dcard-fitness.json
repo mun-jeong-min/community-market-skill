@@ -1,0 +1,126 @@
+{
+  "id": "tw-dcard-fitness",
+  "region": "tw",
+  "name": "健身",
+  "platform": "Dcard",
+  "url": "https://www.dcard.tw/f/fitness",
+  "locale": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "헬스장·홈트 운동 습관, 일상 제약과 신체 변화에 대해 경험을 교환하는 대만 독자.",
+    "topics": [
+      "居家重訓",
+      "健身焦慮",
+      "訓練日誌",
+      "體態變化"
+    ],
+    "history": null
+  },
+  "culture": {
+    "voice": "완벽한 루틴보다 시작 조건, 지키지 못한 날, 기간을 밝혔다가 어떤 적용이 가능했는지 공유하는 1인칭 회고.",
+    "native_terms": [
+      "重訓",
+      "增肌",
+      "菜單",
+      "體態",
+      "踩雷"
+    ],
+    "formats": [
+      "장기 홈트 회고",
+      "반기 경험 정리",
+      "짧은 진행 일지"
+    ],
+    "assets": [
+      "개인정보 제외한 루틴 예시",
+      "주별 체크인",
+      "조건을 동일하게 기록한 변화"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "Dcard 공식 상업 공지는 홍보 링크, 앱 다운로드, 외부 가입 유도, 리워드·시장조사, 사적 판매 유도 및 일반 이용자처럼 꾸미는 입소문 운영을 금지한다. 일반 보드에서는 제품 마케팅 연구와 비공개 초안을 진행하고, 공식 협업 승인 경로를 확인한다.",
+    "url": "https://www.dcard.tw/f/announcement/p/234243656.dcard"
+  },
+  "sources": [
+    {
+      "url": "https://www.dcard.tw/f/fitness",
+      "kind": "board",
+      "note": "공개 토론 보드 / 최신성과 상업 승인 여부는 캠페인마다 재확인한다."
+    },
+    {
+      "url": "https://www.dcard.tw/f/announcement/p/234243656.dcard",
+      "kind": "rules",
+      "note": "Dcard 상업 콘텐츠 정의 및 공식 협업·일부 보드 예외 공지."
+    },
+    {
+      "url": "https://www.dcard.tw/f/fitness/p/261511886",
+      "kind": "post",
+      "note": "훈련 과정 회고 / 원문과 가시 반응 비교 근거"
+    },
+    {
+      "url": "https://www.dcard.tw/f/fitness/p/261623307",
+      "kind": "post",
+      "note": "훈련 과정 회고 / 원문과 가시 반응 비교 근거"
+    },
+    {
+      "url": "https://www.dcard.tw/f/fitness/p/257556008",
+      "kind": "post",
+      "note": "진행 일지 / 원문과 가시 반응 비교 근거"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.dcard.tw/f/fitness/p/261511886",
+      "title": "#心得 懶惰的貪吃肉肉女居家重訓一年心得雜記（文長）155/57",
+      "group": "high",
+      "format": "훈련 과정 회고",
+      "published_at": null,
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "views_lower_bound": 100000,
+        "reactions": 280,
+        "comments": 51
+      },
+      "notes": "1년 동안 집에서 진행한 훈련의 실행 맥락, 사진과 구체적 시간 경과를 포함한다. 동일 결과를 약속하지 않는 개인 사례다."
+    },
+    {
+      "url": "https://www.dcard.tw/f/fitness/p/261623307",
+      "title": "#心得 2026已經過半年啦---淺談健身焦慮",
+      "group": "ordinary",
+      "format": "훈련 과정 회고",
+      "published_at": null,
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "views_lower_bound": 40000,
+        "reactions": 46,
+        "comments": 15
+      },
+      "notes": "반기 운동을 돌아보며 운동 압박을 이야기하는 사진 포함 글이다. 개인 제약과 목표가 달라 효과 주장 비교에는 부적합하다."
+    },
+    {
+      "url": "https://www.dcard.tw/f/fitness/p/257556008",
+      "title": "#心得 #心得 紀錄分享",
+      "group": "unclassified",
+      "format": "진행 일지",
+      "published_at": null,
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "reactions": 1,
+        "comments": 1
+      },
+      "notes": "짧은 진행 업데이트는 설득 구조가 다른 참고 사례다."
+    }
+  ],
+  "analysis": {
+    "performance": "관찰 표본 3건의 공개 반응/댓글 순서값 280/51, 46/15, 1/1. 홈트 1년 회고보다 반기 불안 회고의 반응이 작았다. 기간·공간 제약·사진·자기보고 변화가 동시에 달라서 신체 이미지나 특정 루틴 자체의 효과로 볼 수 없다.",
+    "timing": "독자 가설의 시간대는 Asia/Taipei. 열람 페이지에서 원글의 절대 게시 시각을 분리해 검증하지 못했다. 표본의 댓글 시각으로 게시 시각을 대신하지 않으며, 게시 가능 시 신선도와 요일을 맞춰 2개 시간대를 비교한다.",
+    "test": "운동 기록 도구라면 보유 장비가 적은 사람에게 ‘下雨／晚下班也能做完哪三組？’를 제목으로 제시하고, 레시피 카드와 실패 일지 중 저장 후 일주일 유지율의 차이를 모집 패널에서 관찰한다.",
+    "limitations": "목적 검색으로 고른 소수 표본의 누적 화면 수치다. 매체 노출량, 팔로워, 후속 업데이트, 글별 경과시간을 통제하지 못했다. high/ordinary는 분류한 경우에도 아래 표본 안의 상대 사례다. 조회수는 웹이 표시한 하한만 보관했다. 게시판 개설 연도·현행 개별 규칙·게시 API 권한은 확인 범위 밖이다."
+  },
+  "sample_context": {
+    "cohort": "training-recap",
+    "metric_source": "공개 글 본문의 반응과 댓글 표시, 조회수는 K+ 하한",
+    "comparison": "목적 검색으로 찾은 동일 보드의 문맥 비교"
+  }
+}

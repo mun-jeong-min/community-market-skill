@@ -1,0 +1,146 @@
+{
+  "id": "en-forum-godot",
+  "region": "en",
+  "name": "Godot Forum · Programming",
+  "platform": "Discourse",
+  "url": "https://forum.godotengine.org/c/help/programming/7",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Game developers working through GDScript, nodes, properties and engine behaviour in the Godot Programming subforum. The sampled audience uses English and has no evidenced single location.",
+    "topics": [
+      "GDScript",
+      "scene tree",
+      "input callbacks",
+      "2D game mechanics"
+    ],
+    "history": "The public About metadata records the present forum instance's creation on 2023-11-13. The linked category description establishes its current scope."
+  },
+  "culture": {
+    "voice": "Start with Godot version and smallest scene that reproduces the problem. Make the question teach an engine concept.",
+    "native_terms": [
+      "Godot 4",
+      "GDScript",
+      "TextureButton",
+      "instantiation",
+      "local transform",
+      "node"
+    ],
+    "formats": [
+      "engine programming support",
+      "minimal scene",
+      "script and expected behaviour"
+    ],
+    "assets": [
+      "node tree",
+      "reduced GDScript",
+      "annotated screenshot",
+      "small screen capture"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "Advertising and generated content are excluded from this Programming venue. The forum bans AI-generated content, AI-service promotion and unapproved bots. Genuine Godot projects or learning resources belong in the allowed Showcase routes under forum rules. Other advertising requires moderator permission.",
+    "url": "https://forum.godotengine.org/guidelines",
+    "agent_draft": "prohibited",
+    "automation": "prohibited"
+  },
+  "sources": [
+    {
+      "url": "https://forum.godotengine.org/c/help/programming/7",
+      "kind": "board",
+      "note": "Exact category, activity and topic guide."
+    },
+    {
+      "url": "https://forum.godotengine.org/guidelines",
+      "kind": "rules",
+      "note": "Locally published forum rules. Apply category-specific limits too."
+    },
+    {
+      "url": "https://forum.godotengine.org/about.json",
+      "kind": "about",
+      "note": "Public About metadata for the forum instance."
+    },
+    {
+      "url": "https://forum.godotengine.org/latest.json?order=created&per_page=50",
+      "kind": "other",
+      "note": "Public forum-wide creation-sorted topic listing, filtered locally to this category for sampling. Observed 6 unpinned topics from this category in the sampled newest forum page(s), with a median of 2 topic likes."
+    },
+    {
+      "url": "https://forum.godotengine.org/t/how-to-change-properties-of-buttons-generated-via-script/147957",
+      "kind": "post",
+      "note": "Higher cumulative topic likes in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    },
+    {
+      "url": "https://forum.godotengine.org/t/im-having-a-hard-time-centering-an-instantiated-2d-projectile-and-i-dont-understand-why/147960",
+      "kind": "post",
+      "note": "Lower or typical reactions in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://forum.godotengine.org/t/how-to-change-properties-of-buttons-generated-via-script/147957",
+      "title": "How to change properties of buttons generated via script",
+      "group": "high",
+      "format": "GDScript help question",
+      "published_at": "2026-12-01T15:41:32.770Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 3,
+        "replies": 0,
+        "views": 54
+      },
+      "notes": "The button question narrows the problem to changing a generated pressed button from its callback, and names the property access attempt.",
+      "evidence": {
+        "category_id": 7,
+        "body_features": [
+          "hyperlink"
+        ],
+        "source": "https://forum.godotengine.org/t/147957.json",
+        "pinned": false,
+        "public": true
+      }
+    },
+    {
+      "url": "https://forum.godotengine.org/t/im-having-a-hard-time-centering-an-instantiated-2d-projectile-and-i-dont-understand-why/147960",
+      "title": "I'm having a hard time centering an instantiated 2d projectile and I don't understand why?",
+      "group": "ordinary",
+      "format": "GDScript help question",
+      "published_at": "2026-12-01T15:42:04.182Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 0,
+        "replies": 0,
+        "views": 66
+      },
+      "notes": "The projectile topic includes prior diagnostic print output and asks why it appears vertically offset despite an expected zero origin.",
+      "evidence": {
+        "category_id": 7,
+        "body_features": [
+          "inline image",
+          "preformatted block",
+          "hyperlink"
+        ],
+        "source": "https://forum.godotengine.org/t/147960.json",
+        "pinned": false,
+        "public": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "3 vs 0 cumulative topic likes, 0 vs 0 replies, and 54 vs 66 views. The two Godot 4/GDScript questions show the same UTC minute and neither drew a counted reply. Three likes versus zero and fewer views provide weak evidence for an easily answered UI callback hook.",
+    "timing": "Published Tue 15:41 UTC and Tue 15:42 UTC. API timestamps are UTC. No mixed-audience timezone or enough matched captures to identify a best slot.",
+    "test": "For a Godot add-on, privately test a scene tree plus runnable example against a video-only walkthrough. For public feedback, use a suitable Showcase route and a human-written post. Do not involve the Programming forum in a launch.",
+    "limitations": "Observed 6 unpinned topics from this category in the sampled newest forum page(s), with a median of 2 topic likes. Post pairs are exploratory and classification is relative to this slice. Topic likes can aggregate reactions across replies. Captures include different exposure, account histories and feed positions. They cannot establish conversion or a causal media/timing rule."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

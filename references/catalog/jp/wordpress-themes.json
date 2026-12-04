@@ -1,0 +1,148 @@
+{
+  "id": "jp-wordpress-themes",
+  "region": "jp",
+  "name": "WordPress.org 日本語 テーマ フォーラム",
+  "platform": "WordPress.org 日本語",
+  "url": "https://ja.wordpress.org/support/forum/themes/",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "WordPress 코어 스타일과 자식 테마, 블록 편집기 설정이 화면에 적용되는 조건을 확인하는 제작자.",
+    "topics": [
+      "theme.json",
+      "블록 스타일",
+      "테마 버전",
+      "미리보기"
+    ],
+    "history": "공식 일본어 지원 포럼의 독립 분류. 자원봉사자 운영과 개발 기여를 연결하는 구조이며 분류 개설일은 확인하지 못했다."
+  },
+  "culture": {
+    "voice": "바꾼 키와 영향을 받은 스타일을 정확히 쓰고 다른 테마·브라우저로 확인한 범위를 기재한다.",
+    "native_terms": [
+      "子テーマ",
+      "表示",
+      "反映",
+      "スタイル",
+      "追加CSS"
+    ],
+    "formats": [
+      "테마 출력 디버깅",
+      "편집기 설정",
+      "스타일 계승 방식"
+    ],
+    "assets": [
+      "테마 폴더 구조",
+      "개인정보 없는 캡처",
+      "비교 가능한 최소 JSON"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "url": "https://ja.wordpress.org/support/article/guidelines/",
+    "detail": "자신 또는 타인의 사이트·서비스·플러그인·테마 광고는 금지. 상용 지원은 해당 공식 지원 채널로 안내한다. 표본은 제품 문제 조사와 자사 자료 개선에 한해 활용한다."
+  },
+  "sources": [
+    {
+      "url": "https://ja.wordpress.org/support/forum/themes/",
+      "kind": "board",
+      "note": "공식 포럼의 주제별 답글·참여자 목록"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/forums/",
+      "kind": "about",
+      "note": "분류 명칭과 운영 범위"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/article/guidelines/",
+      "kind": "rules",
+      "note": "공식 게시 규칙"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/theme-json%e3%81%ae%e4%b8%80%e9%83%a8%e3%81%8c%e5%8f%8d%e6%98%a0%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/",
+      "kind": "post",
+      "note": "개별 글 본문 및 메타데이터의 게시 시각 확인"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/%e3%80%8ctwenty-fourteen%e3%80%8d%e3%81%ae%e3%83%86%e3%83%bc%e3%83%9e%e3%81%8c%e6%ad%a3%e3%81%97%e3%81%8f%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/",
+      "kind": "post",
+      "note": "개별 글 본문 및 메타데이터의 게시 시각 확인"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/%e3%82%a8%e3%83%87%e3%82%a3%e3%82%bf%e3%81%ae%e3%83%97%e3%83%ac%e3%83%93%e3%83%a5%e3%83%bc%e8%a6%81%e7%b4%a0%e3%81%ae%e5%9b%b2%e3%81%bf%e3%81%ab%e3%82%af%e3%83%a9%e3%82%b9%e3%82%92%e4%bb%98%e4%b8%8e/",
+      "kind": "post",
+      "note": "공식 지원 글과 최초 게시 메타데이터"
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/%e3%83%8f%e3%83%b3%e3%83%90%e3%83%bc%e3%82%ac%e3%83%bc%e3%83%9c%e3%82%bf%e3%83%b3%e3%82%af%e3%83%aa%e3%83%83%e3%82%af%e5%be%8c%e3%81%ae%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e7%b7%a8%e9%9b%86-twenry-fou/",
+      "kind": "post",
+      "note": "공식 지원 글과 최초 게시 메타데이터"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://ja.wordpress.org/support/topic/theme-json%e3%81%ae%e4%b8%80%e9%83%a8%e3%81%8c%e5%8f%8d%e6%98%a0%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/",
+      "title": "theme.jsonの一部が反映されない",
+      "published_at": "2026-09-21T03:05:41+00:00",
+      "metrics": {
+        "replies": 13,
+        "voices": 4
+      },
+      "group": "high",
+      "format": "기술 지원 질문",
+      "observed_on": "2026-12-04",
+      "notes": "일부 JSON 키만 반영되는 현상과 스타일 초기화 시 기존 CSS가 지워지는 대가를 설명한다. 설정 예와 선처리 조치가 있다."
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/%e3%80%8ctwenty-fourteen%e3%80%8d%e3%81%ae%e3%83%86%e3%83%bc%e3%83%9e%e3%81%8c%e6%ad%a3%e3%81%97%e3%81%8f%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%81%aa%e3%81%84/",
+      "title": "「Twenty Fourteen」のテーマが正しく表示されない",
+      "published_at": "2026-06-03T12:35:31+00:00",
+      "metrics": {
+        "replies": 3,
+        "voices": 2
+      },
+      "group": "ordinary",
+      "format": "기술 지원 질문",
+      "observed_on": "2026-12-04",
+      "notes": "기본 테마 업데이트 뒤 표시가 깨졌고 플러그인을 끄거나 다른 기기로 봐도 문제가 유지되는 상황을 설명한다."
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/%e3%82%a8%e3%83%87%e3%82%a3%e3%82%bf%e3%81%ae%e3%83%97%e3%83%ac%e3%83%93%e3%83%a5%e3%83%bc%e8%a6%81%e7%b4%a0%e3%81%ae%e5%9b%b2%e3%81%bf%e3%81%ab%e3%82%af%e3%83%a9%e3%82%b9%e3%82%92%e4%bb%98%e4%b8%8e/",
+      "title": "エディタのプレビュー要素の囲みにクラスを付与したい",
+      "published_at": "2026-02-11T13:56:51+00:00",
+      "metrics": {
+        "replies": 9,
+        "voices": 3
+      },
+      "group": "high",
+      "format": "기술 지원 질문",
+      "observed_on": "2026-12-04",
+      "notes": "사용 중인 블록 편집기와 WP 6.9, 플러그인 없음, 변경하려는 미리보기 HTML을 코드 형태로 적었다."
+    },
+    {
+      "url": "https://ja.wordpress.org/support/topic/%e3%83%8f%e3%83%b3%e3%83%90%e3%83%bc%e3%82%ac%e3%83%bc%e3%83%9c%e3%82%bf%e3%83%b3%e3%82%af%e3%83%aa%e3%83%83%e3%82%af%e5%be%8c%e3%81%ae%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e7%b7%a8%e9%9b%86-twenry-fou/",
+      "title": "ハンバーガーボタンクリック後のブロック編集 twenry-four",
+      "published_at": "2026-01-28T14:35:41+00:00",
+      "metrics": {
+        "replies": 6,
+        "voices": 3
+      },
+      "group": "ordinary",
+      "format": "기술 지원 질문",
+      "observed_on": "2026-12-04",
+      "notes": "Twenty Twenty-Four에서 모바일 메뉴를 열고 닫기 버튼 옆 로고와 커스텀 닫기 모양을 추가하는 방법을 버전과 UI 경로로 요청했다."
+    }
+  ],
+  "analysis": {
+    "performance": "두 표시 문제 중 유지해야 할 커스텀 스타일과 반영되는 키를 명확히 한 쪽이 더 나누기 쉬운 답을 이끌었다. 표본 간 게시일은 차이가 난다. 공개 목록의 최근 활동 일반 스레드 30개에서 답글 중앙값은 3개다. 가까운 게시 시점의 추가 비교에서는 2026년 1~2월의 블록 편집기 주제에서 프리뷰의 HTML 구조를 구체적으로 재현한 글 9답글, 모바일 헤더의 닫기 버튼을 바꾸고 싶다는 질문 6답글을 확인했다. 각각 서로 다른 테마와 편집기 경로가 있다.",
+    "timing": "관측 표본의 원문 공개 시각: 2026-09-21T03:05:41+00:00, 2026-06-03T12:35:31+00:00. 경과 시간과 노출량을 맞춘 시간대별 자료는 없다.",
+    "test": "CMS 테마 도구의 도움말이라면 CSS 순서 설명에 전후 비교 화면을 더한 버전과 설명만 있는 버전으로 올바른 스타일 계층 진단율을 비교한다.",
+    "limitations": "답글에는 같은 사람이 여러 번 게시한 글과 작성자 후속 글이 섞인다. 최신 활동으로 정렬되는 목록이고 표본이 수개월 이상 걸칠 수 있어 반응 속도와 대표성을 판단하기 어렵다.",
+    "draft_examples": {
+      "variable": "도움말의 가시 변화",
+      "control": "テーマのスタイルが反映される順序",
+      "variant": "追加CSSを残したまま、反映されないスタイルの順序を確認する",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "en-python",
+  "region": "en",
+  "name": "Discussions on Python.org · Typing",
+  "platform": "Discourse",
+  "url": "https://discuss.python.org/c/typing/32",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Python language contributors, maintainers and users discussing type-system design, semantics and effects on type checkers. The sampled audience uses English and has no evidenced single location.",
+    "topics": [
+      "typing proposals",
+      "protocols and structural types",
+      "constraints",
+      "compatibility"
+    ],
+    "history": "The public About metadata records the present forum instance's creation on 2018-09-28. The linked category description establishes its current scope."
+  },
+  "culture": {
+    "voice": "Use concrete examples, previous attempts and likely edge cases. State the human-authored design rationale and where existing proposals differ.",
+    "native_terms": [
+      "Protocol",
+      "typeshed",
+      "structural typing",
+      "contravariance",
+      "PEP"
+    ],
+    "formats": [
+      "design proposal",
+      "question about typing semantics",
+      "trade-off discussion"
+    ],
+    "assets": [
+      "minimal typed example",
+      "PEP reference",
+      "before/after type output",
+      "counterexample"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "The forum removes spam and blatant self-promotion, and its guidelines prohibit using AI or LLMs to generate posts or code. The Typing category is for Python typing discussion. Do not place growth copy, support outreach or generated snippets here.",
+    "url": "https://discuss.python.org/guidelines",
+    "agent_draft": "prohibited",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://discuss.python.org/c/typing/32",
+      "kind": "board",
+      "note": "Exact category, activity and topic guide."
+    },
+    {
+      "url": "https://discuss.python.org/guidelines",
+      "kind": "rules",
+      "note": "Locally published forum rules. Apply category-specific limits too."
+    },
+    {
+      "url": "https://discuss.python.org/about.json",
+      "kind": "about",
+      "note": "Public About metadata for the forum instance."
+    },
+    {
+      "url": "https://discuss.python.org/latest.json?order=created&per_page=50",
+      "kind": "other",
+      "note": "Public forum-wide creation-sorted topic listing, filtered locally to this category for sampling. Observed 8 unpinned topics from this category in the sampled newest forum page(s), with a median of 9.5 topic likes."
+    },
+    {
+      "url": "https://discuss.python.org/latest.json?order=created&per_page=50&page=1",
+      "kind": "other",
+      "note": "Second recent listing page used to identify comparable earlier topics."
+    },
+    {
+      "url": "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143",
+      "kind": "post",
+      "note": "Higher cumulative topic likes in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    },
+    {
+      "url": "https://discuss.python.org/t/lower-bounds-contravariant-type/110095",
+      "kind": "post",
+      "note": "Lower or typical reactions in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143",
+      "title": "Syntax to declare implementation of structural types without inheritance",
+      "group": "high",
+      "format": "Typing design discussion",
+      "published_at": "2026-11-16T17:26:57.254Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 29,
+        "replies": 22,
+        "views": 799
+      },
+      "notes": "The higher-reaction question frames a Protocol design problem, says it looked for similar proposals and develops a concrete syntax idea that several implementers can discuss.",
+      "evidence": {
+        "category_id": 32,
+        "body_features": [
+          "preformatted block",
+          "hyperlink"
+        ],
+        "source": "https://discuss.python.org/t/110143.json",
+        "pinned": false,
+        "public": true
+      }
+    },
+    {
+      "url": "https://discuss.python.org/t/lower-bounds-contravariant-type/110095",
+      "title": "Lower Bounds / Contravariant Type",
+      "group": "ordinary",
+      "format": "Typing design discussion",
+      "published_at": "2026-11-13T12:55:00.177Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 8,
+        "replies": 5,
+        "views": 377
+      },
+      "notes": "The lower-breadth proposal focuses on expressing lower bounds and uses a class hierarchy and typeshed signature to demonstrate the issue.",
+      "evidence": {
+        "category_id": 32,
+        "body_features": [
+          "preformatted block",
+          "hyperlink"
+        ],
+        "source": "https://discuss.python.org/t/110095.json",
+        "pinned": false,
+        "public": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "29 vs 8 cumulative topic likes, 22 vs 5 replies, and 799 vs 377 views. These are both typing proposals with code, submitted three days apart. Proposal breadth, core contributor interest and existing type-checker implementations can outweigh article presentation.",
+    "timing": "Published Mon 17:26 UTC and Fri 12:55 UTC. API timestamps are UTC. No mixed-audience timezone or enough matched captures to identify a best slot.",
+    "test": "For a typing or static-analysis tool, use this board for research. Privately test whether a maintainer can identify a compatibility problem from a minimal counterexample. Any permitted public contribution must be written by a human in accordance with the rules.",
+    "limitations": "Observed 8 unpinned topics from this category in the sampled newest forum page(s), with a median of 9.5 topic likes. Post pairs are exploratory and classification is relative to this slice. Topic likes can aggregate reactions across replies. Captures include different exposure, account histories and feed positions. They cannot establish conversion or a causal media/timing rule."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}

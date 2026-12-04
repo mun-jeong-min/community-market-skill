@@ -1,0 +1,114 @@
+{
+  "id": "jp-zenn-rust",
+  "region": "jp",
+  "name": "Zenn Rust トピック",
+  "platform": "Zenn",
+  "url": "https://zenn.dev/topics/rust",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Rust로 배포하는 네이티브 앱, OSS와 저수준 작업의 설계·재현을 읽는 엔지니어.",
+    "topics": [
+      "Tauri",
+      "OSS 출시",
+      "데스크톱 앱",
+      "성능"
+    ],
+    "history": "Zenn의 주제별 글·책·스크랩 목록 중 공개 기술 글 섹션이다. 개별 토픽 시작 시점은 확인하지 않았다."
+  },
+  "culture": {
+    "voice": "왜 해당 구현이 필요한지를 먼저 설명하고 제약·선택의 경계를 후속 문단에서 구체화한다.",
+    "native_terms": [
+      "個人開発",
+      "OSS",
+      "設計判断",
+      "自炊",
+      "軽量"
+    ],
+    "formats": [
+      "OSS 발표 기술기",
+      "데스크톱 앱 사례",
+      "성능 비교"
+    ],
+    "assets": [
+      "공개 저장소와 릴리스",
+      "실측 데이터",
+      "동작 범위와 탈락 대안 표"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "url": "https://zenn.dev/guideline",
+    "detail": "개발 지식, 재현 가능한 경험과 자기 관점을 중심에 둔다. 광고만 목적인 글과 검증 없는 대량 생성은 제외한다. 관련 제품이 있는 경우 실제 작성 관계와 방법을 명확히 한다."
+  },
+  "sources": [
+    {
+      "url": "https://zenn.dev/topics/rust",
+      "kind": "board",
+      "note": "공개 토픽 문서에서 글 형식·시각·좋아요·저장·댓글 관측"
+    },
+    {
+      "url": "https://zenn.dev/guideline",
+      "kind": "rules",
+      "note": "기술 전문 콘텐츠 및 대량 생성 기준"
+    },
+    {
+      "url": "https://zenn.dev/zenn/articles/connect-to-github",
+      "kind": "other",
+      "note": "공식 GitHub 초안 연동 문서"
+    },
+    {
+      "url": "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46",
+      "kind": "post",
+      "note": "본문 구조·소재 확인"
+    },
+    {
+      "url": "https://zenn.dev/hanakos/articles/775c523f8d681b",
+      "kind": "post",
+      "note": "본문 구조·소재 확인"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46",
+      "title": "ソフトウェアファクトリのオーケストレーター、taisanを公開した",
+      "published_at": "2026-11-30T07:31:55.494000+09:00",
+      "metrics": {
+        "likes": 8,
+        "comments": 0,
+        "bookmarks": 6
+      },
+      "group": "high",
+      "format": "기술 구현·경험 기사",
+      "observed_on": "2026-12-04",
+      "notes": "기존 도구를 조합한 프로토타입에서 OSS를 분리한 이유와 어댑터 구조를 설명하고 저장소를 제공한다."
+    },
+    {
+      "url": "https://zenn.dev/hanakos/articles/775c523f8d681b",
+      "title": "Rust + Tauri v2 で Windows 向け自炊漫画・WebDAV リーダー「Mian Manga」を個人開発した話",
+      "published_at": "2026-12-01T08:43:06.414000+09:00",
+      "metrics": {
+        "likes": 2,
+        "comments": 0,
+        "bookmarks": 0
+      },
+      "group": "ordinary",
+      "format": "기술 구현·경험 기사",
+      "observed_on": "2026-12-04",
+      "notes": "개인 NAS에 저장한 여러 만화 파일을 읽는 앱을 만든 경위와 WebDAV 읽기·이미지 처리 선택을 설명하며 화면 영상을 연결한다."
+    }
+  ],
+  "analysis": {
+    "performance": "개인 계정의 근접 날짜 출시 글에서 재사용 가능한 OSS와 설계 분기 중심인 글의 저장 반응 차이가 보였다. 개발도구와 최종 사용자용 앱의 독자는 다를 수 있다. 11월 27일 이후 공개 토픽 목록에 표시된 기술 글 39건의 좋아요 중앙값은 2개였다. 고정 글로 표시된 사례는 제외했다.",
+    "timing": "관측 표본의 원문 공개 시각: 2026-11-30T07:31:55.494+09:00, 2026-12-01T08:43:06.414+09:00. 경과 시간과 노출량을 맞춘 시간대별 자료는 없다.",
+    "test": "Rust 데스크톱 도구라면 지원 플랫폼 나열 뒤에 쉽게 실행해 볼 작은 데이터 예를 한 가지 추가한다. 테스트 기간에 빌드 실행, 결과 일치, 실패 지점을 확인한다.",
+    "limitations": "표시된 목록만 비교해 모집단 순위를 보장하지 않는다. 문서 업데이트, 세션·검색 유입, 발행 유형과 게시 경과 시간의 영향은 통제하지 못했다.",
+    "draft_examples": {
+      "variable": "개발기 제목의 트레이드오프",
+      "control": "Rustでローカルファイルの閲覧機能を作った",
+      "variant": "大きいファイルを丸ごと取らずに、Rustで必要なページだけ表示した",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

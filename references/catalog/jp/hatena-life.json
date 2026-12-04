@@ -1,0 +1,115 @@
+{
+  "id": "jp-hatena-life",
+  "region": "jp",
+  "name": "はてなブックマーク 暮らし",
+  "platform": "はてなブックマーク",
+  "url": "https://b.hatena.ne.jp/entrylist/life",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "생활 도구·음식·사회 경험 중 다시 읽거나 공유할 가치가 있는 콘텐츠를 찾는 일본어 독자. 가벼운 개인 체험과 수집형 글이 한 목록에 보인다.",
+    "topics": [
+      "살림 도구",
+      "음식",
+      "일상 공감",
+      "구매 후기"
+    ],
+    "history": "2005년 서비스를 시작한 일본 소셜 북마크의 주제 구역이다. 카테고리별 최초 분류일은 확인하지 못했다."
+  },
+  "culture": {
+    "voice": "친근한 일인칭, 한 주에 겪는 익숙한 불편, 뜻밖의 해결책. 구체 상황을 붙여 일상을 과장 없이 묘사한다.",
+    "native_terms": [
+      "買ってよかった",
+      "暮らし",
+      "自宅",
+      "役立つ",
+      "あとで読む"
+    ],
+    "formats": [
+      "한 제품 직접 써보기",
+      "독자 사례 모음",
+      "생활 장면 이야기"
+    ],
+    "assets": [
+      "사용 전후 사진",
+      "실물 크기 비교",
+      "가격과 수고 기준"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "홍보 목적 저장, 순위를 위한 공동 저장, 대가를 주는 저장 요청은 규정상 제한한다. 여기서는 독자 수요를 관측하고 자사 발행물에 적용한다.",
+    "url": "https://b.hatena.ne.jp/help/entry/spam"
+  },
+  "sources": [
+    {
+      "url": "https://b.hatena.ne.jp/entrylist/life",
+      "kind": "board",
+      "note": "카테고리 신착 표본 및 공개 users 수 관측"
+    },
+    {
+      "url": "https://b.hatena.ne.jp/help/entry/spam",
+      "kind": "rules",
+      "note": "광고 목적 저장·보상·대량 등록 금지"
+    },
+    {
+      "url": "https://b.hatena.ne.jp/guide/guideline",
+      "kind": "rules",
+      "note": "의도적 순위 조작과 표시 검증 금지"
+    },
+    {
+      "url": "https://hatena.co.jp/information/history",
+      "kind": "about",
+      "note": "2005년 베타와 정식 개시"
+    },
+    {
+      "url": "https://dailyportalz.jp/kiji/aeropress_coffee",
+      "kind": "other",
+      "note": "Hatena에서 연결하는 원문 주소. 게시 맥락 확인에 사용"
+    },
+    {
+      "url": "https://dailyportalz.jp/kiji/katteyokatta-202611",
+      "kind": "other",
+      "note": "Hatena에서 연결하는 원문 주소. 게시 맥락 확인에 사용"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/aeropress_coffee",
+      "title": "コーヒーに凝りたくなってしまったらまずエアロプレスを買ってほしい　エスプレッソマシーンより手軽で場所も取らず美味しいコーヒーが飲める",
+      "group": "high",
+      "format": "외부 원문 북마크 엔트리",
+      "published_at": "2026-12-03",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "bookmarks": 88
+      },
+      "notes": "늦은 퇴근 뒤 마실 수 있는 커피를 찾다 디카페인과 간단한 추출구에 이르는 실제 생활 장면을 설명하고 도구 사진과 사용법을 넣었다."
+    },
+    {
+      "url": "https://b.hatena.ne.jp/entry/s/dailyportalz.jp/kiji/katteyokatta-202611",
+      "title": "読者が選ぶ「買ってよかったもの」一挙紹介します",
+      "group": "ordinary",
+      "format": "외부 원문 북마크 엔트리",
+      "published_at": "2026-12-02",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "bookmarks": 19
+      },
+      "notes": "같은 출판사에서 독자 추천 아이템과 체험을 여러 제품으로 분류했다. 제휴 구매 수익을 공개한 게시물이다."
+    }
+  ],
+  "analysis": {
+    "performance": "같은 발행사의 하루 차이 제품 소개에서 개인의 구체적인 사용 장면과 한 제품에 집중한 글이 제품 모음보다 더 많이 북마크됐다. 제휴 행사 유입과 두 형식의 필요성 차이를 고려한다.",
+    "timing": "카테고리 목록에 표기된 엔트리 시각은 2026/12/03 16:59 및 2026/12/02 16:39이다. 원문 발행 시각과 같다고 보지 않으며 게시 시간 추천 근거로 쓰지 않는다.",
+    "test": "주방·생활 앱이라면 자사 콘텐츠에서 일상 장면과 3단계 사용법을 붙인 설명의 저장, 이후 다시 방문, 첫 과업 수행을 확인한다. Hatena 자체에서 저장을 요청하지 않는다.",
+    "limitations": "공개 북마크 횟수는 댓글 수, 전환, 원문 조회수와 다르다. 카테고리 내 개별 리스트 표본의 비교이며 선정 기준, 바깥 홍보, 노출 기간을 통제하지 못했다.",
+    "draft_examples": {
+      "variable": "첫 문장에서 독자 장면 제시",
+      "control": "片づけやすいコーヒー器具を試した",
+      "variant": "夜に一杯だけ淹れたい日に、片づけやすい器具を試した",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

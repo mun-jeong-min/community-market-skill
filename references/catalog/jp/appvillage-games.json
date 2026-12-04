@@ -1,0 +1,117 @@
+{
+  "id": "jp-appvillage-games",
+  "region": "jp",
+  "name": "AppVillage ゲーム",
+  "platform": "AppVillage",
+  "url": "https://www.app-village.jp/apps/category/game",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "개인 퍼즐·액션·시뮬레이션 게임을 찾아 게임 방법을 훑고 적합한 브라우저 또는 스토어를 고르는 독자.",
+    "topics": [
+      "퍼즐",
+      "상자 정원",
+      "게임 규칙",
+      "새 게임 체험"
+    ],
+    "history": "공식 FAQ가 설명하는 14개 카테고리 중 독립 게임 피드. 즐겨찾기, 응원, 댓글과 작품 등록을 연결한다."
+  },
+  "culture": {
+    "voice": "도입부에 게임에서 할 수 있는 동작을 간단히 쓰고, 첫 장면과 지원 플랫폼을 표기한다.",
+    "native_terms": [
+      "箱庭",
+      "パズル",
+      "遊び方",
+      "応援したい",
+      "村に来た日"
+    ],
+    "formats": [
+      "개인 게임 릴리스 카드",
+      "조작 방법 설명",
+      "스토어 안내"
+    ],
+    "assets": [
+      "첫 행동을 담은 화면",
+      "짧은 플레이 영상",
+      "지원 기기와 조작법"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "개인 제작 앱을 무료로 등록할 수 있다. GitHub 또는 Google 로그인, 게임 카테고리 선택, 실물 캡처 최대 5장과 스토어 링크 등록을 공식 안내에서 확인했다.",
+    "url": "https://www.app-village.jp/"
+  },
+  "sources": [
+    {
+      "url": "https://www.app-village.jp/apps/category/game",
+      "kind": "board",
+      "note": "공식 목록"
+    },
+    {
+      "url": "https://www.app-village.jp/",
+      "kind": "rules",
+      "note": "공식 등록 조건"
+    },
+    {
+      "url": "https://www.app-village.jp/apps/new",
+      "kind": "other",
+      "note": "공식 업로드 진입점"
+    },
+    {
+      "url": "https://www.app-village.jp/",
+      "kind": "about",
+      "note": "카테고리 분리, 계정 로그인 및 파일 수 규칙"
+    },
+    {
+      "url": "https://www.app-village.jp/apps/b0071559-3f96-417d-b191-d8228d02904f-little-eaves",
+      "kind": "post",
+      "note": "실제 사례의 설명과 공개 지표"
+    },
+    {
+      "url": "https://www.app-village.jp/apps/57e9db95-9bbf-4c5b-95a1-2ae68069486a-aisudoku-ai-coach",
+      "kind": "post",
+      "note": "실제 사례의 설명과 공개 지표"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://www.app-village.jp/apps/b0071559-3f96-417d-b191-d8228d02904f-little-eaves",
+      "title": "Little Eaves｜江南の水郷をつくる箱庭ゲーム",
+      "group": "high",
+      "format": "자가 작품 공개 카드",
+      "published_at": "2026-12-04T02:17:50.487518+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "favorites": 1,
+        "cheers": 0
+      },
+      "notes": "물 위에 돌을 하나 놓는 행동으로 시작해 골목, 난간, 건물 색을 조합하는 iOS 상자 정원 게임을 설명한다."
+    },
+    {
+      "url": "https://www.app-village.jp/apps/57e9db95-9bbf-4c5b-95a1-2ae68069486a-aisudoku-ai-coach",
+      "title": "ナンプレAIコーチ（Sudoku AI Coach）",
+      "group": "ordinary",
+      "format": "자가 작품 공개 카드",
+      "published_at": "2026-12-02T18:48:22.320980+00:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "favorites": 0,
+        "cheers": 0
+      },
+      "notes": "숫자 정답뿐 아니라 관찰 위치, 생각, 답과 이유 3단계로 힌트가 표시되는 스도쿠 코치다."
+    }
+  ],
+  "analysis": {
+    "performance": "즐겨찾기 1건 대 0건이고 응원은 모두 0이다. 첫 동작을 공간 연출로 보여주는 설명은 시험할 가설이지만 두 장르의 반응 차이를 입증하지 않는다.",
+    "timing": "표본 게시 시각 또는 날짜는 2026-12-04T02:17:50.487518+00:00 및 2026-12-02T18:48:22.32098+00:00. 한국과 같은 UTC+9 현지 시간을 실험 기록에 사용할 수 있으나 요일 또는 시각 우열은 확인하지 못했다.",
+    "test": "샌드박스 게임이라면 명사형 기능 소개와 첫 배치 행동을 나타내는 한 장면을 바꿔 독자가 첫 조작을 맞히는지 확인한다. 출시 시 플랫폼과 무료 체험 조건을 카드에 넣는다.",
+    "limitations": "카드 표본의 반응이 작고 출시일이 다르다. 사이트 응원 및 스토어의 설치·평가를 분리한다.",
+    "draft_examples": {
+      "variable": "첫 문장의 어휘 방향",
+      "control": "箱庭ゲームで水辺の町をつくる",
+      "variant": "水面に最初の石を置いて、町をつくる",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

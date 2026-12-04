@@ -1,0 +1,115 @@
+{
+  "id": "jp-hatena-knowledge",
+  "region": "jp",
+  "name": "はてなブックマーク 学び",
+  "platform": "はてなブックマーク",
+  "url": "https://b.hatena.ne.jp/entrylist/knowledge",
+  "locale": "ja-JP",
+  "timezone": "Asia/Tokyo",
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "과학·문화·교육의 원리를 설명하는 일본어 공개 글 가운데 참고로 저장할 링크를 찾는 독자.",
+    "topics": [
+      "실험과 근거",
+      "교육",
+      "문화 맥락",
+      "개념 설명"
+    ],
+    "history": "2005년 서비스를 시작한 일본 소셜 북마크의 주제 구역이다. 카테고리별 최초 분류일은 확인하지 못했다."
+  },
+  "culture": {
+    "voice": "익숙한 사물에 대한 뜻밖의 질문을 세우고 숫자, 조건과 출처를 근거로 삼는다.",
+    "native_terms": [
+      "実験",
+      "仕組み",
+      "論文",
+      "比較",
+      "学び"
+    ],
+    "formats": [
+      "실험 소개와 해설",
+      "책과 교육 자료 권장",
+      "탐구 사례"
+    ],
+    "assets": [
+      "대조군과 숫자 표",
+      "연구 링크",
+      "설명 도해"
+    ]
+  },
+  "rules": {
+    "promotion": "prohibited",
+    "detail": "홍보 목적 저장, 순위를 위한 공동 저장, 대가를 주는 저장 요청은 규정상 제한한다. 여기서는 독자 수요를 관측하고 자사 발행물에 적용한다.",
+    "url": "https://b.hatena.ne.jp/help/entry/spam"
+  },
+  "sources": [
+    {
+      "url": "https://b.hatena.ne.jp/entrylist/knowledge",
+      "kind": "board",
+      "note": "카테고리 신착 표본 및 공개 users 수 관측"
+    },
+    {
+      "url": "https://b.hatena.ne.jp/help/entry/spam",
+      "kind": "rules",
+      "note": "광고 목적 저장·보상·대량 등록 금지"
+    },
+    {
+      "url": "https://b.hatena.ne.jp/guide/guideline",
+      "kind": "rules",
+      "note": "의도적 순위 조작과 표시 검증 금지"
+    },
+    {
+      "url": "https://hatena.co.jp/information/history",
+      "kind": "about",
+      "note": "2005년 베타와 정식 개시"
+    },
+    {
+      "url": "https://nazology.kusuguru.co.jp/archives/213556",
+      "kind": "other",
+      "note": "Hatena에서 연결하는 원문 주소. 게시 맥락 확인에 사용"
+    },
+    {
+      "url": "https://japan.cnet.com/article/35255570/",
+      "kind": "other",
+      "note": "Hatena에서 연결하는 원문 주소. 게시 맥락 확인에 사용"
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://b.hatena.ne.jp/entry/s/nazology.kusuguru.co.jp/archives/213556",
+      "title": "海水に二酸化炭素を溶かすと、水素づくりが1000時間止まらなかった - ナゾロジー",
+      "group": "high",
+      "format": "외부 원문 북마크 엔트리",
+      "published_at": "2026-12-03",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "bookmarks": 66
+      },
+      "notes": "해수 장비가 멈추는 일반 조건과 1000시간 실험을 대조하고 CO₂의 역할을 설명한다. 원 논문에 링크했다."
+    },
+    {
+      "url": "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35255570/",
+      "title": "鳥がアリを浴びる「蟻浴」、吸血バエを追い払う効果か　金沢大などが実験",
+      "group": "ordinary",
+      "format": "외부 원문 북마크 엔트리",
+      "published_at": "2026-12-02T15:50:00+09:00",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "bookmarks": 23
+      },
+      "notes": "새가 개미를 깃털에 접촉시키는 관찰에서 출발해 기생 곤충 유무를 비교하고 메커니즘을 추정한다. 해석은 보도 요약 범위다."
+    }
+  ],
+  "analysis": {
+    "performance": "비슷한 날짜의 실험 해설 두 편에서 제목의 구체 수치와 분명한 대조가 눈에 띄는 글이 더 많이 저장됐다. 실험 분야와 매체가 다르다.",
+    "timing": "카테고리 목록에 표기된 엔트리 시각은 2026/12/03 14:38 및 2026/12/02 16:04이다. 원문 발행 시각과 같다고 보지 않으며 게시 시간 추천 근거로 쓰지 않는다. 공개한 원문의 날짜 또는 시각은 출판사 메타데이터에서 따로 확인해 기록했다.",
+    "test": "교육 제품의 독립 기사라면 기능 비교 문구 대신 조건과 결과가 한눈에 보이는 실제 소규모 학습 실험을 보여준다. 자료 저장자의 실습 완료와 정답률을 확인한다.",
+    "limitations": "공개 북마크 횟수는 댓글 수, 전환, 원문 조회수와 다르다. 카테고리 내 개별 리스트 표본의 비교이며 선정 기준, 바깥 홍보, 노출 기간을 통제하지 못했다.",
+    "draft_examples": {
+      "variable": "근거를 드러내는 제목",
+      "control": "覚え方を比べる小さな実験",
+      "variant": "同じ単語を、書いて覚える場合と読んで覚える場合で比べた",
+      "scope": "가상의 제품 조건으로 쓴 제목·문구 초안. 실제 제품과 자료를 확인해 다시 쓰고 한 안만 게시 후보로 고른다. 홍보 금지 채널은 사내 패널 또는 제품 소유 채널에서 활용한다."
+    }
+  }
+}

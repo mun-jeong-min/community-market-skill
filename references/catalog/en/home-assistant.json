@@ -1,0 +1,149 @@
+{
+  "id": "en-home-assistant",
+  "region": "en",
+  "name": "Home Assistant Community · Share your Projects!",
+  "platform": "Discourse",
+  "url": "https://community.home-assistant.io/c/projects/9",
+  "locale": "en",
+  "timezone": null,
+  "observed_on": "2026-12-04",
+  "audience": {
+    "description": "Home Assistant users and integration developers building and sharing local-first automations. The sampled audience uses English and has no evidenced single location.",
+    "topics": [
+      "home energy and devices",
+      "local automations",
+      "custom integrations",
+      "device dashboards"
+    ],
+    "history": "The public About metadata records the present forum instance's creation on 2016-03-30. The linked category description establishes its current scope."
+  },
+  "culture": {
+    "voice": "Start with the household problem and the local/cloud trade-off. State hardware and whether the project runs on stock Home Assistant, a custom integration or an external service.",
+    "native_terms": [
+      "HACS",
+      "Blueprint",
+      "Local To-do",
+      "MQTT",
+      "dashboard card"
+    ],
+    "formats": [
+      "project walkthrough",
+      "local integration release",
+      "automation build log"
+    ],
+    "assets": [
+      "redacted dashboard screenshot",
+      "automation YAML",
+      "device support list",
+      "repository and install instructions"
+    ]
+  },
+  "rules": {
+    "promotion": "conditional",
+    "detail": "The category invites projects, automations and configurations built with Home Assistant. The guidelines ban spam. Share a genuine project in the matching category and disclose the relationship. Verify separately before proposing a commercial listing, repeated campaign or automatic post.",
+    "url": "https://community.home-assistant.io/guidelines",
+    "agent_draft": "unclear",
+    "automation": "unclear"
+  },
+  "sources": [
+    {
+      "url": "https://community.home-assistant.io/c/projects/9",
+      "kind": "board",
+      "note": "Exact category, activity and topic guide."
+    },
+    {
+      "url": "https://community.home-assistant.io/guidelines",
+      "kind": "rules",
+      "note": "Locally published forum rules. Apply category-specific limits too."
+    },
+    {
+      "url": "https://community.home-assistant.io/about.json",
+      "kind": "about",
+      "note": "Public About metadata for the forum instance."
+    },
+    {
+      "url": "https://community.home-assistant.io/latest.json?order=created&per_page=50",
+      "kind": "other",
+      "note": "Public forum-wide creation-sorted topic listing, filtered locally to this category for sampling. Observed 17 unpinned topics from this category in the sampled newest forum page(s), with a median of 0 topic likes."
+    },
+    {
+      "url": "https://community.home-assistant.io/latest.json?order=created&per_page=50&page=1",
+      "kind": "other",
+      "note": "Second recent listing page used to identify comparable earlier topics."
+    },
+    {
+      "url": "https://community.home-assistant.io/t/share-100-native-local-to-do-smart-shopping-list-aisle-sorting-instant-catalog-search-restock-suggestions-purchase-stats-geofenced-reminders-hacs-blueprints/1037609",
+      "kind": "post",
+      "note": "Higher cumulative topic likes in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    },
+    {
+      "url": "https://community.home-assistant.io/t/ricoh-local-integration-for-ricoh-printers-and-multifunction-devices-hacs-custom-integration/1037632",
+      "kind": "post",
+      "note": "Lower or typical reactions in the inspected pair. Source topic JSON supplies native counts and creation timestamp."
+    }
+  ],
+  "samples": [
+    {
+      "url": "https://community.home-assistant.io/t/share-100-native-local-to-do-smart-shopping-list-aisle-sorting-instant-catalog-search-restock-suggestions-purchase-stats-geofenced-reminders-hacs-blueprints/1037609",
+      "title": "[Share] 100% Native Local To-do Smart Shopping List — Aisle sorting, instant catalog search, restock suggestions, purchase stats & geofenced reminders (HACS + Blueprints)",
+      "group": "high",
+      "format": "Project walkthrough",
+      "published_at": "2026-12-02T02:40:09.344Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 3,
+        "replies": 0,
+        "views": 86
+      },
+      "notes": "The smart shopping list starts with a personally used grocery workflow and a deliberate offline design constraint. Multiple phone screenshots show what a supermarket user sees.",
+      "evidence": {
+        "category_id": 9,
+        "body_features": [
+          "inline image",
+          "hyperlink"
+        ],
+        "source": "https://community.home-assistant.io/t/1037609.json",
+        "pinned": false,
+        "public": true
+      }
+    },
+    {
+      "url": "https://community.home-assistant.io/t/ricoh-local-integration-for-ricoh-printers-and-multifunction-devices-hacs-custom-integration/1037632",
+      "title": "Ricoh – local integration for Ricoh printers and multifunction devices (HACS custom integration)",
+      "group": "ordinary",
+      "format": "Project walkthrough",
+      "published_at": "2026-12-02T09:33:07.408Z",
+      "observed_on": "2026-12-04",
+      "metrics": {
+        "topic_likes": 0,
+        "replies": 0,
+        "views": 33
+      },
+      "notes": "The printer integration starts with a release and lists hardware families, web interface and SNMP before features. It has comparable local-first constraints with a narrower installed device base.",
+      "evidence": {
+        "category_id": 9,
+        "body_features": [
+          "hyperlink"
+        ],
+        "source": "https://community.home-assistant.io/t/1037632.json",
+        "pinned": false,
+        "public": true
+      }
+    }
+  ],
+  "analysis": {
+    "performance": "3 vs 0 cumulative topic likes, 0 vs 0 replies, and 86 vs 33 views. Both are first-hand Home Assistant project shares, published within seven hours. The anecdotal lead and graphical payoff are plausible variables. Shopping and printer maintenance reach different use cases.",
+    "timing": "Published Wed 02:40 UTC and Wed 09:33 UTC. API timestamps are UTC. No mixed-audience timezone or enough matched captures to identify a best slot.",
+    "test": "For a compatible home dashboard, compare a real grocery/problem sequence with a setup-first guide. Ask readers to reproduce the core action on a sample installation and record device questions at 48 hours. Include compatibility and any reliance on services for both versions.",
+    "limitations": "Observed 17 unpinned topics from this category in the sampled newest forum page(s), with a median of 0 topic likes. Post pairs are exploratory and classification is relative to this slice. Topic likes can aggregate reactions across replies. Captures include different exposure, account histories and feed positions. They cannot establish conversion or a causal media/timing rule."
+  },
+  "geography": {
+    "market": "English-language, international",
+    "uses_audience_zone": false
+  },
+  "confidence": {
+    "scope": "high",
+    "pair": "exploratory",
+    "timing": "insufficient"
+  }
+}
