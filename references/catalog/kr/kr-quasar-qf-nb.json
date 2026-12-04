@@ -159,6 +159,87 @@
             "https://quasarzone.com/bbs/qf_nb/views/177712"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-23",
+          "to": "2026-12-04",
+          "timezone": "Asia/Seoul",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-26",
+            "kind": "seasonal",
+            "summary": "퀘이사존 파트너 게시판에서 에이서 노트북 블랙프라이데이 구매 조건을 11월 26~30일로 공지했다.",
+            "relevance": "노트북 두 사례는 행사 종료 전이다. 하드웨어 호환 답변·구매 할인 관심을 같은 반응으로 해석하지 않는다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qn_partner/views/2219470"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-28",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 노트북 관련 글. 목록 제목은 ‘인공지능학과 블프 노트북 추천’.",
+            "relevance": "‘노트북’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_nb/views/177686"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-28",
+            "kind": "community_activity",
+            "summary": "노트북 게시판에 인공지능학과 용도의 블랙프라이데이 추천 글이 게시됐다.",
+            "relevance": "공식 할인과 별개로 같은 게시판에 실제 구매 질문이 나타났다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_nb/views/177686"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 노트북 관련 글. 목록 제목은 ‘레노버 노트북좀 봐주세요.’.",
+            "relevance": "‘노트북’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_nb/views/177722"
+            ],
+            "relation": "same_day"
+          },
+          {
+            "date": "2026-12-01",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 노트북 관련 글. 목록 제목은 ‘노트북 중고로 샀는데 팬소음이 매우거슬리는데 머가 문제일까요??’.",
+            "relevance": "‘노트북’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_nb/views/177729"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "2026-11-23~2026-12-03에 걸친 10일의 공개 목록에서 비교 원문을 뺀 35개 항목을 확인했다. 후기·질문 등 항목의 날짜와 주제를 비교했다. 페이지 밖과 조회·추천 노출의 전 과정을 포함하지 않는다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_nb",
+              "https://quasarzone.com/bbs/qf_nb?page=2"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "독립 행사·업데이트의 날짜를 공식 공지 또는 당시 게시물에 대조했다. 관계가 있는 실제 주제와 단순 중첩을 사건마다 적었다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qn_partner/views/2219470"
+            ]
+          }
+        ],
+        "interpretation": "블랙프라이데이 노트북 행사와 구매·호환성 문의가 겹쳤다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 당일, 게시 후이다.",
+        "decision": "성능 문의에 정확한 앱과 RAM 설정을 붙이고 행사에 의한 가격 관심을 별도 측정한다."
       }
     },
     {
@@ -253,6 +334,77 @@
             "https://quasarzone.com/bbs/qf_nb/views/177695"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-22",
+          "to": "2026-12-04",
+          "timezone": "Asia/Seoul",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-26",
+            "kind": "seasonal",
+            "summary": "퀘이사존 파트너 게시판에서 에이서 노트북 블랙프라이데이 구매 조건을 11월 26~30일로 공지했다.",
+            "relevance": "노트북 두 사례는 행사 종료 전이다. 하드웨어 호환 답변·구매 할인 관심을 같은 반응으로 해석하지 않는다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qn_partner/views/2219470"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-28",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 노트북 관련 글. 목록 제목은 ‘인공지능학과 블프 노트북 추천’.",
+            "relevance": "‘노트북’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_nb/views/177686"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-28",
+            "kind": "community_activity",
+            "summary": "노트북 게시판에 인공지능학과 용도의 블랙프라이데이 추천 글이 게시됐다.",
+            "relevance": "공식 할인과 별개로 같은 게시판에 실제 구매 질문이 나타났다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_nb/views/177686"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 노트북 관련 글. 목록 제목은 ‘레노버 노트북좀 봐주세요.’.",
+            "relevance": "‘노트북’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_nb/views/177722"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "2026-11-22~2026-12-03에 걸친 11일의 공개 목록에서 비교 원문을 뺀 37개 항목을 확인했다. 후기·질문 등 항목의 날짜와 주제를 비교했다. 페이지 밖과 조회·추천 노출의 전 과정을 포함하지 않는다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_nb",
+              "https://quasarzone.com/bbs/qf_nb?page=2"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "독립 행사·업데이트의 날짜를 공식 공지 또는 당시 게시물에 대조했다. 관계가 있는 실제 주제와 단순 중첩을 사건마다 적었다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qn_partner/views/2219470"
+            ]
+          }
+        ],
+        "interpretation": "블랙프라이데이 노트북 행사와 구매·호환성 문의가 겹쳤다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 게시 후이다. 당일의 연결되는 사건 또는 주제 자료는 관측 범위에서 추가로 확인하지 못했다.",
+        "decision": "외장 모니터는 행사 노출과 구분해 포트, 화면 모드와 실제 프레임을 고정한다."
       }
     }
   ],

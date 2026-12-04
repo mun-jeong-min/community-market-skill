@@ -155,6 +155,48 @@
             "https://zenn.dev/my_vision/articles/b6a59833ef2356"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-24",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-02",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "다음 날 같은 Zenn 태그에 학원용 Next.js 도구의 현장 도입 사례가 올라왔다.",
+            "relevance": "관리자 UI를 다루는 서로 다른 팀 사례가 인접했고 둘 사이 공개 교차 링크는 확인되지 않는다.",
+            "urls": [
+              "https://zenn.dev/kenya0126/articles/juku-shift-manager"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "태그·연재 페이지와 공개 원문의 발행일을 대조했다. 조회 당시의 태그 순위나 현재 공개 반응만으로 최초 유입 시계열을 재현하지 않는다.",
+            "urls": [
+              "https://zenn.dev/topics/nextjs",
+              "https://zenn.dev/my_vision/articles/b6a59833ef2356"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "MyVision 공개 출판과 본문 사례를 확인했다. 글은 업계 신판이 아니라 프리뷰 구현에 초점을 두며 별도 배포일을 밝히지 않는다.",
+            "urls": [
+              "https://zenn.dev/p/my_vision",
+              "https://zenn.dev/my_vision/articles/b6a59833ef2356"
+            ]
+          }
+        ],
+        "interpretation": "태그 내 인접 글은 유사 사용 장면의 비교 근거다. 어느 쪽이 출시 직후였다거나 요일 영향이 있었는지는 모른다.",
+        "decision": "콘텐츠 제품은 관리자 미리보기와 실제 화면 차이를 그림으로 고정한다. 호환 버전 업데이트 글을 별도로 작성할 경우 통제되는 한 항목만 비교한다."
       }
     },
     {
@@ -242,6 +284,48 @@
             "https://zenn.dev/kenya0126/articles/juku-shift-manager"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-01",
+            "kind": "community_activity",
+            "relation": "before",
+            "summary": "같은 Next.js 태그에 팀의 Markdown 관리 프리뷰 개선이 먼저 올라왔다.",
+            "relevance": "앞선 기술 문제 해결과 뒤의 운영자 도입기는 태그라는 유통면을 공유한다.",
+            "urls": [
+              "https://zenn.dev/my_vision/articles/b6a59833ef2356"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "태그·연재 페이지와 공개 원문의 발행일을 대조했다. 조회 당시의 태그 순위나 현재 공개 반응만으로 최초 유입 시계열을 재현하지 않는다.",
+            "urls": [
+              "https://zenn.dev/topics/nextjs",
+              "https://zenn.dev/kenya0126/articles/juku-shift-manager"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "작성자가 연결한 GitHub에 실제 학원용 시스템과 도입 설명이 있다. 코드 첫 배포 및 기능 개정 날을 퍼블리싱 시각으로 가져오지는 않았다.",
+            "urls": [
+              "https://github.com/hikarucode1/shift-manager",
+              "https://zenn.dev/kenya0126/articles/juku-shift-manager"
+            ]
+          }
+        ],
+        "interpretation": "학원 운영과 개발 경험은 자가 보고 사례로 확인된다. 코드 저장소 방문 또는 학원의 수요를 최초 게시 시점으로 해석할 근거는 없다.",
+        "decision": "일정 관리 도구는 사용 승인된 운영자·사용자 화면을 나란히 놓고 실제 한 주 처리 시간을 기록한다. 저장소 공개와 현장 도입의 날짜를 각각 적는다."
       }
     }
   ],

@@ -160,6 +160,48 @@
             "https://bbs.kakaku.com/bbs/-/SortID=26576636/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-21",
+          "to": "2026-11-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-10-28",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "첫 공개 답글은 케이블 규격과 일부 조건에서의 실제 연결 속도 가능성을 제시했다.",
+            "relevance": "당일 대화가 병목 원인과 추후 실측으로 이어지는 첫 공개 표시다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/SortID=26576636/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "현재 카테고리와 공개 스레드의 JST 게시·답글 시점을 대조했다. 발행일의 보드 순위나 당시 전체 트래픽을 복원할 수는 없다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/BBSTabNo=18/ClassCD=1/SortRule=1/",
+              "https://bbs.kakaku.com/bbs/-/SortID=26576636/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "공식 도코모 10기가 안내와 12월 신규 캠페인 공지를 확인했다. 새 캠페인 시행은 12월 1일이라 10월 질문의 기간 밖이다.",
+            "urls": [
+              "https://www.docomo.ne.jp/internet/hikari/10g_plan/index.html",
+              "https://www.docomo.ne.jp/binary/pdf/info/news_release/topics_261119_g1.pdf"
+            ]
+          }
+        ],
+        "interpretation": "선로 계약 전후의 사용자 문의는 확인된다. 당시 캠페인 변경이나 네트워크 사건으로 이 글을 분류할 수 없다.",
+        "decision": "네트워크 테스트 도구는 가입 속도와 장비·연결 측정값을 구분해 보여 주고 문서 버전 및 적용 조건을 달아 둔다."
       }
     },
     {
@@ -247,6 +289,48 @@
             "https://bbs.kakaku.com/bbs/-/SortID=26569397/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-08",
+          "to": "2026-10-22",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-10-15",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "그날 밤 독자가 판매 대리점 현금과 통신사 공식 포인트를 나눠 설명하며 공식 자료를 연결했다.",
+            "relevance": "실제 커뮤니티 유통은 제도 요약 링크이며 대리점 지급 완료는 보이지 않는다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/SortID=26569397/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "현재 카테고리와 공개 스레드의 JST 게시·답글 시점을 대조했다. 발행일의 보드 순위나 당시 전체 트래픽을 복원할 수는 없다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/BBSTabNo=18/ClassCD=1/SortRule=1/",
+              "https://bbs.kakaku.com/bbs/-/SortID=26569397/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "도코모 FAQ에 신청 경로 및 이용 이후 지급 조건이 따로 있음을 확인했다. 최신 공식 조건을 10월 게시자의 계약에 일괄 적용하지 않았다.",
+            "urls": [
+              "https://www.docomo.ne.jp/internet/hikari/10g_plan/index.html",
+              "https://www.docomo.ne.jp/faq/detail?categoryId=151&faqId=286814"
+            ]
+          }
+        ],
+        "interpretation": "단일 답글로 공식·제휴 지급의 구분이 나타났다. 실수령 및 그 기간의 가입자 규모는 알려지지 않았다.",
+        "decision": "전환 도구는 공식 혜택과 대리점 조건을 출처·기한별로 나누고, 질문 당시 실제 신청 월의 조건을 검증한다."
       }
     }
   ],

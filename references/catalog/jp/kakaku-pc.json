@@ -158,6 +158,68 @@
             "https://bbs.kakaku.com/bbs/-/SortID=26594203/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-23",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-30",
+            "kind": "seasonal",
+            "relation": "same_day",
+            "summary": "일본 Amazon이 공식 블랙프라이데이 본행사를 개시했다.",
+            "relevance": "같은 날 PC 주변기기의 구매 정보가 유통되는 별도 행사지만 원문의 수리 건은 행사와 연결되지 않는다.",
+            "urls": [
+              "https://press.aboutamazon.com/jp/2026/11/black-friday-2026"
+            ]
+          },
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "동일 공개 표시명을 가진 계정이 44분 뒤 브라더 복합기의 ADF 설치 조건을 같은 보드에 물었다.",
+            "relevance": "같은 공개 표시명·동일 질문자 계정 표기를 확인했고, 실제 구매 결정을 한 것까지는 확인되지 않는다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/J0000048708/SortID=26594232/"
+            ]
+          },
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "답글이 제조사 보증 수리와 초기 불량 교환을 구분했다.",
+            "relevance": "당일 공개 대응의 중심은 보증 해석이었다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/SortID=26594203/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "현재 카테고리와 공개 스레드의 JST 게시·답글 시점을 대조했다. 발행일의 보드 순위나 당시 전체 트래픽을 복원할 수는 없다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/BBSTabNo=1/ClassCD=1/SortRule=1/",
+              "https://bbs.kakaku.com/bbs/-/SortID=26594203/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "원문은 엡손·캐논 경험을 소개한다. 별도의 해당 제조사 약관 개정은 확인되지 않고 형제 비교 글은 다른 모델이다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/SortID=26594203/",
+              "https://bbs.kakaku.com/bbs/J0000048708/SortID=26594232/"
+            ]
+          }
+        ],
+        "interpretation": "같은 날 판매 창과 비교 질문을 볼 수 있다. 이 지원 경험으로 해당 시기 전체 업체 정책을 판단하지 않는다.",
+        "decision": "수리 조회 도구는 구매 조건별 보증·초기 불량·사용 과정을 나누고 같은 보드에서 서로 다른 지원 질문을 별도 분류한다."
       }
     },
     {
@@ -245,6 +307,68 @@
             "https://bbs.kakaku.com/bbs/J0000048708/SortID=26594232/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-23",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-30",
+            "kind": "seasonal",
+            "relation": "same_day",
+            "summary": "일본 Amazon이 공식 블랙프라이데이 본행사를 개시했다.",
+            "relevance": "일본 쇼핑 행사 본기간은 같고 해당 장치가 적용됐는지는 확인하지 않았다.",
+            "urls": [
+              "https://press.aboutamazon.com/jp/2026/11/black-friday-2026"
+            ]
+          },
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "같은 표시 계정이 당일 먼저 프린터 제조사 수리·교환 경험을 질의했다.",
+            "relevance": "이용자의 지원/구매 검토가 같은 날짜에 두 축으로 나타난다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/SortID=26594203/"
+            ]
+          },
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "스레드 세 번째 답글이 브라더 지원 문서에서 카트리지와 스캔 조건을 확인했다.",
+            "relevance": "사용자 추정보다 제조사 자료가 뒤에 들어온 순서다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/J0000048708/SortID=26594232/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "현재 카테고리와 공개 스레드의 JST 게시·답글 시점을 대조했다. 발행일의 보드 순위나 당시 전체 트래픽을 복원할 수는 없다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/BBSTabNo=1/ClassCD=1/SortRule=1/",
+              "https://bbs.kakaku.com/bbs/J0000048708/SortID=26594232/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "브라더의 11월 5일~1월 14일 구매 캠페인 대상에 DCP-J929N이 포함된다. 적용이 열려 있었으나 질문자가 신청한 기록은 없다.",
+            "urls": [
+              "https://online.brother.co.jp/campaign/brother_CP_faq",
+              "https://www.brother.co.jp/product/printer/inkjet/dcpj929n/index.aspx"
+            ]
+          }
+        ],
+        "interpretation": "프린터는 공식 구매 지원 대상이었지만 원문의 가장 직접 맥락은 잉크 장착 여부다. 두 정보의 독자 반응은 구분한다.",
+        "decision": "주변기기 제품은 구매 전 소모품 없이 지원하는 기능과 번들 조건을 명확히 보여 준다. 노출된 할인과 실장 확인은 각각 질문으로 받는다."
       }
     }
   ],

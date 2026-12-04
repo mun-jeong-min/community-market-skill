@@ -160,6 +160,48 @@
             "https://bbs.kakaku.com/bbs/K0001214536/SortID=26486636/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-05-25",
+          "to": "2026-06-08",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-06-01",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "작성자가 선행 댓글의 장비 비교 글을 읽고 레이턴시의 종류와 직접 모니터링을 구분해 다시 질문했다.",
+            "relevance": "외부 구매 글이 진단에 사용된 시점이다. 링크된 글의 최초 발행일은 확인되지 않는다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/K0001214536/SortID=26486636/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "현재 카테고리와 공개 스레드의 JST 게시·답글 시점을 대조했다. 발행일의 보드 순위나 당시 전체 트래픽을 복원할 수는 없다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/BBSTabNo=75/ClassCD=1/SortRule=1/",
+              "https://bbs.kakaku.com/bbs/K0001214536/SortID=26486636/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "MOTU M2 제품 페이지와 원문의 비교 모델 선택을 대조했다. 6월 초 특정 장치의 새 배포·가격 이벤트는 공개 자료에서 확인되지 않는다.",
+            "urls": [
+              "https://kakaku.com/item/K0001214536/",
+              "https://motu.com/en-us/products/m-series/m2/"
+            ]
+          }
+        ],
+        "interpretation": "6월 1일 정보가 퍼진 경로는 공개 댓글의 비교 자료까지 보인다. M2 신규 출시나 제품 관심 급증의 증거는 없다.",
+        "decision": "오디오 도구면 지연 수치를 직접 입력과 DAW 재생에서 각각 기록하고, FAQ 사례의 모델·운영체제를 올바르게 표기한다."
       }
     },
     {
@@ -247,6 +289,48 @@
             "https://bbs.kakaku.com/bbs/K0001214536/SortID=26504650/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-06-22",
+          "to": "2026-07-06",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-06-29",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "같은 날 한 사용자의 단일 공개 답이 검색 AI의 디지털 볼륨 추정을 가져왔다.",
+            "relevance": "추정 답변이 최초 반응이라는 관측이다. 제조회사가 확인한 기능 변경은 아니다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/K0001214536/SortID=26504650/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "현재 카테고리와 공개 스레드의 JST 게시·답글 시점을 대조했다. 발행일의 보드 순위나 당시 전체 트래픽을 복원할 수는 없다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/BBSTabNo=75/ClassCD=1/SortRule=1/",
+              "https://bbs.kakaku.com/bbs/K0001214536/SortID=26504650/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "공식 M2 자료와 Kakaku 기기 페이지의 현재 사양을 대조했다. 현재 사양 페이지에서 과거 그 주 변경 공지는 확인되지 않는다.",
+            "urls": [
+              "https://kakaku.com/item/K0001214536/",
+              "https://motu.com/en-us/products/m-series/m2/"
+            ]
+          }
+        ],
+        "interpretation": "부품 질문에는 비교 대상과 입증이 적고 외부 활동은 스레드에서 확인되지 않는다.",
+        "decision": "오디오 제품은 조절기가 어느 출력에 영향을 주는지 짧은 실물 시연으로 보인다. 실제 확인 이후에만 구체 모드와 시점을 공개한다."
       }
     }
   ],

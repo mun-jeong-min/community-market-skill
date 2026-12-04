@@ -1,6 +1,6 @@
 """Trace a product-specific post plan to reviewed reference elements."""
 
-from catalog import POST_ELEMENTS, array_fields, find_pairs, https_url, require, text_fields
+from catalog import POST_ELEMENTS, array_fields, find_pairs, https_url, require, text_fields, timeline
 
 
 def review(profile, plan):
@@ -47,5 +47,11 @@ def review(profile, plan):
         require(rule["decision"] == "permitted" and profile["rules"]["promotion"] != "prohibited",
                 "a public test requires verified promotion permission")
 
+    period = timeline(profile, cited)
+    if "period_decision" in plan:
+        text_fields(plan["period_decision"], "shared_context differences effect_on_plan remaining_unknowns")
+        require(all(samples[url].get("period_context") is not None for url in pair),
+                "period decision requires timeline research for both comparison posts")
+
     return {"profile_id": profile["id"], "product": plan["product"], "post_format": plan["post_format"],
-            "evidence": evidence, "plan": plan}
+            "evidence": evidence, "timeline": period, "plan": plan}

@@ -156,6 +156,59 @@
             "https://www.clien.net/service/board/kin/19301371"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "Asia/Seoul",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-27",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 공기 관련 글. 목록 제목은 ‘온도 습도 공기질 까지 표시되는 디지털온습도기 추천 부탁드립니다.’.",
+            "relevance": "‘공기’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/kin/19299165"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 토목 관련 글. 목록 제목은 ‘토목 또는 건축업 종사하시는 분들 조언 구합니다.’.",
+            "relevance": "‘토목’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/kin/19302253"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "2026-11-25~2026-12-04에 걸친 10일의 공개 목록에서 비교 원문을 뺀 81개 항목을 확인했다. 후기·질문 등 항목의 날짜와 주제를 비교했다. 페이지 밖과 조회·추천 노출의 전 과정을 포함하지 않는다.",
+            "urls": [
+              "https://www.clien.net/service/board/kin",
+              "https://www.clien.net/service/board/kin?po=1",
+              "https://www.clien.net/service/board/kin?po=2"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "확인한 항목은 날짜가 남은 인접 커뮤니티 대화다. 원문에 연결되는 날짜가 검증된 공식 행사나 외부 유입을 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/kin/19301371",
+              "https://www.clien.net/service/board/kin"
+            ]
+          }
+        ],
+        "interpretation": "특정 상품 추천과 일상·시공 질문을 함께 받는 피드였다. 공통 이벤트로 두 질문의 성과를 설명할 근거는 없다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 게시 후이다. 당일의 연결되는 사건 또는 주제 자료는 관측 범위에서 추가로 확인하지 못했다.",
+        "decision": "수면 관련 제품은 진단이나 효과 주장 없이 환기·메모 상황의 과업을 패널로 확인한다."
       }
     },
     {
@@ -249,6 +302,59 @@
             "https://www.clien.net/service/board/kin/19301133"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-24",
+          "to": "2026-12-04",
+          "timezone": "Asia/Seoul",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-27",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 공기 관련 글. 목록 제목은 ‘온도 습도 공기질 까지 표시되는 디지털온습도기 추천 부탁드립니다.’.",
+            "relevance": "‘공기’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/kin/19299165"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 토목 관련 글. 목록 제목은 ‘토목 또는 건축업 종사하시는 분들 조언 구합니다.’.",
+            "relevance": "‘토목’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/kin/19302253"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "2026-11-24~2026-12-04에 걸친 11일의 공개 목록에서 비교 원문을 뺀 85개 항목을 확인했다. 후기·질문 등 항목의 날짜와 주제를 비교했다. 페이지 밖과 조회·추천 노출의 전 과정을 포함하지 않는다.",
+            "urls": [
+              "https://www.clien.net/service/board/kin",
+              "https://www.clien.net/service/board/kin?po=1",
+              "https://www.clien.net/service/board/kin?po=2"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "확인한 항목은 날짜가 남은 인접 커뮤니티 대화다. 원문에 연결되는 날짜가 검증된 공식 행사나 외부 유입을 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/kin/19301133",
+              "https://www.clien.net/service/board/kin"
+            ]
+          }
+        ],
+        "interpretation": "특정 상품 추천과 일상·시공 질문을 함께 받는 피드였다. 공통 이벤트로 두 질문의 성과를 설명할 근거는 없다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 게시 후이다. 당일의 연결되는 사건 또는 주제 자료는 관측 범위에서 추가로 확인하지 못했다.",
+        "decision": "건축 공정 도구는 정책 나 뉴스 없이 실제 시공 제약을 검토 가능하게 제시한다."
       }
     }
   ],

@@ -239,6 +239,44 @@
             "https://www.dcard.tw/f/apple/p/262274725"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": null,
+          "to": null,
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "공개 원문과 게시판에서 이 글의 절대 발행일을 확인하지 못했다. 현재 목록·상대 표시·댓글 시점으로 과거 발행일을 추정하지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/apple/p/262274725",
+              "https://www.dcard.tw/f/apple"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "iPhone 18 Pro의 대만 판매·AS 일자을(를) 떠올릴 수 있는 글이지만, 대조할 게시 기준일이 없어 해당 기간의 일치 여부를 판단할 수 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/apple/p/262274725"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "본문에 등장하는 경험·구매·여행 시점과 게시 시점은 별개로 봤다. 게시 전후 사건을 시간순으로 위치시킬 수 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/apple/p/262274725"
+            ]
+          }
+        ],
+        "interpretation": "상세 개봉기의 내용은 형식·독자 반응 참고에 사용한다. 당시 행사·유통·노출의 영향은 미확인이다.",
+        "decision": "날짜를 볼 수 있는 동형 글을 확보해 달력 조건부터 재검증한다. 동일 모델 및 구입 경로를 고정하고 케이스·불량 주제의 차이를 비교한다."
       }
     },
     {
@@ -367,6 +405,44 @@
             "https://www.dcard.tw/f/apple/p/262210290"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": null,
+          "to": null,
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "공개 원문과 게시판에서 이 글의 절대 발행일을 확인하지 못했다. 현재 목록·상대 표시·댓글 시점으로 과거 발행일을 추정하지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/apple/p/262210290",
+              "https://www.dcard.tw/f/apple"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "iPhone 18 Pro의 대만 판매·AS 일자을(를) 떠올릴 수 있는 글이지만, 대조할 게시 기준일이 없어 해당 기간의 일치 여부를 판단할 수 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/apple/p/262210290"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "본문에 등장하는 경험·구매·여행 시점과 게시 시점은 별개로 봤다. 게시 전후 사건을 시간순으로 위치시킬 수 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/apple/p/262210290"
+            ]
+          }
+        ],
+        "interpretation": "개봉기의 내용은 형식·독자 반응 참고에 사용한다. 당시 행사·유통·노출의 영향은 미확인이다.",
+        "decision": "날짜를 볼 수 있는 동형 글을 확보해 달력 조건부터 재검증한다. 동일 모델 및 구입 경로를 고정하고 케이스·불량 주제의 차이를 비교한다."
       }
     },
     {
@@ -500,6 +576,44 @@
             "https://www.dcard.tw/f/apple/p/262218818"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": null,
+          "to": null,
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "공개 원문과 게시판에서 이 글의 절대 발행일을 확인하지 못했다. 현재 목록·상대 표시·댓글 시점으로 과거 발행일을 추정하지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/apple/p/262218818",
+              "https://www.dcard.tw/f/apple"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "iPhone 18 Pro의 대만 판매·AS 일자을(를) 떠올릴 수 있는 글이지만, 대조할 게시 기준일이 없어 해당 기간의 일치 여부를 판단할 수 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/apple/p/262218818"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "본문에 등장하는 경험·구매·여행 시점과 게시 시점은 별개로 봤다. 게시 전후 사건을 시간순으로 위치시킬 수 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/apple/p/262218818"
+            ]
+          }
+        ],
+        "interpretation": "구매·반품 경보의 내용은 형식·독자 반응 참고에 사용한다. 당시 행사·유통·노출의 영향은 미확인이다.",
+        "decision": "날짜를 볼 수 있는 동형 글을 확보해 달력 조건부터 재검증한다. 동일 모델 및 구입 경로를 고정하고 케이스·불량 주제의 차이를 비교한다."
       }
     },
     {
@@ -661,6 +775,55 @@
             "https://www.dcard.tw/f/apple/p/262233722"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-09-24",
+          "to": "2026-10-08",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-09-28",
+            "kind": "release",
+            "summary": "Apple 업데이트 목록에 iOS 27.0.1의 9/28 배포가 확인된다.",
+            "relevance": "iPhone 18 Pro 액세서리 선택 글의 게시 인접에 OS 변경이 있었지만 케이스 색상 질문과 직접 연결되지 않는다.",
+            "urls": [
+              "https://support.apple.com/en-us/100100"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Dcard의 공개 보드와 본 글의 공개 원문를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.dcard.tw/f/apple",
+              "https://www.dcard.tw/f/apple/p/262233722"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Apple 업데이트 목록에 iOS 27.0.1의 9/28 배포가 확인된다.",
+            "urls": [
+              "https://support.apple.com/en-us/100100"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "iPhone 18 Pro 액세서리 선택 글의 게시 인접에 OS 변경이 있었지만 케이스 색상 질문과 직접 연결되지 않는다.",
+            "urls": [
+              "https://support.apple.com/en-us/100100"
+            ]
+          }
+        ],
+        "interpretation": "iPhone 18 Pro 액세서리 선택 글의 게시 인접에 OS 변경이 있었지만 케이스 색상 질문과 직접 연결되지 않는다. 게시 시계의 UTC 오프셋과 게시판 반응 유입은 공개 원문에서 확인되지 않았다.",
+        "decision": "게시 성과를 날짜만으로 예측하지 않고 시험 전에 당시와 현재 보드 공지를 다시 확인한다. 동일 모델 및 구입 경로를 고정하고 케이스·불량 주제의 차이를 비교한다."
       }
     },
     {
@@ -803,6 +966,45 @@
             "https://www.dcard.tw/f/apple/p/262304967"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-09",
+          "to": "2026-10-23",
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Dcard의 공개 보드와 본 글의 공개 원문를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.dcard.tw/f/apple",
+              "https://www.dcard.tw/f/apple/p/262304967"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Apple Taiwan의 iPhone 18 Pro 현지 유통 공지는 공식 9/18 공급 개시를 확인한다. 10/16 게시 직전 후면판 이슈에 대한 공식 공지나 배포 변화는 확보되지 않았다.",
+            "urls": [
+              "https://www.apple.com/tw/newsroom/2026/09/get-ready-to-experience-iphone-18-pro-the-new-apple-watch-lineup-and-airpods-5/"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "iPhone 18 Pro의 대만 판매·AS 일자과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/apple/p/262304967",
+              "https://www.dcard.tw/f/apple"
+            ]
+          }
+        ],
+        "interpretation": "iPhone 18 Pro 구매 전 조언 질문에 대한 게시일만 확인된다. 당시 iPhone 18 Pro의 대만 판매·AS 일자 관련 사건이나 외부 유입이 이 글 성과에 영향을 줬는지 검증할 공개 기간 기록은 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "게시 성과를 날짜만으로 예측하지 않고 시험 전에 당시와 현재 보드 공지를 다시 확인한다. 동일 모델 및 구입 경로를 고정하고 케이스·불량 주제의 차이를 비교한다."
       }
     }
   ],

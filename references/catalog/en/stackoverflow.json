@@ -196,6 +196,48 @@
             "https://stackoverflow.com/questions/80018588/why-does-array-length-reject-greater-than-comparisons-in-milvus-2-3-3"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-18",
+          "to": "2026-12-02",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "summary": "Milvus published its November developer FAQ covering current 3.0 upgrades, index switching and QueryNodes.",
+            "relevance": "Illustrates simultaneous ecosystem support for newer migrations even as these Stack Overflow posts report older 2.3/2.4 behaviors.",
+            "urls": [
+              "https://blog.milvus.io/blog/milvus-community-highlights-faq-202611.md"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'python' returned 67 indexed opening records dated inside the scope; returned dates 2026-11-18 through 2026-12-02. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=stackoverflow&order=asc&sort=creation&pagesize=100&tagged=python&fromdate=1794960000&todate=1796255999",
+              "https://stackoverflow.com"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Compared Milvus release notes with official developer FAQ. Nullable vectors were dated to June 5, outside the reference window; they are compatibility background, not November release evidence.",
+            "urls": [
+              "https://blog.milvus.io/blog/milvus-community-highlights-faq-202611.md",
+              "https://milvus.io/docs/v2.6.x/release_notes.md"
+            ]
+          }
+        ],
+        "interpretation": "The monthly vendor FAQ came later and discusses newer branches rather than naming this array predicate. It cannot explain the first Stack Overflow comment.",
+        "decision": "Be explicit about supported engine/client combinations and show the smallest expression reproducing a version difference."
       }
     },
     {
@@ -303,6 +345,48 @@
             "https://stackoverflow.com/questions/80018747/why-does-milvus-2-4-4-reject-a-scalar-only-collection-that-worked-in-2-4-1"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-19",
+          "to": "2026-12-03",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "summary": "Milvus published its November developer FAQ covering current 3.0 upgrades, index switching and QueryNodes.",
+            "relevance": "Illustrates simultaneous ecosystem support for newer migrations even as these Stack Overflow posts report older 2.3/2.4 behaviors.",
+            "urls": [
+              "https://blog.milvus.io/blog/milvus-community-highlights-faq-202611.md"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'python' returned 71 indexed opening records dated inside the scope; returned dates 2026-11-19 through 2026-12-03. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=stackoverflow&order=asc&sort=creation&pagesize=100&tagged=python&fromdate=1795046400&todate=1796342399",
+              "https://stackoverflow.com"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Compared Milvus release notes with official developer FAQ. Nullable vectors were dated to June 5, outside the reference window; they are compatibility background, not November release evidence.",
+            "urls": [
+              "https://blog.milvus.io/blog/milvus-community-highlights-faq-202611.md",
+              "https://milvus.io/docs/v2.6.x/release_notes.md"
+            ]
+          }
+        ],
+        "interpretation": "The ordinary post asks about older schema requirements, while vendor discussion later centers on 3.0. The visible pointer to nullable vectors references a historical release rather than a new feature that week.",
+        "decision": "Keep older and newer example versions separate in docs. Show exact test behavior before attributing any improvement to the release date."
       }
     }
   ],

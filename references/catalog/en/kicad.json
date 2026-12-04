@@ -180,6 +180,69 @@
             "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-19",
+          "to": "2026-12-03",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-24",
+            "kind": "community_activity",
+            "summary": "A KiCad forum maker introduced KiPanel with live preview and specified supported KiCad version and IPC API.",
+            "relevance": "Nearby independent plugin announcement gives evidence of competing native technical demos in the same category.",
+            "urls": [
+              "https://forum.kicad.info/t/72527"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-25",
+            "kind": "community_activity",
+            "summary": "A neighboring External Plugins topic raised testing InteractiveHtmlBom IPC forks against KiCad 10.99.",
+            "relevance": "Public evidence of active documentation/browser-output interoperability concerns immediately before the two samples.",
+            "urls": [
+              "https://forum.kicad.info/t/72548"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-02",
+            "kind": "release",
+            "summary": "The kdraft author reported adding a pipeline build and made binaries available in response to a reader request.",
+            "relevance": "A follow-up asset change for the higher reference, distinct from initial release copy or KiCad itself.",
+            "urls": [
+              "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552/4"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'external-plugins' returned 10 indexed opening records dated inside the scope; returned dates 2026-11-19 through 2026-12-02. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://forum.kicad.info/search.json?q=in%3Afirst+after%3A2026-11-18+before%3A2026-12-04+category%3Aexternal-plugins&order=oldest",
+              "https://forum.kicad.info/c/external-plugins/16"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Checked the external-plugins archive and KiCad project blog. No mainline KiCad release was established in the comparison window.",
+            "urls": [
+              "https://forum.kicad.info/t/72527",
+              "https://forum.kicad.info/t/72548",
+              "https://www.kicad.org/blog/"
+            ]
+          }
+        ],
+        "interpretation": "Nearby plugin and application compatibility work predates the post. The kdraft binary appeared later in a genuine reply; it cannot be credited for the earliest audience reaction.",
+        "decision": "Track first-post artifact versus later packaging. Make a runnable release available at first publication where practical and permitted."
       }
     },
     {
@@ -282,6 +345,69 @@
             "https://forum.kicad.info/t/kicad-online-and-kicad-webview-open-your-github-gitlab-hosted-projects-in-the-browser-locally-or-host-kicad-files-in-webpages/72562"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-20",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-24",
+            "kind": "community_activity",
+            "summary": "A KiCad forum maker introduced KiPanel with live preview and specified supported KiCad version and IPC API.",
+            "relevance": "Nearby independent plugin announcement gives evidence of competing native technical demos in the same category.",
+            "urls": [
+              "https://forum.kicad.info/t/72527"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-25",
+            "kind": "community_activity",
+            "summary": "A neighboring External Plugins topic raised testing InteractiveHtmlBom IPC forks against KiCad 10.99.",
+            "relevance": "Public evidence of active documentation/browser-output interoperability concerns immediately before the two samples.",
+            "urls": [
+              "https://forum.kicad.info/t/72548"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-02",
+            "kind": "release",
+            "summary": "The kdraft author reported adding a pipeline build and made binaries available in response to a reader request.",
+            "relevance": "A follow-up asset change for the higher reference, distinct from initial release copy or KiCad itself.",
+            "urls": [
+              "https://forum.kicad.info/t/tool-for-fabrication-and-assembly-documentation/72552/4"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'external-plugins' returned 9 indexed opening records dated inside the scope; returned dates 2026-11-21 through 2026-12-02. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://forum.kicad.info/search.json?q=in%3Afirst+after%3A2026-11-19+before%3A2026-12-05+category%3Aexternal-plugins&order=oldest",
+              "https://forum.kicad.info/c/external-plugins/16"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Checked the external-plugins archive and KiCad project blog. No mainline KiCad release was established in the comparison window.",
+            "urls": [
+              "https://forum.kicad.info/t/72527",
+              "https://forum.kicad.info/t/72548",
+              "https://www.kicad.org/blog/"
+            ]
+          }
+        ],
+        "interpretation": "Browser tooling appeared amid active export and IPC topics, with no verified channel or direct affinity from those threads.",
+        "decision": "Test one host/browser version and show setup for a tiny native board review, keeping alternative tools and channels identifiable."
       }
     }
   ],

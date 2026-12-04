@@ -153,6 +153,58 @@
             "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291952&page=2"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-06-25",
+          "to": "2026-07-09",
+          "timezone": "Asia/Seoul",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-06-25",
+            "kind": "community_activity",
+            "summary": "캠핑포럼에 고가 텐트를 손수 만들어 본 제작기가 게시됐다.",
+            "relevance": "직접 만든 사례와 가격 민감도가 같이 보인다. 비교 대상 구매글과 형식 및 기간을 맞춘 짝은 아니다.",
+            "urls": [
+              "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291936&ppck=1"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-07-06",
+            "kind": "external_news",
+            "summary": "고카프 주최 측이 서울 SETEC 여름 캠핑 박람회와 신제품 공개 일정을 알렸다.",
+            "relevance": "장비 구매 정보와 겹치는 외부 일정이다. 7월 2일 도구 소개 이후, 7월 10일 구매 글 이전이다.",
+            "urls": [
+              "https://gocaf.kr/community/media/?mod=document&uid=878"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "원문 색인과 캠핑포럼의 날짜가 확인되는 관련 글을 대조했다. 기간 전체의 글 목록이나 구매 반응을 확보한 상태는 아니다.",
+            "urls": [
+              "https://m.ppomppu.co.kr/new/bbs_list.php?id=camping",
+              "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291952&page=2"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "박람회 주최 측의 7월 6일 공지와 7월 10~12일 개최일을 대조했다.",
+            "urls": [
+              "https://gocaf.kr/community/media/?mod=document&uid=878",
+              "https://gocaf.kr/exhibition-info/2026-gocaf-setec/"
+            ]
+          }
+        ],
+        "interpretation": "장비 가격 비교 도구는 박람회 공지보다 먼저, 매장 구매 글은 개막일에 올라왔다. 양쪽 중요도에 동일한 행사 효과를 부여할 수 없다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 게시 후이다. 당일의 연결되는 사건 또는 주제 자료는 관측 범위에서 추가로 확인하지 못했다.",
+        "decision": "사용 시나리오의 유효 가격과 할인 출처를 표로 주고 내부 패널에서만 비교한다."
       }
     },
     {
@@ -238,6 +290,58 @@
             "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291963&page=4"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-07-03",
+          "to": "2026-07-17",
+          "timezone": "Asia/Seoul",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-07-06",
+            "kind": "external_news",
+            "summary": "고카프 주최 측이 서울 SETEC 여름 캠핑 박람회와 신제품 공개 일정을 알렸다.",
+            "relevance": "장비 구매 정보와 겹치는 외부 일정이다. 7월 2일 도구 소개 이후, 7월 10일 구매 글 이전이다.",
+            "urls": [
+              "https://gocaf.kr/community/media/?mod=document&uid=878"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-07-10",
+            "kind": "seasonal",
+            "summary": "서울 SETEC의 고카프 스페셜 시즌 개막일이며 12일까지 진행됐다.",
+            "relevance": "보통 표본과 같은 날 시작한 장비 전시다. 작성자가 박람회로 인해 홈플러스 상품을 구매했다는 자료는 없다.",
+            "urls": [
+              "https://gocaf.kr/exhibition-info/2026-gocaf-setec/"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "원문 색인과 캠핑포럼의 날짜가 확인되는 관련 글을 대조했다. 기간 전체의 글 목록이나 구매 반응을 확보한 상태는 아니다.",
+            "urls": [
+              "https://m.ppomppu.co.kr/new/bbs_list.php?id=camping",
+              "https://m.ppomppu.co.kr/new/bbs_view.php?id=camping&no=291963&page=4"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "박람회 주최 측의 7월 6일 공지와 7월 10~12일 개최일을 대조했다.",
+            "urls": [
+              "https://gocaf.kr/community/media/?mod=document&uid=878",
+              "https://gocaf.kr/exhibition-info/2026-gocaf-setec/"
+            ]
+          }
+        ],
+        "interpretation": "장비 가격 비교 도구는 박람회 공지보다 먼저, 매장 구매 글은 개막일에 올라왔다. 양쪽 중요도에 동일한 행사 효과를 부여할 수 없다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 당일이다. 게시 후의 연결되는 사건 또는 주제 자료는 관측 범위에서 추가로 확인하지 못했다.",
+        "decision": "사용 시나리오의 유효 가격과 할인 출처를 표로 주고 내부 패널에서만 비교한다."
       }
     }
   ],

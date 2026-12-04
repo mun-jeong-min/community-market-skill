@@ -181,6 +181,48 @@
             "https://forum.arduino.cc/t/how-can-this-work/1469802"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-24",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-26",
+            "kind": "seasonal",
+            "summary": "Arduino posted a time-limited Black Friday hardware campaign promoting selected development boards, including Nano ESP32 and UNO R4 WiFi.",
+            "relevance": "A dated parts-shopping window for hobbyists, distinct from repairing an existing device or reusing a legacy ATmega.",
+            "urls": [
+              "https://blog.arduino.cc/2026/11/26/make-your-move-builders-arduino-black-friday-deals-end-soon/"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'general-guidance' returned 13 indexed opening records dated inside the scope; returned dates 2026-11-24 through 2026-12-03. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://forum.arduino.cc/search.json?q=in%3Afirst+after%3A2026-11-23+before%3A2026-12-05+category%3Ageneral-guidance&order=oldest",
+              "https://forum.arduino.cc/c/projects/general-guidance/19"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Checked official Arduino campaign posts and the actual hardware discussed in the forums. The Nano XL announcement is several weeks outside the scope.",
+            "urls": [
+              "https://blog.arduino.cc/2026/11/26/make-your-move-builders-arduino-black-friday-deals-end-soon/",
+              "https://blog.arduino.cc/2026/11/10/just-announced-at-electronica-the-arduino-nano-family-is-now-xl/"
+            ]
+          }
+        ],
+        "interpretation": "The brand campaign predates the topic. The toe-warmer post explicitly says it is not Arduino-related and neither name nor replies support sales-driven traffic. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "Avoid attaching a sale hook to an independent teardown. Use part identification and one verified measured symptom."
       }
     },
     {
@@ -286,6 +328,48 @@
             "https://forum.arduino.cc/t/mapping-the-pinout-of-an-arduino-nano-to-a-lone-atmega328p/1469907"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-24",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-26",
+            "kind": "seasonal",
+            "summary": "Arduino posted a time-limited Black Friday hardware campaign promoting selected development boards, including Nano ESP32 and UNO R4 WiFi.",
+            "relevance": "A dated parts-shopping window for hobbyists, distinct from repairing an existing device or reusing a legacy ATmega.",
+            "urls": [
+              "https://blog.arduino.cc/2026/11/26/make-your-move-builders-arduino-black-friday-deals-end-soon/"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'general-guidance' returned 13 indexed opening records dated inside the scope; returned dates 2026-11-24 through 2026-12-03. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://forum.arduino.cc/search.json?q=in%3Afirst+after%3A2026-11-23+before%3A2026-12-05+category%3Ageneral-guidance&order=oldest",
+              "https://forum.arduino.cc/c/projects/general-guidance/19"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Checked official Arduino campaign posts and the actual hardware discussed in the forums. The Nano XL announcement is several weeks outside the scope.",
+            "urls": [
+              "https://blog.arduino.cc/2026/11/26/make-your-move-builders-arduino-black-friday-deals-end-soon/",
+              "https://blog.arduino.cc/2026/11/10/just-announced-at-electronica-the-arduino-nano-family-is-now-xl/"
+            ]
+          }
+        ],
+        "interpretation": "The vendor advertised a different Nano family model during the week. This reuse question addresses hardware the author already owns, so the promotion does not explain pinout activity. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "Test board labels and supported part families independently so a new release or sale cannot be mistaken for backward compatibility."
       }
     }
   ],

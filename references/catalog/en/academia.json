@@ -194,6 +194,59 @@
             "https://academia.stackexchange.com/questions/228096/phd-advisor-using-ai-to-solve-research-problems"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-07",
+          "to": "2026-11-21",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-17",
+            "kind": "external_news",
+            "summary": "Nature Computational Science published a discussion of AI’s role in mathematical research.",
+            "relevance": "Direct subject overlap with the adviser/Lean post, but three calendar days after it.",
+            "urls": [
+              "https://www.nature.com/articles/s43588-026-01112-8"
+            ],
+            "relation": "after"
+          },
+          {
+            "date": "2026-11-19",
+            "kind": "external_news",
+            "summary": "Nature Computational Science published a methodological article on formal proof search in mathematical discovery.",
+            "relevance": "An independently dated sign of attention to verification, without evidence that commenters read it.",
+            "urls": [
+              "https://www.nature.com/articles/s43588-026-01103-9"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'phd' returned 8 indexed opening records dated inside the scope; returned dates 2026-11-08 through 2026-11-20. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=academia&order=asc&sort=creation&pagesize=100&tagged=phd&fromdate=1794009600&todate=1795305599",
+              "https://academia.stackexchange.com"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "Checked field reporting and the existing site Meta AI policy rather than treating historical moderation as a new rule.",
+            "urls": [
+              "https://www.nature.com/articles/s43588-026-01112-8",
+              "https://www.nature.com/articles/s43588-026-01103-9",
+              "https://academia.meta.stackexchange.com/questions/5402/should-we-request-a-banner-to-warn-about-our-policy-on-ai-generated-content/5405"
+            ]
+          }
+        ],
+        "interpretation": "Both external items postdate the first visible answers. Their overlap demonstrates a contemporary research concern, not a measured source of engagement.",
+        "decision": "For internal workflow research, check interest around formal-verification releases separately from students’ experience of authorship and consent."
       }
     },
     {
@@ -295,6 +348,36 @@
             "https://academia.stackexchange.com/questions/228119/how-to-tell-phd-advisor-i-want-to-transfer"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-10",
+          "to": "2026-11-24",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'phd' returned 9 indexed opening records dated inside the scope; returned dates 2026-11-12 through 2026-11-24. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=academia&order=asc&sort=creation&pagesize=100&tagged=phd&fromdate=1794268800&todate=1795564799",
+              "https://academia.stackexchange.com"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "Nearby adviser-career threads were dated from the PhD tag slice. Related AI publications address a different topic and no transfer-policy event was confirmed for this individual.",
+            "urls": [
+              "https://academia.meta.stackexchange.com/questions/5402/should-we-request-a-banner-to-warn-about-our-policy-on-ai-generated-content/5405"
+            ]
+          }
+        ],
+        "interpretation": "The exact issue is local advising and institutional options. Nearby career questions do not evidence faculty policy change or shared readers.",
+        "decision": "Use a private product-research cohort for relocation/supervision workflows and avoid a public trend hook tied to institutional rules you cannot verify."
       }
     }
   ],

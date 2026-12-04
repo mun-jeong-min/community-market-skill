@@ -158,6 +158,47 @@
             "https://www.clien.net/service/board/cm_bike/19286062"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-26",
+          "to": "2026-11-09",
+          "timezone": "Asia/Seoul",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-01",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 라이딩 관련 글. 목록 제목은 ‘주말 라이딩: 김제’.",
+            "relevance": "‘라이딩’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_bike/19285592"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "2026-10-26~2026-11-06에 걸친 7일의 공개 목록에서 비교 원문을 뺀 8개 항목을 확인했다. 후기·질문 등 항목의 날짜와 주제를 비교했다. 페이지 밖과 조회·추천 노출의 전 과정을 포함하지 않는다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_bike"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "확인한 항목은 날짜가 남은 인접 커뮤니티 대화다. 원문에 연결되는 날짜가 검증된 공식 행사나 외부 유입을 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_bike/19286062",
+              "https://www.clien.net/service/board/cm_bike"
+            ]
+          }
+        ],
+        "interpretation": "가을 라이딩 후기와 겨울 장비·교육이 이어진 기간이다. 한 차례 사고 글은 집계된 반응의 성격을 바꿀 수 있다. 이 기록에서 날짜가 연결되는 구간은 게시 전이다. 당일, 게시 후의 연결되는 사건 또는 주제 자료는 관측 범위에서 추가로 확인하지 못했다.",
+        "decision": "사고 이슈를 편승 소재로 쓰기보다 동계 노면 조건과 실제 점검표를 비교군에 넣는다."
       }
     },
     {
@@ -252,6 +293,47 @@
             "https://www.clien.net/service/board/cm_bike/19286172"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-26",
+          "to": "2026-11-09",
+          "timezone": "Asia/Seoul",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-01",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 라이딩 관련 글. 목록 제목은 ‘주말 라이딩: 김제’.",
+            "relevance": "‘라이딩’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_bike/19285592"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "2026-10-26~2026-11-06에 걸친 7일의 공개 목록에서 비교 원문을 뺀 8개 항목을 확인했다. 후기·질문 등 항목의 날짜와 주제를 비교했다. 페이지 밖과 조회·추천 노출의 전 과정을 포함하지 않는다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_bike"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "확인한 항목은 날짜가 남은 인접 커뮤니티 대화다. 원문에 연결되는 날짜가 검증된 공식 행사나 외부 유입을 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_bike/19286172",
+              "https://www.clien.net/service/board/cm_bike"
+            ]
+          }
+        ],
+        "interpretation": "가을 라이딩 후기와 겨울 장비·교육이 이어진 기간이다. 한 차례 사고 글은 집계된 반응의 성격을 바꿀 수 있다. 이 기록에서 날짜가 연결되는 구간은 게시 전이다. 당일, 게시 후의 연결되는 사건 또는 주제 자료는 관측 범위에서 추가로 확인하지 못했다.",
+        "decision": "아카데미 또는 피팅 앱은 지역·실내 가능 시간과 날씨를 따로 기록한다."
       }
     }
   ],

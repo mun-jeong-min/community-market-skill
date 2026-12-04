@@ -160,6 +160,70 @@
             "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-03",
+          "to": "2026-11-17",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-11-10",
+            "kind": "release",
+            "relation": "same_day",
+            "summary": "공식 코어 아카이브에 WordPress 7.2 Beta 5가 기록됐다.",
+            "relevance": "일본 포럼에 로그인 오류가 올라온 날짜와 같다. 작성자는 처음에 코어 버전을 알지 못했고 베타 사용을 확인하지 않았다.",
+            "urls": [
+              "https://make.wordpress.org/core/7-2/",
+              "https://wordpress.org/download/releases/"
+            ]
+          },
+          {
+            "date": "2026-11-10",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "한 모더레이터가 11:00에 운영 역할·호스팅 변경 여부를 질문했고 첫 작성자 답은 15:19다.",
+            "relevance": "첫 대화는 외부 출시 얘기가 아니라 재현 정보를 확보하는 과정이다.",
+            "urls": [
+              "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/#post-11694729",
+              "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/#post-11694730"
+            ]
+          },
+          {
+            "date": "2026-11-16",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "같은 일본 문제 해결 포럼에 다른 로그인 오류 게시글이 올라왔다.",
+            "relevance": "로그인 문제라는 공통 제목만으로 원인이나 업데이트 버전을 일치시키지 않는다.",
+            "urls": [
+              "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "공개 지원 스레드의 JST 답글 시각과 주제 흐름을 확인했다. 현재 카테고리 목록은 당시 전체 일별 게시량 또는 노출 순위를 재현하지 않는다.",
+            "urls": [
+              "https://ja.wordpress.org/support/forum/how-to-and-troubleshooting/",
+              "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "코어 7.2 시험 릴리스와 보드의 운영 이슈를 확인했다. 이후 원문 2페이지의 호스팅 설정 복구는 이 관측 창 밖이다.",
+            "urls": [
+              "https://make.wordpress.org/core/7-2/",
+              "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%97%e3%82%88%e3%81%86%e3%81%a8%e3%81%97%e3%81%9f%e3%82%89%e3%80%81%e3%80%8c%e3%81%93%e3%81%ae%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ab%e3%82%a2/page/2/"
+            ]
+          }
+        ],
+        "interpretation": "베타와 두 실제 장애가 가깝지만 사용자 버전 증거가 다르다. 동시 장애를 공통 원인이라고 판단할 수 없다.",
+        "decision": "복구 문서는 오류 문자열과 로그인 단계별로 나눈다. 정식 출시 전후 각각 운영 환경에서 재현됐는지를 따로 적는다."
       }
     },
     {
@@ -250,6 +314,70 @@
             "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-09",
+          "to": "2026-11-23",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-11-13",
+            "kind": "external_news",
+            "relation": "before",
+            "summary": "공식 개발자 블로그가 7.2 RC 및 7.1.4 유지보수 이력을 정리했다.",
+            "relevance": "현지 운영자 사이에서 업데이트 문서가 공개된 시기지만 오류 글에 이 글의 유입 표시는 없다.",
+            "urls": [
+              "https://developer.wordpress.org/news/2026/11/whats-new-for-developers-november-2026/"
+            ]
+          },
+          {
+            "date": "2026-11-18",
+            "kind": "release",
+            "relation": "after",
+            "summary": "코어 아카이브의 여러 유지보수 분기에 11월 18일 새 버전이 기록된다.",
+            "relevance": "원글보다 이틀 후 공개된 신규 버전들이므로 11월 16일 첫 오류의 원인으로 놓을 수 없다.",
+            "urls": [
+              "https://wordpress.org/download/releases/",
+              "https://ja.wordpress.org/download/releases/"
+            ]
+          },
+          {
+            "date": "2026-11-18",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "작성자는 관리자 안내 메일을 받지 못했다고 답했고 다른 독자가 공식 로그인 문제 문서를 연결했다.",
+            "relevance": "실제 스레드 흐름은 배포보다 이메일과 복구 문서에 모였다.",
+            "urls": [
+              "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/#post-11694745",
+              "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/#post-11694748"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "공개 지원 스레드의 JST 답글 시각과 주제 흐름을 확인했다. 현재 카테고리 목록은 당시 전체 일별 게시량 또는 노출 순위를 재현하지 않는다.",
+            "urls": [
+              "https://ja.wordpress.org/support/forum/how-to-and-troubleshooting/",
+              "https://ja.wordpress.org/support/topic/%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-17/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "코어 아카이브 출시일과 공식 로그인 도움 자료를 대조했다.",
+            "urls": [
+              "https://wordpress.org/download/releases/",
+              "https://ja.wordpress.org/support/article/login-trouble/"
+            ]
+          }
+        ],
+        "interpretation": "업데이트 창이라도 지원 질문의 본문에는 버전과 배포 경로가 없다. 짧은 질문의 유입을 출시 지표와 연동하지 않는다.",
+        "decision": "로그인이 막힌 사용자에게 대시보드 접근 이전에 체크할 이메일·로그인 화면·지원 연락 방법을 넣은 도움말을 시험한다."
       }
     }
   ],

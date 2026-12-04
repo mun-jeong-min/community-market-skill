@@ -162,6 +162,59 @@
             "https://bbs.kakaku.com/bbs/-/SortID=26227319/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2025-06-26",
+          "to": "2025-07-10",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2025-06-27",
+            "kind": "seasonal",
+            "relation": "before",
+            "summary": "일본 기상청의 긴키 장마 종료 확정일이 6월 27일경으로 기록됐다.",
+            "relevance": "여름 보냉도구를 쓰는 계절적 배경의 한 지역 기록이며 글쓴이의 지역·주행 조건은 입증하지 않는다.",
+            "urls": [
+              "https://www.data.jma.go.jp/cpd/baiu/kako_baiu07.html"
+            ]
+          },
+          {
+            "date": "2025-07-03",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "첫 독자가 스테인리스 냉매의 두께·급랭 조건을 추정했다.",
+            "relevance": "실제 외부 온도 또는 냉각 측정이 아직 없는 가운데 대화의 출발점이다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/SortID=26227319/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "현재 카테고리와 공개 스레드의 JST 게시·답글 시점을 대조했다. 발행일의 보드 순위나 당시 전체 트래픽을 복원할 수는 없다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/BBSTabNo=106/ClassCD=1/SortRule=1/",
+              "https://bbs.kakaku.com/bbs/-/SortID=26227319/"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "기상청 7월 보고서와 긴키 역년 확정 시점을 대조했다. 해당 기구의 공식 배포 날짜나 유료 광고 집행은 원문에서 모른다.",
+            "urls": [
+              "https://www.data.jma.go.jp/cpd/baiu/kako_baiu07.html",
+              "https://ds.data.jma.go.jp/gmd/cpd/longfcst/monthly/202507/202507m.html",
+              "https://bbs.kakaku.com/bbs/-/SortID=26227319/"
+            ]
+          }
+        ],
+        "interpretation": "시기와 보냉 질문이 나란히 보이지만 지역 기상과 질문의 원인 또는 사용 조건은 연결되지 않는다.",
+        "decision": "보냉 제품은 얼음량·외기·뚜껑 개방·기간을 실제 시험 기록에 넣고 계절 표현을 특정 사용 결과와 혼동하지 않는다."
       }
     },
     {
@@ -250,6 +303,58 @@
             "https://bbs.kakaku.com/bbs/K0001683288/SortID=26241161/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2025-07-11",
+          "to": "2025-07-25",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2025-07-18",
+            "kind": "seasonal",
+            "relation": "same_day",
+            "summary": "기상청 7월 개황에는 관동·북륙 등의 7월 18일경 장마 종료 속보가 기록됐다.",
+            "relevance": "최종 지역 확정값과 다를 수 있는 당시 정보다. 제품 테스트 장소가 해당 지역인지는 모른다.",
+            "urls": [
+              "https://ds.data.jma.go.jp/gmd/cpd/longfcst/monthly/202507/202507m.html"
+            ]
+          },
+          {
+            "date": "2025-07-22",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "첫 독자가 실사용은 제조사 발표 조건과 다를 수 있다며 다른 제품의 실제 사용을 설명했다.",
+            "relevance": "세일보다 보냉 시험 조건이 스레드에서 직접 논의된 항목이다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/K0001683288/SortID=26241161/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "현재 카테고리와 공개 스레드의 JST 게시·답글 시점을 대조했다. 발행일의 보드 순위나 당시 전체 트래픽을 복원할 수는 없다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/BBSTabNo=106/ClassCD=1/SortRule=1/",
+              "https://bbs.kakaku.com/bbs/K0001683288/SortID=26241161/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "아이리스오야마 VITC-15 제품 아카이브와 작성자가 연결한 수치의 범위를 대조했다. 그 주 상품 신제품이라고 해석할 근거는 없다.",
+            "urls": [
+              "https://kakaku.com/item/K0001683288/",
+              "https://bbs.kakaku.com/bbs/K0001683288/SortID=26241161/"
+            ]
+          }
+        ],
+        "interpretation": "일부 지역 장마 속보와 게시일이 겹쳐도 수치에 대한 반응에서 장소·시즌 유입은 입증되지 않는다.",
+        "decision": "여름 장비라면 구매 바로가기보다 누구나 검증할 시험의 얼음량과 공기 온도를 먼저 공개한다. 실측과 제조사 조건의 차이가 핵심 댓글 조건이다."
       }
     }
   ],

@@ -177,6 +177,48 @@
             "https://forum.posit.co/t/rstudio-lost-the-source-files-i-was-working-on/223621"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-17",
+          "to": "2026-12-01",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-24",
+            "kind": "release",
+            "summary": "Posit published RStudio/Workbench 2026.11.1 with a Snowflake role sign-in fix.",
+            "relevance": "Same or adjacent day release traffic in the IDE ecosystem; the feature list does not describe session restore or the R console prompt.",
+            "urls": [
+              "https://docs.posit.co/ide/news/"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'rstudio-ide' returned 5 indexed opening records dated inside the scope; returned dates 2026-11-19 through 2026-11-24. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://forum.posit.co/search.json?q=in%3Afirst+after%3A2026-11-16+before%3A2026-12-02+category%3Arstudio-ide&order=oldest",
+              "https://forum.posit.co/c/rstudio-ide/9"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Inspected IDE release notes and Posit Cloud’s separately dated change log to avoid conflating cloud with desktop.",
+            "urls": [
+              "https://docs.posit.co/ide/news/#section-2026.11.1",
+              "https://docs.posit.co/cloud/whats_new/index.html"
+            ]
+          }
+        ],
+        "interpretation": "The patch shares the loss report’s calendar date, but its documented fix is unrelated and the author did not report a build.",
+        "decision": "Keep patch timing in analyst notes and troubleshoot with exact running build and state before treating a patch as a campaign hook."
       }
     },
     {
@@ -274,6 +316,48 @@
             "https://forum.posit.co/t/r-code-succeeded-silently-but-no-objects-were-created/223610"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-16",
+          "to": "2026-11-30",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-24",
+            "kind": "release",
+            "summary": "Posit published RStudio/Workbench 2026.11.1 with a Snowflake role sign-in fix.",
+            "relevance": "Same or adjacent day release traffic in the IDE ecosystem; the feature list does not describe session restore or the R console prompt.",
+            "urls": [
+              "https://docs.posit.co/ide/news/"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'rstudio-ide' returned 6 indexed opening records dated inside the scope; returned dates 2026-11-16 through 2026-11-24. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://forum.posit.co/search.json?q=in%3Afirst+after%3A2026-11-15+before%3A2026-12-01+category%3Arstudio-ide&order=oldest",
+              "https://forum.posit.co/c/rstudio-ide/9"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Inspected IDE release notes and Posit Cloud’s separately dated change log to avoid conflating cloud with desktop.",
+            "urls": [
+              "https://docs.posit.co/ide/news/#section-2026.11.1",
+              "https://docs.posit.co/cloud/whats_new/index.html"
+            ]
+          }
+        ],
+        "interpretation": "Vendor’s patch followed this R console question and applies to another issue. It is not evidence that Posit Cloud was suppressing output.",
+        "decision": "If publishing a console workflow tutorial, show exact input and completion indicators before mentioning current cloud/desktop versions."
       }
     }
   ],

@@ -186,6 +186,69 @@
             "https://forums.docker.com/t/each-docker-desktop-update-makes-windows-builder-fatal-error/152426"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-09-15",
+          "to": "2026-09-29",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-09-21",
+            "kind": "release",
+            "summary": "Docker published 4.92.0 with updated Buildx and other components.",
+            "relevance": "Directly precedes the Windows builder report, which describes recurring trouble without pinning it to this release.",
+            "urls": [
+              "https://docs.docker.com/desktop/release-notes/#4920"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-09-26",
+            "kind": "community_activity",
+            "summary": "Another Docker Desktop forum member reported Windows engine startup/storage trouble in a separate same-category thread.",
+            "relevance": "A contemporaneous neighboring issue, lacking a verified common root cause.",
+            "urls": [
+              "https://forums.docker.com/t/docker-desktop-storage-engine-startup-issue-on-windows/152445"
+            ],
+            "relation": "after"
+          },
+          {
+            "date": "2026-09-28",
+            "kind": "release",
+            "summary": "Docker Desktop 4.93.0 became public, including Windows builds.",
+            "relevance": "The ordinary reference explicitly names this release; it postdates the higher reference.",
+            "urls": [
+              "https://docs.docker.com/desktop/release-notes/#4930"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'docker-desktop' returned 4 indexed opening records dated inside the scope; returned dates 2026-09-15 through 2026-09-26. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://forums.docker.com/search.json?q=in%3Afirst+after%3A2026-09-14+before%3A2026-09-30+category%3Adocker-desktop&order=oldest",
+              "https://forums.docker.com/c/docker-desktop/48"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Compared date-filtered forum and the official version history. Issue-symptom proximity alone does not establish a common defect.",
+            "urls": [
+              "https://docs.docker.com/desktop/release-notes/#4920",
+              "https://docs.docker.com/desktop/release-notes/#4930",
+              "https://docs.docker.com/desktop/release-notes/#4940"
+            ]
+          }
+        ],
+        "interpretation": "A release preceded the report and the v4.93 archive followed; the initial thread gives no clean test against either. Windows engine startup reports can look similar while involving different conditions.",
+        "decision": "For release-period research, mark exact OS, version and baseline in a reproduced example before advising workarounds."
       }
     },
     {
@@ -287,6 +350,59 @@
             "https://forums.docker.com/t/docker-desktop-4-93-0-per-user-install-won-t-start-missing-registry-key/152505"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-09-27",
+          "to": "2026-10-11",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-09-28",
+            "kind": "release",
+            "summary": "Docker Desktop 4.93.0 became public, including Windows builds.",
+            "relevance": "The ordinary reference explicitly names this release; it postdates the higher reference.",
+            "urls": [
+              "https://docs.docker.com/desktop/release-notes/#4930"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-10-05",
+            "kind": "release",
+            "summary": "Docker Desktop 4.94.0 appeared in the official Windows distribution schedule.",
+            "relevance": "Allows tracking later support against the release named in the ordinary thread.",
+            "urls": [
+              "https://docs.docker.com/desktop/release-notes/#4940"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'docker-desktop' returned 4 indexed opening records dated inside the scope; returned dates 2026-10-02 through 2026-10-07. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://forums.docker.com/search.json?q=in%3Afirst+after%3A2026-09-26+before%3A2026-10-12+category%3Adocker-desktop&order=oldest",
+              "https://forums.docker.com/c/docker-desktop/48"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Compared date-filtered forum and the official version history. Issue-symptom proximity alone does not establish a common defect.",
+            "urls": [
+              "https://docs.docker.com/desktop/release-notes/#4920",
+              "https://docs.docker.com/desktop/release-notes/#4930",
+              "https://docs.docker.com/desktop/release-notes/#4940"
+            ]
+          }
+        ],
+        "interpretation": "The support report followed publication of its named release, and 4.94.0 followed the thread. The official schedule alone does not prove the missing registry key was introduced or fixed.",
+        "decision": "Record tested build and install scope. Compare the same existing custom-data path across versions without assuming the entire installation changed."
       }
     }
   ],

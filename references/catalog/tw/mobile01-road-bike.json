@@ -225,6 +225,46 @@
             "https://www.mobile01.com/topicdetail.php?f=316&t=7281439"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-07-14",
+          "to": "2026-07-28",
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=316",
+              "https://www.mobile01.com/topiclist.php?f=316&p=2",
+              "https://www.mobile01.com/topicdetail.php?f=316&t=7281439"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "해당 자전거의 대만 공급·자전거 행사 일정을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=316&t=7281439"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "해당 자전거의 대만 공급·자전거 행사 일정과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=316&t=7281439",
+              "https://www.mobile01.com/topiclist.php?f=316"
+            ]
+          }
+        ],
+        "interpretation": "COLNAGO Y1RS 차체 소개에 대한 게시일만 확인된다. 당시 해당 자전거의 대만 공급·자전거 행사 일정 관련 사건이나 외부 유입이 이 글 성과에 영향을 줬는지 검증할 공개 기간 기록은 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "게시 성과를 날짜만으로 예측하지 않고 시험 전에 당시와 현재 보드 공지를 다시 확인한다. 같은 가격대·신체 치수·판매 조건에서 시승 체크리스트의 유무를 비교한다."
       }
     },
     {
@@ -395,6 +435,46 @@
             "https://www.mobile01.com/topicdetail.php?f=316&t=7318176"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-16",
+          "to": "2026-11-30",
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=316",
+              "https://www.mobile01.com/topiclist.php?f=316&p=2",
+              "https://www.mobile01.com/topicdetail.php?f=316&t=7318176"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "해당 자전거의 대만 공급·자전거 행사 일정을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=316&t=7318176"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "해당 자전거의 대만 공급·자전거 행사 일정과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=316&t=7318176",
+              "https://www.mobile01.com/topiclist.php?f=316"
+            ]
+          }
+        ],
+        "interpretation": "COLNAGO Y1RS 차체 소개에 대한 게시일만 확인된다. 당시 해당 자전거의 대만 공급·자전거 행사 일정 관련 사건이나 외부 유입이 이 글 성과에 영향을 줬는지 검증할 공개 기간 기록은 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "게시 성과를 날짜만으로 예측하지 않고 시험 전에 당시와 현재 보드 공지를 다시 확인한다. 같은 가격대·신체 치수·판매 조건에서 시승 체크리스트의 유무를 비교한다."
       }
     },
     {
@@ -551,6 +631,46 @@
             "https://www.mobile01.com/topicdetail.php?f=316&t=7229250"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-02-18",
+          "to": "2026-03-04",
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=316",
+              "https://www.mobile01.com/topiclist.php?f=316&p=2",
+              "https://www.mobile01.com/topicdetail.php?f=316&t=7229250"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "해당 자전거의 대만 공급·자전거 행사 일정을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=316&t=7229250"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "해당 자전거의 대만 공급·자전거 행사 일정과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=316&t=7229250",
+              "https://www.mobile01.com/topiclist.php?f=316"
+            ]
+          }
+        ],
+        "interpretation": "입문 로드바이크 구매 적합성 질문에 대한 게시일만 확인된다. 당시 해당 자전거의 대만 공급·자전거 행사 일정 관련 사건이나 외부 유입이 이 글 성과에 영향을 줬는지 검증할 공개 기간 기록은 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "게시 성과를 날짜만으로 예측하지 않고 시험 전에 당시와 현재 보드 공지를 다시 확인한다. 같은 가격대·신체 치수·판매 조건에서 시승 체크리스트의 유무를 비교한다."
       }
     },
     {
@@ -715,6 +835,57 @@
             "https://www.mobile01.com/topicdetail.php?f=316&t=7232412"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-03-01",
+          "to": "2026-03-15",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-03-12",
+            "kind": "community_activity",
+            "summary": "같은 게시판에서 「Divano 14S 鋼管公路車 開箱分享」가 공개됐다.",
+            "relevance": "독립 스레드가 제공하는 당시 주제의 한 갈래다. 행사의 존재, 글의 연계, 노출량을 입증하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=316&t=7233589",
+              "https://www.mobile01.com/topiclist.php?f=316"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "같은 게시판에서 「Divano 14S 鋼管公路車 開箱分享」가 공개됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=316&t=7233589",
+              "https://www.mobile01.com/topiclist.php?f=316"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "해당 자전거의 대만 공급·자전거 행사 일정을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=316&t=7232412"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "해당 자전거의 대만 공급·자전거 행사 일정과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=316&t=7232412",
+              "https://www.mobile01.com/topiclist.php?f=316"
+            ]
+          }
+        ],
+        "interpretation": "같은 게시판에서 「Divano 14S 鋼管公路車 開箱分享」가 공개됐다. 이 날짜 근접 사례는 당시 같은 보드의 대화 일부이며 유입, 규칙 변경, 공식 행사 여부는 미확인이다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 같은 가격대·신체 치수·판매 조건에서 시승 체크리스트의 유무를 비교한다."
       }
     }
   ],

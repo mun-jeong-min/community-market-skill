@@ -192,6 +192,50 @@
             "https://askubuntu.com/questions/1570867/intermittent-complete-system-freezes-on-kubuntu-26-10-amd-ryzen-7-7800x3d-rx"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-04",
+          "to": "2026-11-18",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-12",
+            "kind": "release",
+            "relation": "after",
+            "summary": "Canonical published a security update notice for the Ubuntu 24.04 HWE kernel, listing 7.0.0-43.43~24.04.1.",
+            "relevance": "The bulletin pertains to the 24.04 HWE branch in the other reference. This author supplied a distinct Kubuntu 26.10 kernel branch, so the dated notice does not document their fix.",
+            "urls": [
+              "https://lists.ubuntu.com/archives/ubuntu-security-announce/2026-November/011567.html",
+              "https://ppa.launchpad.net/canonical-kernel-team/proposed/ubuntu/pool/main/l/linux-hwe-7.0/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'drivers' returned 7 indexed opening records dated inside the scope; returned dates 2026-11-08 through 2026-11-17. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=askubuntu&order=asc&sort=creation&pagesize=100&tagged=drivers&fromdate=1793750400&todate=1795046399",
+              "https://askubuntu.com"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Matched Canonical’s 24.04 HWE bulletin and package archive to the relevant named build, and distinguished Kubuntu 26.10’s separately dated acceptance record.",
+            "urls": [
+              "https://lists.ubuntu.com/archives/ubuntu-security-announce/2026-November/011567.html",
+              "https://ppa.launchpad.net/canonical-kernel-team/proposed/ubuntu/pool/main/l/linux-hwe-7.0/",
+              "https://lists.ubuntu.com/archives/stonking-changes/2026-November/011119.html"
+            ]
+          }
+        ],
+        "interpretation": "The supported 24.04 HWE bulletin followed this 26.10 question. The actual 26.10 package named by the author had been accepted November 2, outside the bounded window. Neither publication supports attributing the freeze to an update.",
+        "decision": "Capture active kernel, desktop session and hardware in a minimal test. Treat kernel release timing and reproduced symptoms as separate fields."
       }
     },
     {
@@ -298,6 +342,50 @@
             "https://askubuntu.com/questions/1570884/ubuntu-24-04-monitor-tv-from-samsung-works-fine-with-kernel-6-x-x-x"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-05",
+          "to": "2026-11-19",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-12",
+            "kind": "release",
+            "relation": "same_day",
+            "summary": "Canonical published a security update notice for the Ubuntu 24.04 HWE kernel, listing 7.0.0-43.43~24.04.1.",
+            "relevance": "Canonical’s notice names the exact 7.0.0-43-generic HWE series that the author reports. The 16:35 UTC bulletin follows the 12:24 UTC question on the same date, and a proposed package already existed on November 5.",
+            "urls": [
+              "https://lists.ubuntu.com/archives/ubuntu-security-announce/2026-November/011567.html",
+              "https://ppa.launchpad.net/canonical-kernel-team/proposed/ubuntu/pool/main/l/linux-hwe-7.0/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'drivers' returned 7 indexed opening records dated inside the scope; returned dates 2026-11-08 through 2026-11-17. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=askubuntu&order=asc&sort=creation&pagesize=100&tagged=drivers&fromdate=1793836800&todate=1795132799",
+              "https://askubuntu.com"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Matched Canonical’s 24.04 HWE bulletin and package archive to the relevant named build, and distinguished Kubuntu 26.10’s separately dated acceptance record.",
+            "urls": [
+              "https://lists.ubuntu.com/archives/ubuntu-security-announce/2026-November/011567.html",
+              "https://ppa.launchpad.net/canonical-kernel-team/proposed/ubuntu/pool/main/l/linux-hwe-7.0/",
+              "https://lists.ubuntu.com/archives/stonking-changes/2026-November/011119.html"
+            ]
+          }
+        ],
+        "interpretation": "The author was already using the relevant package before the public bulletin. That chronological match is version context and does not establish a new install time or why the resolution check failed.",
+        "decision": "Version screenshots and diagnostic paths by actual boot mode, and avoid describing the forum reporter’s result as a global fix."
       }
     }
   ],

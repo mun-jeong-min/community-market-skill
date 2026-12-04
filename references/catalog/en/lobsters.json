@@ -189,6 +189,37 @@
             "https://cachebag.sh/journal/palindrome/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-26",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "The public networking tag page shows both selections as of capture and names their separate destinations. Stories carry dated HTML submission records. The ranked page is a snapshot, not a reconstructed full timeline.",
+            "urls": [
+              "https://lobste.rs/t/networking",
+              "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "Checked the original article and ranked networking feed. Neither supplied a separate verified release or external referral within the bounded search.",
+            "urls": [
+              "https://cachebag.sh/journal/palindrome/",
+              "https://lobste.rs/t/networking"
+            ]
+          }
+        ],
+        "interpretation": "The tag archive establishes co-presence of different networking discussions on December 3, but a dated parallel feature or referrer was not established. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "Test one documented counterintuitive network observation and log site placement before comparing it with other article styles."
       }
     },
     {
@@ -291,6 +322,49 @@
             "https://fzakaria.com/2026/11/30/tabnet-an-intranet-you-join-by-opening-a-tab"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-26",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-30",
+            "kind": "external_distribution",
+            "summary": "Farid Zakaria published the Tabnet article and two-tab screencast on his original blog before a different account submitted it to Lobsters.",
+            "relevance": "Shows an actual original distribution → independent link submission sequence, without establishing how Lobsters readers discovered it.",
+            "urls": [
+              "https://fzakaria.com/2026/11/30/tabnet-an-intranet-you-join-by-opening-a-tab",
+              "https://lobste.rs/s/zuymji/tabnet_intranet_you_join_by_opening_tab"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "The public networking tag page shows both selections as of capture and names their separate destinations. Stories carry dated HTML submission records. The ranked page is a snapshot, not a reconstructed full timeline.",
+            "urls": [
+              "https://lobste.rs/t/networking",
+              "https://lobste.rs/s/zuymji/tabnet_intranet_you_join_by_opening_tab"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "Source blog date and independent submitter attribution verified jointly.",
+            "urls": [
+              "https://fzakaria.com/2026/11/30/tabnet-an-intranet-you-join-by-opening-a-tab",
+              "https://lobste.rs/t/networking"
+            ]
+          }
+        ],
+        "interpretation": "The original post preceded the forum entry by three calendar days. The public sources establish sequence, not traffic transfer. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "For an original technical article, record the publication date and any independent referral separately. Keep external and forum metrics distinct."
       }
     }
   ],

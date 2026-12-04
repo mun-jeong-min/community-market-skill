@@ -194,6 +194,28 @@
             "https://writing.stackexchange.com/questions/72945/what-is-a-quick-way-to-learn-numerous-rhetorical-devices"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-26",
+          "to": "2026-11-09",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'style' returned 4 indexed opening records dated inside the scope; returned dates 2026-11-02 through 2026-11-05. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=writing&order=asc&sort=creation&pagesize=100&tagged=style&fromdate=1792972800&todate=1794268799",
+              "https://writing.stackexchange.com"
+            ]
+          }
+        ],
+        "interpretation": "The same tag has nearby questions on rhythm and diction. That activity does not establish a recurring practice challenge, newsletter or scheduled writing event for this topic.",
+        "decision": "Test one rhetorical device with a verified excerpt and compare task completion independently of any seasonal writing schedule."
       }
     },
     {
@@ -297,6 +319,28 @@
             "https://writing.stackexchange.com/questions/72954/how-to-complexify-a-clause-effectively-by-using-bound-modifiers"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-29",
+          "to": "2026-11-12",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'style' returned 4 indexed opening records dated inside the scope; returned dates 2026-11-02 through 2026-11-05. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=writing&order=asc&sort=creation&pagesize=100&tagged=style&fromdate=1793232000&todate=1794527999",
+              "https://writing.stackexchange.com"
+            ]
+          }
+        ],
+        "interpretation": "Diction/flow discussions provide surrounding styles, but the available responses ask for a concrete example and do not point to an event or course.",
+        "decision": "Use a before/after sentence with intended audience, then schedule a test only in a verified participant group."
       }
     }
   ],

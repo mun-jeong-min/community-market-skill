@@ -159,6 +159,58 @@
             "https://bbs.kakaku.com/bbs/J0000044488/SortID=26467368/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-04-27",
+          "to": "2026-05-11",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-05-04",
+            "kind": "seasonal",
+            "relation": "same_day",
+            "summary": "일본 내각부 공휴일 아카이브의 2026년 みどりの日가 이 날이다.",
+            "relevance": "연휴 기간의 게시 날짜라는 배경만 제공한다. 이용 목적이나 노출이 휴일 때문이라는 근거는 없다.",
+            "urls": [
+              "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+            ]
+          },
+          {
+            "date": "2026-05-06",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "첫 답글에서 다른 연식의 교체 용례와 과거 매장 자료를 함께 제시했다.",
+            "relevance": "타이어 제품 최초 출시가 아니라 과거 호환 사례가 공개 댓글로 재유통된 시점이다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/J0000044488/SortID=26467368/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "현재 카테고리와 공개 스레드의 JST 게시·답글 시점을 대조했다. 발행일의 보드 순위나 당시 전체 트래픽을 복원할 수는 없다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/BBSTabNo=19/ClassCD=1/SortRule=1/",
+              "https://bbs.kakaku.com/bbs/J0000044488/SortID=26467368/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "PAS Brace 2024년 모델의 제품 페이지와 갈아 끼울 타이어 질문을 대조했다. 5월 첫 주의 모델 개정은 확인되지 않는다.",
+            "urls": [
+              "https://kakaku.com/item/J0000044488/",
+              "https://bbs.kakaku.com/bbs/J0000044488/SortID=26467368/"
+            ]
+          }
+        ],
+        "interpretation": "휴일과 실사용 정비 질문이 같은 날짜에 보인다. 이전 연식 장비의 유지보수 이야기가 새 자전거 매출을 입증하지 않는다.",
+        "decision": "정비 제품은 시즌 질문에 맞춰 연식, 실제 타이어 폭, 간섭 여부를 별도 입력으로 둔다. 휴일과 평일을 비교하면 게시 후 같은 나이에서 측정한다."
       }
     },
     {
@@ -247,6 +299,58 @@
             "https://bbs.kakaku.com/bbs/J0000045996/SortID=26453506/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-04-06",
+          "to": "2026-04-20",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-04-06",
+            "kind": "seasonal",
+            "relation": "before",
+            "summary": "일본 경찰청이 자전거 관련 규칙 이해를 전국 중점으로 둔 봄 교통안전 기간을 시작했다.",
+            "relevance": "4월 6~15일 구매 질문 시기의 관련 공공 문맥이다. 원글에 행사 참석이나 법률 문의가 있지는 않다.",
+            "urls": [
+              "https://www.npa.go.jp/news/release/2026/R8harunoundou_koutuujikobunseki.pdf#page=1"
+            ]
+          },
+          {
+            "date": "2026-04-13",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "첫 답글이 BE-FU832와 BE-FU833의 판매 연식을 나눠 비교 페이지를 연결했다.",
+            "relevance": "지원 답글이 모델 기호를 현실 재고 판단으로 이어 주었다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/J0000045996/SortID=26453506/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "현재 카테고리와 공개 스레드의 JST 게시·답글 시점을 대조했다. 발행일의 보드 순위나 당시 전체 트래픽을 복원할 수는 없다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/BBSTabNo=19/ClassCD=1/SortRule=1/",
+              "https://bbs.kakaku.com/bbs/J0000045996/SortID=26453506/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Panasonic 모델 카탈로그와 해당 제품 표시를 확인했다. 832와 833의 관계는 댓글에서 확인했으며 2026년 4월의 브랜드 신제품 발매로 분류하지 않았다.",
+            "urls": [
+              "https://kakaku.com/item/J0000045996/",
+              "https://bbs.kakaku.com/bbs/J0000045996/SortID=26453506/"
+            ]
+          }
+        ],
+        "interpretation": "교통 행사 시점과 매장 재고 질문이 겹치지만 글의 조회나 실제 자전거 구매는 보이지 않는다.",
+        "decision": "전동 자전거 구입 도구는 모델 번호와 지금 구입 가능한 연식을 먼저 고정하고, 공식 사용 규정과 매장 재고를 서로 다른 값으로 쓴다."
       }
     }
   ],

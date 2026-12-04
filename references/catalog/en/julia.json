@@ -184,6 +184,68 @@
             "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-16",
+          "to": "2026-11-30",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-19",
+            "kind": "community_activity",
+            "summary": "A forum member released a separate REPL workflow package focused on command-history reuse.",
+            "relevance": "A related use-case already appeared in Package Announcements, independently of DocBrowser and with no thread link established.",
+            "urls": [
+              "https://discourse.julialang.org/t/jemach-easier-workflow-for-julia-repl/143047"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-22",
+            "kind": "release",
+            "summary": "Julia v1.10.14 release was announced in official Julia Discourse Announcements.",
+            "relevance": "LTS-family release context for support claims; neither package post reports referral from it.",
+            "urls": [
+              "https://discourse.julialang.org/c/announce/25"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-30",
+            "kind": "release",
+            "summary": "Julia posted the v1.14.0-beta2 availability announcement.",
+            "relevance": "A later beta in an active ecosystem; distinct from runtime versions explicitly supported by the packages.",
+            "urls": [
+              "https://discourse.julialang.org/c/announce/25"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'package-announcements' returned 16 indexed opening records dated inside the scope; returned dates 2026-11-16 through 2026-11-29. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://discourse.julialang.org/search.json?q=in%3Afirst+after%3A2026-11-15+before%3A2026-12-01+category%3Apackage-announcements&order=oldest",
+              "https://discourse.julialang.org/c/package-announcements/60"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Official Announcements and original package thread were checked for runtime and adjacent tooling dates.",
+            "urls": [
+              "https://discourse.julialang.org/c/announce/25",
+              "https://discourse.julialang.org/t/jemach-easier-workflow-for-julia-repl/143047"
+            ]
+          }
+        ],
+        "interpretation": "Related REPL tooling preceded DocBrowser; the beta announcement came later. Neither proves common visibility nor engagement causality.",
+        "decision": "Use one REPL diagnostic example and a pinned version. Compare the direct demo with a plain feature description on the same branch."
       }
     },
     {
@@ -283,6 +345,68 @@
             "https://discourse.julialang.org/t/ann-kiwikorean-jl-korean-morphological-analysis-for-julia/143158"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-17",
+          "to": "2026-12-01",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-22",
+            "kind": "release",
+            "summary": "Julia v1.10.14 release was announced in official Julia Discourse Announcements.",
+            "relevance": "LTS-family release context for support claims; neither package post reports referral from it.",
+            "urls": [
+              "https://discourse.julialang.org/c/announce/25"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-30",
+            "kind": "release",
+            "summary": "Julia posted the v1.14.0-beta2 availability announcement.",
+            "relevance": "A later beta in an active ecosystem; distinct from runtime versions explicitly supported by the packages.",
+            "urls": [
+              "https://discourse.julialang.org/c/announce/25"
+            ],
+            "relation": "after"
+          },
+          {
+            "date": "2026-12-01",
+            "kind": "release",
+            "summary": "The DocBrowser maintainer announced that their v0.1.5 image support shipped.",
+            "relevance": "An independent nearby follow-up in the selected comparison’s package channel; no natural relationship to Korean text analysis is claimed.",
+            "urls": [
+              "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139/17"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'package-announcements' returned 17 indexed opening records dated inside the scope; returned dates 2026-11-17 through 2026-12-01. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://discourse.julialang.org/search.json?q=in%3Afirst+after%3A2026-11-16+before%3A2026-12-02+category%3Apackage-announcements&order=oldest",
+              "https://discourse.julialang.org/c/package-announcements/60"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Dates verified in Julia Announcements and footed in the other thread’s real release follow-up.",
+            "urls": [
+              "https://discourse.julialang.org/c/announce/25",
+              "https://discourse.julialang.org/t/ann-docbrowser-extend-help-mode-into-a-julia-and-package-documentation-browser/143139/17"
+            ]
+          }
+        ],
+        "interpretation": "An LTS release was recent at announcement and a beta followed. KiwiKorean’s evidence does not show traffic from either or any link to DocBrowser.",
+        "decision": "Report tested Julia versions and JLL platforms, then use a real native-language tokenization example rather than a generic language-release hook."
       }
     }
   ],

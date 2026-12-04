@@ -232,6 +232,66 @@
             "https://www.mobile01.com/topicdetail.php?f=174&t=7314809"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-03",
+          "to": "2026-11-17",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-11-05",
+            "kind": "community_activity",
+            "summary": "같은 게시판에서 「遊戲、音樂需求配電腦」가 공개됐다.",
+            "relevance": "독립 스레드가 제공하는 당시 주제의 한 갈래다. 행사의 존재, 글의 연계, 노출량을 입증하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=174&t=7313354",
+              "https://www.mobile01.com/topiclist.php?f=174"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-11",
+            "kind": "external_distribution",
+            "summary": "PChome 24h가 당일 한정 결제 및 등록 조건을 명시한 2026 雙11 제휴카드 행사를 진행했다.",
+            "relevance": "대만 유통의 비교 가격이 바뀔 수 있는 구간이다. 참조 글이 따로 밝힌 구매 채널이나 카드 조건과 혼합하지 않는다.",
+            "urls": [
+              "https://24h.pchome.com.tw/edm/card/register/R30169106.htm"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "같은 게시판에서 「遊戲、音樂需求配電腦」가 공개됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=174&t=7313354",
+              "https://www.mobile01.com/topiclist.php?f=174"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "대만 조립부품 판매·프로모션 일정에 해당하는 날짜 있는 발표·유통 자료를 확인했다. 동일 판매 조건이나 글의 귀속 채널은 출처가 밝힌 범위만 적용한다.",
+            "urls": [
+              "https://24h.pchome.com.tw/edm/card/register/R30169106.htm"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "날짜 있는 기관·사업자·주최·편집 공표 자료로 사건의 일정과 글의 시간관계를 대조했다. 글 본문·댓글이 증명하는 범위와 별도로 기록했다.",
+            "urls": [
+              "https://24h.pchome.com.tw/edm/card/register/R30169106.htm"
+            ]
+          }
+        ],
+        "interpretation": "PChome 24h가 당일 한정 결제 및 등록 조건을 명시한 2026 雙11 제휴카드 행사를 진행했다. 별도 스레드가 당시 논의의 일부를 확인해 준다. 게시판 도달률과 반응 차이의 원인은 공개 기록에서 검증할 수 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "확인된 사건일을 실험 로그에 넣고 동일 조건의 변형끼리 비교한다. 카드·판매처·가격 확인 시각을 고정한 뒤 예산표의 상세도를 비교한다."
       }
     },
     {
@@ -414,6 +474,66 @@
             "https://www.mobile01.com/topicdetail.php?f=174&t=7315973"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-08",
+          "to": "2026-11-22",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-11-11",
+            "kind": "external_distribution",
+            "summary": "PChome 24h가 당일 한정 결제 및 등록 조건을 명시한 2026 雙11 제휴카드 행사를 진행했다.",
+            "relevance": "대만 유통의 비교 가격이 바뀔 수 있는 구간이다. 참조 글이 따로 밝힌 구매 채널이나 카드 조건과 혼합하지 않는다.",
+            "urls": [
+              "https://24h.pchome.com.tw/edm/card/register/R30169106.htm"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-16",
+            "kind": "community_activity",
+            "summary": "같은 게시판에서 「電腦菜單請益(更)(已解決)」가 공개됐다.",
+            "relevance": "독립 스레드가 제공하는 당시 주제의 한 갈래다. 행사의 존재, 글의 연계, 노출량을 입증하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=174&t=7316092",
+              "https://www.mobile01.com/topiclist.php?f=174"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "같은 게시판에서 「電腦菜單請益(更)(已解決)」가 공개됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=174&t=7316092",
+              "https://www.mobile01.com/topiclist.php?f=174"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "대만 조립부품 판매·프로모션 일정에 해당하는 날짜 있는 발표·유통 자료를 확인했다. 동일 판매 조건이나 글의 귀속 채널은 출처가 밝힌 범위만 적용한다.",
+            "urls": [
+              "https://24h.pchome.com.tw/edm/card/register/R30169106.htm"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "날짜 있는 기관·사업자·주최·편집 공표 자료로 사건의 일정과 글의 시간관계를 대조했다. 글 본문·댓글이 증명하는 범위와 별도로 기록했다.",
+            "urls": [
+              "https://24h.pchome.com.tw/edm/card/register/R30169106.htm"
+            ]
+          }
+        ],
+        "interpretation": "PChome 24h가 당일 한정 결제 및 등록 조건을 명시한 2026 雙11 제휴카드 행사를 진행했다. 별도 스레드가 당시 논의의 일부를 확인해 준다. 게시판 도달률과 반응 차이의 원인은 공개 기록에서 검증할 수 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "확인된 사건일을 실험 로그에 넣고 동일 조건의 변형끼리 비교한다. 카드·판매처·가격 확인 시각을 고정한 뒤 예산표의 상세도를 비교한다."
       }
     }
   ],

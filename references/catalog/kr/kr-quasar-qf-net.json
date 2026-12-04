@@ -159,6 +159,68 @@
             "https://quasarzone.com/bbs/qf_net/views/156172"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-18",
+          "to": "2026-12-02",
+          "timezone": "Asia/Seoul",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-23",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 인터넷 관련 글. 목록 제목은 ‘원룸에서 인터넷 속도 올려보신분계실까요?’.",
+            "relevance": "‘인터넷’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_net/views/156120"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-25",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 인터넷 관련 글. 목록 제목은 ‘인터넷 업로드 속도가 다운로드 속도의 반으로 나오는 이유 알수있을까요?’.",
+            "relevance": "‘인터넷’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_net/views/156147"
+            ],
+            "relation": "same_day"
+          },
+          {
+            "date": "2026-11-26",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 인터넷 관련 글. 목록 제목은 ‘컴퓨터 첫 부팅 시 인터넷 연결 자주 끊김’.",
+            "relevance": "‘인터넷’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_net/views/156203"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "2026-11-18~2026-12-02에 걸친 13일의 공개 목록에서 비교 원문을 뺀 31개 항목을 확인했다. 후기·질문 등 항목의 날짜와 주제를 비교했다. 페이지 밖과 조회·추천 노출의 전 과정을 포함하지 않는다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_net",
+              "https://quasarzone.com/bbs/qf_net?page=2"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "확인한 항목은 날짜가 남은 인접 커뮤니티 대화다. 원문에 연결되는 날짜가 검증된 공식 행사나 외부 유입을 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_net/views/156172",
+              "https://quasarzone.com/bbs/qf_net"
+            ]
+          }
+        ],
+        "interpretation": "회선·공유기·드라이버 질문이 같이 올라왔지만 공통 서비스 장애는 확인하지 못했다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 당일, 게시 후이다.",
+        "decision": "속도 앱은 새 PC·공용 회선·단위 차이를 구분하고 동시에 알려진 장애가 있는지 살핀다."
       }
     },
     {
@@ -253,6 +315,68 @@
             "https://quasarzone.com/bbs/qf_net/views/156151"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-18",
+          "to": "2026-12-02",
+          "timezone": "Asia/Seoul",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-23",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 인터넷 관련 글. 목록 제목은 ‘원룸에서 인터넷 속도 올려보신분계실까요?’.",
+            "relevance": "‘인터넷’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_net/views/156120"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-25",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 인터넷 관련 글. 목록 제목은 ‘인터넷 업로드 속도가 다운로드 속도의 반으로 나오는 이유 알수있을까요?’.",
+            "relevance": "‘인터넷’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_net/views/156147"
+            ],
+            "relation": "same_day"
+          },
+          {
+            "date": "2026-11-26",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 인터넷 관련 글. 목록 제목은 ‘컴퓨터 첫 부팅 시 인터넷 연결 자주 끊김’.",
+            "relevance": "‘인터넷’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_net/views/156203"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "2026-11-18~2026-12-02에 걸친 13일의 공개 목록에서 비교 원문을 뺀 31개 항목을 확인했다. 후기·질문 등 항목의 날짜와 주제를 비교했다. 페이지 밖과 조회·추천 노출의 전 과정을 포함하지 않는다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_net",
+              "https://quasarzone.com/bbs/qf_net?page=2"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "확인한 항목은 날짜가 남은 인접 커뮤니티 대화다. 원문에 연결되는 날짜가 검증된 공식 행사나 외부 유입을 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_net/views/156151",
+              "https://quasarzone.com/bbs/qf_net"
+            ]
+          }
+        ],
+        "interpretation": "회선·공유기·드라이버 질문이 같이 올라왔지만 공통 서비스 장애는 확인하지 못했다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 당일, 게시 후이다.",
+        "decision": "드라이버 안정성 콘텐츠는 배포 버전과 보드 조합별 테스트 시간을 따로 정한다."
       }
     }
   ],

@@ -227,6 +227,67 @@
             "https://www.mobile01.com/topicdetail.php?f=628&t=7305038"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-09-28",
+          "to": "2026-10-12",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-10-07",
+            "kind": "community_activity",
+            "summary": "같은 게시판에서 「假日登山紀實，大刀山、大九芎古道、溪州山、湳仔溝古道及頭寮山」가 공개됐다.",
+            "relevance": "독립 스레드가 제공하는 당시 주제의 한 갈래다. 행사의 존재, 글의 연계, 노출량을 입증하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=628&t=7305773",
+              "https://www.mobile01.com/topiclist.php?f=628"
+            ],
+            "relation": "after"
+          },
+          {
+            "date": "2026-10-10",
+            "kind": "seasonal",
+            "summary": "대만 국경일이며 정부 달력상 10/9–11 연휴가 예정되었다.",
+            "relevance": "주말 산행 계획의 달력 조건으로 볼 수 있다. 작성자의 산행일, 공휴일 노출, 방문객 규모를 입증하지는 않는다.",
+            "urls": [
+              "https://www.dgpa.gov.tw/FileConversion?filename=dgpa%2Ffiles%2F202506%2F105f965b-c3e3-49e8-9e67-dadedccb2052.pdf&name=%E9%99%84%E8%A1%A83.pdf&nfix="
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "같은 게시판에서 「假日登山紀實，大刀山、大九芎古道、溪州山、湳仔溝古道及頭寮山」가 공개됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=628&t=7305773",
+              "https://www.mobile01.com/topiclist.php?f=628"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "대만 휴일·등산로의 현지 운영 공지을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=628&t=7305038"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "산림청 嘉義 분서의 7월 17–19일 해당 옛길 1.6K 정비는 확인했으나 ±7일 게시창밖이다. 10월 초 통행 변화와 글이 담은 3.7K 현장 실측은 따로 확인해야 한다.",
+            "urls": [
+              "https://www.forest.gov.tw/0000007/news/0078821",
+              "https://www.forest.gov.tw/0000323"
+            ]
+          }
+        ],
+        "interpretation": "대만 국경일이며 정부 달력상 10/9–11 연휴가 예정되었다. 별도 스레드가 당시 논의의 일부를 확인해 준다. 게시판 도달률과 반응 차이의 원인은 공개 기록에서 검증할 수 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "확인된 사건일을 실험 로그에 넣고 동일 조건의 변형끼리 비교한다. 연휴와 평일을 분리하고 같은 난이도·현장 기상 조건에서 경로 카드 유무를 비교한다."
       }
     },
     {
@@ -339,6 +400,65 @@
             "https://www.mobile01.com/topicdetail.php?f=628&t=7306610"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-03",
+          "to": "2026-10-17",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-10-05",
+            "kind": "community_activity",
+            "summary": "비교용 별도 스레드 「〖特富野古道最新實況〗新手、老手都可以來參考！自忠→3.7K實際走一趟🥾🌲」가 이 게시판에 발행됐다.",
+            "relevance": "같은 시기에 볼 수 있었던 대만 당일 등산·현장 보고 표본 1건이다. 비교 선정 글이며 게시판의 당시 전체 목록이나 이용자 흐름을 대표하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=628&t=7305038"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-10-10",
+            "kind": "seasonal",
+            "summary": "대만 국경일이며 정부 달력상 10/9–11 연휴가 예정되었다.",
+            "relevance": "주말 산행 계획의 달력 조건으로 볼 수 있다. 작성자의 산행일, 공휴일 노출, 방문객 규모를 입증하지는 않는다.",
+            "urls": [
+              "https://www.dgpa.gov.tw/FileConversion?filename=dgpa%2Ffiles%2F202506%2F105f965b-c3e3-49e8-9e67-dadedccb2052.pdf&name=%E9%99%84%E8%A1%A83.pdf&nfix="
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "비교용 별도 스레드 「〖特富野古道最新實況〗新手、老手都可以來參考！自忠→3.7K實際走一趟🥾🌲」가 이 게시판에 발행됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=628&t=7305038",
+              "https://www.mobile01.com/topiclist.php?f=628"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "대만 휴일·등산로의 현지 운영 공지을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=628&t=7306610"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "날짜 있는 기관·사업자·주최·편집 공표 자료로 사건의 일정과 글의 시간관계를 대조했다. 글 본문·댓글이 증명하는 범위와 별도로 기록했다.",
+            "urls": [
+              "https://www.dgpa.gov.tw/FileConversion?filename=dgpa%2Ffiles%2F202506%2F105f965b-c3e3-49e8-9e67-dadedccb2052.pdf&name=%E9%99%84%E8%A1%A83.pdf&nfix="
+            ]
+          }
+        ],
+        "interpretation": "대만 국경일이며 정부 달력상 10/9–11 연휴가 예정되었다. 별도 스레드가 당시 논의의 일부를 확인해 준다. 게시판 도달률과 반응 차이의 원인은 공개 기록에서 검증할 수 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "확인된 사건일을 실험 로그에 넣고 동일 조건의 변형끼리 비교한다. 연휴와 평일을 분리하고 같은 난이도·현장 기상 조건에서 경로 카드 유무를 비교한다."
       }
     }
   ],

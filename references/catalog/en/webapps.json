@@ -187,6 +187,49 @@
             "https://webapps.stackexchange.com/questions/182654/when-i-am-in-a-google-meet-how-can-i-allow-anyone-to-join-the-google-meet-meeti"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-07",
+          "to": "2026-10-21",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-10-09",
+            "kind": "release",
+            "summary": "Google announced Studio changes including richer Calendar event metadata for Meet workflows, with gradual rollout planned from October 13.",
+            "relevance": "A real period update touching Calendar and Meet, separate from guest/lobby permissions in either reference.",
+            "urls": [
+              "https://workspaceupdates.googleblog.com/2026/10/new-logic-and-search-steps-in-workspace-Studio-help-expand-automation-capabilities.html"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'google-meet' returned 1 indexed opening records dated inside the scope; returned dates 2026-10-14 through 2026-10-14. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=webapps&order=asc&sort=creation&pagesize=100&tagged=google-meet&fromdate=1791331200&todate=1792627199",
+              "https://webapps.stackexchange.com"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Google’s October archive checked for guest/host changes. Its older waiting-room launch is in 2025; neither of these changes was presented as a new Open/Trusted rule.",
+            "urls": [
+              "https://workspaceupdates.googleblog.com/2026/10/",
+              "https://workspaceupdates.googleblog.com/2026/10/secondary-calendars-will-now-follow-the-lifecycle-of-their-owner.html",
+              "https://workspaceupdates.googleblog.com/2026/10/new-logic-and-search-steps-in-workspace-Studio-help-expand-automation-capabilities.html"
+            ]
+          }
+        ],
+        "interpretation": "The Studio rollout began around the latter post and concerns automation metadata, not who may enter. The author’s self-answer is a separate observation of the Open setting.",
+        "decision": "Check the native host policy and workspace type with legitimate test accounts. Version the instructions and distinguish rollout status from tested permissions."
       }
     },
     {
@@ -285,6 +328,59 @@
             "https://webapps.stackexchange.com/questions/182630/how-to-allow-non-host-participants-to-admit-external-guests-from-the-google-meet"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-09-25",
+          "to": "2026-10-09",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-10-05",
+            "kind": "rule_change",
+            "summary": "Google began rolling out secondary-calendar lifecycle change for non-personal Workspace users.",
+            "relevance": "Relevant background about Calendar ownership, but independent of admission by non-host meeting participants.",
+            "urls": [
+              "https://workspaceupdates.googleblog.com/2026/10/secondary-calendars-will-now-follow-the-lifecycle-of-their-owner.html"
+            ],
+            "relation": "after"
+          },
+          {
+            "date": "2026-10-09",
+            "kind": "release",
+            "summary": "Google announced Studio changes including richer Calendar event metadata for Meet workflows, with gradual rollout planned from October 13.",
+            "relevance": "A real period update touching Calendar and Meet, separate from guest/lobby permissions in either reference.",
+            "urls": [
+              "https://workspaceupdates.googleblog.com/2026/10/new-logic-and-search-steps-in-workspace-Studio-help-expand-automation-capabilities.html"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'google-meet' returned 1 indexed opening records dated inside the scope; returned dates 2026-10-02 through 2026-10-02. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=webapps&order=asc&sort=creation&pagesize=100&tagged=google-meet&fromdate=1790294400&todate=1791590399",
+              "https://webapps.stackexchange.com"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Google’s October archive checked for guest/host changes. Its older waiting-room launch is in 2025; neither of these changes was presented as a new Open/Trusted rule.",
+            "urls": [
+              "https://workspaceupdates.googleblog.com/2026/10/",
+              "https://workspaceupdates.googleblog.com/2026/10/secondary-calendars-will-now-follow-the-lifecycle-of-their-owner.html",
+              "https://workspaceupdates.googleblog.com/2026/10/new-logic-and-search-steps-in-workspace-Studio-help-expand-automation-capabilities.html"
+            ]
+          }
+        ],
+        "interpretation": "The calendar lifecycle rollout followed the thread and cannot have informed the original self-answer. The linked Google Calendar gear is a controls entry point, not evidence of a rule change.",
+        "decision": "Show the specific role/settings screen and how it behaves in one authorized hosted meeting, avoiding any claim about organisation-wide access."
       }
     }
   ],

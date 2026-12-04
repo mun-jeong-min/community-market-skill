@@ -178,6 +178,58 @@
             "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-12",
+          "to": "2026-11-26",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-20",
+            "kind": "release",
+            "summary": "Mozilla announced its redesigned Firefox Add-on Developer Hub with a submission progress interface.",
+            "relevance": "The announcement falls between the initial queue-delay report and the unlisted-to-listed troubleshooting post.",
+            "urls": [
+              "https://blog.mozilla.org/addons/2026/11/20/unveiling-the-all-new-firefox-add-on-developer-hub/"
+            ],
+            "relation": "after"
+          },
+          {
+            "date": "2026-11-24",
+            "kind": "community_activity",
+            "summary": "A Mozilla forum representative reported escalating delayed add-ons from the earlier queue discussion for internal review.",
+            "relevance": "A dated support event observed separately from the general dashboard change.",
+            "urls": [
+              "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326/9"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'addons-mozilla-org' returned 4 indexed opening records dated inside the scope; returned dates 2026-11-12 through 2026-11-24. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://discourse.mozilla.org/search.json?q=in%3Afirst+after%3A2026-11-11+before%3A2026-11-27+category%3Aaddons-mozilla-org&order=oldest",
+              "https://discourse.mozilla.org/c/add-ons/addons-mozilla-org/109"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Official Add-ons blog and original escalation reply distinguish the dashboard’s rollout announcement from the handling of individual review queues.",
+            "urls": [
+              "https://blog.mozilla.org/addons/2026/11/20/unveiling-the-all-new-firefox-add-on-developer-hub/",
+              "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326/9"
+            ]
+          }
+        ],
+        "interpretation": "The redesigned hub announcement came one day later. The escalation verifies a support response but not approval or that the new interface caused the wait.",
+        "decision": "Use submission date, reviewer status and ID if appropriate in the authorized support path. Do not plan a release hook until the listing state is verifiable."
       }
     },
     {
@@ -278,6 +330,58 @@
             "https://discourse.mozilla.org/t/unable-to-change-approved-unlisted-extension-to-publicly-listed/150382"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-15",
+          "to": "2026-11-29",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-20",
+            "kind": "release",
+            "summary": "Mozilla announced its redesigned Firefox Add-on Developer Hub with a submission progress interface.",
+            "relevance": "The announcement falls between the initial queue-delay report and the unlisted-to-listed troubleshooting post.",
+            "urls": [
+              "https://blog.mozilla.org/addons/2026/11/20/unveiling-the-all-new-firefox-add-on-developer-hub/"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-24",
+            "kind": "community_activity",
+            "summary": "A Mozilla forum representative reported escalating delayed add-ons from the earlier queue discussion for internal review.",
+            "relevance": "A dated support event observed separately from the general dashboard change.",
+            "urls": [
+              "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326/9"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'addons-mozilla-org' returned 4 indexed opening records dated inside the scope; returned dates 2026-11-19 through 2026-11-27. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://discourse.mozilla.org/search.json?q=in%3Afirst+after%3A2026-11-14+before%3A2026-11-30+category%3Aaddons-mozilla-org&order=oldest",
+              "https://discourse.mozilla.org/c/add-ons/addons-mozilla-org/109"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Official Add-ons blog and original escalation reply distinguish the dashboard’s rollout announcement from the handling of individual review queues.",
+            "urls": [
+              "https://blog.mozilla.org/addons/2026/11/20/unveiling-the-all-new-firefox-add-on-developer-hub/",
+              "https://discourse.mozilla.org/t/stuck-in-a-queue-for-37-days-not-sure-what-to-do/150326/9"
+            ]
+          }
+        ],
+        "interpretation": "The new dashboard was announced two days earlier; the author’s own wording still documents a concrete channel workflow. The public reply points to a procedure without proving universal rollout.",
+        "decision": "Capture the actual listed/unlisted UI and promotion availability after approval, with rollout stage recorded in instructions."
       }
     }
   ],

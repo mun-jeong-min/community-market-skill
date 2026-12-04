@@ -224,6 +224,44 @@
             "https://www.dcard.tw/f/makeup/p/262476417"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": null,
+          "to": null,
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "공개 원문과 게시판에서 이 글의 절대 발행일을 확인하지 못했다. 현재 목록·상대 표시·댓글 시점으로 과거 발행일을 추정하지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/makeup/p/262476417",
+              "https://www.dcard.tw/f/makeup"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "해당 점포·브랜드의 백화점 주년 행사을(를) 떠올릴 수 있는 글이지만, 대조할 게시 기준일이 없어 해당 기간의 일치 여부를 판단할 수 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/makeup/p/262476417"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "본문에 등장하는 경험·구매·여행 시점과 게시 시점은 별개로 봤다. 게시 전후 사건을 시간순으로 위치시킬 수 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/makeup/p/262476417"
+            ]
+          }
+        ],
+        "interpretation": "다중 브랜드 주년 행사 개봉의 내용은 형식·독자 반응 참고에 사용한다. 당시 행사·유통·노출의 영향은 미확인이다.",
+        "decision": "날짜를 볼 수 있는 동형 글을 확보해 달력 조건부터 재검증한다. 동일 점포·행사 주차에서 실구매 구성표와 단순 제품 사진을 비교한다."
       }
     },
     {
@@ -374,6 +412,44 @@
             "https://www.dcard.tw/f/makeup/p/262363349"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": null,
+          "to": null,
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "공식 창작자 계정의 #生活打卡計畫는 2026-01-01 시작으로 월간 창작을 권장한다. 표본이 캠페인 태그를 사용한 사실과 실제 등록·추천 또는 당일 트래픽은 구분하며 발행일은 복원하지 못했다.",
+            "urls": [
+              "https://www.dcard.tw/@creator_angel/post/260567091",
+              "https://www.dcard.tw/f/makeup/p/262363349"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "해당 점포·브랜드의 백화점 주년 행사을(를) 떠올릴 수 있는 글이지만, 대조할 게시 기준일이 없어 해당 기간의 일치 여부를 판단할 수 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/makeup/p/262363349"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "본문에 등장하는 경험·구매·여행 시점과 게시 시점은 별개로 봤다. 게시 전후 사건을 시간순으로 위치시킬 수 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/makeup/p/262363349"
+            ]
+          }
+        ],
+        "interpretation": "단일 브랜드 주년 행사 개봉의 내용은 형식·독자 반응 참고에 사용한다. 당시 행사·유통·노출의 영향은 미확인이다.",
+        "decision": "날짜를 볼 수 있는 동형 글을 확보해 달력 조건부터 재검증한다. 동일 점포·행사 주차에서 실구매 구성표와 단순 제품 사진을 비교한다."
       }
     },
     {
@@ -525,6 +601,44 @@
             "https://www.dcard.tw/f/makeup/p/262459096"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": null,
+          "to": null,
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "공개 원문과 게시판에서 이 글의 절대 발행일을 확인하지 못했다. 현재 목록·상대 표시·댓글 시점으로 과거 발행일을 추정하지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/makeup/p/262459096",
+              "https://www.dcard.tw/f/makeup"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "해당 점포·브랜드의 백화점 주년 행사을(를) 떠올릴 수 있는 글이지만, 대조할 게시 기준일이 없어 해당 기간의 일치 여부를 판단할 수 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/makeup/p/262459096"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "본문에 등장하는 경험·구매·여행 시점과 게시 시점은 별개로 봤다. 게시 전후 사건을 시간순으로 위치시킬 수 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/makeup/p/262459096"
+            ]
+          }
+        ],
+        "interpretation": "백화점 주년 행사 구매 후기의 내용은 형식·독자 반응 참고에 사용한다. 당시 행사·유통·노출의 영향은 미확인이다.",
+        "decision": "날짜를 볼 수 있는 동형 글을 확보해 달력 조건부터 재검증한다. 동일 점포·행사 주차에서 실구매 구성표와 단순 제품 사진을 비교한다."
       }
     },
     {
@@ -655,6 +769,68 @@
             "https://www.dcard.tw/f/makeup/p/262502517"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-18",
+          "to": "2026-12-02",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-11-19",
+            "kind": "community_activity",
+            "summary": "비교용 별도 스레드 「#分享 2026 肌膚之鑰週年慶」가 이 게시판에 발행됐다.",
+            "relevance": "같은 시기에 볼 수 있었던 11월 백화점 주년 행사 구매·개봉 후기 표본 1건이다. 비교 선정 글이며 게시판의 당시 전체 목록이나 이용자 흐름을 대표하지 않는다.",
+            "urls": [
+              "https://www.dcard.tw/f/makeup/p/262474555"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-26",
+            "kind": "external_distribution",
+            "summary": "신광미쓰코시 타이베이 역전점의 공식 2026 주년 행사 전단이 11/26 시작 판매 일정과 업종 혜택을 보여준다.",
+            "relevance": "대만 백화점 주년 행사의 같은 주차에 해당한다. 참조 글의 구매 점포가 특정되지 않으며 전단의 가격·선물은 해당 매장에 한정된다.",
+            "urls": [
+              "https://www.skm.com.tw/dm_list/2?area_code=Northern",
+              "https://www.skm.com.tw/store_branch/2"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "비교용 별도 스레드 「#分享 2026 肌膚之鑰週年慶」가 이 게시판에 발행됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/makeup/p/262474555",
+              "https://www.dcard.tw/f/makeup"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "신광미쓰코시 타이베이 역전점의 공식 2026 주년 행사 전단이 11/26 시작 판매 일정과 업종 혜택을 보여준다.",
+            "urls": [
+              "https://www.skm.com.tw/dm_list/2?area_code=Northern",
+              "https://www.skm.com.tw/store_branch/2"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "대만 백화점 주년 행사의 같은 주차에 해당한다. 참조 글의 구매 점포가 특정되지 않으며 전단의 가격·선물은 해당 매장에 한정된다.",
+            "urls": [
+              "https://www.skm.com.tw/dm_list/2?area_code=Northern",
+              "https://www.skm.com.tw/store_branch/2"
+            ]
+          }
+        ],
+        "interpretation": "대만 백화점 주년 행사의 같은 주차에 해당한다. 참조 글의 구매 점포가 특정되지 않으며 전단의 가격·선물은 해당 매장에 한정된다. 게시 시계의 UTC 오프셋과 게시판 반응 유입은 공개 원문에서 확인되지 않았다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 동일 점포·행사 주차에서 실구매 구성표와 단순 제품 사진을 비교한다."
       }
     },
     {
@@ -785,6 +961,68 @@
             "https://www.dcard.tw/f/makeup/p/262474555"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-12",
+          "to": "2026-11-26",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-11-25",
+            "kind": "community_activity",
+            "summary": "비교용 별도 스레드 「#分享 YSL、Jo Malone、克蘭詩週年慶預購會分享」가 이 게시판에 발행됐다.",
+            "relevance": "같은 시기에 볼 수 있었던 11월 백화점 주년 행사 구매·개봉 후기 표본 1건이다. 비교 선정 글이며 게시판의 당시 전체 목록이나 이용자 흐름을 대표하지 않는다.",
+            "urls": [
+              "https://www.dcard.tw/f/makeup/p/262502517"
+            ],
+            "relation": "after"
+          },
+          {
+            "date": "2026-11-26",
+            "kind": "external_distribution",
+            "summary": "신광미쓰코시 타이베이 역전점의 공식 2026 주년 행사 전단이 11/26 시작 판매 일정과 업종 혜택을 보여준다.",
+            "relevance": "대만 백화점 주년 행사의 같은 주차에 해당한다. 참조 글의 구매 점포가 특정되지 않으며 전단의 가격·선물은 해당 매장에 한정된다.",
+            "urls": [
+              "https://www.skm.com.tw/dm_list/2?area_code=Northern",
+              "https://www.skm.com.tw/store_branch/2"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "비교용 별도 스레드 「#分享 YSL、Jo Malone、克蘭詩週年慶預購會分享」가 이 게시판에 발행됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/makeup/p/262502517",
+              "https://www.dcard.tw/f/makeup"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "신광미쓰코시 타이베이 역전점의 공식 2026 주년 행사 전단이 11/26 시작 판매 일정과 업종 혜택을 보여준다.",
+            "urls": [
+              "https://www.skm.com.tw/dm_list/2?area_code=Northern",
+              "https://www.skm.com.tw/store_branch/2"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "대만 백화점 주년 행사의 같은 주차에 해당한다. 참조 글의 구매 점포가 특정되지 않으며 전단의 가격·선물은 해당 매장에 한정된다.",
+            "urls": [
+              "https://www.skm.com.tw/dm_list/2?area_code=Northern",
+              "https://www.skm.com.tw/store_branch/2"
+            ]
+          }
+        ],
+        "interpretation": "대만 백화점 주년 행사의 같은 주차에 해당한다. 참조 글의 구매 점포가 특정되지 않으며 전단의 가격·선물은 해당 매장에 한정된다. 게시 시계의 UTC 오프셋과 게시판 반응 유입은 공개 원문에서 확인되지 않았다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 동일 점포·행사 주차에서 실구매 구성표와 단순 제품 사진을 비교한다."
       }
     }
   ],

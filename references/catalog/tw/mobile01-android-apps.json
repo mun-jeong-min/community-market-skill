@@ -217,6 +217,66 @@
             "https://www.mobile01.com/topicdetail.php?f=423&t=7316404"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-10",
+          "to": "2026-11-24",
+          "timezone": null,
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-10",
+            "kind": "rule_change",
+            "summary": "Wonderple이 Wonder Fridge의 개정 개인정보 처리방침 효력일을 11/10으로 명시했다.",
+            "relevance": "게시글의 가족 공유와 식품·영수증 인식은 사용자가 데이터 처리 고지를 확인할 만한 기능이다. 앱 출시일과 설치 수는 이 자료에 없다.",
+            "urls": [
+              "https://wonderplecorp.com/apps/wonder-fridge/privacy/"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-11",
+            "kind": "community_activity",
+            "summary": "같은 게시판에서 「〖自製App分享〗BitClick｜用節點拉線做 Android 自動化，支援取色、OCR、圖片偵測與手勢錄製」가 공개됐다.",
+            "relevance": "독립 스레드가 제공하는 당시 주제의 한 갈래다. 행사의 존재, 글의 연계, 노출량을 입증하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=423&t=7315093",
+              "https://www.mobile01.com/topiclist.php?f=423"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "같은 게시판에서 「〖自製App分享〗BitClick｜用節點拉線做 Android 自動化，支援取色、OCR、圖片偵測與手勢錄製」가 공개됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=423&t=7315093",
+              "https://www.mobile01.com/topiclist.php?f=423"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "자작 앱의 실제 스토어 출시 또는 공개 버전 기록을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=423&t=7316404"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "게시글의 가족 공유와 식품·영수증 인식은 사용자가 데이터 처리 고지를 확인할 만한 기능이다. 앱 출시일과 설치 수는 이 자료에 없다.",
+            "urls": [
+              "https://wonderplecorp.com/apps/wonder-fridge/privacy/"
+            ]
+          }
+        ],
+        "interpretation": "게시글의 가족 공유와 식품·영수증 인식은 사용자가 데이터 처리 고지를 확인할 만한 기능이다. 앱 출시일과 설치 수는 이 자료에 없다. 게시 시계의 UTC 오프셋과 게시판 반응 유입은 공개 원문에서 확인되지 않았다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 외부 스토어 업데이트 시점과 게시판 날짜를 따로 기록하고 동일 주차에 첫 작업 GIF 유무를 비교한다."
       }
     },
     {
@@ -318,6 +378,57 @@
             "https://www.mobile01.com/topicdetail.php?f=423&t=7319321"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-20",
+          "to": "2026-12-04",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-11-23",
+            "kind": "community_activity",
+            "summary": "같은 게시판에서 「黑白極簡的查火車時刻APP」가 공개됐다.",
+            "relevance": "독립 스레드가 제공하는 당시 주제의 한 갈래다. 행사의 존재, 글의 연계, 노출량을 입증하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=423&t=7318109",
+              "https://www.mobile01.com/topiclist.php?f=423"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "같은 게시판에서 「黑白極簡的查火車時刻APP」가 공개됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=423&t=7318109",
+              "https://www.mobile01.com/topiclist.php?f=423"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "제작자 게시글은 ‘上架了’로 소개한다. 제품 공식 페이지의 이 조사에서 확보한 2주 전 캐시는 양쪽 스토어를 출시 예정으로 표시했다. 두 기록의 시차와 검증 가능한 버전·스토어 이력이 있어야 실제 배포일을 확정할 수 있다.",
+            "urls": [
+              "https://www.inhealthapp.com/"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "자작 앱의 실제 스토어 출시 또는 공개 버전 기록과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=423&t=7319321",
+              "https://www.mobile01.com/topiclist.php?f=423"
+            ]
+          }
+        ],
+        "interpretation": "같은 게시판에서 「黑白極簡的查火車時刻APP」가 공개됐다. 이 날짜 근접 사례는 당시 같은 보드의 대화 일부이며 유입, 규칙 변경, 공식 행사 여부는 미확인이다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다. 조사창 말일은 이번 관측일이며 그 이후는 미관측이다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 외부 스토어 업데이트 시점과 게시판 날짜를 따로 기록하고 동일 주차에 첫 작업 GIF 유무를 비교한다."
       }
     },
     {
@@ -486,6 +597,57 @@
             "https://www.mobile01.com/topicdetail.php?f=423&t=7229956"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-02-21",
+          "to": "2026-03-07",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-02-26",
+            "kind": "release",
+            "summary": "Google이 Android 17 베타 2를 공개하고 호환성 테스트용 공개 자료를 올렸다.",
+            "relevance": "자작 앱 게시물 인접 기간의 플랫폼 변경이다. 글이 사용한 POCO X3의 OS 버전이나 변경과의 연관은 소스에 없다.",
+            "urls": [
+              "https://developer.android.com/blog/posts/the-second-beta-of-android-17?hl=en"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=423",
+              "https://www.mobile01.com/topiclist.php?f=423&p=2",
+              "https://www.mobile01.com/topiclist.php?f=423&p=3",
+              "https://www.mobile01.com/topicdetail.php?f=423&t=7229956"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Google이 Android 17 베타 2를 공개하고 호환성 테스트용 공개 자료를 올렸다.",
+            "urls": [
+              "https://developer.android.com/blog/posts/the-second-beta-of-android-17?hl=en"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "자작 앱 게시물 인접 기간의 플랫폼 변경이다. 글이 사용한 POCO X3의 OS 버전이나 변경과의 연관은 소스에 없다.",
+            "urls": [
+              "https://developer.android.com/blog/posts/the-second-beta-of-android-17?hl=en"
+            ]
+          }
+        ],
+        "interpretation": "자작 앱 게시물 인접 기간의 플랫폼 변경이다. 글이 사용한 POCO X3의 OS 버전이나 변경과의 연관은 소스에 없다. 게시 시계의 UTC 오프셋과 게시판 반응 유입은 공개 원문에서 확인되지 않았다.",
+        "decision": "게시 성과를 날짜만으로 예측하지 않고 시험 전에 당시와 현재 보드 공지를 다시 확인한다. 외부 스토어 업데이트 시점과 게시판 날짜를 따로 기록하고 동일 주차에 첫 작업 GIF 유무를 비교한다."
       }
     },
     {
@@ -600,6 +762,48 @@
             "https://www.mobile01.com/topicdetail.php?f=423&t=7235476"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-03-08",
+          "to": "2026-03-22",
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=423",
+              "https://www.mobile01.com/topiclist.php?f=423&p=2",
+              "https://www.mobile01.com/topiclist.php?f=423&p=3",
+              "https://www.mobile01.com/topicdetail.php?f=423&t=7235476"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "원문에 연결된 운영자의 LifeHere Google Play 페이지 및 자체 소개에서 실제 Android 배포 경로를 확인했다. 공개 스토어 화면에는 8월 업데이트만 보여서 3/15 게시물의 여행 기능 릴리스 일자를 독립 확인하지 못했다.",
+            "urls": [
+              "https://play.google.com/store/apps/details?id=dev.zodic.LifeHere",
+              "https://lifeapi.zodic.dev/"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "자작 앱의 실제 스토어 출시 또는 공개 버전 기록과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=423&t=7235476",
+              "https://www.mobile01.com/topiclist.php?f=423"
+            ]
+          }
+        ],
+        "interpretation": "직접 만든 안드로이드 생활 앱 공개에 대한 게시일만 확인된다. 당시 자작 앱의 실제 스토어 출시 또는 공개 버전 기록 관련 사건이나 외부 유입이 이 글 성과에 영향을 줬는지 검증할 공개 기간 기록은 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "게시 성과를 날짜만으로 예측하지 않고 시험 전에 당시와 현재 보드 공지를 다시 확인한다. 외부 스토어 업데이트 시점과 게시판 날짜를 따로 기록하고 동일 주차에 첫 작업 GIF 유무를 비교한다."
       }
     }
   ],

@@ -166,6 +166,58 @@
             "https://ja.wordpress.org/support/topic/%e3%83%9e%e3%83%ab%e3%83%81%e3%82%b5%e3%82%a4%e3%83%88%e5%8c%96%e3%81%ab%e5%a4%b1%e6%95%97%e3%81%97%e3%81%a6%e5%be%a9%e6%97%a7%e4%b8%8d%e8%83%bd/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2024-11-28",
+          "to": "2024-12-12",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2024-12-05",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "모더레이터가 기존 페이지 복구와 데이터베이스 상태를 구분해 점검하자고 제안했다.",
+            "relevance": "게시 16분 내 첫 공개 지점이고 사이트 이전 공지는 확인되지 않았다.",
+            "urls": [
+              "https://ja.wordpress.org/support/topic/%e3%83%9e%e3%83%ab%e3%83%81%e3%82%b5%e3%82%a4%e3%83%88%e5%8c%96%e3%81%ab%e5%a4%b1%e6%95%97%e3%81%97%e3%81%a6%e5%be%a9%e6%97%a7%e4%b8%8d%e8%83%bd/#post-11690160"
+            ]
+          },
+          {
+            "date": "2024-12-06",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "작성자가 호스팅사 백업을 통해 복구를 마쳤다고 보고했다.",
+            "relevance": "이전 작업 시 사이트별 백업 가용성을 확인하라는 실제 후속 근거다.",
+            "urls": [
+              "https://ja.wordpress.org/support/topic/%e3%83%9e%e3%83%ab%e3%83%81%e3%82%b5%e3%82%a4%e3%83%88%e5%8c%96%e3%81%ab%e5%a4%b1%e6%95%97%e3%81%97%e3%81%a6%e5%be%a9%e6%97%a7%e4%b8%8d%e8%83%bd/#post-11690175"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "공개 지원 스레드의 JST 답글 시각과 주제 흐름을 확인했다. 현재 카테고리 목록은 당시 전체 일별 게시량 또는 노출 순위를 재현하지 않는다.",
+            "urls": [
+              "https://ja.wordpress.org/support/forum/multisite/",
+              "https://ja.wordpress.org/support/topic/%e3%83%9e%e3%83%ab%e3%83%81%e3%82%b5%e3%82%a4%e3%83%88%e5%8c%96%e3%81%ab%e5%a4%b1%e6%95%97%e3%81%97%e3%81%a6%e5%be%a9%e6%97%a7%e4%b8%8d%e8%83%bd/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "코어 아카이브에서 게시 전후 7일 이내 해당 맥락의 코어 정식 릴리스가 확인되지 않았다. 6.7.1은 11월 21일이다.",
+            "urls": [
+              "https://wordpress.org/download/releases/",
+              "https://wordpress.org/documentation/article/wordpress-versions/"
+            ]
+          }
+        ],
+        "interpretation": "운영 작업과 복구에 한정된 흐름은 확인된다. 다수 사이트의 장애 시즌이 아니라 이 스레드의 결과다.",
+        "decision": "이전·백업 도구의 도움 글에서는 첫 시도 전 원복 경로와 백업 날짜의 위치를 별도로 보여 준다."
       }
     },
     {
@@ -254,6 +306,59 @@
             "https://ja.wordpress.org/support/topic/%e3%82%b5%e3%82%a4%e3%83%88%e3%83%8d%e3%83%83%e3%83%88%e3%83%af%e3%83%bc%e3%82%af%e7%ae%a1%e7%90%86%e3%81%8c%e8%a1%a8%e7%a4%ba%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%8f%e3%81%aa%e3%81%a3%e3%81%a6%e3%81%97/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2024-05-09",
+          "to": "2024-05-23",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2024-05-17",
+            "kind": "external_distribution",
+            "relation": "after",
+            "summary": "첫 독자가 SiteGround의 멀티사이트 도메인 변경 도움말을 공개 답글로 연결했다.",
+            "relevance": "설명 문서의 새 발행이 아니라 이 스레드에서 공유된 날짜다.",
+            "urls": [
+              "https://ja.wordpress.org/support/topic/%e3%82%b5%e3%82%a4%e3%83%88%e3%83%8d%e3%83%83%e3%83%88%e3%83%af%e3%83%bc%e3%82%af%e7%ae%a1%e7%90%86%e3%81%8c%e8%a1%a8%e7%a4%ba%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%8f%e3%81%aa%e3%81%a3%e3%81%a6%e3%81%97/#post-11687654",
+              "https://www.siteground.com/kb/change-domain-wordpress-multisite/"
+            ]
+          },
+          {
+            "date": "2024-05-17",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "작성자는 35분 뒤 문서를 참고해 수정하겠다고 답했다.",
+            "relevance": "공식 문서 공유 뒤 의향은 확인되지만 실제 성공까지 보이지 않는다.",
+            "urls": [
+              "https://ja.wordpress.org/support/topic/%e3%82%b5%e3%82%a4%e3%83%88%e3%83%8d%e3%83%83%e3%83%88%e3%83%af%e3%83%bc%e3%82%af%e7%ae%a1%e7%90%86%e3%81%8c%e8%a1%a8%e7%a4%ba%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%8f%e3%81%aa%e3%81%a3%e3%81%a6%e3%81%97/#post-11687655"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "공개 지원 스레드의 JST 답글 시각과 주제 흐름을 확인했다. 현재 카테고리 목록은 당시 전체 일별 게시량 또는 노출 순위를 재현하지 않는다.",
+            "urls": [
+              "https://ja.wordpress.org/support/forum/multisite/",
+              "https://ja.wordpress.org/support/topic/%e3%82%b5%e3%82%a4%e3%83%88%e3%83%8d%e3%83%83%e3%83%88%e3%83%af%e3%83%bc%e3%82%af%e7%ae%a1%e7%90%86%e3%81%8c%e8%a1%a8%e7%a4%ba%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%8f%e3%81%aa%e3%81%a3%e3%81%a6%e3%81%97/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "코어 공개 아카이브에서 6.5.3은 5월 7일로 기준 창 밖이다. 연결된 외부 도움말 발행일을 본문 주장에 쓰지 않았다.",
+            "urls": [
+              "https://wordpress.org/download/releases/",
+              "https://www.siteground.com/kb/change-domain-wordpress-multisite/"
+            ]
+          }
+        ],
+        "interpretation": "주소 변경과 네트워크 관리 장애라는 사용자 사건이 중심이다. 앱 업데이트 요일로 답글 효과를 설명할 수 없다.",
+        "decision": "이전 도구는 문서 링크 뒤에 적용 확인 방법을 넣고, 링크 열람과 복구 성공을 서로 다른 측정값으로 기록한다."
       }
     },
     {
@@ -344,6 +449,58 @@
             "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-4/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2023-10-24",
+          "to": "2023-11-07",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2023-11-01",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "모더레이터의 전날 질문에 작성자가 문제를 관리자 비밀번호 분실로 좁혔다.",
+            "relevance": "멀티사이트 작업이 아니라 계정 복구에서도 이 보드가 쓰였음을 보여 준다.",
+            "urls": [
+              "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-4/#post-11685241"
+            ]
+          },
+          {
+            "date": "2023-11-07",
+            "kind": "release",
+            "relation": "after",
+            "summary": "공식 코어 아카이브에 WordPress 6.4가 게시됐다.",
+            "relevance": "첫 질문과 문제 확인 답글보다 뒤에 이루어진 정식 출시다.",
+            "urls": [
+              "https://wordpress.org/download/releases/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "공개 지원 스레드의 JST 답글 시각과 주제 흐름을 확인했다. 현재 카테고리 목록은 당시 전체 일별 게시량 또는 노출 순위를 재현하지 않는다.",
+            "urls": [
+              "https://ja.wordpress.org/support/forum/multisite/",
+              "https://ja.wordpress.org/support/topic/wordpress%e3%81%ab%e3%83%ad%e3%82%b0%e3%82%a4%e3%83%b3%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84-4/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "6.4 아카이브 및 질문자의 문제 확인 날짜를 대조했다.",
+            "urls": [
+              "https://wordpress.org/download/releases/",
+              "https://wordpress.org/documentation/article/wordpress-versions/"
+            ]
+          }
+        ],
+        "interpretation": "공개된 질문·답글은 정식 출시 전이었다. 출시 날짜가 보도량이나 이 글의 개별 답글을 설명하지 않는다.",
+        "decision": "관리자 복구 제품은 질문의 처음에 URL·계정명·비밀번호·접근 권한을 분류한다. 여러 답글이 오가는 기존 케이스와 시도 횟수를 비교한다."
       }
     },
     {
@@ -431,6 +588,69 @@
             "https://ja.wordpress.org/support/topic/%e3%83%87%e3%82%a3%e3%82%b9%e3%82%ab%e3%83%83%e3%82%b7%e3%83%a7%e3%83%b3%e3%81%ae%e8%a8%ad%e5%ae%9a%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2023-11-02",
+          "to": "2023-11-16",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2023-11-07",
+            "kind": "release",
+            "relation": "before",
+            "summary": "WordPress 6.4의 정식 버전이 코어 아카이브에 나타났다.",
+            "relevance": "글보다 이틀 앞서지만 작성자가 설치한 버전은 적지 않았다.",
+            "urls": [
+              "https://wordpress.org/download/releases/"
+            ]
+          },
+          {
+            "date": "2023-11-09",
+            "kind": "release",
+            "relation": "same_day",
+            "summary": "코어 아카이브에서 같은 날짜 6.4.1을 확인했다.",
+            "relevance": "일반 유지보수 발표와 특정 댓글 설정 오류를 연결할 구성 근거는 없다.",
+            "urls": [
+              "https://wordpress.org/download/releases/",
+              "https://wordpress.org/documentation/article/wordpress-versions/"
+            ]
+          },
+          {
+            "date": "2023-11-10",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "공개 답변에서 모더레이터가 기본 점검 체크리스트를 연결했다.",
+            "relevance": "작성자의 실제 시도 및 성공을 보여 주는 후속 답글은 없다.",
+            "urls": [
+              "https://ja.wordpress.org/support/topic/%e3%83%87%e3%82%a3%e3%82%b9%e3%82%ab%e3%83%83%e3%82%b7%e3%83%a7%e3%83%b3%e3%81%ae%e8%a8%ad%e5%ae%9a%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/#post-11685371"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "공개 지원 스레드의 JST 답글 시각과 주제 흐름을 확인했다. 현재 카테고리 목록은 당시 전체 일별 게시량 또는 노출 순위를 재현하지 않는다.",
+            "urls": [
+              "https://ja.wordpress.org/support/forum/multisite/",
+              "https://ja.wordpress.org/support/topic/%e3%83%87%e3%82%a3%e3%82%b9%e3%82%ab%e3%83%83%e3%82%b7%e3%83%a7%e3%83%b3%e3%81%ae%e8%a8%ad%e5%ae%9a%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "공식 아카이브의 6.4 및 6.4.1 출시일과 포럼의 공개 반응을 대조했다.",
+            "urls": [
+              "https://wordpress.org/download/releases/",
+              "https://wordpress.org/documentation/article/wordpress-versions/"
+            ]
+          }
+        ],
+        "interpretation": "도움글 날짜가 업데이트와 겹치더라도 원인으로 쓸 버전 로그가 없다. 공개 자료에서는 설정 저장의 실제 결과도 확인되지 않는다.",
+        "decision": "설정 제품이면 현재 화면과 저장 후의 값, 사용한 WP 버전을 한 요청 양식에 남긴다. 신버전이 있다는 사실로 같은 장애라고 분류하지 않는다."
       }
     }
   ],

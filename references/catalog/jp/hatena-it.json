@@ -172,6 +172,59 @@
             "https://b.hatena.ne.jp/entry/s/blog.hamachiya.jp/entry/muse"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-26",
+            "kind": "external_distribution",
+            "relation": "before",
+            "summary": "다른 제작자가 note에 Muse로 해외 여행 영어 앱을 만든 사례를 올렸다.",
+            "relevance": "같은 주에 용도가 다른 Muse 사용기가 실제로 있었다. 12월 2일 서버 글과 직접 공유 관계는 확인되지 않는다.",
+            "urls": [
+              "https://note.com/dear_allium8656/n/n212bb503afc9"
+            ]
+          },
+          {
+            "date": "2026-12-02",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "Hatena에서 원문 계정의 오너 표시 북마크가 17:55:58 JST에 확인되고, 독자 쪽 첫 확인 댓글은 19:29:22에 복귀를 반겼다.",
+            "relevance": "출판 뒤 오너의 공개 등록, 그 뒤 독자 반응의 순서가 보인다.",
+            "urls": [
+              "https://b.hatena.ne.jp/entry/s/blog.hamachiya.jp/entry/muse",
+              "https://blog.hamachiya.jp/entry/muse"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "IT 엔트리와 공개 북마크 댓글 datePublished를 시간순으로 검토했다. 오너 북마크와 외부 참여를 구분했다.",
+            "urls": [
+              "https://b.hatena.ne.jp/entry/s/blog.hamachiya.jp/entry/muse",
+              "https://b.hatena.ne.jp/entrylist/it"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "note 사례와 원문 속 X DOOM 부록을 확인했다. 원문의 X 작품 링크는 11월 6일로 범위 밖이며 12월 유입 증거로 보지 않는다.",
+            "urls": [
+              "https://note.com/dear_allium8656/n/n212bb503afc9",
+              "https://blog.hamachiya.jp/entry/muse"
+            ]
+          }
+        ],
+        "interpretation": "동일 도구 사용기가 인접해도 유입이 공통 출시에서 왔다고 결론 낼 수 없다. 원문 발행, 작성자 배포와 독자 댓글은 별개의 관측이다.",
+        "decision": "AI 도구는 용도만 바꾼 복수 게시를 만들기 전에 실제 한 가지 사용 결과를 준비한다. 작성자가 소유 공개 계정으로 제출할 경우 자체 등록과 북마크 반응을 구분한다."
       }
     },
     {
@@ -269,6 +322,71 @@
             "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/ai-speed-failures-engineer-value"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-01",
+            "kind": "community_event",
+            "relation": "before",
+            "summary": "Speee 개발자 팀의 Advent Calendar 2026이 첫 날짜 기사를 연결했다.",
+            "relevance": "기업 회고가 단편 발행이 아니라 다일 시리즈에 포함된 근거다.",
+            "urls": [
+              "https://adventar.org/calendars/13036",
+              "https://tech.speee.jp/entry/uncompromising-speee-engineers"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "kind": "external_distribution",
+            "relation": "before",
+            "summary": "캘린더 3일 차에 업무 오퍼레이션을 소프트웨어로 정리하는 글이 공개됐다. 4일 차 본문 상단에서 이 글을 연결했다.",
+            "relevance": "독자가 전날 글에서 맥락을 이어 볼 수 있었지만 해당 링크로 실제 유입된 수는 공개되지 않는다.",
+            "urls": [
+              "https://adventar.org/calendars/13036",
+              "https://tech.speee.jp/entry/five-stages-from-operations-to-software",
+              "https://tech.speee.jp/entry/ai-speed-failures-engineer-value"
+            ]
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "community_event",
+            "relation": "same_day",
+            "summary": "공개 Adventar 목록 4일 슬롯에 이 Speee 글이 배치됐다. 11:35:48 JST에는 첫 확인 Hatena 반응이 PR 리뷰 병목에 공감했다.",
+            "relevance": "연재 경로와 공개 댓글을 다른 시스템의 관측으로 구분한다.",
+            "urls": [
+              "https://adventar.org/calendars/13036",
+              "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/ai-speed-failures-engineer-value"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Hatena 공개 댓글 3개의 시간과 Adventar 아카이브의 날짜 슬롯을 확인했다.",
+            "urls": [
+              "https://b.hatena.ne.jp/entry/s/tech.speee.jp/entry/ai-speed-failures-engineer-value",
+              "https://adventar.org/calendars/13036"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "원문 첫줄의 전날 글 링크와 말미 채용 블록을 확인했다. 제품 런치가 따로 확인되지는 않는다.",
+            "urls": [
+              "https://tech.speee.jp/entry/ai-speed-failures-engineer-value"
+            ]
+          }
+        ],
+        "interpretation": "연재라는 배포 경로가 확인된다. 이벤트 기사였다는 사실만으로 한 번의 주간 비교에서 채용·홍보 효과를 계산할 수 없다.",
+        "decision": "개발 도구는 실제 참여가 승인된 팀 캘린더 날짜에 실패·변화·후속 측정 단계를 배치한다. 캘린더와 Hatena 단독 유입을 별도 태그로 기록한다."
       }
     }
   ],

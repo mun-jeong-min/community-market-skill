@@ -10,7 +10,7 @@ import sys
 import campaign
 import cohort
 import oauth
-from catalog import CATALOG, REGIONS, coverage, find_pairs, load_catalog, read_json, require, shortlist
+from catalog import CATALOG, REGIONS, coverage, find_pairs, load_catalog, read_json, require, shortlist, timeline
 import providers
 import strategy
 
@@ -24,6 +24,7 @@ def parser():
     audit.add_argument("--minimum-per-region", type=int, default=0)
     audit.add_argument("--minimum-pairs-per-region", type=int, default=0)
     audit.add_argument("--minimum-breakdown-pairs-per-region", type=int, default=0)
+    audit.add_argument("--require-period-context", action="store_true", help="require a period record for every sample")
     listing = sub.add_parser("list", help="search audience, native vocabulary and topics")
     listing.add_argument("--region", choices=REGIONS, action="append")
     listing.add_argument("--term", action="append", default=[])
@@ -31,6 +32,7 @@ def parser():
     for command, help_text in (
         ("show", "show the full board profile"),
         ("compare", "show measured sample candidates"),
+        ("timeline", "show dated events and archive checks around the reference posts"),
         ("capabilities", "show documented account and publishing options for one board"),
     ):
         child = sub.add_parser(command, help=help_text)
@@ -115,7 +117,9 @@ def execute(args):
         result = coverage(profiles)
         failure = any(row["profiles"] < args.minimum_per_region or
                       row["profiles_with_matched_pair"] < args.minimum_pairs_per_region or
-                      row["profiles_with_breakdown_pair"] < args.minimum_breakdown_pairs_per_region for row in result.values())
+                      row["profiles_with_breakdown_pair"] < args.minimum_breakdown_pairs_per_region or
+                      (args.require_period_context and row["samples_with_period_context"] < row["samples"])
+                      for row in result.values())
         return {"regions": result, "catalog_issues": issues}, bool(issues) or failure
     require(not issues, "catalog errors found; run audit")
     if command == "list":
@@ -123,6 +127,8 @@ def execute(args):
         return shortlist(profiles, args.region or REGIONS, args.term, args.limit), False
     if command == "review-post":
         return strategy.review(profiles[args.profile_id], read_json(args.strategy)), False
+    if command == "timeline":
+        return {"profile_id": args.profile_id, "references": timeline(profiles[args.profile_id])}, False
     if command in ("show", "compare", "capabilities"):
         profile = profiles[args.profile_id]
         if command == "show":

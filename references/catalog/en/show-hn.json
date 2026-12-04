@@ -189,6 +189,50 @@
             "https://news.ycombinator.com/showhn.html"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-22",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-02",
+            "kind": "community_activity",
+            "summary": "The official December 2 home-page archive lists the earlier Kanly Show HN item at position 20.",
+            "relevance": "Confirms a second observable discovery surface after its November 29 submission. The archive does not say when it first ranked.",
+            "urls": [
+              "https://news.ycombinator.com/front?day=2026-12-02"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Dated HN front-page snapshots and original Show HN submission timestamps. Front views are rankings with later carry-over, not a complete per-day log of new Show HN submissions.",
+            "urls": [
+              "https://news.ycombinator.com/front?day=2026-11-29",
+              "https://news.ycombinator.com/front?day=2026-12-02",
+              "https://news.ycombinator.com/item?id=50690132"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "Inspected dated HN front-page reconstructions around both posts and the Kanly appearance several days later. Outside referrals and impressions are not public.",
+            "urls": [
+              "https://news.ycombinator.com/front?day=2026-11-29&p=2",
+              "https://news.ycombinator.com/front?day=2026-11-30&p=3",
+              "https://news.ycombinator.com/front?day=2026-12-02"
+            ]
+          }
+        ],
+        "interpretation": "A later dated front-page listing proves distribution beyond the original submission view. It cannot establish when growth started or explain the score by title alone. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "For future Show HN research, record original timestamp, observed front-page position and elapsed reaction snapshots independently."
       }
     },
     {
@@ -286,6 +330,50 @@
             "https://github.com/hiAndrewQuinn/fork-point"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-23",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-02",
+            "kind": "community_activity",
+            "summary": "The official December 2 home-page archive lists the earlier Kanly Show HN item at position 20.",
+            "relevance": "Confirms a second observable discovery surface after its November 29 submission. The archive does not say when it first ranked.",
+            "urls": [
+              "https://news.ycombinator.com/front?day=2026-12-02"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Dated HN front-page snapshots and original Show HN submission timestamps. Front views are rankings with later carry-over, not a complete per-day log of new Show HN submissions.",
+            "urls": [
+              "https://news.ycombinator.com/front?day=2026-11-30",
+              "https://news.ycombinator.com/front?day=2026-12-02",
+              "https://news.ycombinator.com/item?id=50704833"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "Inspected dated HN front-page reconstructions around both posts and the Kanly appearance several days later. Outside referrals and impressions are not public.",
+            "urls": [
+              "https://news.ycombinator.com/front?day=2026-11-29&p=2",
+              "https://news.ycombinator.com/front?day=2026-11-30&p=3",
+              "https://news.ycombinator.com/front?day=2026-12-02"
+            ]
+          }
+        ],
+        "interpretation": "An adjacent learning launch is documented on the site-wide front archive after this post; Fork-point is absent from the checked pages but that is not proof it never ranked anywhere. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "For a human-authored test, record first-day Show and front placement separately. Capture a try-now artifact before concluding the ordinary post’s format limited engagement."
       }
     }
   ],

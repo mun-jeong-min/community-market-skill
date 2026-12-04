@@ -176,6 +176,48 @@
             "https://forum.obsidian.md/t/keeping-a-personal-vault-lightweight-with-fewer-folders-and-clear-note-titles/122296"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-20",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-02",
+            "kind": "release",
+            "summary": "Obsidian Desktop 1.16.0 entered Catalyst early access with tag changes, default note templates and a date/time picker.",
+            "relevance": "Directly related to the pair’s tags, note setup and recurring review workflows, but appeared after both openings.",
+            "urls": [
+              "https://obsidian.md/changelog/2026-12-02-desktop-v1.16.0/"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'knowledge-management' returned 2 indexed opening records dated inside the scope; returned dates 2026-11-27 through 2026-12-01. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://forum.obsidian.md/search.json?q=in%3Afirst+after%3A2026-11-19+before%3A2026-12-05+category%3Aknowledge-management&order=oldest",
+              "https://forum.obsidian.md/c/knowledge-management/6"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Official changelog distinguishes early-access status from a public stable release.",
+            "urls": [
+              "https://obsidian.md/changelog/2026-12-02-desktop-v1.16.0/",
+              "https://obsidian.md/changelog/"
+            ]
+          }
+        ],
+        "interpretation": "The later release adds options in the same workflow domain. It could not have generated the initial November 27 reactions.",
+        "decision": "Retest a folder-light vault both with and without newly introduced tag tools; distinguish private research from promotion."
       }
     },
     {
@@ -272,6 +314,48 @@
             "https://forum.obsidian.md/t/keeping-daily-notes-practical-with-a-lightweight-weekly-index/122401"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-24",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-02",
+            "kind": "release",
+            "summary": "Obsidian Desktop 1.16.0 entered Catalyst early access with tag changes, default note templates and a date/time picker.",
+            "relevance": "Directly related to the pair’s tags, note setup and recurring review workflows, but appeared after both openings.",
+            "urls": [
+              "https://obsidian.md/changelog/2026-12-02-desktop-v1.16.0/"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'knowledge-management' returned 2 indexed opening records dated inside the scope; returned dates 2026-11-27 through 2026-12-01. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://forum.obsidian.md/search.json?q=in%3Afirst+after%3A2026-11-23+before%3A2026-12-05+category%3Aknowledge-management&order=oldest",
+              "https://forum.obsidian.md/c/knowledge-management/6"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Official changelog distinguishes early-access status from a public stable release.",
+            "urls": [
+              "https://obsidian.md/changelog/2026-12-02-desktop-v1.16.0/",
+              "https://obsidian.md/changelog/"
+            ]
+          }
+        ],
+        "interpretation": "The early-access date picker and templates arrived the next day; the release retains separate Daily Notes templates, so it does not validate a new daily-note migration. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "Show one weekly review with a pinned app version. State which parts of the example require early access."
       }
     }
   ],

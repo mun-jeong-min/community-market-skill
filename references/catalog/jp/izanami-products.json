@@ -158,6 +158,59 @@
             "https://izanami.dev/post/f8c2a328-1b29-433c-a10b-832bb37d601d"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-19",
+          "to": "2026-12-03",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-12-02",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "같은 Products에 대화형 iPhone 일기 カタリア。가 등록됐다.",
+            "relevance": "그림 생성 동기와 대화형 기록의 다른 접근이 6일 간격으로 공개됐다. 양쪽의 독자가 겹치는지는 알 수 없다.",
+            "urls": [
+              "https://izanami.dev/post/c3b38635-0800-4882-b7e0-714485fcc322",
+              "https://izanami.dev/products"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "Advent Post Club이 24일간 편지를 여는 계절형 서비스로 Products에 등록됐다.",
+            "relevance": "서로 다른 제품이 일상 기록을 보여 준 주다. 독립적인 경쟁 후보이며 Diaquest 노출 경로라고 볼 수 없다.",
+            "urls": [
+              "https://izanami.dev/post/812d1290-c2ef-4324-955f-22e237d411dd"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "일기 제품 두 원문의 발행 메타데이터와 Products의 출시·사전 공개 구분을 확인했다. 현재 목록 위치는 11월 말 노출 기록이 아니다.",
+            "urls": [
+              "https://izanami.dev/post/f8c2a328-1b29-433c-a10b-832bb37d601d",
+              "https://izanami.dev/post/c3b38635-0800-4882-b7e0-714485fcc322",
+              "https://izanami.dev/products"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "원문이 연결하는 실제 제품과 공개 제품 카드의 발행일은 확인되지만 첫 앱 배포나 이 기간 업데이트에 대한 독립 날짜는 원문에서 확정되지 않는다.",
+            "urls": [
+              "https://izanami.dev/post/f8c2a328-1b29-433c-a10b-832bb37d601d"
+            ]
+          }
+        ],
+        "interpretation": "제품 등록과 상호 반응 분류는 확인된다. 주간 집계, 외부 유입과 리뷰별 시각은 공개로 판정할 수 없다.",
+        "decision": "일기 앱은 이전 글의 역할을 모방하지 않고, 전후 일주일에 공개된 경쟁 카드에서 기록의 입력과 결과 자산을 비교한다. 일기 한 줄에서 생기는 실제 한 장을 준비하고 외부 클릭은 따로 기록한다."
       }
     },
     {
@@ -244,6 +297,59 @@
             "https://izanami.dev/post/c3b38635-0800-4882-b7e0-714485fcc322"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-26",
+            "kind": "community_activity",
+            "relation": "before",
+            "summary": "같은 Products에 그림이 생기는 RPG 일기 Diaquest가 먼저 등록됐다.",
+            "relevance": "카탈로그는 같은 문제를 서로 다르게 푸는 일기 사례를 나란히 검토할 수 있는 자료다.",
+            "urls": [
+              "https://izanami.dev/post/f8c2a328-1b29-433c-a10b-832bb37d601d"
+            ]
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "夢絵日記가 Products에서 꿈을 그림으로 바꾸는 체험을 공개했다.",
+            "relevance": "카타리아 이후의 주제 인접 활동으로, 상점 동시 배포나 정책 변경의 증거는 아니다.",
+            "urls": [
+              "https://izanami.dev/post/924c8f02-2311-4765-80bb-150040af87af"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "세 게시글의 원문 날짜로 시퀀스를 확인했다. 해당 기간에 독자 전체가 받은 노출량은 공개되지 않는다.",
+            "urls": [
+              "https://izanami.dev/post/f8c2a328-1b29-433c-a10b-832bb37d601d",
+              "https://izanami.dev/post/c3b38635-0800-4882-b7e0-714485fcc322",
+              "https://izanami.dev/post/924c8f02-2311-4765-80bb-150040af87af"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "공개 제품 페이지가 연결하는 일본 App Store 및 앱의 사용 범위를 확인했다. 원문의 연환산 표기가 초기 일일 배포를 증명하지는 않는다.",
+            "urls": [
+              "https://apps.apple.com/jp/app/id6832378337",
+              "https://izanami.dev/post/c3b38635-0800-4882-b7e0-714485fcc322"
+            ]
+          }
+        ],
+        "interpretation": "대화형과 그림형의 차이가 눈에 보이지만 공개 리뷰의 시간과 가입 퍼널이 없어 유행 효과를 분리할 수 없다.",
+        "decision": "음성·텍스트 일기 도구는 대화 직후 기록에 남는 데이터와 처리 범위를 한 컷으로 보여 준다. 질문은 첫 대화가 부담스럽지 않았는지에 한정하며 첫날과 후속 리텐션을 따로 본다."
       }
     }
   ],

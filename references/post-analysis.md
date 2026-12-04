@@ -6,6 +6,21 @@
 
 제품 유형이 더 가까운 보조 원문을 추가해도 된다. 같은 게시판에서 콘텐츠 형태가 가장 유사한 짝과, 다른 형식이나 채널에서 제품 유형이 비슷한 보조 근거의 역할을 문서에 표시한다. 비교 짝이 없으면 후속 조사 근거를 남기고 실험 결과에 인과를 붙이지 않는다.
 
+## 각 원문의 게시 전후 흐름을 복원한다
+
+기본 조사 범위는 원문의 게시일 전후 7일이다. 게시 전에 진행한 예고, 게시일의 대화, 이후의 재노출·후속 반응을 구분한다. 논점이 운영 규정 변경, 사전 예약, 시즌 행사처럼 여러 주를 잇는 경우 시작과 종료 날짜를 근거와 함께 넓혀 기록한다. 지금 날짜까지만 활동을 관측할 수 있다. 예정 행사를 참고할 때는 공지가 나온 날짜와 실제 시작일을 구분한다. 시간대를 알 수 없으면 원문 날짜와 정밀도를 유지한다.
+
+기간 필터나 날짜가 남은 게시판 피드에서 원문과 관계 있는 전후 글, 당시 고정 공지·공식 챌린지·세일 스레드를 확인한다. 공식 릴리스, 행사 주최 측, 공공 캘린더, 작성자의 유입 공개와 대조한다. 원문 작성자 발언은 발언 자체의 근거로 쓰고, 연동 데이터가 없는 외부 유입량은 추정하지 않는다. 행사와 원문의 관계를 직접 언급, 같은 관심사, 간접 배경처럼 구체적으로 서술한다. 같은 날은 날짜만으로 선후를 단정할 수 없다. 인접 글은 `community_activity`이며 공식 행사와 별도로 집계한다.
+
+각 원문의 `period_context`에 다음을 남긴다.
+
+- `scope`에는 `from`, `to`, `timezone`, `coverage`를 둔다. 당시 날짜가 확인되는 자료를 직접 검토한 범위는 `contemporaneous`, 일부 날짜만 남았거나 검색·순위·잘린 피드로 복원한 경우는 `historical_partial`, 원문을 시점에 연결할 수 없거나 기간 자료가 없는 경우는 `unavailable`이다. 게시일 자체가 없으면 기간의 두 날짜를 `null`로 둔다. 필요한 경우 실제로 공개된 날짜 범위를 `checks.note`에 적는다.
+- `events`의 각 항목에는 `date`, `kind`, `relation`, `summary`, `relevance`, `urls`를 둔다. 유형은 `community_event`, `rule_change`, `release`, `seasonal`, `external_news`, `external_distribution`, `community_activity`다. 관계는 원문 게시일 기준 `before`, `same_day`, `after`다. 근거가 남은 사건만 기록하고, 조사한 범위 내에 관련 사건을 찾지 못하면 배열을 비워 둔다.
+- `checks`에는 확인 경로의 `kind` (`community_archive`, `product_news`, `external_context`), `status` (`checked`, `unavailable`), `note`, `urls`를 둔다. 현재 피드밖에 없거나 검색에 과거 날짜가 누락된 경우 그 제약을 기록한다.
+- `interpretation`에는 원문 당시의 흐름과 관측의 한계를, `decision`에는 제품의 게시 시기·관점·소재·행동 요청·댓글 답변에서 무엇을 달리할지 기록한다.
+
+상위 글과 보통 글의 변화 전후 조건을 비교한다. 이벤트에 맞춘 글은 같은 행사 단계의 비교군이나 행사 밖 시기의 별도 비교군을 선택한다. 같은 시기 행사를 근거로 제목이나 게시 시각의 효과를 계산하지 않는다. 직접 추적할 수 있는 값은 게시 후 동일 경과 시각에 비교한다.
+
 ## 원문별로 기록한다
 
 각 표본의 `breakdown`에서 아래 항목마다 `status`, `note`, `urls`를 기록한다. `observed`는 실제로 확인한 사항, `not_present`는 해당 화면 또는 본문에서 부재를 확인한 사항, `not_visible`은 접근 제한이나 공개 범위 때문에 판단할 수 없는 사항, `inferred`는 적용 가설이다. `product_application`은 항상 `inferred`다. 본문·미디어·댓글의 공개 범위가 다르면 각각 표시한다.
@@ -33,13 +48,15 @@
 - `references`에 `high`와 `ordinary` 원문 URL
 - `community_rule`에 `decision` (`permitted`, `conditional`, `prohibited`, `unclear`)과 `source_url`
 - `choices`에 표의 열 키 각각에 해당하는 `decision`, `rationale`, `reference_urls`
+- `period_decision`에 두 원문의 `shared_context`, `differences`, `effect_on_plan`, `remaining_unknowns`
 - `experiment`에 바꿀 키 `variable`, `primary_metric`, `observation_window`, `method` (`panel` 또는 `public_approved`), `variants`의 `A`와 `B`, 고정할 `controls`
 
 각 선택에 직접 참고한 원문을 연결하고 전략에 상위 글과 보통 글을 모두 사용한다. 차이를 측정하려면 한 항목 안에서 바꿀 부분을 명시하고 실제 글에서는 나머지를 고정한다. 공개 비교가 허용되는지 확인하고 필요하면 비공개 패널에서 두 버전을 비교한 뒤 승인된 글 한 편을 발행한다. 게시 권한, 시점과 소재는 [게시 절차](publishing.md)에서 미리 보고 승인한다.
 
 ```bash
 python3 scripts/community_market.py --overlay <campaign-catalog-dir> review-post <profile-id> <strategy.json>
-python3 scripts/community_market.py audit --minimum-breakdown-pairs-per-region 40
+python3 scripts/community_market.py timeline <profile-id>
+python3 scripts/community_market.py audit --minimum-breakdown-pairs-per-region 40 --require-period-context
 ```
 
 `review-post`는 선택과 근거가 연결된 검토본을 만든다. 원문 근거의 타당성, 실제 댓글의 맥락, 제품 주장과 첨부 자료는 사람이 원문과 대조해 검토한다. 카탈로그의 정밀 분석 개수와 항목의 접근 가능 여부는 `audit`로 확인한다.

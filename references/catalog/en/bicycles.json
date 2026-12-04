@@ -196,6 +196,47 @@
             "https://bicycles.stackexchange.com/questions/100826/what-are-the-consequences-of-routing-integrated-cockpits-semi-externally"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-08",
+          "to": "2026-10-22",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-10-13",
+            "kind": "rule_change",
+            "summary": "UCI lists a technical regulation clarification guide effective October 13 for competition equipment.",
+            "relevance": "Date is two days before the rider’s routing question. Relevant to distinguishing official racing constraints from private component work, without establishing any routing-specific change.",
+            "urls": [
+              "https://www.uci.org/equipment/bh2JJzw1eB0n876rX2iB1"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'handlebars' returned 1 indexed opening records dated inside the scope; returned dates 2026-10-15 through 2026-10-15. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=bicycles&order=asc&sort=creation&pagesize=100&tagged=handlebars&fromdate=1791417600&todate=1792713599",
+              "https://bicycles.stackexchange.com"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "Reviewed the UCI equipment guide version date and the single matching handlebars-tag question in the date-bounded forum slice.",
+            "urls": [
+              "https://www.uci.org/equipment/bh2JJzw1eB0n876rX2iB1"
+            ]
+          }
+        ],
+        "interpretation": "The race guide has a dated version and the question is a private build. No source ties a regulatory provision, competition, or attention spike to this component question.",
+        "decision": "For competition-specific hardware messaging, verify the exact affected rule and discipline first. Keep fit and cable-clearance testing separate."
       }
     },
     {
@@ -300,6 +341,36 @@
             "https://bicycles.stackexchange.com/questions/100790/is-it-safe-to-install-a-semi-integrated-stem-onto-a-non-integrated-bike-handleba"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-09-27",
+          "to": "2026-10-11",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'handlebars' returned 1 indexed opening records dated inside the scope; returned dates 2026-10-04 through 2026-10-04. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=bicycles&order=asc&sort=creation&pagesize=100&tagged=handlebars&fromdate=1790467200&todate=1791763199",
+              "https://bicycles.stackexchange.com"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "Checked the equipment index for a dated rule change. The October 13 guide is outside this post’s window, and no relevant independent event was established.",
+            "urls": [
+              "https://www.uci.org/equipment/bh2JJzw1eB0n876rX2iB1"
+            ]
+          }
+        ],
+        "interpretation": "An ordinary equipment-compatibility question appears in a sparse dated subset. Neither ruling nor news is verified for this installation window.",
+        "decision": "Use weather exposure, orientation and exact compatible parts as design inputs rather than applying a race-timing hook."
       }
     }
   ],

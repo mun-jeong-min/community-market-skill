@@ -243,6 +243,56 @@
             "https://www.mobile01.com/topicdetail.php?f=697&t=7305853"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-09-30",
+          "to": "2026-10-14",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-10-13",
+            "kind": "community_activity",
+            "summary": "비교용 별도 스레드 「重訓前會做暖身組嗎？」가 이 게시판에 발행됐다.",
+            "relevance": "같은 시기에 볼 수 있었던 운동 준비 루틴에 대한 질문 표본 1건이다. 비교 선정 글이며 게시판의 당시 전체 목록이나 이용자 흐름을 대표하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=697&t=7307336"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "비교용 별도 스레드 「重訓前會做暖身組嗎？」가 이 게시판에 발행됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=697&t=7307336",
+              "https://www.mobile01.com/topiclist.php?f=697"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "헬스장 및 훈련 장비 관련 공지·대회 일정을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=697&t=7305853"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "헬스장 및 훈련 장비 관련 공지·대회 일정과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=697&t=7305853",
+              "https://www.mobile01.com/topiclist.php?f=697"
+            ]
+          }
+        ],
+        "interpretation": "비교용 별도 스레드 「重訓前會做暖身組嗎？」가 이 게시판에 발행됐다. 이 날짜 근접 사례는 당시 같은 보드의 대화 일부이며 유입, 규칙 변경, 공식 행사 여부는 미확인이다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 현지 체육관 운영이나 대회 변수와 상관없이 같은 훈련 강도에서 기록표 유무를 비교한다."
       }
     },
     {
@@ -384,6 +434,47 @@
             "https://www.mobile01.com/topicdetail.php?f=697&t=7309739"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-15",
+          "to": "2026-10-29",
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=697",
+              "https://www.mobile01.com/topiclist.php?f=697&p=2",
+              "https://www.mobile01.com/topiclist.php?f=697&p=3",
+              "https://www.mobile01.com/topicdetail.php?f=697&t=7309739"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "헬스장 및 훈련 장비 관련 공지·대회 일정을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=697&t=7309739"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "헬스장 및 훈련 장비 관련 공지·대회 일정과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=697&t=7309739",
+              "https://www.mobile01.com/topiclist.php?f=697"
+            ]
+          }
+        ],
+        "interpretation": "헬스장 선택 기준 토론에 대한 게시일만 확인된다. 당시 헬스장 및 훈련 장비 관련 공지·대회 일정 관련 사건이나 외부 유입이 이 글 성과에 영향을 줬는지 검증할 공개 기간 기록은 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "게시 성과를 날짜만으로 예측하지 않고 시험 전에 당시와 현재 보드 공지를 다시 확인한다. 현지 체육관 운영이나 대회 변수와 상관없이 같은 훈련 강도에서 기록표 유무를 비교한다."
       }
     },
     {
@@ -530,6 +621,57 @@
             "https://www.mobile01.com/topicdetail.php?f=697&t=7307336"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-06",
+          "to": "2026-10-20",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-10-20",
+            "kind": "community_activity",
+            "summary": "같은 게시판에서 「除鍛鍊身材，重訓對維持身體健康有幫助嗎？」가 공개됐다.",
+            "relevance": "독립 스레드가 제공하는 당시 주제의 한 갈래다. 행사의 존재, 글의 연계, 노출량을 입증하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=697&t=7309205",
+              "https://www.mobile01.com/topiclist.php?f=697"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "같은 게시판에서 「除鍛鍊身材，重訓對維持身體健康有幫助嗎？」가 공개됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=697&t=7309205",
+              "https://www.mobile01.com/topiclist.php?f=697"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "헬스장 및 훈련 장비 관련 공지·대회 일정을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=697&t=7307336"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "헬스장 및 훈련 장비 관련 공지·대회 일정과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=697&t=7307336",
+              "https://www.mobile01.com/topiclist.php?f=697"
+            ]
+          }
+        ],
+        "interpretation": "같은 게시판에서 「除鍛鍊身材，重訓對維持身體健康有幫助嗎？」가 공개됐다. 이 날짜 근접 사례는 당시 같은 보드의 대화 일부이며 유입, 규칙 변경, 공식 행사 여부는 미확인이다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 현지 체육관 운영이나 대회 변수와 상관없이 같은 훈련 강도에서 기록표 유무를 비교한다."
       }
     },
     {
@@ -706,6 +848,47 @@
             "https://www.mobile01.com/topicdetail.php?f=697&t=7315444"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-05",
+          "to": "2026-11-19",
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=697",
+              "https://www.mobile01.com/topiclist.php?f=697&p=2",
+              "https://www.mobile01.com/topiclist.php?f=697&p=3",
+              "https://www.mobile01.com/topicdetail.php?f=697&t=7315444"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "헬스장 및 훈련 장비 관련 공지·대회 일정을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=697&t=7315444"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "헬스장 및 훈련 장비 관련 공지·대회 일정과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=697&t=7315444",
+              "https://www.mobile01.com/topiclist.php?f=697"
+            ]
+          }
+        ],
+        "interpretation": "운동 준비 루틴에 대한 질문에 대한 게시일만 확인된다. 당시 헬스장 및 훈련 장비 관련 공지·대회 일정 관련 사건이나 외부 유입이 이 글 성과에 영향을 줬는지 검증할 공개 기간 기록은 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "게시 성과를 날짜만으로 예측하지 않고 시험 전에 당시와 현재 보드 공지를 다시 확인한다. 현지 체육관 운영이나 대회 변수와 상관없이 같은 훈련 강도에서 기록표 유무를 비교한다."
       }
     }
   ],

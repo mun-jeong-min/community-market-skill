@@ -225,6 +225,45 @@
             "https://www.mobile01.com/topicdetail.php?f=264&t=7313796"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-30",
+          "to": "2026-11-13",
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=264",
+              "https://www.mobile01.com/topicdetail.php?f=264&t=7313796"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Toyota Taiwan의 CAMRY 안내에서 2026/10/1 현지 사양 문서 업데이트를 확인했다. 11/6 글의 시승 일정·생산 트림은 공지 대상과 대조하기에 원문 기재가 부족하다.",
+            "urls": [
+              "https://www.toyota.com.tw/showroom/CAMRY/"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "해당 차종 대만 출시·시승·판매점 일정과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=264&t=7313796",
+              "https://www.mobile01.com/topiclist.php?f=264"
+            ]
+          }
+        ],
+        "interpretation": "Toyota 시승·구매 경험 공유에 대한 게시일만 확인된다. 당시 해당 차종 대만 출시·시승·판매점 일정 관련 사건이나 외부 유입이 이 글 성과에 영향을 줬는지 검증할 공개 기간 기록은 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "게시 성과를 날짜만으로 예측하지 않고 시험 전에 당시와 현재 보드 공지를 다시 확인한다. 시승차 모델 및 판매 단계를 맞춰 실제 동선·비용 근거의 유무를 비교한다."
       }
     },
     {
@@ -391,6 +430,58 @@
             "https://www.mobile01.com/topicdetail.php?f=264&t=7317720"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-27",
+          "to": "2026-11-28",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-10-27",
+            "kind": "release",
+            "summary": "和泰汽車가 대만에서 Crown Sport 및 Crown Crossover를 공식 출시했다.",
+            "relevance": "Crown Sport 실차 시승 후기의 최초 대만 출시 맥락을 포함하려고 시작을 10/27로 넓혔다. 시승 날짜·대리점·추가 배차는 원문과 공개 출시 기사만으로 확인되지 않는다.",
+            "urls": [
+              "https://howlife.cna.com.tw/car/20261027s009.aspx",
+              "https://newcar.u-car.com.tw/Toyota/Crown%20Sport/7315/event"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=264",
+              "https://www.mobile01.com/topicdetail.php?f=264&t=7317720"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "和泰汽車가 대만에서 Crown Sport 및 Crown Crossover를 공식 출시했다.",
+            "urls": [
+              "https://howlife.cna.com.tw/car/20261027s009.aspx",
+              "https://newcar.u-car.com.tw/Toyota/Crown%20Sport/7315/event"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "Crown Sport 실차 시승 후기의 최초 대만 출시 맥락을 포함하려고 시작을 10/27로 넓혔다. 시승 날짜·대리점·추가 배차는 원문과 공개 출시 기사만으로 확인되지 않는다.",
+            "urls": [
+              "https://howlife.cna.com.tw/car/20261027s009.aspx",
+              "https://newcar.u-car.com.tw/Toyota/Crown%20Sport/7315/event"
+            ]
+          }
+        ],
+        "interpretation": "Crown Sport 실차 시승 후기의 최초 대만 출시 맥락을 포함하려고 시작을 10/27로 넓혔다. 시승 날짜·대리점·추가 배차는 원문과 공개 출시 기사만으로 확인되지 않는다. 게시 시계의 UTC 오프셋과 게시판 반응 유입은 공개 원문에서 확인되지 않았다.",
+        "decision": "게시 성과를 날짜만으로 예측하지 않고 시험 전에 당시와 현재 보드 공지를 다시 확인한다. 시승차 모델 및 판매 단계를 맞춰 실제 동선·비용 근거의 유무를 비교한다."
       }
     }
   ],

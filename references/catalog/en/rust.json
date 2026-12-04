@@ -186,6 +186,48 @@
             "https://users.rust-lang.org/t/avoid-unecesary-copy-for-recursive-from-fn-evaluation/144029"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-21",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-27",
+            "kind": "release",
+            "summary": "Rust 1.100.1 was released to correct a regression involving Iterator implementation inference.",
+            "relevance": "Both language-help questions landed one or two days later. One explores iterator-shaped workarounds, but neither names the affected version.",
+            "urls": [
+              "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'help' returned 28 indexed opening records dated inside the scope; returned dates 2026-11-21 through 2026-12-03. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://users.rust-lang.org/search.json?q=in%3Afirst+after%3A2026-11-20+before%3A2026-12-05+category%3Ahelp&order=oldest",
+              "https://users.rust-lang.org/c/help/5"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Rust Release Team archive checked for actual date and scope. No source links the help threads to the patch.",
+            "urls": [
+              "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
+              "https://blog.rust-lang.org/releases/"
+            ]
+          }
+        ],
+        "interpretation": "The patch timing overlaps language-tool discussion. There is no basis to treat the author’s allocation issue as the documented Iterator regression. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "Test the workshop snippet on a pinned toolchain and present the measured number of copies separately from language-release news."
       }
     },
     {
@@ -286,6 +328,48 @@
             "https://users.rust-lang.org/t/different-lifetimes-in-struct-impl-and-trait-impl/144032"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-22",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-27",
+            "kind": "release",
+            "summary": "Rust 1.100.1 was released to correct a regression involving Iterator implementation inference.",
+            "relevance": "Both language-help questions landed one or two days later. One explores iterator-shaped workarounds, but neither names the affected version.",
+            "urls": [
+              "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'help' returned 26 indexed opening records dated inside the scope; returned dates 2026-11-22 through 2026-12-03. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://users.rust-lang.org/search.json?q=in%3Afirst+after%3A2026-11-21+before%3A2026-12-05+category%3Ahelp&order=oldest",
+              "https://users.rust-lang.org/c/help/5"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Rust Release Team archive checked for actual date and scope. No source links the help threads to the patch.",
+            "urls": [
+              "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
+              "https://blog.rust-lang.org/releases/"
+            ]
+          }
+        ],
+        "interpretation": "The earlier point update establishes environment context, while the thread is about trait lifetimes and contains no dependency on 1.100.1. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "Use an exact compiler command and rustc version for the customer-facing sample. Avoid claiming a compiler regression where the trait signature explains the effect."
       }
     }
   ],

@@ -155,6 +155,59 @@
             "https://zenn.dev/genda_jp/articles/0a5edde8099f98"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-24",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-01",
+            "kind": "external_distribution",
+            "relation": "same_day",
+            "summary": "GENDA Qiita 캘린더 1일 슬롯이 iPhone Duo의 Zenn 글을 연결했다.",
+            "relevance": "Zenn 게시일과 같은 날 공개 목록에 있는 외부 등록 경로다.",
+            "urls": [
+              "https://qiita.com/advent-calendar/2026/genda",
+              "https://zenn.dev/genda_jp/articles/0a5edde8099f98"
+            ]
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "같은 Zenn iOS 태그에 HealthKit 접근 범위의 실제 앱 사례가 공개됐다.",
+            "relevance": "최신 OS를 다룬 다른 팀의 검증 기록이 이어졌다.",
+            "urls": [
+              "https://zenn.dev/prevent/articles/ac8f3464a4e97c"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "태그·연재 페이지와 공개 원문의 발행일을 대조했다. 조회 당시의 태그 순위나 현재 공개 반응만으로 최초 유입 시계열을 재현하지 않는다.",
+            "urls": [
+              "https://zenn.dev/topics/ios",
+              "https://zenn.dev/genda_jp/articles/0a5edde8099f98"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "원문이 밝힌 iOS 27.2.1에 대해 Apple 11월 9일 출시 기록을 대조했다. 당시 기기 시험 버전이고 원문 주간의 새 출시가 아니다.",
+            "urls": [
+              "https://developer.apple.com/news/releases/release-20261109a/",
+              "https://zenn.dev/genda_jp/articles/0a5edde8099f98"
+            ]
+          }
+        ],
+        "interpretation": "장치 관련 기술 글이 실제 팀 달력과 연결된다. 해당 링크가 반응 차이를 유발했다는 자료는 없다.",
+        "decision": "카메라나 장치 앱은 기기 상태와 테스트 버전을 제목·첫 결과에 두고 외부 달력 등록은 해당 주제와 일치할 때만 측정한다."
       }
     },
     {
@@ -242,6 +295,49 @@
             "https://zenn.dev/prevent/articles/ac8f3464a4e97c"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-01",
+            "kind": "external_distribution",
+            "relation": "before",
+            "summary": "GENDA의 기기 호환성 글이 공식 팀 캘린더에서 먼저 소개됐다.",
+            "relevance": "같은 iOS 태그의 외부 링크를 가진 비교 사례다.",
+            "urls": [
+              "https://qiita.com/advent-calendar/2026/genda",
+              "https://zenn.dev/genda_jp/articles/0a5edde8099f98"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "태그·연재 페이지와 공개 원문의 발행일을 대조했다. 조회 당시의 태그 순위나 현재 공개 반응만으로 최초 유입 시계열을 재현하지 않는다.",
+            "urls": [
+              "https://zenn.dev/topics/ios",
+              "https://zenn.dev/prevent/articles/ac8f3464a4e97c"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Apple 공식 iOS 27 릴리스 노트의 HealthKit 항목과 원문 기술 조건을 확인했다. 12월 4일 이 기능이 새로 출시됐다는 증거는 없다.",
+            "urls": [
+              "https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27-release-notes",
+              "https://zenn.dev/prevent/articles/ac8f3464a4e97c"
+            ]
+          }
+        ],
+        "interpretation": "HealthKit의 OS 버전 변화가 업무 해설의 배경이다. 글 발행과 애플 버전 배포를 같은 사건으로 보면 안 된다.",
+        "decision": "데이터 이용 범위가 달라지는 앱에서 새 OS 사용 사례를 올릴 때에는 권한 UI별 기대 결과와 지원 버전을 적는다. 공식 문서를 근거로 연결한다."
       }
     }
   ],

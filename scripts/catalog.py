@@ -14,6 +14,10 @@ PROMOTION = ("allowed", "conditional", "prohibited", "unknown")
 POST_ELEMENTS = ("title_hook", "opening", "body_structure", "media", "cta", "tone",
                  "author_presentation", "timing", "comments", "product_application")
 EVIDENCE_STATES = ("observed", "not_visible", "not_present", "inferred")
+PERIOD_COVERAGE = ("contemporaneous", "historical_partial", "unavailable")
+PERIOD_EVENT_KINDS = ("community_event", "rule_change", "release", "seasonal", "external_news",
+                      "external_distribution", "community_activity")
+PERIOD_CHECK_KINDS = ("community_archive", "product_news", "external_context")
 
 
 def read_json(path):
@@ -73,6 +77,51 @@ def verify_breakdown(breakdown):
     require(breakdown["product_application"]["status"] == "inferred", "product application is a hypothesis")
 
 
+def period_post_date(published_at, timezone):
+    post = published_date(published_at)
+    if post.tzinfo is not None and timezone:
+        post = post.astimezone(ZoneInfo(timezone))
+    return post.date()
+
+
+def verify_period_context(sample):
+    context = sample["period_context"]
+    require(isinstance(context, dict), "period_context must be an object")
+    text_fields(context, "interpretation decision")
+    scope = context["scope"]
+    require(scope["coverage"] in PERIOD_COVERAGE, "invalid period coverage")
+    timezone = scope["timezone"]
+    if timezone is not None:
+        ZoneInfo(timezone)
+    events, checks = context["events"], context["checks"]
+    require(isinstance(events, list) and isinstance(checks, list) and checks, "period needs events array and checks")
+    for check in checks:
+        require(check["kind"] in PERIOD_CHECK_KINDS and check["status"] in ("checked", "unavailable"),
+                "invalid period check")
+        text_fields(check, "note")
+        require(isinstance(check["urls"], list) and check["urls"] and all(map(https_url, check["urls"])),
+                "period check needs HTTPS sources")
+    if scope["coverage"] != "unavailable":
+        require(any(check["status"] == "checked" for check in checks), "period coverage needs a checked source")
+    if sample["published_at"] is None:
+        require(scope["from"] is None and scope["to"] is None and scope["coverage"] == "unavailable" and not events,
+                "a post without a date cannot anchor events")
+        return
+
+    center = period_post_date(sample["published_at"], timezone)
+    start, end = observed_date(scope["from"]), observed_date(scope["to"])
+    require(start <= center <= end, "period window must contain the post date")
+    for event in events:
+        day = observed_date(event["date"])
+        relation = "before" if day < center else "after" if day > center else "same_day"
+        require(event["kind"] in PERIOD_EVENT_KINDS, "invalid period event kind")
+        require(start <= day <= end and event["relation"] == relation,
+                "period event date or relation does not match the post window")
+        text_fields(event, "summary relevance")
+        require(isinstance(event["urls"], list) and event["urls"] and all(map(https_url, event["urls"])),
+                "period event needs HTTPS sources")
+
+
 def verify_profile(profile, path):
     text_fields(profile, "id region name platform locale observed_on")
     require(profile["region"] in REGIONS, "unknown region")
@@ -118,11 +167,13 @@ def verify_profile(profile, path):
         require(isinstance(sample["metrics"], dict), "metrics must be an object")
         require(all(nonempty(key) and metric_value(key, value) for key, value in sample["metrics"].items()),
                 "metrics must be integer counts or signed vote scores")
-        if "breakdown" in sample:
-            try:
+        try:
+            if "breakdown" in sample:
                 verify_breakdown(sample["breakdown"])
-            except ValueError as error:
-                raise ValueError(f"{sample['url']}: {error}") from error
+            if "period_context" in sample:
+                verify_period_context(sample)
+        except (ValueError, KeyError, TypeError) as error:
+            raise ValueError(f"{sample['url']}: {error}") from error
 
 
 def load_catalog(root=CATALOG):
@@ -183,6 +234,8 @@ def coverage(profiles):
     for region in REGIONS:
         current = [profile for profile in profiles.values() if profile["region"] == region]
         evidence = [sample["breakdown"] for profile in current for sample in profile["samples"] if "breakdown" in sample]
+        contexts = [sample["period_context"] for profile in current for sample in profile["samples"]
+                    if "period_context" in sample]
         profiles_with_breakdown_pair = 0
         for profile in current:
             annotated = {sample["url"] for sample in profile["samples"] if "breakdown" in sample}
@@ -199,8 +252,26 @@ def coverage(profiles):
             "breakdown_status_by_element": {
                 key: dict(Counter(record[key]["status"] for record in evidence)) for key in POST_ELEMENTS
             },
+            "samples_with_period_context": len(contexts),
+            "period_coverage": dict(Counter(context["scope"]["coverage"] for context in contexts)),
+            "samples_with_dated_events": sum(bool(context["events"]) for context in contexts),
+            "samples_with_dated_events_by_kind": dict(Counter(
+                kind for context in contexts for kind in {event["kind"] for event in context["events"]})),
         }
     return result
+
+
+def timeline(profile, references=None):
+    rows = []
+    for sample in profile["samples"]:
+        if references is not None and sample["url"] not in references:
+            continue
+        context = sample.get("period_context")
+        if context is not None:
+            context = {**context, "events": sorted(context["events"], key=lambda event: event["date"])}
+        rows.append({"url": sample["url"], "title": sample["title"], "group": sample["group"],
+                     "published_at": sample["published_at"], "period_context": context})
+    return sorted(rows, key=lambda row: (row["published_at"] is None, row["published_at"] or ""))
 
 
 def shortlist(profiles, regions, terms, limit):

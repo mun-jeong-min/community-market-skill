@@ -53,11 +53,15 @@ class WorkflowTest(unittest.TestCase):
         self.assertTrue(all(summary["profiles_with_samples"] == 40 for summary in coverage.values()))
         self.assertTrue(all(summary["profiles_with_matched_pair"] == 40 for summary in coverage.values()))
         self.assertGreaterEqual(sum(row["samples"] for row in coverage.values()), 320)
+        self.assertTrue(all(summary["samples_with_period_context"] == summary["samples"] for summary in coverage.values()))
         data = self.call("list", "--region", "jp", "--term", "Python")
         self.assertIn("jp-qiita-python", {row["id"] for row in data})
         profile = self.call("show", "kr-clien-use")
         self.assertEqual(profile["timezone"], "Asia/Seoul")
         self.assertTrue(self.call("compare", profile["id"])["pairs"])
+        timeline = self.call("timeline", "kr-dc-monorail")["references"]
+        self.assertEqual(timeline[0]["group"], "ordinary")
+        self.assertIn("before", {event["relation"] for event in timeline[0]["period_context"]["events"]})
         self.assertEqual(self.call("capabilities", "en-product-hunt")["connector"], "product-hunt-mcp")
         self.assertEqual(len({profile["url"].rstrip("/") for profile in profiles.values()}), 160)
 
@@ -72,7 +76,7 @@ class WorkflowTest(unittest.TestCase):
         breakdown = {element: {"status": "inferred" if element == "product_application" else "observed",
                                "note": "Reference detail", "urls": [high]}
                      for element in catalog.POST_ELEMENTS}
-        samples = [{"url": url, "group": group, "format": "Showcase", "published_at": date,
+        samples = [{"url": url, "title": f"{group} showcase", "group": group, "format": "Showcase", "published_at": date,
                     "observed_on": "2026-01-15", "metrics": {"comments": comments},
                     "breakdown": breakdown}
                    for url, group, date, comments in ((high, "high", "2026-01-02", 10),
@@ -88,6 +92,12 @@ class WorkflowTest(unittest.TestCase):
                                "variants": {"A": "Usage story", "B": "Feature in action"}, "controls": ["title"]}}
         review = strategy.review(profile, plan)
         self.assertEqual([item["reference"] for item in review["evidence"]["timing"]], [high, ordinary])
+        self.assertTrue(all(row["period_context"] is None for row in review["timeline"]))
+        requested_period = {**plan, "period_decision": {"shared_context": "Similar format", "differences": "A release",
+                                                       "effect_on_plan": "Control same launch stage",
+                                                       "remaining_unknowns": "Traffic by source"}}
+        with self.assertRaisesRegex(ValueError, "timeline research"):
+            strategy.review(profile, requested_period)
         missing = copy.deepcopy(profile)
         missing["samples"][1].pop("breakdown")
         with self.assertRaisesRegex(ValueError, "both reference posts"):
@@ -104,6 +114,27 @@ class WorkflowTest(unittest.TestCase):
         plan["experiment"]["method"] = "public_approved"
         with self.assertRaisesRegex(ValueError, "verified promotion permission"):
             strategy.review(profile, plan)
+
+    def test_period_context_validates_event_order_in_reported_timezone(self):
+        source = "https://example.com/releases"
+        context = {
+            "scope": {"from": "2026-11-01", "to": "2026-11-12", "timezone": "America/Los_Angeles",
+                      "coverage": "historical_partial"},
+            "events": [{"date": "2026-11-06", "kind": "release", "relation": "same_day", "summary": "Release",
+                        "relevance": "Same app", "urls": [source]}],
+            "checks": [{"kind": "product_news", "status": "checked", "note": "Public release history", "urls": [source]}],
+            "interpretation": "Store listing date only", "decision": "Compare releases of a similar age",
+        }
+        sample = {"published_at": "2026-11-07T01:00:00Z", "period_context": context}
+        catalog.verify_period_context(sample)
+        context["events"][0]["relation"] = "before"
+        with self.assertRaisesRegex(ValueError, "event date or relation"):
+            catalog.verify_period_context(sample)
+        context["events"] = []
+        with self.assertRaisesRegex(ValueError, "without a date"):
+            catalog.verify_period_context({**sample, "published_at": None})
+        context["scope"].update({"from": None, "to": None, "timezone": None, "coverage": "unavailable"})
+        catalog.verify_period_context({**sample, "published_at": None})
 
     def test_preview_and_manual_use_normal_cli(self):
         with tempfile.TemporaryDirectory() as dest:

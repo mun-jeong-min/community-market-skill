@@ -229,6 +229,44 @@
             "https://www.dcard.tw/f/tech_job/p/262369959"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": null,
+          "to": null,
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "공개 원문과 게시판에서 이 글의 절대 발행일을 확인하지 못했다. 현재 목록·상대 표시·댓글 시점으로 과거 발행일을 추정하지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/tech_job/p/262369959",
+              "https://www.dcard.tw/f/tech_job"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "채용사 공식 채용·인재설명회 일정을(를) 떠올릴 수 있는 글이지만, 대조할 게시 기준일이 없어 해당 기간의 일치 여부를 판단할 수 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/tech_job/p/262369959"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "본문에 등장하는 경험·구매·여행 시점과 게시 시점은 별개로 봤다. 게시 전후 사건을 시간순으로 위치시킬 수 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/tech_job/p/262369959"
+            ]
+          }
+        ],
+        "interpretation": "다직무 면접 회고의 내용은 형식·독자 반응 참고에 사용한다. 당시 행사·유통·노출의 영향은 미확인이다.",
+        "decision": "날짜를 볼 수 있는 동형 글을 확보해 달력 조건부터 재검증한다. 채용 전형·직무·지원 시기를 맞추고 단계별 자료의 유무를 비교한다."
       }
     },
     {
@@ -364,6 +402,44 @@
             "https://www.dcard.tw/f/tech_job/p/262445135"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": null,
+          "to": null,
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "공개 원문과 게시판에서 이 글의 절대 발행일을 확인하지 못했다. 현재 목록·상대 표시·댓글 시점으로 과거 발행일을 추정하지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/tech_job/p/262445135",
+              "https://www.dcard.tw/f/tech_job"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "채용사 공식 채용·인재설명회 일정을(를) 떠올릴 수 있는 글이지만, 대조할 게시 기준일이 없어 해당 기간의 일치 여부를 판단할 수 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/tech_job/p/262445135"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "본문에 등장하는 경험·구매·여행 시점과 게시 시점은 별개로 봤다. 게시 전후 사건을 시간순으로 위치시킬 수 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/tech_job/p/262445135"
+            ]
+          }
+        ],
+        "interpretation": "복수 기업 면접 회고의 내용은 형식·독자 반응 참고에 사용한다. 당시 행사·유통·노출의 영향은 미확인이다.",
+        "decision": "날짜를 볼 수 있는 동형 글을 확보해 달력 조건부터 재검증한다. 채용 전형·직무·지원 시기를 맞추고 단계별 자료의 유무를 비교한다."
       }
     },
     {
@@ -505,6 +581,44 @@
             "https://www.dcard.tw/f/tech_job/p/261712021"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": null,
+          "to": null,
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "공개 원문과 게시판에서 이 글의 절대 발행일을 확인하지 못했다. 현재 목록·상대 표시·댓글 시점으로 과거 발행일을 추정하지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/tech_job/p/261712021",
+              "https://www.dcard.tw/f/tech_job"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "채용사 공식 채용·인재설명회 일정을(를) 떠올릴 수 있는 글이지만, 대조할 게시 기준일이 없어 해당 기간의 일치 여부를 판단할 수 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/tech_job/p/261712021"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "본문에 등장하는 경험·구매·여행 시점과 게시 시점은 별개로 봤다. 게시 전후 사건을 시간순으로 위치시킬 수 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/tech_job/p/261712021"
+            ]
+          }
+        ],
+        "interpretation": "반기 면접 회고의 내용은 형식·독자 반응 참고에 사용한다. 당시 행사·유통·노출의 영향은 미확인이다.",
+        "decision": "날짜를 볼 수 있는 동형 글을 확보해 달력 조건부터 재검증한다. 채용 전형·직무·지원 시기를 맞추고 단계별 자료의 유무를 비교한다."
       }
     },
     {
@@ -660,6 +774,65 @@
             "https://www.dcard.tw/f/tech_job/p/262241100"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-09-25",
+          "to": "2026-10-09",
+          "timezone": null,
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-10-01",
+            "kind": "external_news",
+            "summary": "대만 노동력발전서가 신주 과학단지 현장 채용행사를 10/1 개최했다. TSMC가 참가했으며 기술직 모집이 포함됐다.",
+            "relevance": "전직 기술자 면접 후기와 오퍼 비교 게시 주간의 채용 시장 활동이다. 글쓴이의 해당 행사 참가나 오퍼와의 연관은 확인되지 않았다.",
+            "urls": [
+              "https://thmr.wda.gov.tw/News_Content.aspx?n=8482D72A044AB968&s=FCD61D4DC9AA9270&sms=10478933D4058B5B"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-10-07",
+            "kind": "community_activity",
+            "summary": "비교용 별도 스레드 「面試時程 Offer 請益 (仙境/牙科/假 G)」가 이 게시판에 발행됐다.",
+            "relevance": "같은 시기에 볼 수 있었던 반도체 분야 면접·오퍼 일정 공유 표본 1건이다. 비교 선정 글이며 게시판의 당시 전체 목록이나 이용자 흐름을 대표하지 않는다.",
+            "urls": [
+              "https://www.dcard.tw/f/tech_job/p/262264316"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "비교용 별도 스레드 「面試時程 Offer 請益 (仙境/牙科/假 G)」가 이 게시판에 발행됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/tech_job/p/262264316",
+              "https://www.dcard.tw/f/tech_job"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "채용사 공식 채용·인재설명회 일정을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/tech_job/p/262241100"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "전직 기술자 면접 후기와 오퍼 비교 게시 주간의 채용 시장 활동이다. 글쓴이의 해당 행사 참가나 오퍼와의 연관은 확인되지 않았다.",
+            "urls": [
+              "https://thmr.wda.gov.tw/News_Content.aspx?n=8482D72A044AB968&s=FCD61D4DC9AA9270&sms=10478933D4058B5B"
+            ]
+          }
+        ],
+        "interpretation": "전직 기술자 면접 후기와 오퍼 비교 게시 주간의 채용 시장 활동이다. 글쓴이의 해당 행사 참가나 오퍼와의 연관은 확인되지 않았다. 게시 시계의 UTC 오프셋과 게시판 반응 유입은 공개 원문에서 확인되지 않았다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 채용 전형·직무·지원 시기를 맞추고 단계별 자료의 유무를 비교한다."
       }
     },
     {
@@ -801,6 +974,65 @@
             "https://www.dcard.tw/f/tech_job/p/262264316"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-09-30",
+          "to": "2026-10-14",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-10-01",
+            "kind": "external_news",
+            "summary": "대만 노동력발전서가 신주 과학단지 현장 채용행사를 10/1 개최했다. TSMC가 참가했으며 기술직 모집이 포함됐다.",
+            "relevance": "전직 기술자 면접 후기와 오퍼 비교 게시 주간의 채용 시장 활동이다. 글쓴이의 해당 행사 참가나 오퍼와의 연관은 확인되지 않았다.",
+            "urls": [
+              "https://thmr.wda.gov.tw/News_Content.aspx?n=8482D72A044AB968&s=FCD61D4DC9AA9270&sms=10478933D4058B5B"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-10-02",
+            "kind": "community_activity",
+            "summary": "비교용 별도 스레드 「2026台積電技術員面試分享 （餐飲業轉職已錄取）」가 이 게시판에 발행됐다.",
+            "relevance": "같은 시기에 볼 수 있었던 반도체 분야 면접·오퍼 일정 공유 표본 1건이다. 비교 선정 글이며 게시판의 당시 전체 목록이나 이용자 흐름을 대표하지 않는다.",
+            "urls": [
+              "https://www.dcard.tw/f/tech_job/p/262241100"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "비교용 별도 스레드 「2026台積電技術員面試分享 （餐飲業轉職已錄取）」가 이 게시판에 발행됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/tech_job/p/262241100",
+              "https://www.dcard.tw/f/tech_job"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "채용사 공식 채용·인재설명회 일정을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/tech_job/p/262264316"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "전직 기술자 면접 후기와 오퍼 비교 게시 주간의 채용 시장 활동이다. 글쓴이의 해당 행사 참가나 오퍼와의 연관은 확인되지 않았다.",
+            "urls": [
+              "https://thmr.wda.gov.tw/News_Content.aspx?n=8482D72A044AB968&s=FCD61D4DC9AA9270&sms=10478933D4058B5B"
+            ]
+          }
+        ],
+        "interpretation": "전직 기술자 면접 후기와 오퍼 비교 게시 주간의 채용 시장 활동이다. 글쓴이의 해당 행사 참가나 오퍼와의 연관은 확인되지 않았다. 게시 시계의 UTC 오프셋과 게시판 반응 유입은 공개 원문에서 확인되지 않았다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 채용 전형·직무·지원 시기를 맞추고 단계별 자료의 유무를 비교한다."
       }
     }
   ],

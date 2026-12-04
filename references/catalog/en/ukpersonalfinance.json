@@ -180,6 +180,49 @@
             "https://www.reddit.com/r/UKPersonalFinance/comments/1w3mgrt/should_i_put_my_emergency_fund_in_a_cash_isa_or/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-08-24",
+          "to": "2026-09-07",
+          "timezone": "Europe/London",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-08-31",
+            "kind": "seasonal",
+            "summary": "GOV.UK identifies the late-August Monday as the Summer bank holiday in England and Wales. The Debt Management Office’s contemporaneous schedule notes settlement after the holiday.",
+            "relevance": "Creates a verified weekend/working-day calendar condition relevant to UK banking operations, but is not a claim about any account transfer or the authors’ attention.",
+            "urls": [
+              "https://www.gov.uk/bank-holidays",
+              "https://www.dmo.gov.uk/media/yrylwmgm/pr260626a.pdf#page=1"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "On-site search did not expose a reliable date-bounded historical Reddit listing. Reddit’s public thread record supplies the known UTC opening and replies only.",
+            "urls": [
+              "https://www.reddit.com/r/UKPersonalFinance/search/?q=ISA&restrict_sr=1&sort=new",
+              "https://www.reddit.com/r/UKPersonalFinance/comments/1w3mgrt.json?sort=old"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "Official UK bank-holiday and dated settlement calendar checked. No historical traffic series was recovered from Reddit search.",
+            "urls": [
+              "https://www.gov.uk/bank-holidays",
+              "https://www.dmo.gov.uk/media/yrylwmgm/pr260626a.pdf#page=1"
+            ]
+          }
+        ],
+        "interpretation": "The emergency-fund post appeared on the bank holiday, with early human replies. No evidence connects the day off to the score or eligibility decisions.",
+        "decision": "Test whether a UK finance planning reminder communicates date shifts on a verified bank-holiday calendar. Do not infer a subreddit posting slot from this overlap."
       }
     },
     {
@@ -270,6 +313,49 @@
             "https://www.reddit.com/r/UKPersonalFinance/comments/1w132so/isas_vs_stocks_bonds_best_way_to_grow_my_savings/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-08-21",
+          "to": "2026-09-04",
+          "timezone": "Europe/London",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-08-31",
+            "kind": "seasonal",
+            "summary": "GOV.UK identifies the late-August Monday as the Summer bank holiday in England and Wales. The Debt Management Office’s contemporaneous schedule notes settlement after the holiday.",
+            "relevance": "Creates a verified weekend/working-day calendar condition relevant to UK banking operations, but is not a claim about any account transfer or the authors’ attention.",
+            "urls": [
+              "https://www.gov.uk/bank-holidays",
+              "https://www.dmo.gov.uk/media/yrylwmgm/pr260626a.pdf#page=1"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "On-site search did not expose a reliable date-bounded historical Reddit listing. Reddit’s public thread record supplies the known UTC opening and replies only.",
+            "urls": [
+              "https://www.reddit.com/r/UKPersonalFinance/search/?q=ISA&restrict_sr=1&sort=new",
+              "https://www.reddit.com/r/UKPersonalFinance/comments/1w132so.json?sort=old"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "Official UK bank-holiday and dated settlement calendar checked. No historical traffic series was recovered from Reddit search.",
+            "urls": [
+              "https://www.gov.uk/bank-holidays",
+              "https://www.dmo.gov.uk/media/yrylwmgm/pr260626a.pdf#page=1"
+            ]
+          }
+        ],
+        "interpretation": "The question was posted on the preceding Friday. The bank holiday came later, without evidence of impact on comments or the account maturity date.",
+        "decision": "Use a dated working-day example only when a service has confirmed timing. Report bank holidays separately from user-engagement observations."
       }
     }
   ],

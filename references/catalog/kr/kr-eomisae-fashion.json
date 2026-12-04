@@ -155,6 +155,79 @@
             "https://eomisae.co.kr/os/214372404"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "timezone": "Asia/Seoul",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-11-27",
+            "kind": "seasonal",
+            "summary": "유니클로 코리아 감사제 1차가 시작됐다.",
+            "relevance": "보통 글의 직접적인 상업 행사 배경이다. 골드윈 스마트스토어 할인에는 직접 연결되지 않는다.",
+            "urls": [
+              "https://www.uniqlo.com/kr/corp/pressrelease/2026/11/_uniqlo_kanshasai_26FW.html"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-03",
+            "kind": "community_activity",
+            "summary": "어미새에 램스울 머플러 국내 딜이 올라왔다.",
+            "relevance": "아우터와 함께 겨울 상품 가격이 인접 목록에 노출됐다.",
+            "urls": [
+              "https://eomisae.co.kr/os/214324891"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "seasonal",
+            "summary": "유니클로 코리아 감사제 2차가 시작됐다. 공식 일정은 12월 10일까지다.",
+            "relevance": "보통 글은 감사제를 직접 언급한다. 상위 글은 타사 상품이며 별도 쇼핑몰 할인이다.",
+            "urls": [
+              "https://www.uniqlo.com/kr/corp/pressrelease/2026/11/_uniqlo_kanshasai_26FW.html",
+              "https://www.uniqlo.com/kr/ko/special-feature/cp/thanksday?tab=4"
+            ],
+            "relation": "same_day"
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "community_activity",
+            "summary": "어미새 인기 영역에 무신사 스탠다드 국내 의류 딜이 보였다.",
+            "relevance": "같은 날짜의 가격 정보가 한 피드에 섞인 예다. 정확한 인기 노출의 시작 시각은 없다.",
+            "urls": [
+              "https://eomisae.co.kr/os/214417951"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "날짜가 있는 국내 의류 카드와 일부 등급 제한·지연 공개 표시를 읽었다. 모두 글을 볼 수 있었던 첫 시각은 알 수 없다.",
+            "urls": [
+              "https://eomisae.co.kr/os",
+              "https://eomisae.co.kr/os/214372404"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "유니클로의 감사제 1차와 2차 원본 안내를 확인했다. 골드윈의 적용 할인 및 재고는 작성자가 관측한 시점의 값이다.",
+            "urls": [
+              "https://www.uniqlo.com/kr/corp/pressrelease/2026/11/_uniqlo_kanshasai_26FW.html",
+              "https://www.uniqlo.com/kr/ko/special-feature/cp/thanksday?tab=4"
+            ]
+          }
+        ],
+        "interpretation": "상위 골드윈 글에 실제 재고와 선택 폭 대화가 있었다. 같은 날 보통 글은 유니클로 감사제 2차의 직접 해당 상품이었다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 당일이다. 게시 후의 연결되는 사건 또는 주제 자료는 관측 범위에서 추가로 확인하지 못했다. 당일 관측이라 다음 날의 흐름은 아직 포함되지 않는다.",
+        "decision": "딜 추천 제품이면 카드에 기간·실구매가·선택 가능 사이즈를 함께 제시한다. 브랜드 캠페인 상품은 각각의 행사 기준으로 비교한다."
       }
     },
     {
@@ -244,6 +317,79 @@
             "https://eomisae.co.kr/os/214383137"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "timezone": "Asia/Seoul",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-11-27",
+            "kind": "seasonal",
+            "summary": "유니클로 코리아 감사제 1차가 시작됐다.",
+            "relevance": "보통 글의 직접적인 상업 행사 배경이다. 골드윈 스마트스토어 할인에는 직접 연결되지 않는다.",
+            "urls": [
+              "https://www.uniqlo.com/kr/corp/pressrelease/2026/11/_uniqlo_kanshasai_26FW.html"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-03",
+            "kind": "community_activity",
+            "summary": "어미새에 램스울 머플러 국내 딜이 올라왔다.",
+            "relevance": "아우터와 함께 겨울 상품 가격이 인접 목록에 노출됐다.",
+            "urls": [
+              "https://eomisae.co.kr/os/214324891"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "seasonal",
+            "summary": "유니클로 코리아 감사제 2차가 시작됐다. 공식 일정은 12월 10일까지다.",
+            "relevance": "보통 글은 감사제를 직접 언급한다. 상위 글은 타사 상품이며 별도 쇼핑몰 할인이다.",
+            "urls": [
+              "https://www.uniqlo.com/kr/corp/pressrelease/2026/11/_uniqlo_kanshasai_26FW.html",
+              "https://www.uniqlo.com/kr/ko/special-feature/cp/thanksday?tab=4"
+            ],
+            "relation": "same_day"
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "community_activity",
+            "summary": "어미새 인기 영역에 무신사 스탠다드 국내 의류 딜이 보였다.",
+            "relevance": "같은 날짜의 가격 정보가 한 피드에 섞인 예다. 정확한 인기 노출의 시작 시각은 없다.",
+            "urls": [
+              "https://eomisae.co.kr/os/214417951"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "날짜가 있는 국내 의류 카드와 일부 등급 제한·지연 공개 표시를 읽었다. 모두 글을 볼 수 있었던 첫 시각은 알 수 없다.",
+            "urls": [
+              "https://eomisae.co.kr/os",
+              "https://eomisae.co.kr/os/214383137"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "유니클로의 감사제 1차와 2차 원본 안내를 확인했다. 골드윈의 적용 할인 및 재고는 작성자가 관측한 시점의 값이다.",
+            "urls": [
+              "https://www.uniqlo.com/kr/corp/pressrelease/2026/11/_uniqlo_kanshasai_26FW.html",
+              "https://www.uniqlo.com/kr/ko/special-feature/cp/thanksday?tab=4"
+            ]
+          }
+        ],
+        "interpretation": "감사제 개시 당일 글이다. 상위 표본과 같은 겨울 수요가 있어도 상품·재고·상업 행사 조건이 다르다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 당일이다. 게시 후의 연결되는 사건 또는 주제 자료는 관측 범위에서 추가로 확인하지 못했다. 당일 관측이라 다음 날의 흐름은 아직 포함되지 않는다.",
+        "decision": "가격 비교 제품에서 같은 고객에게 적용되는 온라인 쿠폰과 제목의 가격 기준을 따로 보여 준다."
       }
     }
   ],

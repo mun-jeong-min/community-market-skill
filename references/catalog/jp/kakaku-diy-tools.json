@@ -160,6 +160,58 @@
             "https://bbs.kakaku.com/bbs/K0001693768/SortID=26433139/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-03-07",
+          "to": "2026-03-21",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-03-14",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "첫 외부 부품 링크에 이어 작성자가 제조사 예를 제시하며 호환 미확정을 밝혔다.",
+            "relevance": "당일에 일반 추천에서 호환 확인으로 넘어간 흐름이다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/K0001693768/SortID=26433139/"
+            ]
+          },
+          {
+            "date": "2026-03-15",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "같은 DIY에서 다른 고압 세척기의 사용 후 관리 질문이 다음 날 생겼다.",
+            "relevance": "교체 부품 구매와 현재 장비 관리라는 다른 문제를 같은 주에 확인한다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/K0001695724/SortID=26433655/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "현재 카테고리와 공개 스레드의 JST 게시·답글 시점을 대조했다. 발행일의 보드 순위나 당시 전체 트래픽을 복원할 수는 없다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/BBSTabNo=83/ClassCD=1/SortRule=1/",
+              "https://bbs.kakaku.com/bbs/K0001693768/SortID=26433139/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "SBT-751 제품 아카이브와 실제로 거론된 부품 예를 대조했다. 게시 주간에 검증된 제작사 SKU 출시까지는 확인되지 않는다.",
+            "urls": [
+              "https://kakaku.com/item/K0001693768/",
+              "https://mjjc.jp/pages/short-gun"
+            ]
+          }
+        ],
+        "interpretation": "시판 부품 링크가 있어도 해당 세척기 연결 성공을 알려 주는 제조사 확인은 원문에서 보이지 않는다.",
+        "decision": "DIY 제품은 연결부 모델 번호를 본문에 포함하고 미확인 조합을 제품 추천의 근거로 쓰지 않는다."
       }
     },
     {
@@ -246,6 +298,37 @@
             "https://bbs.kakaku.com/bbs/K0001092069/SortID=26391606/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-01-10",
+          "to": "2026-01-24",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "현재 카테고리와 공개 스레드의 JST 게시·답글 시점을 대조했다. 발행일의 보드 순위나 당시 전체 트래픽을 복원할 수는 없다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/BBSTabNo=83/ClassCD=1/SortRule=1/",
+              "https://bbs.kakaku.com/bbs/K0001092069/SortID=26391606/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "케르허 K2 Silent 카탈로그와 공개 질문에서 기존 본체와 부품의 제품 표기를 확인했다. 게시 전후 공식 개정이나 캠페인 날짜는 확인되지 않았고 공개 답글은 0이다.",
+            "urls": [
+              "https://kakaku.com/item/K0001092069/",
+              "https://bbs.kakaku.com/bbs/K0001092069/SortID=26391606/"
+            ]
+          }
+        ],
+        "interpretation": "1월 17일 구매 전 질문과 스냅샷의 3 Nice는 확인된다. 연속 답글, 근접 제품 사건, 당시 보드 추세는 확인되지 않는다.",
+        "decision": "호환 제품은 현장에서 쓰이는 두 세대의 커넥터 ID를 게시 앞에서 묻고, 원글 반응이 적더라도 구매 확인의 병목을 별도 기록한다."
       }
     },
     {
@@ -335,6 +418,58 @@
             "https://bbs.kakaku.com/bbs/K0001695724/SortID=26433655/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-03-08",
+          "to": "2026-03-22",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-03-14",
+            "kind": "community_activity",
+            "relation": "before",
+            "summary": "직전 날 고압 세척기 액세서리 호환 질문이 같은 보드에 등록됐다.",
+            "relevance": "부품과 관리가 다른 단계에서 사용자가 찾는 정보라는 정성 비교점이다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/K0001693768/SortID=26433139/"
+            ]
+          },
+          {
+            "date": "2026-03-15",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "다른 사용자가 첫 답글로 배터리 보관 비율의 일반적인 사례를 들었다.",
+            "relevance": "실제 실험이 아니라 일반 조언이 생긴 날짜로만 기록한다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/K0001695724/SortID=26433655/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "현재 카테고리와 공개 스레드의 JST 게시·답글 시점을 대조했다. 발행일의 보드 순위나 당시 전체 트래픽을 복원할 수는 없다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/BBSTabNo=83/ClassCD=1/SortRule=1/",
+              "https://bbs.kakaku.com/bbs/K0001695724/SortID=26433655/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "케르허 OC5 Handy 상품 페이지와 원문의 유지관리 질문을 대조했다. 공식 보관 정책이 해당 날짜에 바뀌었다는 증거는 없다.",
+            "urls": [
+              "https://kakaku.com/item/K0001695724/",
+              "https://bbs.kakaku.com/bbs/K0001695724/SortID=26433655/"
+            ]
+          }
+        ],
+        "interpretation": "부품 출시 이야기가 아니라 반복 사용 후 불편이다. 현 운영 루틴에서 무엇을 확인하는지 활용할 수 있다.",
+        "decision": "공구는 사용 직후 세척·건조 과정을 제품 매뉴얼과 일치하게 보여 주고 판매 링크를 넣는 대신 관리 질문 하나를 좁힌다."
       }
     }
   ],

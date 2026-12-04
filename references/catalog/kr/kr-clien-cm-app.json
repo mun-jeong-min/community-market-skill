@@ -157,6 +157,57 @@
             "https://www.clien.net/service/board/cm_app/19301194"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "Asia/Seoul",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 1인 관련 글. 목록 제목은 ‘[1인개발] 함께 즐기는 카메라 퀴즈 게임을 만들었습니다.(Flutter 로 개발)’.",
+            "relevance": "‘1인’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_app/19300563"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-03",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 앱 관련 글. 목록 제목은 ‘[1인개발] 위고비·마운자로 등 GLP-1 루틴용 단백질·주사 기록 앱 '샷버디' 만들었습니’.",
+            "relevance": "‘앱’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_app/19301971"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "2026-11-25~2026-12-04에 걸친 8일의 공개 목록에서 비교 원문을 뺀 20개 항목을 확인했다. 후기·질문 등 항목의 날짜와 주제를 비교했다. 페이지 밖과 조회·추천 노출의 전 과정을 포함하지 않는다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_app"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "확인한 항목은 날짜가 남은 인접 커뮤니티 대화다. 원문에 연결되는 날짜가 검증된 공식 행사나 외부 유입을 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_app/19301194",
+              "https://www.clien.net/service/board/cm_app"
+            ]
+          }
+        ],
+        "interpretation": "새 앱과 사용 과업을 올리는 활동이 며칠 이어졌다. 게시판 자체의 공식 이벤트나 외부 유입은 확인되지 않았다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 게시 후이다. 당일의 연결되는 사건 또는 주제 자료는 관측 범위에서 추가로 확인하지 못했다.",
+        "decision": "실제 제품에서 링크를 클릭한 독자가 끝낼 한 동작과 피드백 시간을 먼저 정한다."
       }
     },
     {
@@ -249,6 +300,57 @@
             "https://www.clien.net/service/board/cm_app/19301585"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "Asia/Seoul",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 1인 관련 글. 목록 제목은 ‘[1인개발] 함께 즐기는 카메라 퀴즈 게임을 만들었습니다.(Flutter 로 개발)’.",
+            "relevance": "‘1인’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_app/19300563"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-03",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 앱 관련 글. 목록 제목은 ‘[1인개발] 위고비·마운자로 등 GLP-1 루틴용 단백질·주사 기록 앱 '샷버디' 만들었습니’.",
+            "relevance": "‘앱’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_app/19301971"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "2026-11-25~2026-12-04에 걸친 8일의 공개 목록에서 비교 원문을 뺀 20개 항목을 확인했다. 후기·질문 등 항목의 날짜와 주제를 비교했다. 페이지 밖과 조회·추천 노출의 전 과정을 포함하지 않는다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_app"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "확인한 항목은 날짜가 남은 인접 커뮤니티 대화다. 원문에 연결되는 날짜가 검증된 공식 행사나 외부 유입을 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_app/19301585",
+              "https://www.clien.net/service/board/cm_app"
+            ]
+          }
+        ],
+        "interpretation": "새 앱과 사용 과업을 올리는 활동이 며칠 이어졌다. 게시판 자체의 공식 이벤트나 외부 유입은 확인되지 않았다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 게시 후이다. 당일의 연결되는 사건 또는 주제 자료는 관측 범위에서 추가로 확인하지 못했다.",
+        "decision": "캠페인 첫 카피와 앱 이름을 바꿀 때 같은 주의 제작물 소개 밀도를 재확인한다."
       }
     }
   ],

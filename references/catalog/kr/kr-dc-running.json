@@ -163,6 +163,81 @@
             "https://gall.dcinside.com/mgallery/board/view/?id=running&no=1209448"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "timezone": "Asia/Seoul",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-12-02",
+            "kind": "external_news",
+            "summary": "서울시가 12월 1일 도심 마라톤 제한 검토 보도에 대한 설명을 게시했다.",
+            "relevance": "상위 글의 교통통제와 주민 반응 질문보다 앞선 논쟁 경과다.",
+            "urls": [
+              "https://mediahub.seoul.go.kr/archives/2020219"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-03",
+            "kind": "external_news",
+            "summary": "서울시가 2027년 교통통제형 도심 마라톤 계획을 14개에서 8개로 줄이는 발표를 했다.",
+            "relevance": "상위 글의 도로 통제 얘기와 직접적으로 가까운 사전 사건이다. 밑창 보강 글과는 주제가 다르다.",
+            "urls": [
+              "https://www.seoul.go.kr/news/news_report.do?nttNo=471538"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 서울 관련 글. 목록 제목은 ‘앞으로 서울대회는 서울시민 참가 우대해야 하는거 아닌가’.",
+            "relevance": "‘서울’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://gall.dcinside.com/mgallery/board/view/?id=running&no=1209381"
+            ],
+            "relation": "same_day"
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "community_activity",
+            "summary": "러닝 갤러리에서 서울 대회 참가자 자격, 코스 유지 및 컷오프 논의가 공개됐다.",
+            "relevance": "같은 날 상위 게시물과 유사한 세부 대화가 여러 글에서 이어졌다.",
+            "urls": [
+              "https://gall.dcinside.com/mgallery/board/view/?id=running&no=1209381",
+              "https://gall.dcinside.com/mgallery/board/view/?id=running&no=1209469"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "2026-12-04~2026-12-04에 걸친 1일의 공개 목록에서 비교 원문을 뺀 183개 항목을 확인했다. 후기·질문 등 항목의 날짜와 주제를 비교했다. 페이지 밖과 조회·추천 노출의 전 과정을 포함하지 않는다.",
+            "urls": [
+              "https://gall.dcinside.com/mgallery/board/lists/?id=running",
+              "https://gall.dcinside.com/mgallery/board/lists/?id=running&page=2",
+              "https://gall.dcinside.com/mgallery/board/lists/?id=running&page=3",
+              "https://gall.dcinside.com/mgallery/board/lists/?id=running&page=5"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "독립 행사·업데이트의 날짜를 공식 공지 또는 당시 게시물에 대조했다. 관계가 있는 실제 주제와 단순 중첩을 사건마다 적었다.",
+            "urls": [
+              "https://mediahub.seoul.go.kr/archives/2020219",
+              "https://www.seoul.go.kr/news/news_report.do?nttNo=471538"
+            ]
+          }
+        ],
+        "interpretation": "서울시 도심 도로통제 대회 발표 뒤 대회 횟수와 시민 시선이 확산했다. 장비 유지보수 질문과 같은 효과로 볼 수 없다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 당일이다. 게시 후의 연결되는 사건 또는 주제 자료는 관측 범위에서 추가로 확인하지 못했다. 당일 관측이라 다음 날의 흐름은 아직 포함되지 않는다.",
+        "decision": "대회 일정 제품은 공식 발표와 실제 대회 정보를 분리하고 이용자·주민 문의를 비교한다."
       }
     },
     {
@@ -256,6 +331,81 @@
             "https://gall.dcinside.com/mgallery/board/view/?id=running&no=1209447"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "timezone": "Asia/Seoul",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-12-02",
+            "kind": "external_news",
+            "summary": "서울시가 12월 1일 도심 마라톤 제한 검토 보도에 대한 설명을 게시했다.",
+            "relevance": "상위 글의 교통통제와 주민 반응 질문보다 앞선 논쟁 경과다.",
+            "urls": [
+              "https://mediahub.seoul.go.kr/archives/2020219"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-03",
+            "kind": "external_news",
+            "summary": "서울시가 2027년 교통통제형 도심 마라톤 계획을 14개에서 8개로 줄이는 발표를 했다.",
+            "relevance": "상위 글의 도로 통제 얘기와 직접적으로 가까운 사전 사건이다. 밑창 보강 글과는 주제가 다르다.",
+            "urls": [
+              "https://www.seoul.go.kr/news/news_report.do?nttNo=471538"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 서울 관련 글. 목록 제목은 ‘앞으로 서울대회는 서울시민 참가 우대해야 하는거 아닌가’.",
+            "relevance": "‘서울’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://gall.dcinside.com/mgallery/board/view/?id=running&no=1209381"
+            ],
+            "relation": "same_day"
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "community_activity",
+            "summary": "러닝 갤러리에서 서울 대회 참가자 자격, 코스 유지 및 컷오프 논의가 공개됐다.",
+            "relevance": "같은 날 상위 게시물과 유사한 세부 대화가 여러 글에서 이어졌다.",
+            "urls": [
+              "https://gall.dcinside.com/mgallery/board/view/?id=running&no=1209381",
+              "https://gall.dcinside.com/mgallery/board/view/?id=running&no=1209469"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "2026-12-04~2026-12-04에 걸친 1일의 공개 목록에서 비교 원문을 뺀 183개 항목을 확인했다. 후기·질문 등 항목의 날짜와 주제를 비교했다. 페이지 밖과 조회·추천 노출의 전 과정을 포함하지 않는다.",
+            "urls": [
+              "https://gall.dcinside.com/mgallery/board/lists/?id=running",
+              "https://gall.dcinside.com/mgallery/board/lists/?id=running&page=2",
+              "https://gall.dcinside.com/mgallery/board/lists/?id=running&page=3",
+              "https://gall.dcinside.com/mgallery/board/lists/?id=running&page=5"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "독립 행사·업데이트의 날짜를 공식 공지 또는 당시 게시물에 대조했다. 관계가 있는 실제 주제와 단순 중첩을 사건마다 적었다.",
+            "urls": [
+              "https://mediahub.seoul.go.kr/archives/2020219",
+              "https://www.seoul.go.kr/news/news_report.do?nttNo=471538"
+            ]
+          }
+        ],
+        "interpretation": "서울시 도심 도로통제 대회 발표 뒤 대회 횟수와 시민 시선이 확산했다. 장비 유지보수 질문과 같은 효과로 볼 수 없다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 당일이다. 게시 후의 연결되는 사건 또는 주제 자료는 관측 범위에서 추가로 확인하지 못했다. 당일 관측이라 다음 날의 흐름은 아직 포함되지 않는다.",
+        "decision": "장비 제품은 같은 날짜에 올라온 정치·이동성 논쟁 반응을 예상 댓글 기준에서 빼고 별도 과업으로 확인한다."
       }
     }
   ],

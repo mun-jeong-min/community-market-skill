@@ -267,6 +267,47 @@
             "https://www.mobile01.com/topicdetail.php?f=806&t=7123095"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2025-05-14",
+          "to": "2025-05-28",
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=806",
+              "https://www.mobile01.com/topiclist.php?f=806&p=2",
+              "https://www.mobile01.com/topiclist.php?f=806&p=3",
+              "https://www.mobile01.com/topicdetail.php?f=806&t=7123095"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "BOOX의 2025/4/24 Go 7 Series 발표는 Go Color 7 2세대 공개 자료다. 원문은 1세대를 포함한 개인 보유기 비교이고 현재 7일 조사창 밖이다. 서로 다른 세대의 출시 효과로 분류하지 않았다.",
+            "urls": [
+              "https://shop.boox.com/en-ca/blogs/news/introducing-the-go-7-series-portable-ereaders-for-a-joy-beyond-reading"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "전자독서 기기의 대만 판매와 모델 버전 출시과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=806&t=7123095",
+              "https://www.mobile01.com/topiclist.php?f=806"
+            ]
+          }
+        ],
+        "interpretation": "독서 기기·도구 실사용에 대한 게시일만 확인된다. 당시 전자독서 기기의 대만 판매와 모델 버전 출시 관련 사건이나 외부 유입이 이 글 성과에 영향을 줬는지 검증할 공개 기간 기록은 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "게시 성과를 날짜만으로 예측하지 않고 시험 전에 당시와 현재 보드 공지를 다시 확인한다. 예약·첫 입고·상시 판매를 나눠 같은 소프트웨어와 비교 과제로 시험한다."
       }
     },
     {
@@ -407,6 +448,57 @@
             "https://www.mobile01.com/topicdetail.php?f=806&t=7303362"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-09-21",
+          "to": "2026-10-05",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-09-28",
+            "kind": "seasonal",
+            "summary": "대만 인사행정총처 달력상 교사절로 9/25–28 연휴의 마지막 날이다.",
+            "relevance": "번역펜 리뷰 게시일이 공휴일과 겹친다. 원문에서 연휴가 제품 사용의 직접 계기로 제시되지는 않는다.",
+            "urls": [
+              "https://www.dgpa.gov.tw/FileConversion?filename=dgpa%2Ffiles%2F202506%2F105f965b-c3e3-49e8-9e67-dadedccb2052.pdf&name=%E9%99%84%E8%A1%A83.pdf&nfix="
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=806",
+              "https://www.mobile01.com/topiclist.php?f=806&p=2",
+              "https://www.mobile01.com/topiclist.php?f=806&p=3",
+              "https://www.mobile01.com/topicdetail.php?f=806&t=7303362"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "전자독서 기기의 대만 판매와 모델 버전 출시을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=806&t=7303362"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "날짜 있는 기관·사업자·주최·편집 공표 자료로 사건의 일정과 글의 시간관계를 대조했다. 글 본문·댓글이 증명하는 범위와 별도로 기록했다.",
+            "urls": [
+              "https://www.dgpa.gov.tw/FileConversion?filename=dgpa%2Ffiles%2F202506%2F105f965b-c3e3-49e8-9e67-dadedccb2052.pdf&name=%E9%99%84%E8%A1%A83.pdf&nfix="
+            ]
+          }
+        ],
+        "interpretation": "대만 인사행정총처 달력상 교사절로 9/25–28 연휴의 마지막 날이다. 게시판 도달률과 반응 차이의 원인은 공개 기록에서 검증할 수 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "확인된 사건일을 실험 로그에 넣고 동일 조건의 변형끼리 비교한다. 예약·첫 입고·상시 판매를 나눠 같은 소프트웨어와 비교 과제로 시험한다."
       }
     },
     {
@@ -574,6 +666,58 @@
             "https://www.mobile01.com/topicdetail.php?f=806&t=6967226"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2024-05-22",
+          "to": "2024-06-05",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2024-05-30",
+            "kind": "community_activity",
+            "summary": "같은 게시판에서 「請問kobo注音輸入問題」가 공개됐다.",
+            "relevance": "독립 스레드가 제공하는 당시 주제의 한 갈래다. 행사의 존재, 글의 연계, 노출량을 입증하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=806&t=6968032",
+              "https://www.mobile01.com/topiclist.php?f=806&p=3"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "같은 게시판에서 「請問kobo注音輸入問題」가 공개됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=806&t=6968032",
+              "https://www.mobile01.com/topiclist.php?f=806&p=3",
+              "https://www.mobile01.com/topiclist.php?f=806"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "전자독서 기기의 대만 판매와 모델 버전 출시을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=806&t=6967226"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "전자독서 기기의 대만 판매와 모델 버전 출시과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=806&t=6967226",
+              "https://www.mobile01.com/topiclist.php?f=806"
+            ]
+          }
+        ],
+        "interpretation": "같은 게시판에서 「請問kobo注音輸入問題」가 공개됐다. 이 날짜 근접 사례는 당시 같은 보드의 대화 일부이며 유입, 규칙 변경, 공식 행사 여부는 미확인이다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 예약·첫 입고·상시 판매를 나눠 같은 소프트웨어와 비교 과제로 시험한다."
       }
     },
     {
@@ -702,6 +846,57 @@
             "https://www.mobile01.com/topicdetail.php?f=806&t=6955476"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2024-04-28",
+          "to": "2024-05-12",
+          "timezone": null,
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2024-04-30",
+            "kind": "external_distribution",
+            "summary": "Kobo는 대만 포함 판매 지역에서 Clara Colour와 Libra Colour의 온라인·오프라인 판매일을 4월 30일로 안내했다.",
+            "relevance": "Clara Colour 가격 및 첫 사용기는 판매 개시 닷새 후여서 초기 공급·색감 확인 의도와 겹친다.",
+            "urls": [
+              "https://www.kobo.com/news/now-in-colour-bring-your-books-to-life-with-the-new-kobo-libra-colour-and-kobo-clara-colour-ereaders"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=806",
+              "https://www.mobile01.com/topiclist.php?f=806&p=2",
+              "https://www.mobile01.com/topiclist.php?f=806&p=3",
+              "https://www.mobile01.com/topicdetail.php?f=806&t=6955476"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "전자독서 기기의 대만 판매와 모델 버전 출시에 해당하는 날짜 있는 발표·유통 자료를 확인했다. 동일 판매 조건이나 글의 귀속 채널은 출처가 밝힌 범위만 적용한다.",
+            "urls": [
+              "https://www.kobo.com/news/now-in-colour-bring-your-books-to-life-with-the-new-kobo-libra-colour-and-kobo-clara-colour-ereaders"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "날짜 있는 기관·사업자·주최·편집 공표 자료로 사건의 일정과 글의 시간관계를 대조했다. 글 본문·댓글이 증명하는 범위와 별도로 기록했다.",
+            "urls": [
+              "https://www.kobo.com/news/now-in-colour-bring-your-books-to-life-with-the-new-kobo-libra-colour-and-kobo-clara-colour-ereaders"
+            ]
+          }
+        ],
+        "interpretation": "Kobo는 대만 포함 판매 지역에서 Clara Colour와 Libra Colour의 온라인·오프라인 판매일을 4월 30일로 안내했다. 게시판 도달률과 반응 차이의 원인은 공개 기록에서 검증할 수 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "확인된 사건일을 실험 로그에 넣고 동일 조건의 변형끼리 비교한다. 예약·첫 입고·상시 판매를 나눠 같은 소프트웨어와 비교 과제로 시험한다."
       }
     }
   ],

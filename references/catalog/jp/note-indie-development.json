@@ -186,6 +186,48 @@
             "https://note.com/ryoda_/n/n7cc6c42dee93"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-18",
+          "to": "2026-12-02",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-11-26",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "다음 날 같은 태그에 Muse로 여행 영어 연습 앱을 만든 글이 공개됐다.",
+            "relevance": "언어 도구라는 같은 문제 배경을 비교하되 한국어 후속기의 출처와 만든 방식은 별개다.",
+            "urls": [
+              "https://note.com/dear_allium8656/n/n212bb503afc9"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "태그·연재 페이지와 공개 원문의 발행일을 대조했다. 조회 당시의 태그 순위나 현재 공개 반응만으로 최초 유입 시계열을 재현하지 않는다.",
+            "urls": [
+              "https://note.com/tag/%E5%80%8B%E4%BA%BA%E9%96%8B%E7%99%BA",
+              "https://note.com/ryoda_/n/n7cc6c42dee93"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "작성자가 도입에 연결한 한국어 학습 첫 글은 10월 1일 발행으로 창 밖이다. 11월 말에 다시 소개한 날짜와 최초 독서 시점을 구분한다.",
+            "urls": [
+              "https://note.com/ryoda_/n/n4e69c14a99cb",
+              "https://note.com/ryoda_/n/n7cc6c42dee93"
+            ]
+          }
+        ],
+        "interpretation": "직전 일주일 새 글보다 먼저 있었던 연재의 맥락이 명확하다. 초기 글 독자가 후속작으로 이동한 양은 확인되지 않는다.",
+        "decision": "교육 앱은 파일럿 학습 시점과 게시를 따로 적고, 첫 글에서 만든 학습 습관이 새 언어에서 어디까지 전이됐는지를 설명한다."
       }
     },
     {
@@ -271,6 +313,57 @@
             "https://note.com/dear_allium8656/n/n212bb503afc9"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-19",
+          "to": "2026-12-03",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-11-25",
+            "kind": "community_activity",
+            "relation": "before",
+            "summary": "전날 같은 태그의 다국어 학습 앱 회고가 발행됐다.",
+            "relevance": "언어 연습이라는 분야의 인접 사례이며 범용 AI 에이전트의 동시 출시와는 다르다.",
+            "urls": [
+              "https://note.com/ryoda_/n/n7cc6c42dee93"
+            ]
+          },
+          {
+            "date": "2026-12-02",
+            "kind": "external_distribution",
+            "relation": "after",
+            "summary": "다른 작성자의 Muse 서버 활용기가 별도 블로그에 공개됐다.",
+            "relevance": "같은 도구의 다른 쓰임이 후속 주간에 공개된 사례다. 이 note 글의 추천 경로라는 증거는 없다.",
+            "urls": [
+              "https://blog.hamachiya.jp/entry/muse"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "태그·연재 페이지와 공개 원문의 발행일을 대조했다. 조회 당시의 태그 순위나 현재 공개 반응만으로 최초 유입 시계열을 재현하지 않는다.",
+            "urls": [
+              "https://note.com/tag/%E5%80%8B%E4%BA%BA%E9%96%8B%E7%99%BA",
+              "https://note.com/dear_allium8656/n/n212bb503afc9"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "글에 있는 Muse 사용 경험과 데모 링크를 확인했다. 여행 영어 앱의 상점 최초 배포·별도 공개 버전 이력은 확인되지 않는다.",
+            "urls": [
+              "https://note.com/dear_allium8656/n/n212bb503afc9"
+            ]
+          }
+        ],
+        "interpretation": "여행 영어 학습 이야기와 이후 다른 사용 사례를 확인했다. 도구 유행이 이 글의 반응을 만들었다는 증거는 없다.",
+        "decision": "언어 제품이라면 여행 일정에서 자주 나오는 한 대화만 직접 체험하게 하고 브랜드 용어보다 완료한 시나리오별 반응을 기록한다."
       }
     },
     {
@@ -356,6 +449,59 @@
             "https://note.com/lalala7720/n/n0bca2babbf02"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-04",
+            "kind": "external_distribution",
+            "relation": "same_day",
+            "summary": "같은 작성자가 07:59 JST에 판타지 RPG 기획 1편을 발행했다. 11:03 JST에 캐릭터를 소개한 2편으로 이어졌다.",
+            "relevance": "세계관과 시연 소재가 공개된 순서다. 완성판 출시라고 읽지 않는다.",
+            "urls": [
+              "https://note.com/lalala7720/n/n121cee6df1ff",
+              "https://note.com/lalala7720/n/n0bca2babbf02"
+            ]
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "같은 개인개발 태그에 2048 변형 실패 기록도 이어졌다.",
+            "relevance": "오전의 여정 기록과 정오의 플레이 가능한 회고가 같은 날 다른 기대를 만든다.",
+            "urls": [
+              "https://note.com/warasasu/n/n46dae69e255b"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "태그·연재 페이지와 공개 원문의 발행일을 대조했다. 조회 당시의 태그 순위나 현재 공개 반응만으로 최초 유입 시계열을 재현하지 않는다.",
+            "urls": [
+              "https://note.com/tag/%E5%80%8B%E4%BA%BA%E9%96%8B%E7%99%BA",
+              "https://note.com/lalala7720/n/n0bca2babbf02"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "같은 작성자 시리즈 두 편의 원문 타임스탬프와 공개 제작 단계 설명을 대조했다.",
+            "urls": [
+              "https://note.com/lalala7720/n/n121cee6df1ff",
+              "https://note.com/lalala7720/n/n0bca2babbf02"
+            ]
+          }
+        ],
+        "interpretation": "몇 시간 안에 1편에서 디자인 자산으로 이어진다. 독자 수나 실제 게임 출시의 시간대 효과는 알 수 없다.",
+        "decision": "게임 팀은 첫 편의 플레이 욕구와 다음 편의 자산 공개를 나누고, 처음 실제 빌드를 배포하는 날짜는 연재 날짜와 별도 표기한다."
       }
     },
     {
@@ -441,6 +587,47 @@
             "https://note.com/warasasu/n/n46dae69e255b"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-04",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "같은 태그에 AI와 만든 RPG 캐릭터 진척 기록이 약 71분 먼저 공개됐다.",
+            "relevance": "창작 과정과 즉시 플레이 가능한 실패 시제품의 비교점이다.",
+            "urls": [
+              "https://note.com/lalala7720/n/n0bca2babbf02"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "태그·연재 페이지와 공개 원문의 발행일을 대조했다. 조회 당시의 태그 순위나 현재 공개 반응만으로 최초 유입 시계열을 재현하지 않는다.",
+            "urls": [
+              "https://note.com/tag/%E5%80%8B%E4%BA%BA%E9%96%8B%E7%99%BA",
+              "https://note.com/warasasu/n/n46dae69e255b"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "첫 사용 가능한 브라우저 시제품이 원문에서 연결된다. 외부 스토어 출시는 이 날짜 창에서 별도로 확인되지 않았다.",
+            "urls": [
+              "https://note.com/warasasu/n/n46dae69e255b"
+            ]
+          }
+        ],
+        "interpretation": "정오 게시라는 공통 시기의 추가 반응을 볼 수는 있으나 장르·길이·기존 팔로워가 달라 원인을 좁힐 수 없다.",
+        "decision": "작은 퍼즐 게임은 실패 판정까지 도달하는 한 번의 플레이를 게시 전 확인한다. 시제품의 플레이 시작과 실패 지점 체험을 별도 기록한다."
       }
     }
   ],

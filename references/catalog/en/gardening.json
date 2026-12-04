@@ -191,6 +191,28 @@
             "https://gardening.stackexchange.com/questions/72019/can-i-save-my-willow"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-11",
+          "to": "2026-10-25",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'tree-care' returned 2 indexed opening records dated inside the scope; returned dates 2026-10-18 through 2026-10-19. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=gardening&order=asc&sort=creation&pagesize=100&tagged=tree-care&fromdate=1791676800&todate=1792972799",
+              "https://gardening.stackexchange.com"
+            ]
+          }
+        ],
+        "interpretation": "Two tree-care questions appear in both overlapping windows. Photos or locations are absent from the higher reference, so seasonal growth, weather and regional events are not established.",
+        "decision": "Ask for species, location and period in a private research flow; use separate geographies before scheduling a seasonal campaign."
       }
     },
     {
@@ -297,6 +319,28 @@
             "https://gardening.stackexchange.com/questions/72022/what-type-of-damage-is-this-on-a-young-tree"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-12",
+          "to": "2026-10-26",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'tree-care' returned 2 indexed opening records dated inside the scope; returned dates 2026-10-18 through 2026-10-19. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=gardening&order=asc&sort=creation&pagesize=100&tagged=tree-care&fromdate=1791763200&todate=1793059199",
+              "https://gardening.stackexchange.com"
+            ]
+          }
+        ],
+        "interpretation": "The close-up shows a north-facing symptom according to the author. The capture does not establish location or a seasonal weather episode. No dated board event was verified.",
+        "decision": "If the app names a nearby disease or weather period, corroborate service area and dates first. Otherwise keep the example narrowly diagnostic."
       }
     }
   ],

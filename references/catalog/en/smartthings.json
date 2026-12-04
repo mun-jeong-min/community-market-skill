@@ -179,6 +179,48 @@
             "https://community.smartthings.com/t/st-edge-zigbee-light-plain-dimmable-zigbee-bulbs-shown-as-a-light-so-routines-get-the-fade-effect/314249"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-23",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-30",
+            "kind": "release",
+            "summary": "SmartThings lists 0.63.7 on November 30 in its 63.X Hub Firmware and Edge Driver beta notes. Some hub families have updated Zigbee/Thread stacks in this programme.",
+            "relevance": "Shows the connected driver/beta environment while preserving the distinction between firmware rollout and community driver releases.",
+            "urls": [
+              "https://community.smartthings.com/t/beta-63-x-hub-firmware-and-edge-driver-release-notes/312116"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'community-created-drivers' returned 4 indexed opening records dated inside the scope; returned dates 2026-11-26 through 2026-12-03. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://community.smartthings.com/search.json?q=in%3Afirst+after%3A2026-11-22+before%3A2026-12-05+category%3Acommunity-created-drivers&order=oldest",
+              "https://community.smartthings.com/c/devices-integrations/community-created-drivers/68"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Official firmware timeline was checked alongside the Community Created Drivers category. Beta rollouts can be staggered.",
+            "urls": [
+              "https://community.smartthings.com/t/beta-63-x-hub-firmware-and-edge-driver-release-notes/312116",
+              "https://community.smartthings.com/c/developer-programs/hub-firmware-beta/86"
+            ]
+          }
+        ],
+        "interpretation": "The Zigbee driver post and a firmware beta rollout share a date. The author and reply discuss profile categories, without identifying the beta as a requirement or source of exposure. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "Advertise only on verified compatible hub and firmware versions. Compare a real device test on stable and beta before describing differences."
       }
     },
     {
@@ -278,6 +320,48 @@
             "https://community.smartthings.com/t/st-edge-heat-plan-and-weather-boost-a-pick-list-your-calendar-and-the-frost-forecast-steer-one-thermostat-small-bridge/314250"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-23",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-30",
+            "kind": "release",
+            "summary": "SmartThings lists 0.63.7 on November 30 in its 63.X Hub Firmware and Edge Driver beta notes. Some hub families have updated Zigbee/Thread stacks in this programme.",
+            "relevance": "Shows the connected driver/beta environment while preserving the distinction between firmware rollout and community driver releases.",
+            "urls": [
+              "https://community.smartthings.com/t/beta-63-x-hub-firmware-and-edge-driver-release-notes/312116"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'community-created-drivers' returned 4 indexed opening records dated inside the scope; returned dates 2026-11-26 through 2026-12-03. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://community.smartthings.com/search.json?q=in%3Afirst+after%3A2026-11-22+before%3A2026-12-05+category%3Acommunity-created-drivers&order=oldest",
+              "https://community.smartthings.com/c/devices-integrations/community-created-drivers/68"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Official firmware timeline was checked alongside the Community Created Drivers category. Beta rollouts can be staggered.",
+            "urls": [
+              "https://community.smartthings.com/t/beta-63-x-hub-firmware-and-edge-driver-release-notes/312116",
+              "https://community.smartthings.com/c/developer-programs/hub-firmware-beta/86"
+            ]
+          }
+        ],
+        "interpretation": "The heat bridge is a different community project from the hub beta despite the shared day. Public evidence gives no causal connection between rollout and thread discussion. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "Keep the calendar-frost use case separate from the vendor beta announcement. Show bridge prerequisites and known hardware."
       }
     }
   ],

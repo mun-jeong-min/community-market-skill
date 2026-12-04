@@ -156,6 +156,59 @@
             "https://qiita.com/chuff_chuff/items/61b02cb3bb02d9660f99"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-23",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-29",
+            "kind": "community_activity",
+            "relation": "before",
+            "summary": "같은 태그에 대비 검사를 자동화하는 데모가 발행됐다.",
+            "relevance": "CSS를 읽지 못할 때 구조를 점검하는 글과, 디자인 토큰 단계에서 대비를 검사하는 글이 각각 공개됐다.",
+            "urls": [
+              "https://qiita.com/palafonda67/items/89612d4d289aaeb39a19"
+            ]
+          },
+          {
+            "date": "2026-12-01",
+            "kind": "community_event",
+            "relation": "after",
+            "summary": "접근성 캘린더 1일 슬롯에 CSS 비활성화 글이 등록됐다.",
+            "relevance": "원문은 전날 22:46 JST에 이미 발행됐다. 공식 슬롯과 원문 게시 시각은 다르다.",
+            "urls": [
+              "https://qiita.com/advent-calendar/2026/accessibility",
+              "https://qiita.com/chuff_chuff/items/61b02cb3bb02d9660f99"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "태그·연재 페이지와 공개 원문의 발행일을 대조했다. 조회 당시의 태그 순위나 현재 공개 반응만으로 최초 유입 시계열을 재현하지 않는다.",
+            "urls": [
+              "https://qiita.com/tags/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B7%E3%83%93%E3%83%AA%E3%83%86%E3%82%A3",
+              "https://qiita.com/chuff_chuff/items/61b02cb3bb02d9660f99"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "캘린더의 예약 게시와 이미 발행된 글 연결 방식 및 해당 글의 Day 1을 확인했다.",
+            "urls": [
+              "https://qiita.com/advent-calendar/2026",
+              "https://qiita.com/advent-calendar/2026/accessibility"
+            ]
+          }
+        ],
+        "interpretation": "이벤트를 통해 별도 발견 경로가 존재했으나 등록 전후의 클릭 수는 공개되지 않는다.",
+        "decision": "접근성 도구는 원문의 재현 단계가 완성된 상태에서 캘린더에 등록하고 발행 시점과 슬롯 시점의 링크를 따로 기록한다."
       }
     },
     {
@@ -244,6 +297,58 @@
             "https://qiita.com/palafonda67/items/89612d4d289aaeb39a19"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-22",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "같은 접근성 태그에 사용자 측 CSS 비활성화 가이드가 공개됐다.",
+            "relevance": "코드 단계의 대비 검사와 브라우저 단계의 문서 구조라는 다른 검증 층이다.",
+            "urls": [
+              "https://qiita.com/chuff_chuff/items/61b02cb3bb02d9660f99"
+            ]
+          },
+          {
+            "date": "2026-12-01",
+            "kind": "community_event",
+            "relation": "after",
+            "summary": "Qiita의 12월 1~25일 Advent Calendar가 시작됐다.",
+            "relevance": "해당 대비 검사 글은 캘린더 행사 시작 전 11월 29일 공개되었고 특정 Days 참여는 확인되지 않았다.",
+            "urls": [
+              "https://qiita.com/advent-calendar/2026"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "태그·연재 페이지와 공개 원문의 발행일을 대조했다. 조회 당시의 태그 순위나 현재 공개 반응만으로 최초 유입 시계열을 재현하지 않는다.",
+            "urls": [
+              "https://qiita.com/tags/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B7%E3%83%93%E3%83%AA%E3%83%86%E3%82%A3",
+              "https://qiita.com/palafonda67/items/89612d4d289aaeb39a19"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "글에 연결된 Tailwind 테마 문서와 WCAG 기준을 확인했다. 이 링크만으로 해당 주의 라이브러리 릴리스나 실험 도구 출시를 주장하지 않는다.",
+            "urls": [
+              "https://tailwindcss.com/docs/theme",
+              "https://www.w3.org/TR/WCAG22/#contrast-minimum"
+            ]
+          }
+        ],
+        "interpretation": "정책·공식 기준을 인용했더라도 행사 큐레이션 여부와는 별개다.",
+        "decision": "디자인 토큰 도구는 대비 통과·실패 결과를 같은 입력으로 재현해 보여 준다. 행사 등재 여부와 반응을 같은 기간 안에서 구분한다."
       }
     }
   ],

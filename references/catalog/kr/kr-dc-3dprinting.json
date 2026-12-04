@@ -163,6 +163,60 @@
             "https://gall.dcinside.com/mgallery/board/view/?id=3dprinting&no=175681"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "timezone": "Asia/Seoul",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-12-03",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 필라 관련 글. 목록 제목은 ‘PETG는 CMYWK 필라가 없으려나....’.",
+            "relevance": "‘필라’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://gall.dcinside.com/mgallery/board/view/?id=3dprinting&no=175610"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 필라 관련 글. 목록 제목은 ‘궁금한게 있는데 필라멘트 재질’.",
+            "relevance": "‘필라’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://gall.dcinside.com/mgallery/board/view/?id=3dprinting&no=175673"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "2026-12-01~2026-12-04에 걸친 4일의 공개 목록에서 비교 원문을 뺀 172개 항목을 확인했다. 후기·질문 등 항목의 날짜와 주제를 비교했다. 페이지 밖과 조회·추천 노출의 전 과정을 포함하지 않는다.",
+            "urls": [
+              "https://gall.dcinside.com/mgallery/board/lists/?id=3dprinting",
+              "https://gall.dcinside.com/mgallery/board/lists/?id=3dprinting&page=2",
+              "https://gall.dcinside.com/mgallery/board/lists/?id=3dprinting&page=3",
+              "https://gall.dcinside.com/mgallery/board/lists/?id=3dprinting&page=5"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "확인한 항목은 날짜가 남은 인접 커뮤니티 대화다. 원문에 연결되는 날짜가 검증된 공식 행사나 외부 유입을 확인하지 못했다.",
+            "urls": [
+              "https://gall.dcinside.com/mgallery/board/view/?id=3dprinting&no=175681",
+              "https://gall.dcinside.com/mgallery/board/lists/?id=3dprinting"
+            ]
+          }
+        ],
+        "interpretation": "같은 날 재료·장비·부착 문의와 결과 사진이 섞였다. 전체 게시판 행사가 있었다고 볼 수 없다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 당일이다. 게시 후의 연결되는 사건 또는 주제 자료는 관측 범위에서 추가로 확인하지 못했다. 당일 관측이라 다음 날의 흐름은 아직 포함되지 않는다.",
+        "decision": "출력툴은 동일 재료 비교와 첫 레이어 증거로 보여주고 입문 건과 지표를 분리한다."
       }
     },
     {
@@ -256,6 +310,60 @@
             "https://gall.dcinside.com/mgallery/board/view/?id=3dprinting&no=175687"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "timezone": "Asia/Seoul",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-12-03",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 필라 관련 글. 목록 제목은 ‘PETG는 CMYWK 필라가 없으려나....’.",
+            "relevance": "‘필라’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://gall.dcinside.com/mgallery/board/view/?id=3dprinting&no=175610"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 필라 관련 글. 목록 제목은 ‘궁금한게 있는데 필라멘트 재질’.",
+            "relevance": "‘필라’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://gall.dcinside.com/mgallery/board/view/?id=3dprinting&no=175673"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "2026-12-01~2026-12-04에 걸친 4일의 공개 목록에서 비교 원문을 뺀 172개 항목을 확인했다. 후기·질문 등 항목의 날짜와 주제를 비교했다. 페이지 밖과 조회·추천 노출의 전 과정을 포함하지 않는다.",
+            "urls": [
+              "https://gall.dcinside.com/mgallery/board/lists/?id=3dprinting",
+              "https://gall.dcinside.com/mgallery/board/lists/?id=3dprinting&page=2",
+              "https://gall.dcinside.com/mgallery/board/lists/?id=3dprinting&page=3",
+              "https://gall.dcinside.com/mgallery/board/lists/?id=3dprinting&page=5"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "확인한 항목은 날짜가 남은 인접 커뮤니티 대화다. 원문에 연결되는 날짜가 검증된 공식 행사나 외부 유입을 확인하지 못했다.",
+            "urls": [
+              "https://gall.dcinside.com/mgallery/board/view/?id=3dprinting&no=175687",
+              "https://gall.dcinside.com/mgallery/board/lists/?id=3dprinting"
+            ]
+          }
+        ],
+        "interpretation": "같은 날 재료·장비·부착 문의와 결과 사진이 섞였다. 전체 게시판 행사가 있었다고 볼 수 없다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 당일이다. 게시 후의 연결되는 사건 또는 주제 자료는 관측 범위에서 추가로 확인하지 못했다. 당일 관측이라 다음 날의 흐름은 아직 포함되지 않는다.",
+        "decision": "입문 구매는 행사 할인과 처음 설정 난이도를 따로 비교한다."
       }
     }
   ],

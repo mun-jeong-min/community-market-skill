@@ -208,6 +208,57 @@
             "https://www.mobile01.com/topicdetail.php?f=481&t=7304506"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-09-26",
+          "to": "2026-10-10",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-10-09",
+            "kind": "community_activity",
+            "summary": "같은 게시판에서 「MBA or MBNeo」가 공개됐다.",
+            "relevance": "독립 스레드가 제공하는 당시 주제의 한 갈래다. 행사의 존재, 글의 연계, 노출량을 입증하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=481&t=7306474",
+              "https://www.mobile01.com/topiclist.php?f=481"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "같은 게시판에서 「MBA or MBNeo」가 공개됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=481&t=7306474",
+              "https://www.mobile01.com/topiclist.php?f=481"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "MacBook Neo의 발표·대만 실제 구매 가능일·공식 가격 변경을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=481&t=7304506"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "MacBook Neo의 발표·대만 실제 구매 가능일·공식 가격 변경과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=481&t=7304506",
+              "https://www.mobile01.com/topiclist.php?f=481"
+            ]
+          }
+        ],
+        "interpretation": "같은 게시판에서 「MBA or MBNeo」가 공개됐다. 이 날짜 근접 사례는 당시 같은 보드의 대화 일부이며 유입, 규칙 변경, 공식 행사 여부는 미확인이다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 지역, 구매 가능성 및 교육가격 기준일을 표시하고 발표 직후와 평시 문의를 따로 본다."
       }
     },
     {
@@ -364,6 +415,47 @@
             "https://www.mobile01.com/topicdetail.php?f=481&t=7309415"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-14",
+          "to": "2026-10-28",
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=481",
+              "https://www.mobile01.com/topiclist.php?f=481&p=2",
+              "https://www.mobile01.com/topiclist.php?f=481&p=3",
+              "https://www.mobile01.com/topicdetail.php?f=481&t=7309415"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "MacBook Neo의 발표·대만 실제 구매 가능일·공식 가격 변경을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=481&t=7309415"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "MacBook Neo의 발표·대만 실제 구매 가능일·공식 가격 변경과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=481&t=7309415",
+              "https://www.mobile01.com/topiclist.php?f=481"
+            ]
+          }
+        ],
+        "interpretation": "입문 MacBook 실사용에 대한 게시일만 확인된다. 당시 MacBook Neo의 발표·대만 실제 구매 가능일·공식 가격 변경 관련 사건이나 외부 유입이 이 글 성과에 영향을 줬는지 검증할 공개 기간 기록은 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "게시 성과를 날짜만으로 예측하지 않고 시험 전에 당시와 현재 보드 공지를 다시 확인한다. 지역, 구매 가능성 및 교육가격 기준일을 표시하고 발표 직후와 평시 문의를 따로 본다."
       }
     },
     {
@@ -515,6 +607,67 @@
             "https://www.mobile01.com/topicdetail.php?f=481&t=7232837"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-03-02",
+          "to": "2026-03-16",
+          "timezone": null,
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-03-04",
+            "kind": "release",
+            "summary": "Apple이 MacBook Neo와 대만 교육 가격을 공개했다. 대만 주문 개시일은 이후로 안내했다.",
+            "relevance": "게시판의 초등학생 첫 노트북 질문이 현지 판매 전 발표·교육 가격 공개 구간에 나왔다.",
+            "urls": [
+              "https://www.apple.com/tw/newsroom/2026/03/say-hello-to-macbook-neo/"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-03-10",
+            "kind": "community_activity",
+            "summary": "같은 게시판에서 「台灣NCC大概什麼時候審核通過MacBook neo （已更新日期）」가 공개됐다.",
+            "relevance": "독립 스레드가 제공하는 당시 주제의 한 갈래다. 행사의 존재, 글의 연계, 노출량을 입증하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=481&t=7233155",
+              "https://www.mobile01.com/topiclist.php?f=481&p=3"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "같은 게시판에서 「台灣NCC大概什麼時候審核通過MacBook neo （已更新日期）」가 공개됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=481&t=7233155",
+              "https://www.mobile01.com/topiclist.php?f=481&p=3",
+              "https://www.mobile01.com/topiclist.php?f=481"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "MacBook Neo의 발표·대만 실제 구매 가능일·공식 가격 변경에 해당하는 날짜 있는 발표·유통 자료를 확인했다. 동일 판매 조건이나 글의 귀속 채널은 출처가 밝힌 범위만 적용한다.",
+            "urls": [
+              "https://www.apple.com/tw/newsroom/2026/03/say-hello-to-macbook-neo/"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "날짜 있는 기관·사업자·주최·편집 공표 자료로 사건의 일정과 글의 시간관계를 대조했다. 글 본문·댓글이 증명하는 범위와 별도로 기록했다.",
+            "urls": [
+              "https://www.apple.com/tw/newsroom/2026/03/say-hello-to-macbook-neo/"
+            ]
+          }
+        ],
+        "interpretation": "Apple이 MacBook Neo와 대만 교육 가격을 공개했다. 대만 주문 개시일은 이후로 안내했다. 별도 스레드가 당시 논의의 일부를 확인해 준다. 게시판 도달률과 반응 차이의 원인은 공개 기록에서 검증할 수 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "확인된 사건일을 실험 로그에 넣고 동일 조건의 변형끼리 비교한다. 지역, 구매 가능성 및 교육가격 기준일을 표시하고 발표 직후와 평시 문의를 따로 본다."
       }
     },
     {
@@ -656,6 +809,58 @@
             "https://www.mobile01.com/topicdetail.php?f=481&t=7240572"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-03-18",
+          "to": "2026-04-01",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-03-26",
+            "kind": "community_activity",
+            "summary": "같은 게시판에서 「承認吧！在 500 鎂的 MacBook Neo 面前，Windows 筆電只剩高價廣告機和廉價電子垃圾」가 공개됐다.",
+            "relevance": "독립 스레드가 제공하는 당시 주제의 한 갈래다. 행사의 존재, 글의 연계, 노출량을 입증하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=481&t=7241496",
+              "https://www.mobile01.com/topiclist.php?f=481&p=3"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "같은 게시판에서 「承認吧！在 500 鎂的 MacBook Neo 面前，Windows 筆電只剩高價廣告機和廉價電子垃圾」가 공개됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=481&t=7241496",
+              "https://www.mobile01.com/topiclist.php?f=481&p=3",
+              "https://www.mobile01.com/topiclist.php?f=481"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "MacBook Neo의 발표·대만 실제 구매 가능일·공식 가격 변경을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=481&t=7240572"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "MacBook Neo의 발표·대만 실제 구매 가능일·공식 가격 변경과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=481&t=7240572",
+              "https://www.mobile01.com/topiclist.php?f=481"
+            ]
+          }
+        ],
+        "interpretation": "같은 게시판에서 「承認吧！在 500 鎂的 MacBook Neo 面前，Windows 筆電只剩高價廣告機和廉價電子垃圾」가 공개됐다. 이 날짜 근접 사례는 당시 같은 보드의 대화 일부이며 유입, 규칙 변경, 공식 행사 여부는 미확인이다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 지역, 구매 가능성 및 교육가격 기준일을 표시하고 발표 직후와 평시 문의를 따로 본다."
       }
     }
   ],

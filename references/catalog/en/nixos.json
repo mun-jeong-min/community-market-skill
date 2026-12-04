@@ -177,6 +177,50 @@
             "https://discourse.nixos.org/t/biebos-a-nixos-configuration-for-a-library-the-kind-with-books/81538"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-23",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-03",
+            "kind": "release",
+            "summary": "The NixOS release managers announced NixOS and Nixpkgs 26.11 Zokor and an end-of-life date for 26.05.",
+            "relevance": "Both community showcases preceded the official release. New users trying their instructions might soon use a new default base.",
+            "urls": [
+              "https://nixos.org/blog/announcements/2026/nixos-2611/",
+              "https://discourse.nixos.org/t/nixos-26-11-released/81616"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'announcements' returned 6 indexed opening records dated inside the scope; returned dates 2026-11-24 through 2026-12-03. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://discourse.nixos.org/search.json?q=in%3Afirst+after%3A2026-11-22+before%3A2026-12-05+category%3Aannouncements&order=oldest",
+              "https://discourse.nixos.org/c/announcements/8"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Release managers’ forum announcement and NixOS project blog corroborate the actual date.",
+            "urls": [
+              "https://nixos.org/blog/announcements/2026/nixos-2611/",
+              "https://discourse.nixos.org/t/nixos-26-11-released/81616",
+              "https://discourse.nixos.org/c/announcements/nixos-releases/29"
+            ]
+          }
+        ],
+        "interpretation": "BiebOS posted while the release cycle was running and before stable 26.11. The December 3 announcement could not have driven its first public referral; later overlap is unmeasured. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "For a deployment case, name the tested NixOS branch and include migration/version notes when releasing near the stable transition."
       }
     },
     {
@@ -277,6 +321,50 @@
             "https://discourse.nixos.org/t/tectonix-latex-builds-with-tectonic-and-nix/81563"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-24",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-03",
+            "kind": "release",
+            "summary": "The NixOS release managers announced NixOS and Nixpkgs 26.11 Zokor and an end-of-life date for 26.05.",
+            "relevance": "Both community showcases preceded the official release. New users trying their instructions might soon use a new default base.",
+            "urls": [
+              "https://nixos.org/blog/announcements/2026/nixos-2611/",
+              "https://discourse.nixos.org/t/nixos-26-11-released/81616"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'announcements' returned 6 indexed opening records dated inside the scope; returned dates 2026-11-24 through 2026-12-03. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://discourse.nixos.org/search.json?q=in%3Afirst+after%3A2026-11-23+before%3A2026-12-05+category%3Aannouncements&order=oldest",
+              "https://discourse.nixos.org/c/announcements/8"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Release managers’ forum announcement and NixOS project blog corroborate the actual date.",
+            "urls": [
+              "https://nixos.org/blog/announcements/2026/nixos-2611/",
+              "https://discourse.nixos.org/t/nixos-26-11-released/81616",
+              "https://discourse.nixos.org/c/announcements/nixos-releases/29"
+            ]
+          }
+        ],
+        "interpretation": "Tectonix also appeared before 26.11. The product release is relevant to dependency reproducibility, without proving any extra attention to the topic. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "Make the flake or derivation’s nixpkgs pin verifiable before using a new stable release as a hook."
       }
     }
   ],

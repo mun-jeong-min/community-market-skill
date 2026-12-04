@@ -160,6 +160,48 @@
             "https://bbs.kakaku.com/bbs/J0000042051/SortID=26558548/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-09-19",
+          "to": "2026-10-03",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-09-26",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "작성자가 첫 답변의 사용 조건 질문에 커버를 쓰지 않았고 이미 보강해 봤다고 설명했다.",
+            "relevance": "조건이 추가되면서 어떤 모델과 부품을 비교할지가 바뀌었다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/J0000042051/SortID=26558548/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "현재 카테고리와 공개 스레드의 JST 게시·답글 시점을 대조했다. 발행일의 보드 순위나 당시 전체 트래픽을 복원할 수는 없다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/BBSTabNo=107/ClassCD=1/SortRule=1/",
+              "https://bbs.kakaku.com/bbs/J0000042051/SortID=26558548/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "TOTO 공식 F4A 품번 및 시공 구분을 확인했다. 9월 말 해당 모델의 새 배포나 보드 규정 변화 시점은 공개 자료에서 확인되지 않는다.",
+            "urls": [
+              "https://jp.toto.com/products/toilet/apricot/",
+              "https://kakaku.com/item/J0000042051/"
+            ]
+          }
+        ],
+        "interpretation": "원문의 장기 사용 문제가 인접 날짜에 보고됐고 새 제품 캠페인과의 관계는 확인되지 않았다.",
+        "decision": "설치형 제품은 사용 기간·교체 부품·옵션별 차이를 먼저 정리하고 기존 모델과의 비교를 설치 사례에 붙인다."
       }
     },
     {
@@ -248,6 +290,48 @@
             "https://bbs.kakaku.com/bbs/J0000048052/SortID=26547733/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-08-31",
+          "to": "2026-09-14",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-09-07",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "첫 독자가 9월 7일 현재 사용 중인 TOTO 장치의 장기 교체 마감에 대한 자신의 기억을 적었다.",
+            "relevance": "게시판 댓글의 개인 기억이며 당일 개정된 공식 교체 권고가 아니다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/J0000048052/SortID=26547733/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "현재 카테고리와 공개 스레드의 JST 게시·답글 시점을 대조했다. 발행일의 보드 순위나 당시 전체 트래픽을 복원할 수는 없다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/BBSTabNo=107/ClassCD=1/SortRule=1/",
+              "https://bbs.kakaku.com/bbs/J0000048052/SortID=26547733/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "TOTO SS1 품목 페이지와 원문의 설치 빈도 맥락을 확인했다. 기간별 전시장 행사나 공식 신판은 확인되지 않는다.",
+            "urls": [
+              "https://kakaku.com/item/J0000048052/",
+              "https://bbs.kakaku.com/bbs/J0000048052/SortID=26547733/"
+            ]
+          }
+        ],
+        "interpretation": "제품은 이미 사용 중이었고 피드백은 사례 몇 건이다. 행사와 수명에 관한 결론은 공개 자료가 지원하지 않는다.",
+        "decision": "생활 장치 구매 비교에서 운영 환경과 빈도를 맞춘 다음 사례를 설명하고, 제품 수명을 단일 구매 주간의 반응으로 추정하지 않는다."
       }
     }
   ],

@@ -159,6 +159,69 @@
             "https://quasarzone.com/bbs/qf_storage/views/408762"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-23",
+          "to": "2026-12-04",
+          "timezone": "Asia/Seoul",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-29",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 SSD 관련 글. 목록 제목은 ‘40만원 대 SSD 추천좀요.’.",
+            "relevance": "‘SSD’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_storage/views/408736"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 SSD 관련 글. 목록 제목은 ‘SSD NVME 구매시 참고용 - 1tb 기준 정리’.",
+            "relevance": "‘SSD’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_storage/views/408784"
+            ],
+            "relation": "same_day"
+          },
+          {
+            "date": "2026-12-01",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 SSD 관련 글. 목록 제목은 ‘Nvme ssd 사려는데’.",
+            "relevance": "‘SSD’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_storage/views/408832"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "2026-11-23~2026-12-04에 걸친 12일의 공개 목록에서 비교 원문을 뺀 66개 항목을 확인했다. 후기·질문 등 항목의 날짜와 주제를 비교했다. 페이지 밖과 조회·추천 노출의 전 과정을 포함하지 않는다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_storage",
+              "https://quasarzone.com/bbs/qf_storage?page=2",
+              "https://quasarzone.com/bbs/qf_storage?page=3"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "확인한 항목은 날짜가 남은 인접 커뮤니티 대화다. 원문에 연결되는 날짜가 검증된 공식 행사나 외부 유입을 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_storage/views/408762",
+              "https://quasarzone.com/bbs/qf_storage"
+            ]
+          }
+        ],
+        "interpretation": "이전설치와 펌웨어, 가격 체감이 연속해서 언급된 기간이다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 당일, 게시 후이다.",
+        "decision": "데이터 이동 도구는 백업 복구 성공을 지표로 잡고 소비자 가격과 분리한다."
       }
     },
     {
@@ -252,6 +315,69 @@
             "https://quasarzone.com/bbs/qf_storage/views/408830"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-24",
+          "to": "2026-12-04",
+          "timezone": "Asia/Seoul",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 SSD 관련 글. 목록 제목은 ‘SSD NVME 구매시 참고용 - 1tb 기준 정리’.",
+            "relevance": "‘SSD’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_storage/views/408784"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-01",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 SSD 관련 글. 목록 제목은 ‘Nvme ssd 사려는데’.",
+            "relevance": "‘SSD’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_storage/views/408832"
+            ],
+            "relation": "same_day"
+          },
+          {
+            "date": "2026-12-02",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 SSD 관련 글. 목록 제목은 ‘서브 SSD 관련해서 질문드립니다.’.",
+            "relevance": "‘SSD’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_storage/views/408883"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "2026-11-24~2026-12-04에 걸친 11일의 공개 목록에서 비교 원문을 뺀 63개 항목을 확인했다. 후기·질문 등 항목의 날짜와 주제를 비교했다. 페이지 밖과 조회·추천 노출의 전 과정을 포함하지 않는다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_storage",
+              "https://quasarzone.com/bbs/qf_storage?page=2",
+              "https://quasarzone.com/bbs/qf_storage?page=3"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "확인한 항목은 날짜가 남은 인접 커뮤니티 대화다. 원문에 연결되는 날짜가 검증된 공식 행사나 외부 유입을 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_storage/views/408830",
+              "https://quasarzone.com/bbs/qf_storage"
+            ]
+          }
+        ],
+        "interpretation": "이전설치와 펌웨어, 가격 체감이 연속해서 언급된 기간이다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 당일, 게시 후이다.",
+        "decision": "장치 펌웨어 지원은 보증 조건과 공식 릴리스 이력을 먼저 확인한다."
       }
     }
   ],

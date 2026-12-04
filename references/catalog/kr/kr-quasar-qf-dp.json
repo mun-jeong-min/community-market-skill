@@ -159,6 +159,80 @@
             "https://quasarzone.com/bbs/qf_dp/views/593692"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "Asia/Seoul",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-26",
+            "kind": "seasonal",
+            "summary": "퀘이사존 파트너 게시판에서 11월 26일~30일 G마켓·옥션의 LG OLED 모니터 행사를 안내했다.",
+            "relevance": "12월 2일 일반 질문 직전의 인접 판매 일정이다. 작성자가 고민한 모델 전부에 적용되는 조건은 아니다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qn_partner/views/2219044",
+              "https://quasarzone.com/bbs/qn_partner/views/2219364"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-01",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 모니터 관련 글. 목록 제목은 ‘4세대 oled 모니터 추천 부탁드립니다’.",
+            "relevance": "‘모니터’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_dp/views/593648"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-02",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 모니터 관련 글. 목록 제목은 ‘IPS 4K 모니터를 구매했는데, 이게 빛샘인지.. 정상인지 모르겠습니다..’.",
+            "relevance": "‘모니터’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_dp/views/593728"
+            ],
+            "relation": "same_day"
+          },
+          {
+            "date": "2026-12-03",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 모니터 관련 글. 목록 제목은 ‘32인치 코딩용 4K 모니터 추천 부탁드려요.’.",
+            "relevance": "‘모니터’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_dp/views/593748"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "2026-11-25~2026-12-04에 걸친 10일의 공개 목록에서 비교 원문을 뺀 86개 항목을 확인했다. 후기·질문 등 항목의 날짜와 주제를 비교했다. 페이지 밖과 조회·추천 노출의 전 과정을 포함하지 않는다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_dp",
+              "https://quasarzone.com/bbs/qf_dp?page=2",
+              "https://quasarzone.com/bbs/qf_dp?page=3"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "독립 행사·업데이트의 날짜를 공식 공지 또는 당시 게시물에 대조했다. 관계가 있는 실제 주제와 단순 중첩을 사건마다 적었다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qn_partner/views/2219044",
+              "https://quasarzone.com/bbs/qn_partner/views/2219364"
+            ]
+          }
+        ],
+        "interpretation": "11월 말 업계 프로모션과 12월 화면 이상·체감 문의가 이어졌다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 당일, 게시 후이다.",
+        "decision": "해상도 체감 앱은 체감가 산정·소스·거리로 판매기간 변수를 떼고 비교한다."
       }
     },
     {
@@ -253,6 +327,80 @@
             "https://quasarzone.com/bbs/qf_dp/views/593726"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "Asia/Seoul",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-26",
+            "kind": "seasonal",
+            "summary": "퀘이사존 파트너 게시판에서 11월 26일~30일 G마켓·옥션의 LG OLED 모니터 행사를 안내했다.",
+            "relevance": "12월 2일 일반 질문 직전의 인접 판매 일정이다. 작성자가 고민한 모델 전부에 적용되는 조건은 아니다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qn_partner/views/2219044",
+              "https://quasarzone.com/bbs/qn_partner/views/2219364"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-01",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 모니터 관련 글. 목록 제목은 ‘4세대 oled 모니터 추천 부탁드립니다’.",
+            "relevance": "‘모니터’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_dp/views/593648"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-02",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 모니터 관련 글. 목록 제목은 ‘IPS 4K 모니터를 구매했는데, 이게 빛샘인지.. 정상인지 모르겠습니다..’.",
+            "relevance": "‘모니터’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_dp/views/593728"
+            ],
+            "relation": "same_day"
+          },
+          {
+            "date": "2026-12-03",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 모니터 관련 글. 목록 제목은 ‘32인치 코딩용 4K 모니터 추천 부탁드려요.’.",
+            "relevance": "‘모니터’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_dp/views/593748"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "2026-11-25~2026-12-04에 걸친 10일의 공개 목록에서 비교 원문을 뺀 86개 항목을 확인했다. 후기·질문 등 항목의 날짜와 주제를 비교했다. 페이지 밖과 조회·추천 노출의 전 과정을 포함하지 않는다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qf_dp",
+              "https://quasarzone.com/bbs/qf_dp?page=2",
+              "https://quasarzone.com/bbs/qf_dp?page=3"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "독립 행사·업데이트의 날짜를 공식 공지 또는 당시 게시물에 대조했다. 관계가 있는 실제 주제와 단순 중첩을 사건마다 적었다.",
+            "urls": [
+              "https://quasarzone.com/bbs/qn_partner/views/2219044",
+              "https://quasarzone.com/bbs/qn_partner/views/2219364"
+            ]
+          }
+        ],
+        "interpretation": "11월 말 업계 프로모션과 12월 화면 이상·체감 문의가 이어졌다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 당일, 게시 후이다.",
+        "decision": "색관리 제품은 할인 글의 관심과 따로 HDR·OS·케이블 상태를 비교한다."
       }
     }
   ],

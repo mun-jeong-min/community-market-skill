@@ -159,6 +159,59 @@
             "https://www.app-village.jp/apps/0ac20fe6-f1d5-43b9-ab72-9211c4195ab6-cluero-journal"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "relation": "before",
+            "summary": "AppVillage 가제트에 제작자가 여행 장소를 지도에 모으는 iPhone 앱의 사용기를 공개했다.",
+            "relevance": "라이프스타일 제품은 짧은 등록 카드와 별도로 제작자 설명형 글을 가질 수 있다. Cluero에 원문 가제트 기사는 확인되지 않았다.",
+            "urls": [
+              "https://www.app-village.jp/gazette"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "kind": "community_activity",
+            "relation": "before",
+            "summary": "같은 생활 카탈로그에 그룹 정산 앱 タテカリ가 등록됐다.",
+            "relevance": "여행이라는 공통 맥락이 있었으나 정산과 기록은 다른 사용 과제이며 추천 알고리즘의 관계는 공개되지 않았다.",
+            "urls": [
+              "https://www.app-village.jp/apps/19b90db8-16dc-48f5-a1df-150e5dec49ce-",
+              "https://www.app-village.jp/apps/category/lifestyle"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "가제트 기사 발행일, 생활 분류 현재 목록, 두 등록 카드의 각각의 발행일을 확인했다. 등록 첫날 카테고리 유입 기록은 없다.",
+            "urls": [
+              "https://www.app-village.jp/gazette",
+              "https://www.app-village.jp/apps/category/lifestyle",
+              "https://www.app-village.jp/apps/0ac20fe6-f1d5-43b9-ab72-9211c4195ab6-cluero-journal"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "App Store 최신 버전 이력에는 11월 13일이 표시된다. 12월 4일 등록을 새 앱 출시로 치지 않았다.",
+            "urls": [
+              "https://apps.apple.com/jp/app/id6827017593"
+            ]
+          }
+        ],
+        "interpretation": "스토어 배포 뒤 카탈로그 등록 사례다. 출시 직전·직후 전환량과 가제트로 인한 추가 유입은 알려지지 않았다.",
+        "decision": "노트 앱이라면 입촌의 이미지 카드에는 여행 메모 한 장을 넣고, 실제 체험이 있는 사용자 흐름 가제트 제안은 카테고리 노출과 별도 실험으로 기록한다."
       }
     },
     {
@@ -245,6 +298,59 @@
             "https://www.app-village.jp/apps/19b90db8-16dc-48f5-a1df-150e5dec49ce-"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-26",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-29",
+            "kind": "release",
+            "relation": "before",
+            "summary": "일본 App Store 버전 1.0.25에 그룹을 만들기 전에 멤버 확인 및 그룹 이름 생략이 추가됐다.",
+            "relevance": "AppVillage 카드의 링크 기반 빠른 참여를 더 구체적인 최신 흐름으로 뒷받침한다.",
+            "urls": [
+              "https://apps.apple.com/jp/app/id6761477766"
+            ]
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "external_distribution",
+            "relation": "after",
+            "summary": "타테카리가 izanami에 01:28 UTC에 외부 제품 글로 등록됐다.",
+            "relevance": "AppVillage 12월 3일 16:23 UTC 뒤 약 9시간으로, 현지 JST로는 두 게시 모두 12월 4일이다. 외부 이동량은 공개되지 않았다.",
+            "urls": [
+              "https://izanami.dev/post/a555aa73-ca4b-43a6-9226-09e6777d6c15",
+              "https://www.app-village.jp/apps/19b90db8-16dc-48f5-a1df-150e5dec49ce-"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "AppVillage 등록일 UI 12/3 및 UTC datetime을 확인했다. 연말 여행 특집이나 이 작품의 편집 추천은 확인되지 않았다.",
+            "urls": [
+              "https://www.app-village.jp/apps/19b90db8-16dc-48f5-a1df-150e5dec49ce-",
+              "https://www.app-village.jp/apps/category/lifestyle"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "스토어 상세 변경 이력과 같은 제품의 izanami 게시 날짜를 확인했다.",
+            "urls": [
+              "https://apps.apple.com/jp/app/id6761477766",
+              "https://izanami.dev/post/a555aa73-ca4b-43a6-9226-09e6777d6c15"
+            ]
+          }
+        ],
+        "interpretation": "12월 초라는 사실과 본문의 여행·모임 사용 맥락은 확인된다. 할인 캠페인이나 연말 추천으로 반응이 생겼다는 증거는 없다.",
+        "decision": "정산 앱이라면 멤버 확인까지 끝내는 한 번의 흐름을 강조하고 타 플랫폼 소개글은 그 채널 형식에 맞춰 별도로 작성한다. 회원가입 이후가 아닌 그룹 1회 완성을 채널별로 비교한다."
       }
     }
   ],

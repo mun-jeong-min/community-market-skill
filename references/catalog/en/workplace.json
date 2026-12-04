@@ -191,6 +191,28 @@
             "https://workplace.stackexchange.com/questions/203824/why-would-the-same-job-opening-be-reposted-a-few-weeks-later-should-i-apply-aga"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-18",
+          "to": "2026-11-01",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'job-search' returned 2 indexed opening records dated inside the scope; returned dates 2026-10-25 through 2026-10-29. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=workplace&order=asc&sort=creation&pagesize=100&tagged=job-search&fromdate=1792281600&todate=1793577599",
+              "https://workplace.stackexchange.com"
+            ]
+          }
+        ],
+        "interpretation": "The job-search tag slice recovers nearby applicant activity, including a references question. The employer and actual listing were not disclosed, so the reported repost cannot be independently correlated with a hiring event.",
+        "decision": "Use dates of actual listing captures before classifying a repost. Avoid inferring an employer trigger from one seeker’s hypothesis."
       }
     },
     {
@@ -294,6 +316,28 @@
             "https://workplace.stackexchange.com/questions/203852/apply-for-another-position-at-same-company-while-in-hiring-process"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-29",
+          "to": "2026-11-12",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'job-search' returned 3 indexed opening records dated inside the scope; returned dates 2026-10-29 through 2026-11-11. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=workplace&order=asc&sort=creation&pagesize=100&tagged=job-search&fromdate=1793232000&todate=1794527999",
+              "https://workplace.stackexchange.com"
+            ]
+          }
+        ],
+        "interpretation": "A neighboring same-company interview question came later, without a verified shared organization or hiring-policy change. No external market assumption can be attached to the two-role example.",
+        "decision": "Measure whether users distinguish position, company and stage in the job tracker. Segment by a verified cohort rather than general hiring calendar."
       }
     }
   ],

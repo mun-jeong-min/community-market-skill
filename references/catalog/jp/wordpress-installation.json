@@ -165,6 +165,68 @@
             "https://ja.wordpress.org/support/topic/%e6%9c%80%e6%96%b0%e3%81%aewp%e3%81%b8%e3%81%ae%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-07-02",
+          "to": "2026-07-16",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-07-09",
+            "kind": "release",
+            "relation": "same_day",
+            "summary": "코어 공식 아카이브가 WordPress 7.0.1을 발표 날짜로 기록했다.",
+            "relevance": "같은 날짜 운영자가 6.8.3에서 최신이라고 나오는 대시보드를 질문했다. 어느 사이트가 새 버전 응답을 받은 시각인지는 모른다.",
+            "urls": [
+              "https://wordpress.org/download/releases/"
+            ]
+          },
+          {
+            "date": "2026-07-10",
+            "kind": "external_distribution",
+            "relation": "after",
+            "summary": "WordPress.org 일본어 번역 공지가 올라왔다.",
+            "relevance": "원글 이후 직접 일본어로 참고할 수 있는 별도 배포 지점이다. 스레드의 초기 답변보다 원인이었을 수 없다.",
+            "urls": [
+              "https://ja.wordpress.org/2026/07/10/wordpress-7-0-1-maintenance-release/"
+            ]
+          },
+          {
+            "date": "2026-07-10",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "작성자가 웹 제작사 지원을 받을 수 없는 상황을 공개 답글로 설명했다.",
+            "relevance": "Stripe 요청 배경이 단일 버전 교체보다 운영 권한에 가까워졌다.",
+            "urls": [
+              "https://ja.wordpress.org/support/topic/%e6%9c%80%e6%96%b0%e3%81%aewp%e3%81%b8%e3%81%ae%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/#post-11694289"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "공개 지원 스레드의 JST 답글 시각과 주제 흐름을 확인했다. 현재 카테고리 목록은 당시 전체 일별 게시량 또는 노출 순위를 재현하지 않는다.",
+            "urls": [
+              "https://ja.wordpress.org/support/forum/installation/",
+              "https://ja.wordpress.org/support/topic/%e6%9c%80%e6%96%b0%e3%81%aewp%e3%81%b8%e3%81%ae%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "7.0.1 세계 배포 아카이브와 일본어 공지의 다른 날짜를 확인했다.",
+            "urls": [
+              "https://wordpress.org/download/releases/",
+              "https://ja.wordpress.org/2026/07/10/wordpress-7-0-1-maintenance-release/"
+            ]
+          }
+        ],
+        "interpretation": "정식 릴리스가 확인되는 시기에 실제 업데이트 화면이 미표시됐다. 포럼 종료 표시와 업데이트 완료는 다르다.",
+        "decision": "업데이트 도구 설명은 최신 여부와 관리자 UI에서 버튼이 보이는지를 별도 검사한다. 언어판 공지를 확인할 수 있을 때 별도 링크를 추가한다."
       }
     },
     {
@@ -253,6 +315,69 @@
             "https://ja.wordpress.org/support/topic/wordpress%e3%81%ae%e6%9b%b4%e6%96%b0%e3%82%a8%e3%83%a9%e3%83%bc/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-03-05",
+          "to": "2026-03-19",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-03-11",
+            "kind": "release",
+            "relation": "before",
+            "summary": "글로벌 코어 아카이브는 6.9.4의 출시를 3월 11일로 기록한다.",
+            "relevance": "지원 글 목표 버전과 일치한다. 그 날짜를 일본어 ZIP 가용 시각으로 쓰지 않는다.",
+            "urls": [
+              "https://wordpress.org/download/releases/"
+            ]
+          },
+          {
+            "date": "2026-03-12",
+            "kind": "external_distribution",
+            "relation": "same_day",
+            "summary": "WordPress.org 일본어의 6.9.4 릴리스 공지가 올라왔다.",
+            "relevance": "지원에 링크할 언어권 근거다. 작성자가 당일 업데이트 과정에서 이를 사용했는지는 공개되지 않았다.",
+            "urls": [
+              "https://ja.wordpress.org/2026/03/12/wordpress-6-9-4-release/"
+            ]
+          },
+          {
+            "date": "2026-03-12",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "같은 날 작성자가 호스팅 측만 PHP를 관리할 수 있어 지원 요청을 넘겼다고 답했다.",
+            "relevance": "설치 관련 공개 논의가 결과 확인보다 역할 분담으로 끝난 표본이다.",
+            "urls": [
+              "https://ja.wordpress.org/support/topic/wordpress%e3%81%ae%e6%9b%b4%e6%96%b0%e3%82%a8%e3%83%a9%e3%83%bc/#post-11693865",
+              "https://ja.wordpress.org/support/topic/wordpress%e3%81%ae%e6%9b%b4%e6%96%b0%e3%82%a8%e3%83%a9%e3%83%bc/#post-11693866"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "공개 지원 스레드의 JST 답글 시각과 주제 흐름을 확인했다. 현재 카테고리 목록은 당시 전체 일별 게시량 또는 노출 순위를 재현하지 않는다.",
+            "urls": [
+              "https://ja.wordpress.org/support/forum/installation/",
+              "https://ja.wordpress.org/support/topic/wordpress%e3%81%ae%e6%9b%b4%e6%96%b0%e3%82%a8%e3%83%a9%e3%83%bc/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "공식 글로벌 아카이브와 6.9.4 일본어 공지를 모두 확인했다.",
+            "urls": [
+              "https://wordpress.org/download/releases/",
+              "https://ja.wordpress.org/2026/03/12/wordpress-6-9-4-release/"
+            ]
+          }
+        ],
+        "interpretation": "업데이트 요청과 코어 배포는 밀접한 날짜지만 PHP 경고에 관한 스레드 설명을 확정 원인으로 쓸 수 없다.",
+        "decision": "환경 자동검사는 자체 수정 가능한 문제와 사업자 지원이 필요한 조건을 다른 문구로 내보낸다. 게시 날짜는 버전 공지와 일치시켜 기록한다."
       }
     },
     {
@@ -344,6 +469,71 @@
             "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-03-05",
+          "to": "2026-03-19",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-03-10",
+            "kind": "release",
+            "relation": "before",
+            "summary": "공식 코어 아카이브가 6.9.2와 6.9.3을 같은 날 기록한다.",
+            "relevance": "원문의 다운로드 화면이 6.9.3을 보였다는 맥락의 직전 배포 연속성을 확인한다.",
+            "urls": [
+              "https://wordpress.org/download/releases/"
+            ]
+          },
+          {
+            "date": "2026-03-12",
+            "kind": "external_distribution",
+            "relation": "same_day",
+            "summary": "일본어 사이트는 6.9.4 릴리스 공지를 게시했다.",
+            "relevance": "11:07 JST에 작성자가 일본어 ZIP과 페이지 표시 불일치를 보고한 날짜와 같다.",
+            "urls": [
+              "https://ja.wordpress.org/2026/03/12/wordpress-6-9-4-release/",
+              "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+            ]
+          },
+          {
+            "date": "2026-03-13",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "작성자가 15:36에 일본어판 제공을 재확인했다.",
+            "relevance": "릴리스 공지와 실제 사용자가 보고한 번역 패키지 준비 사이의 점검이 있었다. 정확한 전체 배포 시각은 공개되지 않는다.",
+            "urls": [
+              "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/#post-11693868",
+              "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/#post-11693874"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "공개 지원 스레드의 JST 답글 시각과 주제 흐름을 확인했다. 현재 카테고리 목록은 당시 전체 일별 게시량 또는 노출 순위를 재현하지 않는다.",
+            "urls": [
+              "https://ja.wordpress.org/support/forum/installation/",
+              "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "6.9.4 글로벌 날짜 3월 11일과 일본 공지 12일, 현지 사용자의 확인 날짜를 분리했다.",
+            "urls": [
+              "https://wordpress.org/download/releases/",
+              "https://ja.wordpress.org/2026/03/12/wordpress-6-9-4-release/",
+              "https://ja.wordpress.org/support/topic/wordpress-6-9-4-%e6%97%a5%e6%9c%ac%e8%aa%9e%e7%89%88%e3%81%8c%e5%85%a5%e6%89%8b%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+            ]
+          }
+        ],
+        "interpretation": "런치 페이지와 해당 언어 다운로드 가용성을 나눠야 한다는 실제 사례다. 사이트 전체 방문 로그는 없다.",
+        "decision": "일본어 배포라면 같은 게시물에 버전과 로케일의 실제 아티팩트 링크를 넣고 접근이 확인된 뒤 공지를 수정한다."
       }
     },
     {
@@ -431,6 +621,59 @@
             "https://ja.wordpress.org/support/topic/wp5-8-7%e2%86%926-9-4%ef%bc%88php5-6-40%e2%86%927-4-26%ef%bc%89%e5%be%8c%e3%81%abcurl-error-59%e3%81%a7%e6%9b%b4%e6%96%b0%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-03-06",
+          "to": "2026-03-20",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-03-12",
+            "kind": "external_distribution",
+            "relation": "before",
+            "summary": "일본어 WordPress 6.9.4의 릴리스 공지가 공개됐다.",
+            "relevance": "사용자가 다음 날 대시보드에서 받으려던 버전이다.",
+            "urls": [
+              "https://ja.wordpress.org/2026/03/12/wordpress-6-9-4-release/"
+            ]
+          },
+          {
+            "date": "2026-03-13",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "작성자가 같은 날 19:59 JST에 자신이 확인한 다운로드 오류의 해결 결과를 답글로 남겼다.",
+            "relevance": "답글 수 1건은 작성자의 후속이며 외부 피드백이 아니다.",
+            "urls": [
+              "https://ja.wordpress.org/support/topic/wp5-8-7%e2%86%926-9-4%ef%bc%88php5-6-40%e2%86%927-4-26%ef%bc%89%e5%be%8c%e3%81%abcurl-error-59%e3%81%a7%e6%9b%b4%e6%96%b0%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/#post-11693882"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "공개 지원 스레드의 JST 답글 시각과 주제 흐름을 확인했다. 현재 카테고리 목록은 당시 전체 일별 게시량 또는 노출 순위를 재현하지 않는다.",
+            "urls": [
+              "https://ja.wordpress.org/support/forum/installation/",
+              "https://ja.wordpress.org/support/topic/wp5-8-7%e2%86%926-9-4%ef%bc%88php5-6-40%e2%86%927-4-26%ef%bc%89%e5%be%8c%e3%81%abcurl-error-59%e3%81%a7%e6%9b%b4%e6%96%b0%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "공식 배포 자료와 원문이 언급한 환경 및 해결 보고를 대조했다.",
+            "urls": [
+              "https://wordpress.org/download/releases/",
+              "https://ja.wordpress.org/2026/03/12/wordpress-6-9-4-release/",
+              "https://ja.wordpress.org/support/topic/wp5-8-7%e2%86%926-9-4%ef%bc%88php5-6-40%e2%86%927-4-26%ef%bc%89%e5%be%8c%e3%81%abcurl-error-59%e3%81%a7%e6%9b%b4%e6%96%b0%e3%81%a7%e3%81%8d%e3%81%aa%e3%81%84/"
+            ]
+          }
+        ],
+        "interpretation": "최신 배포 기억과 환경별 경고를 함께 확인해야 하는 사례다. 한 환경의 결과를 공개 제품 전체 장애로 일반화하지 않는다.",
+        "decision": "업그레이드 기록에 버전별 체크 결과와 실제 접근 시간만 표시한다. 독립 시도와 제작자의 해결 보고를 별도 지표로 기록한다."
       }
     }
   ],

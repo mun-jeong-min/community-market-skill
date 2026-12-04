@@ -159,6 +159,68 @@
             "https://bbs.kakaku.com/bbs/K0001806329/SortID=26594256/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-23",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-30",
+            "kind": "seasonal",
+            "relation": "same_day",
+            "summary": "일본 Amazon이 공식 블랙프라이데이 본행사를 개시했다.",
+            "relevance": "제품 종류가 연말 할인 대상이 될 수 있는 기간이다. 해당 사용자가 할인으로 들어왔다는 코멘트는 없다.",
+            "urls": [
+              "https://press.aboutamazon.com/jp/2026/11/black-friday-2026"
+            ]
+          },
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "첫 독자가 새 BRAVIA 전개를 기다리는 옵션을 제시했다.",
+            "relevance": "코멘트 내 기다리자는 말이지 해당 주 Sony 새 출시 기록으로 세지 않았다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/K0001806329/SortID=26594256/"
+            ]
+          },
+          {
+            "date": "2026-12-02",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "같은 TV 보드에 REGZA 두 모델의 비교가 이어졌다.",
+            "relevance": "동시 구매 환경에서 다른 화면 크기와 쓰임새의 질문을 확인할 수 있다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/K0001781986/SortID=26595181/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "현재 카테고리와 공개 스레드의 JST 게시·답글 시점을 대조했다. 발행일의 보드 순위나 당시 전체 트래픽을 복원할 수는 없다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/BBSTabNo=2/ClassCD=1/SortRule=1/",
+              "https://bbs.kakaku.com/bbs/K0001806329/SortID=26594256/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Panasonic 공식 X97C 페이지와 출시 캠페인에서 11월 12일 출시 및 13일부터 구매 조건을 확인했다. 캠페인은 관측 창 시작 전에 이미 열려 있었다.",
+            "urls": [
+              "https://panasonic.jp/viera/X97C.html",
+              "https://panasonic.jp/viera/campaign/X97C-debut.html"
+            ]
+          }
+        ],
+        "interpretation": "기존 제조사 할인과 당일 대형 쇼핑 이벤트는 동시 배경이다. 보드 답글이 추천 모델과 구매 시기를 고민하나 캠페인 유입인지 알 수 없다.",
+        "decision": "구매 비교 도구에는 후보별 실설치 조건과 실제 지원금 적용 여부를 따로 표기한다. 검증 날짜가 다른 가격은 한 표에서 구별한다."
       }
     },
     {
@@ -247,6 +309,68 @@
             "https://bbs.kakaku.com/bbs/K0001781986/SortID=26595181/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-30",
+            "kind": "seasonal",
+            "relation": "before",
+            "summary": "일본 Amazon이 공식 블랙프라이데이 본행사를 개시했다.",
+            "relevance": "연말 구매 창이지만 정면 시청과 전시 관찰의 질문이 구체적이고 이 제품의 할인 여부는 따로 확인해야 한다.",
+            "urls": [
+              "https://press.aboutamazon.com/jp/2026/11/black-friday-2026"
+            ]
+          },
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "relation": "before",
+            "summary": "같은 보드에서 98인치 TV의 후보 추천을 먼저 구했다.",
+            "relevance": "직후의 55인치 비교와 문제 구조가 다르다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/K0001806329/SortID=26594256/"
+            ]
+          },
+          {
+            "date": "2026-12-02",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "작성자가 실제 정면 시청과 TV·디스크·입력 이용 조건을 저녁에 덧붙였다.",
+            "relevance": "전시상 관찰에서 자기 집 용도 비교로 좁힌 날짜다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/K0001781986/SortID=26595181/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "현재 카테고리와 공개 스레드의 JST 게시·답글 시점을 대조했다. 발행일의 보드 순위나 당시 전체 트래픽을 복원할 수는 없다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/BBSTabNo=2/ClassCD=1/SortRule=1/",
+              "https://bbs.kakaku.com/bbs/K0001781986/SortID=26595181/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "REGZA 제품 카드와 공식 라인업 자료를 확인했다. 원문 질문 주간의 패널 정책이나 제품 변경 공지는 확인되지 않았고 표시된 패널 추정은 댓글 해석이다.",
+            "urls": [
+              "https://kakaku.com/item/K0001781986/",
+              "https://www.regza.com/dam/jcr%3Ad37848dd-82c9-4caa-aa0b-a89a21143d49/lineup-sheet_2025.pdf"
+            ]
+          }
+        ],
+        "interpretation": "기술주의 비교와 연말 판매 기간은 공존했다. 외부 프로모션이 이 질문의 원인이라는 자료가 없다.",
+        "decision": "디스플레이 제품은 보기 각도와 콘텐츠별 관찰을 먼저 제공하고 제조사 미공개 항목에는 실측 조건을 구분한다."
       }
     }
   ],

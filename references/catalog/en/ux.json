@@ -195,6 +195,50 @@
             "https://ux.stackexchange.com/questions/155771/method-for-baseline-the-metrics-for-the-product-usability"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-07",
+          "to": "2026-11-21",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-12",
+            "kind": "community_event",
+            "summary": "World Usability Day’s 2026 calendar shows events on November 12, including a hybrid Texas government session on usability, accessibility and human-centered design.",
+            "relevance": "A genuine practitioner event before both UX research-method questions. Neither thread cites it or establishes attendee overlap.",
+            "urls": [
+              "https://worldusabilityday.org/",
+              "https://worldusabilityday.org/events/texas-dir-wud-2026/"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'usability' returned 2 indexed opening records dated inside the scope; returned dates 2026-11-14 through 2026-11-16. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=ux&order=asc&sort=creation&pagesize=100&tagged=usability&fromdate=1794009600&todate=1795305599",
+              "https://ux.stackexchange.com"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "Official event schedule and dated usability tag checked. NN/G’s revised Usability 101 was dated November 6, outside the default windows.",
+            "urls": [
+              "https://worldusabilityday.org/",
+              "https://worldusabilityday.org/events/texas-dir-wud-2026/",
+              "https://www.nngroup.com/articles/usability-101-introduction-to-usability/"
+            ]
+          }
+        ],
+        "interpretation": "The benchmark question follows practitioner events two days earlier. The board shows no event hashtag or referral, and a date match does not explain its score.",
+        "decision": "If running an actual usability-event demo, measure it as its own acquisition cohort alongside controlled task-benchmarking."
       }
     },
     {
@@ -299,6 +343,50 @@
             "https://ux.stackexchange.com/questions/155785/how-do-i-keep-research-quality-high-when-designers-and-pms-run-usability-and-con"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-09",
+          "to": "2026-11-23",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-12",
+            "kind": "community_event",
+            "summary": "World Usability Day’s 2026 calendar shows events on November 12, including a hybrid Texas government session on usability, accessibility and human-centered design.",
+            "relevance": "A genuine practitioner event before both UX research-method questions. Neither thread cites it or establishes attendee overlap.",
+            "urls": [
+              "https://worldusabilityday.org/",
+              "https://worldusabilityday.org/events/texas-dir-wud-2026/"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'usability' returned 2 indexed opening records dated inside the scope; returned dates 2026-11-14 through 2026-11-16. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=ux&order=asc&sort=creation&pagesize=100&tagged=usability&fromdate=1794182400&todate=1795478399",
+              "https://ux.stackexchange.com"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "Official event schedule and dated usability tag checked. NN/G’s revised Usability 101 was dated November 6, outside the default windows.",
+            "urls": [
+              "https://worldusabilityday.org/",
+              "https://worldusabilityday.org/events/texas-dir-wud-2026/",
+              "https://www.nngroup.com/articles/usability-101-introduction-to-usability/"
+            ]
+          }
+        ],
+        "interpretation": "The non-researcher handoff question appears a few days after the event, in a different practical research situation. The overlap gives a possible planning anchor, not causal evidence.",
+        "decision": "Time a public research talk only with an accepted event and evaluate practical outcomes such as uncoached completion separately."
       }
     }
   ],

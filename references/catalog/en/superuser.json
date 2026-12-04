@@ -195,6 +195,59 @@
             "https://superuser.com/questions/1941527/how-to-move-a-nested-folders-contents-up-one-level-without-flattening-using-powe"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-05",
+          "to": "2026-11-19",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-10",
+            "kind": "release",
+            "summary": "Microsoft published the November Windows 11 cumulative update, including stricter PowerShell script-signing encoding validation.",
+            "relevance": "Precedes the file-move question; that thread is about tree operations rather than signature verification.",
+            "urls": [
+              "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132061-windows-11-24h2-25h2-26h2-security-update"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-19",
+            "kind": "release",
+            "summary": "Microsoft released a separate 25H2/26H2 optional preview cumulative update.",
+            "relevance": "Same week as the JPG/GIMP focus issue, without proof the report involved an eligible build or changed foreground rules.",
+            "urls": [
+              "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132057-windows-11-25h2-26h2-update"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'windows' returned 15 indexed opening records dated inside the scope; returned dates 2026-11-06 through 2026-11-19. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=superuser&order=asc&sort=creation&pagesize=100&tagged=windows&fromdate=1793836800&todate=1795132799",
+              "https://superuser.com"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Microsoft servicing history provides the two exact dates and supported versions. No thread states a tested servicing build.",
+            "urls": [
+              "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132061-windows-11-24h2-25h2-26h2-security-update",
+              "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132057-windows-11-25h2-26h2-update",
+              "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/09/windows-11-version-26h2-update-history"
+            ]
+          }
+        ],
+        "interpretation": "The security release preceded the PowerShell question. Answers discuss mechanical file moves and syntax differences, so the update does not explain the outcome.",
+        "decision": "Give the exact PowerShell version and a synthetic folder tree. Avoid stating changes stem from Windows servicing without reproduction."
       }
     },
     {
@@ -296,6 +349,49 @@
             "https://superuser.com/questions/1941722/why-arent-windows-opening-the-default-app-for-jpg-files"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-14",
+          "to": "2026-11-28",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-19",
+            "kind": "release",
+            "summary": "Microsoft released a separate 25H2/26H2 optional preview cumulative update.",
+            "relevance": "Same week as the JPG/GIMP focus issue, without proof the report involved an eligible build or changed foreground rules.",
+            "urls": [
+              "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132057-windows-11-25h2-26h2-update"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'windows' returned 15 indexed opening records dated inside the scope; returned dates 2026-11-14 through 2026-11-27. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=superuser&order=asc&sort=creation&pagesize=100&tagged=windows&fromdate=1794614400&todate=1795910399",
+              "https://superuser.com"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Microsoft servicing history provides the two exact dates and supported versions. No thread states a tested servicing build.",
+            "urls": [
+              "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132061-windows-11-24h2-25h2-26h2-security-update",
+              "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132057-windows-11-25h2-26h2-update",
+              "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/09/windows-11-version-26h2-update-history"
+            ]
+          }
+        ],
+        "interpretation": "The optional preview precedes the window-focus support request. The answer describes raising the window through the existing process and the author’s reply observes a result, without tying it to a preview build.",
+        "decision": "Log app running state, Win11 build and exact click path before comparing now-open vs now-focused behavior."
       }
     }
   ],

@@ -195,6 +195,28 @@
             "https://english.stackexchange.com/questions/641718/what-is-the-grammatical-structure-found-in-the-phrases-employing-it-satisfactor"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-10",
+          "to": "2026-10-24",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'grammar' returned 2 indexed opening records dated inside the scope; returned dates 2026-10-17 through 2026-10-21. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=english&order=asc&sort=creation&pagesize=100&tagged=grammar&fromdate=1791590400&todate=1792886399",
+              "https://english.stackexchange.com"
+            ]
+          }
+        ],
+        "interpretation": "Grammar-tag archives establish other contemporary syntax questions. No recency of legal reform, source publication or board rule change was established by the excerpt.",
+        "decision": "Use named construction and an authentic sample in product validation. Do not borrow an unrelated legal-news timing hook."
       }
     },
     {
@@ -298,6 +320,28 @@
             "https://english.stackexchange.com/questions/641739/and-the-like-following-clauses"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-14",
+          "to": "2026-10-28",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'grammar' returned 3 indexed opening records dated inside the scope; returned dates 2026-10-17 through 2026-10-27. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=english&order=asc&sort=creation&pagesize=100&tagged=grammar&fromdate=1791936000&todate=1793231999",
+              "https://english.stackexchange.com"
+            ]
+          }
+        ],
+        "interpretation": "The test’s name, geography and date are not disclosed. The visible grammar questions provide cohort context but do not establish an examination calendar.",
+        "decision": "Only use an exam season if the product’s actual exam and target date are verified. Otherwise compare examples by register and topic."
       }
     }
   ],

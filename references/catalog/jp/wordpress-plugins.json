@@ -157,6 +157,71 @@
             "https://ja.wordpress.org/support/topic/contact-form-7-%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3-6-1-7-%e3%81%8b%e3%82%896-2%e3%81%b8/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-09-30",
+          "to": "2026-10-14",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-10-06",
+            "kind": "release",
+            "relation": "before",
+            "summary": "Contact Form 7 개발자가 6.2를 정식 릴리스했다. 일본 WP 코어 7.1.3도 같은 날짜 아카이브에 표시된다.",
+            "relevance": "원글이 명시한 6.1.7 → 6.2를 설명하는 직접 릴리스 맥락이다.",
+            "urls": [
+              "https://contactform7.com/category/releases/",
+              "https://ja.wordpress.org/download/releases/"
+            ]
+          },
+          {
+            "date": "2026-10-08",
+            "kind": "release",
+            "relation": "after",
+            "summary": "CF7 6.2.1이 마이너 버전으로 나왔고 동일 날짜에 원글의 공개 스레드에서 처음 최소 요건을 점검했다.",
+            "relevance": "릴리스와 댓글은 날짜가 같아도 실제 적용 시간은 다를 수 있다.",
+            "urls": [
+              "https://contactform7.com/category/releases/",
+              "https://ja.wordpress.org/support/topic/contact-form-7-%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3-6-1-7-%e3%81%8b%e3%82%896-2%e3%81%b8/#post-11694649",
+              "https://ja.wordpress.org/support/topic/contact-form-7-%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3-6-1-7-%e3%81%8b%e3%82%896-2%e3%81%b8/#post-11694652"
+            ]
+          },
+          {
+            "date": "2026-10-09",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "작성자가 사이트가 정상으로 돌아왔다고 공개 답글을 남겼다.",
+            "relevance": "복구의 관측이며 정확히 어떤 버전 릴리스가 해결했는지 나타내는 배포 로그는 아니다.",
+            "urls": [
+              "https://ja.wordpress.org/support/topic/contact-form-7-%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3-6-1-7-%e3%81%8b%e3%82%896-2%e3%81%b8/#post-11694657"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "공개 지원 스레드의 JST 답글 시각과 주제 흐름을 확인했다. 현재 카테고리 목록은 당시 전체 일별 게시량 또는 노출 순위를 재현하지 않는다.",
+            "urls": [
+              "https://ja.wordpress.org/support/forum/plugins/",
+              "https://ja.wordpress.org/support/topic/contact-form-7-%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3-6-1-7-%e3%81%8b%e3%82%896-2%e3%81%b8/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "공식 CF7 버전 이력의 10월 6·8·11 날짜와 원문 스레드 회신을 확인했다.",
+            "urls": [
+              "https://contactform7.com/category/releases/",
+              "https://ja.wordpress.org/download/releases/"
+            ]
+          }
+        ],
+        "interpretation": "버전 변경이 문의의 직접 맥락이다. 복구 이전에 배포된 마이너 버전을 실제 원인이나 해결책으로 단정하지 않는다.",
+        "decision": "플러그인 런치 글에는 최소 요건·롤백 여부·지원 링크를 붙이고 새 버전 공개 다음 날의 유형별 요청을 따로 기록한다."
       }
     },
     {
@@ -245,6 +310,60 @@
             "https://ja.wordpress.org/support/topic/contact-form-7%e3%81%a8search-everything%e3%82%92%e4%bd%b5%e7%94%a8%e3%81%99%e3%82%8b%e3%81%a8%e3%82%b3%e3%83%b3%e3%82%bf%e3%82%af%e3%83%88%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%e3%81%ae%e8%a8%ad/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-14",
+          "to": "2026-10-28",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-10-22",
+            "kind": "external_distribution",
+            "relation": "after",
+            "summary": "첫 독자가 Search Everything 공식 저장소와 업데이트 정체를 인용하며 대체 플러그인을 제안했다.",
+            "relevance": "외부 링크가 댓글에서 나타났다는 뜻이며 해당 제품의 새 배포일은 아니다.",
+            "urls": [
+              "https://ja.wordpress.org/support/topic/contact-form-7%e3%81%a8search-everything%e3%82%92%e4%bd%b5%e7%94%a8%e3%81%99%e3%82%8b%e3%81%a8%e3%82%b3%e3%83%b3%e3%82%bf%e3%82%af%e3%83%88%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%e3%81%ae%e8%a8%ad/#post-11694669",
+              "https://wordpress.org/plugins/search-everything/"
+            ]
+          },
+          {
+            "date": "2026-10-28",
+            "kind": "release",
+            "relation": "after",
+            "summary": "일본 코어 아카이브에 WordPress 7.1.4 유지보수 버전이 기록됐다.",
+            "relevance": "이 포럼 케이스보다 뒤에 나왔으므로 10월 21일 화면 증상의 최초 계기로 볼 수 없다.",
+            "urls": [
+              "https://ja.wordpress.org/download/releases/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "공개 지원 스레드의 JST 답글 시각과 주제 흐름을 확인했다. 현재 카테고리 목록은 당시 전체 일별 게시량 또는 노출 순위를 재현하지 않는다.",
+            "urls": [
+              "https://ja.wordpress.org/support/forum/plugins/",
+              "https://ja.wordpress.org/support/topic/contact-form-7%e3%81%a8search-everything%e3%82%92%e4%bd%b5%e7%94%a8%e3%81%99%e3%82%8b%e3%81%a8%e3%82%b3%e3%83%b3%e3%82%bf%e3%82%af%e3%83%88%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%e3%81%ae%e8%a8%ad/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "CF7 6.2.2의 10월 11일 발행일은 관측 창 밖이다. Search Everything 저장소와 10월 28일 코어 출시를 확인했다.",
+            "urls": [
+              "https://contactform7.com/category/releases/",
+              "https://wordpress.org/plugins/search-everything/",
+              "https://ja.wordpress.org/download/releases/"
+            ]
+          }
+        ],
+        "interpretation": "문제 보고는 당시 조합의 실제 사용에서 나왔고 두 번째 플러그인의 유지보수 상태는 외부 참고다. 제품 전체에 같은 현상이 나오는지는 알 수 없다.",
+        "decision": "플러그인 조합 도움말은 유지보수 건강도와 관리자 UI 재현을 분리한다. 운영 중인 제출 기능이 실제로 동작하는지 양쪽을 확인한다."
       }
     }
   ],

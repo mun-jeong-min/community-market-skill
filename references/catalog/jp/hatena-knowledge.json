@@ -178,6 +178,59 @@
             "https://b.hatena.ne.jp/entry/s/nazology.kusuguru.co.jp/archives/213556"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-26",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-27",
+            "kind": "external_news",
+            "relation": "before",
+            "summary": "Nazology는 인용한 Science Advances 연구의 발행일을 11월 27일로 밝혔다.",
+            "relevance": "연구 발표 날짜와 대중 설명 기사 시기가 다르다. DOI 목적과 원문 출처 표기를 대조했다.",
+            "urls": [
+              "https://nazology.kusuguru.co.jp/archives/213556",
+              "https://doi.org/10.1126/sciadv.aek1703"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "Hatena 공개 댓글에서 18:16:41 JST에 첫 확인 반응이 연구 과정의 해석을 짚었다. 이후 출판체와 출처 신뢰를 문제 삼는 댓글도 나타났다.",
+            "relevance": "신규성의 수치 뒤에 기술·신뢰 질문이 붙은 직접 관측이다.",
+            "urls": [
+              "https://b.hatena.ne.jp/entry/s/nazology.kusuguru.co.jp/archives/213556"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "지식 엔트리의 공개 댓글과 원발행 3페이지의 별도 댓글을 확인했다. 두 집계를 합산하지 않았다.",
+            "urls": [
+              "https://b.hatena.ne.jp/entry/s/nazology.kusuguru.co.jp/archives/213556",
+              "https://nazology.kusuguru.co.jp/archives/213556/3#comments"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "기사의 연구 공지·DOI와 시간 비교 자료를 확인했다. 일본 외 별도 공유량은 확인되지 않는다.",
+            "urls": [
+              "https://nazology.kusuguru.co.jp/archives/213556",
+              "https://doi.org/10.1126/sciadv.aek1703"
+            ]
+          }
+        ],
+        "interpretation": "원논문일과 보도일의 간격이 있다. 기사 제목만으로 해당 수치의 확장 성능이나 북마크 독자의 신뢰가 입증되지 않는다.",
+        "decision": "검증형 제품은 결과 공개 전에 실제 사용 조건과 비교군 자료를 확정한다. 공개 날에는 수치 아래 원 출처를 두고 신뢰 또는 단위 질문을 제품 칭찬과 구분한다."
       }
     },
     {
@@ -278,6 +331,59 @@
             "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35255570/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-27",
+            "kind": "external_news",
+            "relation": "before",
+            "summary": "가나자와대·교토공예섬유대가 조류 행동 연구 보도자료를 게시했다.",
+            "relevance": "CNET 시점보다 닷새 앞선 공개 보도 맥락이다. 연구 논문일은 발표문에 별도로 표기된다.",
+            "urls": [
+              "https://www.kanazawa-u.ac.jp/en/press/191622/",
+              "https://japan.cnet.com/article/35255570/"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "JST 06:56:52 첫 확인 Hatena 댓글은 대학 발표 문구를 인용했다. 이후 이 행동이 알려진 것과 이번 연구의 차이를 질문한 사람이 있었다.",
+            "relevance": "초기 반응은 제품 전환이 아니라 연구 범위에 대한 독립 해석이다.",
+            "urls": [
+              "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35255570/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "공개 북마크 댓글 7건과 시간 및 지식 엔트리를 확인했다.",
+            "urls": [
+              "https://b.hatena.ne.jp/entry/s/japan.cnet.com/article/35255570/",
+              "https://b.hatena.ne.jp/entrylist/knowledge"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "대학 공지의 11월 27일자와 10월 22일 논문 온라인 발행을 분리했다. 10월 논문일은 창 밖이다.",
+            "urls": [
+              "https://www.kanazawa-u.ac.jp/en/press/191622/",
+              "https://japan.cnet.com/article/35255570/"
+            ]
+          }
+        ],
+        "interpretation": "보도자료→기사→다음 날 공개 댓글이 보인다. 출처 문서가 기사 도달을 단독 설명한다고 볼 수 없다.",
+        "decision": "교육·관찰 제품이면 원출처 공개와 해설 공개를 별도 로그에 남긴다. 독자에게 이미 알려져 있던 것과 새로 확인한 것을 나눠 질문한다."
       }
     }
   ],

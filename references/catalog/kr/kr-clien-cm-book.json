@@ -157,6 +157,58 @@
             "https://www.clien.net/service/board/cm_book/18301405"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2023-09-06",
+          "to": "2023-09-20",
+          "timezone": "Asia/Seoul",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2023-09-12",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 부자 관련 글. 목록 제목은 ‘부자가 되기 위한 지금 당장 끊자, ‘큇'’.",
+            "relevance": "‘부자’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_book/18298887"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2023-09-15",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 경제 관련 글. 목록 제목은 ‘마르지 않는 경제적 자유를 위한 2가지 행동’.",
+            "relevance": "‘경제’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_book/18305666"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "2023-09-10~2023-09-20에 걸친 7일의 공개 목록에서 비교 원문을 뺀 9개 항목을 확인했다. 후기·질문 등 항목의 날짜와 주제를 비교했다. 페이지 밖과 조회·추천 노출의 전 과정을 포함하지 않는다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_book",
+              "https://www.clien.net/service/board/cm_book?po=1"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "확인한 항목은 날짜가 남은 인접 커뮤니티 대화다. 원문에 연결되는 날짜가 검증된 공식 행사나 외부 유입을 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_book/18301405",
+              "https://www.clien.net/service/board/cm_book"
+            ]
+          }
+        ],
+        "interpretation": "당시 독서 목록에서 돈과 경제적 자유에 관한 주제가 여러 게시일에 이어졌다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 게시 후이다. 당일의 연결되는 사건 또는 주제 자료는 관측 범위에서 추가로 확인하지 못했다.",
+        "decision": "책 내용 기반 제품이라면 한 사람의 구체적 선택이나 읽기 과업으로 좁혀 같은 책 주제 내 동시기 글과 비교한다."
       }
     },
     {
@@ -249,6 +301,58 @@
             "https://www.clien.net/service/board/cm_book/18303917"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2023-09-07",
+          "to": "2023-09-21",
+          "timezone": "Asia/Seoul",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2023-09-12",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 부자 관련 글. 목록 제목은 ‘부자가 되기 위한 지금 당장 끊자, ‘큇'’.",
+            "relevance": "‘부자’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_book/18298887"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2023-09-15",
+            "kind": "community_activity",
+            "summary": "같은 게시판의 날짜가 확인되는 경제 관련 글. 목록 제목은 ‘마르지 않는 경제적 자유를 위한 2가지 행동’.",
+            "relevance": "‘경제’으로 찾은 독립 게시물이다. 공개 날짜와 대화 소재를 뒷받침하고 두 글 사이의 방문자 이동이나 공식 행사는 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_book/18305666"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "2023-09-10~2023-09-21에 걸친 8일의 공개 목록에서 비교 원문을 뺀 10개 항목을 확인했다. 후기·질문 등 항목의 날짜와 주제를 비교했다. 페이지 밖과 조회·추천 노출의 전 과정을 포함하지 않는다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_book",
+              "https://www.clien.net/service/board/cm_book?po=1"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "확인한 항목은 날짜가 남은 인접 커뮤니티 대화다. 원문에 연결되는 날짜가 검증된 공식 행사나 외부 유입을 확인하지 못했다.",
+            "urls": [
+              "https://www.clien.net/service/board/cm_book/18303917",
+              "https://www.clien.net/service/board/cm_book"
+            ]
+          }
+        ],
+        "interpretation": "당시 독서 목록에서 돈과 경제적 자유에 관한 주제가 여러 게시일에 이어졌다. 이 기록에서 날짜가 연결되는 구간은 게시 전, 게시 후이다. 당일의 연결되는 사건 또는 주제 자료는 관측 범위에서 추가로 확인하지 못했다.",
+        "decision": "추천자 인지도보다 한 가지 실제 읽기 성과를 이야기하고 유사 주제 글의 기간을 맞춘다."
       }
     }
   ],

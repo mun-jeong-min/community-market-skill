@@ -159,6 +159,61 @@
             "https://www.tsukutta.app/apps/aabbae0b-4c80-4ce0-9f61-5f17a5e45d34"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-04",
+            "kind": "external_distribution",
+            "relation": "same_day",
+            "summary": "같은 夢絵日記의 자세한 소개가 18:11 JST에 izanami에 등록됐다. Tsukutta의 등록은 09:07 JST다.",
+            "relevance": "두 채널은 제목과 결과 자산이 같지만 페이지 길이와 피드백 종류가 다르다. 허용한 리디렉트 클릭 시간 자료는 공개되지 않았다.",
+            "urls": [
+              "https://izanami.dev/post/924c8f02-2311-4765-80bb-150040af87af",
+              "https://www.tsukutta.app/apps/aabbae0b-4c80-4ce0-9f61-5f17a5e45d34"
+            ]
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "상품 관련 영역의 기존 앱 Misfortune Calendar는 그날 09:58 JST 수정 메타데이터가 있다.",
+            "relevance": "같은 주제 앱이 수정된 때이고 최초 배포나 추천 목록 위치 변경을 증명하지는 않는다.",
+            "urls": [
+              "https://www.tsukutta.app/apps/44930871-aff4-41ae-9138-71c847911da8"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "공개 목록·포트폴리오와 두 제품 페이지의 메타데이터를 확인했다. 목록의 이전 추천 위치 기록은 확인되지 않았다.",
+            "urls": [
+              "https://www.tsukutta.app/",
+              "https://www.tsukutta.app/portfolio/70835639-19f7-468a-afb9-ccf06b0a6e24",
+              "https://www.tsukutta.app/apps/aabbae0b-4c80-4ce0-9f61-5f17a5e45d34",
+              "https://www.tsukutta.app/apps/f28add6b-4f8e-44aa-a381-0768103b957a"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "다른 게시판의 동일 제품과 실행 버튼 연결을 확인했다. 외부 공개에 따른 Tsukutta 사용 수 변화를 추적할 시계열은 확인하지 못했다.",
+            "urls": [
+              "https://izanami.dev/post/924c8f02-2311-4765-80bb-150040af87af",
+              "https://www.tsukutta.app/apps/aabbae0b-4c80-4ce0-9f61-5f17a5e45d34"
+            ]
+          }
+        ],
+        "interpretation": "같은 날 채널 순서를 알 수 있지만 Tsukutta 글이 더 많이 사용된 것의 원인이 외부 때문인지 판별할 수 없다.",
+        "decision": "시각 자산이 있는 생활 앱은 아침 사용 문맥의 1컷을 짧은 등록으로 먼저 제공한다. 긴 게시판 글을 올리면 별도 출처를 붙여 방문과 첫 생성률을 기록한다."
       }
     },
     {
@@ -244,6 +299,49 @@
             "https://www.tsukutta.app/apps/f28add6b-4f8e-44aa-a381-0768103b957a"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-04",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "같은 Tsukutta 생활 분류에 夢絵日記가 약 1시간 51분 먼저 등록됐다.",
+            "relevance": "같은 날짜·분류에서 다른 행동의 입력을 요구하는 두 등록이다. 참고할 포맷 비교는 가능하지만 두 글만으로 유행은 판단하지 않는다.",
+            "urls": [
+              "https://www.tsukutta.app/apps/aabbae0b-4c80-4ce0-9f61-5f17a5e45d34",
+              "https://www.tsukutta.app/apps/f28add6b-4f8e-44aa-a381-0768103b957a"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "같은 날짜 원문 및 Showgo Sakai 포트폴리오에서 추천 기록 앱이 실제로 연결된 것을 확인했다. 당시 추천 순위와 앱 변경 이벤트는 보이지 않는다.",
+            "urls": [
+              "https://www.tsukutta.app/apps/f28add6b-4f8e-44aa-a381-0768103b957a",
+              "https://www.tsukutta.app/portfolio/06151cca-55d3-4c1e-bdde-3b8007f6efde"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "연결된 App Store 링크에 Tsukutta 추적 파라미터가 있으며 공개 작품 페이지에는 새 상점 버전 날짜가 없다. 추적 링크의 존재로 클릭·설치를 확정할 수 없다.",
+            "urls": [
+              "https://apps.apple.com/app/apple-store/id6758695536?pt=128512933&ct=tsukutta&mt=8",
+              "https://www.tsukutta.app/apps/f28add6b-4f8e-44aa-a381-0768103b957a"
+            ]
+          }
+        ],
+        "interpretation": "스토어 행동을 유도하는 카드는 확인된다. 실제 App Store 숫자와 플랫폼에서 표시하는 사용의 관계는 비공개다.",
+        "decision": "추천 기록 서비스는 스토어 이동 전 친구의 한마디에서 카드 1개가 만들어지는 화면을 보여 준다. CTA 클릭과 실제 설치·기록 성공을 분리해서 같은 관측 창으로 비교한다."
       }
     }
   ],

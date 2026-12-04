@@ -241,6 +241,66 @@
             "https://www.mobile01.com/topicdetail.php?f=558&t=7314392"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-02",
+          "to": "2026-11-16",
+          "timezone": null,
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-08",
+            "kind": "external_news",
+            "summary": "대만 교통부 관광서 기록의 대만 米倉田中馬拉松 일정은 11/7–8이다.",
+            "relevance": "현장 먹거리와 하프 완주 기록은 실제 대회 직후의 후기라는 점이 독립적으로 확인된다.",
+            "urls": [
+              "https://media.taiwan.net.tw/zh-tw/portal/travel/details/event_a15010000h_081674"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-10",
+            "kind": "community_activity",
+            "summary": "같은 게시판에서 「Jack越野來閒聊-上週越野跑/馬拉松賽事賽況(11/7-8) EP285」가 공개됐다.",
+            "relevance": "독립 스레드가 제공하는 당시 주제의 한 갈래다. 행사의 존재, 글의 연계, 노출량을 입증하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=558&t=7314810",
+              "https://www.mobile01.com/topiclist.php?f=558"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "같은 게시판에서 「Jack越野來閒聊-上週越野跑/馬拉松賽事賽況(11/7-8) EP285」가 공개됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=558&t=7314810",
+              "https://www.mobile01.com/topiclist.php?f=558"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "러닝대회 주최 일정·러닝화 공개 출시·대만 연휴을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=558&t=7314392"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "날짜 있는 기관·사업자·주최·편집 공표 자료로 사건의 일정과 글의 시간관계를 대조했다. 글 본문·댓글이 증명하는 범위와 별도로 기록했다.",
+            "urls": [
+              "https://media.taiwan.net.tw/zh-tw/portal/travel/details/event_a15010000h_081674"
+            ]
+          }
+        ],
+        "interpretation": "대만 교통부 관광서 기록의 대만 米倉田中馬拉松 일정은 11/7–8이다. 별도 스레드가 당시 논의의 일부를 확인해 준다. 게시판 도달률과 반응 차이의 원인은 공개 기록에서 검증할 수 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "확인된 사건일을 실험 로그에 넣고 동일 조건의 변형끼리 비교한다. 경기 전 공략과 경기 뒤 복기를 분리하고 같은 경기 단계에서 스플릿 표 유무를 비교한다."
       }
     },
     {
@@ -345,6 +405,56 @@
             "https://www.mobile01.com/topicdetail.php?f=558&t=7315112"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-04",
+          "to": "2026-11-18",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-11-10",
+            "kind": "community_activity",
+            "summary": "같은 게시판에서 「Jack越野來閒聊-上週越野跑/馬拉松賽事賽況(11/7-8) EP285」가 공개됐다.",
+            "relevance": "독립 스레드가 제공하는 당시 주제의 한 갈래다. 행사의 존재, 글의 연계, 노출량을 입증하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=558&t=7314810",
+              "https://www.mobile01.com/topiclist.php?f=558"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "같은 게시판에서 「Jack越野來閒聊-上週越野跑/馬拉松賽事賽況(11/7-8) EP285」가 공개됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=558&t=7314810",
+              "https://www.mobile01.com/topiclist.php?f=558"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "러닝대회 주최 일정·러닝화 공개 출시·대만 연휴을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=558&t=7315112"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "주최 측에 2026 Frankfurt Marathon 프로그램 10/23–25가 남아 있다. 11/11 게시창보다 앞선 일정이다. 글 본문이 달력 날짜를 밝히지 않아 별도의 근거 없이 참가 연도·같은 대회를 특정하지 않았다.",
+            "urls": [
+              "https://www.frankfurt-marathon.com/en/program/"
+            ]
+          }
+        ],
+        "interpretation": "같은 게시판에서 「Jack越野來閒聊-上週越野跑/馬拉松賽事賽況(11/7-8) EP285」가 공개됐다. 이 날짜 근접 사례는 당시 같은 보드의 대화 일부이며 유입, 규칙 변경, 공식 행사 여부는 미확인이다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 경기 전 공략과 경기 뒤 복기를 분리하고 같은 경기 단계에서 스플릿 표 유무를 비교한다."
       }
     },
     {
@@ -509,6 +619,47 @@
             "https://www.mobile01.com/topicdetail.php?f=558&t=7309465"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-14",
+          "to": "2026-10-28",
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=558",
+              "https://www.mobile01.com/topiclist.php?f=558&p=2",
+              "https://www.mobile01.com/topiclist.php?f=558&p=3",
+              "https://www.mobile01.com/topicdetail.php?f=558&t=7309465"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "adidas 공식 출시 자료에 9/22 글로벌 스토어 공급을 명시했다. 10/21 실제 사용 글과 29일 차이가 있으며 별도의 대만 재입고일은 확인하지 못했다.",
+            "urls": [
+              "https://news.adidas.com/termsconditions/running/adidas-unveils-the-adizero-adios-pro-5---a-race-day-super-shoe-harnessing-evo-3-dna/s/fdb3c030-9cbf-423e-b68f-9e7ba73ba151"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "러닝대회 주최 일정·러닝화 공개 출시·대만 연휴과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=558&t=7309465",
+              "https://www.mobile01.com/topiclist.php?f=558"
+            ]
+          }
+        ],
+        "interpretation": "러닝화 개봉과 실제 달리기 후기에 대한 게시일만 확인된다. 당시 러닝대회 주최 일정·러닝화 공개 출시·대만 연휴 관련 사건이나 외부 유입이 이 글 성과에 영향을 줬는지 검증할 공개 기간 기록은 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "게시 성과를 날짜만으로 예측하지 않고 시험 전에 당시와 현재 보드 공지를 다시 확인한다. 경기 전 공략과 경기 뒤 복기를 분리하고 같은 경기 단계에서 스플릿 표 유무를 비교한다."
       }
     },
     {
@@ -628,6 +779,57 @@
             "https://www.mobile01.com/topicdetail.php?f=558&t=7303097"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-09-20",
+          "to": "2026-10-04",
+          "timezone": null,
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-09-25",
+            "kind": "seasonal",
+            "summary": "대만 인사행정총처 달력상 중추절이며 9/25–28 연휴 시작일이다.",
+            "relevance": "러닝화 후기 제목이 중추절 바비큐를 사후 러닝 동기의 소재로 직접 사용한다.",
+            "urls": [
+              "https://www.dgpa.gov.tw/FileConversion?filename=dgpa%2Ffiles%2F202506%2F105f965b-c3e3-49e8-9e67-dadedccb2052.pdf&name=%E9%99%84%E8%A1%A83.pdf&nfix="
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=558",
+              "https://www.mobile01.com/topiclist.php?f=558&p=2",
+              "https://www.mobile01.com/topiclist.php?f=558&p=3",
+              "https://www.mobile01.com/topicdetail.php?f=558&t=7303097"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "러닝대회 주최 일정·러닝화 공개 출시·대만 연휴을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=558&t=7303097"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "날짜 있는 기관·사업자·주최·편집 공표 자료로 사건의 일정과 글의 시간관계를 대조했다. 글 본문·댓글이 증명하는 범위와 별도로 기록했다.",
+            "urls": [
+              "https://www.dgpa.gov.tw/FileConversion?filename=dgpa%2Ffiles%2F202506%2F105f965b-c3e3-49e8-9e67-dadedccb2052.pdf&name=%E9%99%84%E8%A1%A83.pdf&nfix="
+            ]
+          }
+        ],
+        "interpretation": "대만 인사행정총처 달력상 중추절이며 9/25–28 연휴 시작일이다. 게시판 도달률과 반응 차이의 원인은 공개 기록에서 검증할 수 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "확인된 사건일을 실험 로그에 넣고 동일 조건의 변형끼리 비교한다. 경기 전 공략과 경기 뒤 복기를 분리하고 같은 경기 단계에서 스플릿 표 유무를 비교한다."
       }
     }
   ],

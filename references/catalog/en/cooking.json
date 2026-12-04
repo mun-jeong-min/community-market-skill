@@ -189,6 +189,28 @@
             "https://cooking.stackexchange.com/questions/137382/what-should-i-look-for-when-choosing-a-baking-paper-manufacturer-for-high-temper"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-05",
+          "to": "2026-11-19",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'baking' returned 2 indexed opening records dated inside the scope; returned dates 2026-11-12 through 2026-11-16. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=cooking&order=asc&sort=creation&pagesize=100&tagged=baking&fromdate=1793836800&todate=1795132799",
+              "https://cooking.stackexchange.com"
+            ]
+          }
+        ],
+        "interpretation": "The dated baking-tag slice returned only the two compared questions, both by one public account. No separate kitchen event or verified supplier change appears in the bounded public evidence.",
+        "decision": "If testing a cooking product, use the same recipe and temperatures with one validated material variation. Do not promote alleged seasonal demand from this pair."
       }
     },
     {
@@ -288,6 +310,28 @@
             "https://cooking.stackexchange.com/questions/137389/why-does-food-sometimes-stick-to-parchment-paper-even-when-it-is-labeled-non-sti"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-09",
+          "to": "2026-11-23",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'baking' returned 2 indexed opening records dated inside the scope; returned dates 2026-11-12 through 2026-11-16. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=cooking&order=asc&sort=creation&pagesize=100&tagged=baking&fromdate=1794182400&todate=1795478399",
+              "https://cooking.stackexchange.com"
+            ]
+          }
+        ],
+        "interpretation": "A second question about the same baking material falls within the earlier post window. This is matched author/topic evidence, not proof of a board campaign or a market event.",
+        "decision": "Show one observable failure and a controlled counterexample, with no publication-window claim."
       }
     }
   ],

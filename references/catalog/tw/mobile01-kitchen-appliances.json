@@ -228,6 +228,81 @@
             "https://www.mobile01.com/topicdetail.php?f=729&t=7315182"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-04",
+          "to": "2026-11-18",
+          "timezone": null,
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-11",
+            "kind": "external_distribution",
+            "summary": "PChome 24h가 당일 한정 결제 및 등록 조건을 명시한 2026 雙11 제휴카드 행사를 진행했다.",
+            "relevance": "대만 유통의 비교 가격이 바뀔 수 있는 구간이다. 참조 글이 따로 밝힌 구매 채널이나 카드 조건과 혼합하지 않는다.",
+            "urls": [
+              "https://24h.pchome.com.tw/edm/card/register/R30169106.htm"
+            ],
+            "relation": "same_day"
+          },
+          {
+            "date": "2026-11-12",
+            "kind": "community_activity",
+            "summary": "같은 게시판에서 「飛利浦「歐 in 萬」智慧萬用鍋上市！6L 容量、雙重脈衝技術，燉雞湯、滷肉到做果醬都能用！」가 공개됐다.",
+            "relevance": "독립 스레드가 제공하는 당시 주제의 한 갈래다. 행사의 존재, 글의 연계, 노출량을 입증하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=729&t=7315307",
+              "https://www.mobile01.com/topiclist.php?f=729"
+            ],
+            "relation": "after"
+          },
+          {
+            "date": "2026-11-12",
+            "kind": "release",
+            "summary": "Mobile01 편집부가 飛利浦 歐 in 萬 지능형 만능솥의 출시와 6L 제품군 구성을 보도했다.",
+            "relevance": "동일 업계의 시점이 확인되는 편집부 발표가 개인 개봉기 다음 날 이어졌다. 최초 결제일이나 시딩 여부는 데이터에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=729&t=7315307",
+              "https://www.philips-da.com.tw/products/hd263380"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "같은 게시판에서 「飛利浦「歐 in 萬」智慧萬用鍋上市！6L 容量、雙重脈衝技術，燉雞湯、滷肉到做果醬都能用！」가 공개됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=729&t=7315307",
+              "https://www.mobile01.com/topiclist.php?f=729"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "해당 조리기기 공개 출시 및 할인 일정에 해당하는 날짜 있는 발표·유통 자료를 확인했다. 동일 판매 조건이나 글의 귀속 채널은 출처가 밝힌 범위만 적용한다.",
+            "urls": [
+              "https://24h.pchome.com.tw/edm/card/register/R30169106.htm",
+              "https://www.mobile01.com/topicdetail.php?f=729&t=7315307",
+              "https://www.philips-da.com.tw/products/hd263380"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "날짜 있는 기관·사업자·주최·편집 공표 자료로 사건의 일정과 글의 시간관계를 대조했다. 글 본문·댓글이 증명하는 범위와 별도로 기록했다.",
+            "urls": [
+              "https://24h.pchome.com.tw/edm/card/register/R30169106.htm",
+              "https://www.mobile01.com/topicdetail.php?f=729&t=7315307",
+              "https://www.philips-da.com.tw/products/hd263380"
+            ]
+          }
+        ],
+        "interpretation": "PChome 24h가 당일 한정 결제 및 등록 조건을 명시한 2026 雙11 제휴카드 행사를 진행했다. Mobile01 편집부가 飛利浦 歐 in 萬 지능형 만능솥의 출시와 6L 제품군 구성을 보도했다. 별도 스레드가 당시 논의의 일부를 확인해 준다. 게시판 도달률과 반응 차이의 원인은 공개 기록에서 검증할 수 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "확인된 사건일을 실험 로그에 넣고 동일 조건의 변형끼리 비교한다. 동일 출시 단계와 조리 과제에서 첫 실행·세척 과정 사진의 유무를 비교한다."
       }
     },
     {
@@ -369,6 +444,57 @@
             "https://www.mobile01.com/topicdetail.php?f=729&t=7319496"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-20",
+          "to": "2026-12-04",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-11-23",
+            "kind": "community_activity",
+            "summary": "같은 게시판에서 「套房沒瓦斯爐的可參考 #開箱電子式燒烤微波爐 (HMO-25MDE1T(G))」가 공개됐다.",
+            "relevance": "독립 스레드가 제공하는 당시 주제의 한 갈래다. 행사의 존재, 글의 연계, 노출량을 입증하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=729&t=7318094",
+              "https://www.mobile01.com/topiclist.php?f=729"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "같은 게시판에서 「套房沒瓦斯爐的可參考 #開箱電子式燒烤微波爐 (HMO-25MDE1T(G))」가 공개됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=729&t=7318094",
+              "https://www.mobile01.com/topiclist.php?f=729"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "해당 조리기기 공개 출시 및 할인 일정을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=729&t=7319496"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "해당 조리기기 공개 출시 및 할인 일정과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=729&t=7319496",
+              "https://www.mobile01.com/topiclist.php?f=729"
+            ]
+          }
+        ],
+        "interpretation": "같은 게시판에서 「套房沒瓦斯爐的可參考 #開箱電子式燒烤微波爐 (HMO-25MDE1T(G))」가 공개됐다. 이 날짜 근접 사례는 당시 같은 보드의 대화 일부이며 유입, 규칙 변경, 공식 행사 여부는 미확인이다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다. 조사창 말일은 이번 관측일이며 그 이후는 미관측이다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 동일 출시 단계와 조리 과제에서 첫 실행·세척 과정 사진의 유무를 비교한다."
       }
     }
   ],

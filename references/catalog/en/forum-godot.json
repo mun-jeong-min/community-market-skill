@@ -178,6 +178,59 @@
             "https://forum.godotengine.org/t/how-to-change-properties-of-buttons-generated-via-script/147957"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-24",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-24",
+            "kind": "release",
+            "summary": "Godot released 4.8 beta 5.",
+            "relevance": "The official testing cycle was active while support readers were still using 4.7.",
+            "urls": [
+              "https://godotengine.org/download/archive/"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-27",
+            "kind": "release",
+            "summary": "Godot 4.8 RC1 was announced in the forum and added to the official download archive.",
+            "relevance": "Pre-dates the two 4.7.x help threads; each author supplied their own branch, not RC1.",
+            "urls": [
+              "https://forum.godotengine.org/t/release-candidate-godot-4-8-rc-1/147841",
+              "https://godotengine.org/download/archive/"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'programming' returned 19 indexed opening records dated inside the scope; returned dates 2026-11-24 through 2026-12-03. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://forum.godotengine.org/search.json?q=in%3Afirst+after%3A2026-11-23+before%3A2026-12-05+category%3Aprogramming&order=oldest",
+              "https://forum.godotengine.org/c/help/programming/7"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Official release archive and contemporaneous Announcements topic distinguish stable branches from the 4.8 pre-release.",
+            "urls": [
+              "https://godotengine.org/download/archive/",
+              "https://forum.godotengine.org/t/release-candidate-godot-4-8-rc-1/147841"
+            ]
+          }
+        ],
+        "interpretation": "A new candidate release preceded the question, but the shown version is 4.7 and the answer resolves a script binding problem. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "Use stable and RC version tags in developer demos. Make signal binding reproducible before claiming any version-specific behavior."
       }
     },
     {
@@ -280,6 +333,59 @@
             "https://forum.godotengine.org/t/im-having-a-hard-time-centering-an-instantiated-2d-projectile-and-i-dont-understand-why/147960"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-24",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-24",
+            "kind": "release",
+            "summary": "Godot released 4.8 beta 5.",
+            "relevance": "The official testing cycle was active while support readers were still using 4.7.",
+            "urls": [
+              "https://godotengine.org/download/archive/"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-11-27",
+            "kind": "release",
+            "summary": "Godot 4.8 RC1 was announced in the forum and added to the official download archive.",
+            "relevance": "Pre-dates the two 4.7.x help threads; each author supplied their own branch, not RC1.",
+            "urls": [
+              "https://forum.godotengine.org/t/release-candidate-godot-4-8-rc-1/147841",
+              "https://godotengine.org/download/archive/"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'programming' returned 19 indexed opening records dated inside the scope; returned dates 2026-11-24 through 2026-12-03. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://forum.godotengine.org/search.json?q=in%3Afirst+after%3A2026-11-23+before%3A2026-12-05+category%3Aprogramming&order=oldest",
+              "https://forum.godotengine.org/c/help/programming/7"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Official release archive and contemporaneous Announcements topic distinguish stable branches from the 4.8 pre-release.",
+            "urls": [
+              "https://godotengine.org/download/archive/",
+              "https://forum.godotengine.org/t/release-candidate-godot-4-8-rc-1/147841"
+            ]
+          }
+        ],
+        "interpretation": "The 4.8 discussion is contextual and cannot explain the projectile issue or thread reaction; the author’s explicit 4.7.2 matters more. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "Have support materials preserve the tested 4.7.2 scene and ask respondents for their exact engine version."
       }
     }
   ],

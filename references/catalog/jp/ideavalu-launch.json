@@ -161,6 +161,60 @@
             "https://www.ideavalu.com/p/moodgo"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-24",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-01",
+            "kind": "community_event",
+            "relation": "same_day",
+            "summary": "12월 월간 Boost 카탈로그가 12월 게시 작품을 모은다. 조회 때 MoodGo가 2위로 표시됐다.",
+            "relevance": "12월 집계 노출은 등록 날짜와 연결되지만 12월 1일 당일에 이미 2위였다고 볼 순 없다.",
+            "urls": [
+              "https://www.ideavalu.com/launches/2026-12",
+              "https://www.ideavalu.com/launch",
+              "https://www.ideavalu.com/p/moodgo"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "같은 IDEAVALU에 여행 경로를 만드는 Planit이 등록됐다.",
+            "relevance": "여행 전 일정과 도착한 뒤 탐색이라는 두 사용 과제가 같은 Launch 흐름에 함께 보였다.",
+            "urls": [
+              "https://www.ideavalu.com/p/planit"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "12월 카탈로그와 공식 홈에서 월간 Boost 및 최근 7일의 Boost·경과 시간 기준을 확인했다. 시간별 초기 순위 기록은 공개되지는 않았다.",
+            "urls": [
+              "https://www.ideavalu.com/launches/2026-12",
+              "https://www.ideavalu.com/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "일본 iOS 스토어의 8월 리뷰와 공식 사이트에서 게시월보다 먼저 배포된 앱임을 확인했다.",
+            "urls": [
+              "https://apps.apple.com/jp/app/id6784712740",
+              "https://moodgo.jp/"
+            ]
+          }
+        ],
+        "interpretation": "12월 기록은 동네·여행 앱에 새로 생긴 제품 수요의 증거까지는 아니다. 상위 Boost의 첫 시각이나 순위 선행 여부는 모른다.",
+        "decision": "장소 추천 앱이면 캘린더가 바뀐 주 내 등록 여부를 기록하고 24시간·72시간과 월 누적 수치를 따로 저장한다. 실제 이동 중 사용할 한 지역의 장소 선택을 첫 데모로 준비한다."
       }
     },
     {
@@ -248,6 +302,59 @@
             "https://www.ideavalu.com/p/planit"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-26",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-01",
+            "kind": "community_activity",
+            "relation": "before",
+            "summary": "MoodGo의 장소 발견 앱이 같은 IDEAVALU 월간 목록에서 먼저 출시됐다.",
+            "relevance": "두 글은 여행이라는 배경을 공유하지만 한쪽은 즉석 추천, 다른 쪽은 사전 동선 계획이다.",
+            "urls": [
+              "https://www.ideavalu.com/p/moodgo",
+              "https://www.ideavalu.com/launches/2026-12"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "Planit 출시 카드와 메이커의 1일 일정 체험 안내가 공개됐다.",
+            "relevance": "보이는 댓글 한 건이 메이커 표시다. 독립 참여가 시작됐다고 가정하지 않는다.",
+            "urls": [
+              "https://www.ideavalu.com/p/planit"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "12월 목록에서 같은 기간 여행 앱들을 확인하고 Planit 상세의 주간 위치와 메이커 노트를 확인했다. 순위 #22는 관측값이다.",
+            "urls": [
+              "https://www.ideavalu.com/launches/2026-12",
+              "https://www.ideavalu.com/p/planit"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "웹 제품에 접근하며 게시 페이지가 제품의 최초 공개일을 연도보다 자세히 확정하지 않는다는 점을 확인했다. 외부 공유 버튼만으로 실제 X 배포까지 확인할 수 없다.",
+            "urls": [
+              "https://planit.place/",
+              "https://www.ideavalu.com/p/planit"
+            ]
+          }
+        ],
+        "interpretation": "실제로는 등록 노트가 참여의 첫 신호로 집계될 수 있다. 팀 작성 댓글과 독자 피드백을 따로 기록해야 한다.",
+        "decision": "일정 제품에서 한 날의 데모를 게시와 함께 제공하고, 당일에는 외부 사용자가 처음 일정을 생성한 비율과 자발적 질문만 센다."
       }
     }
   ],

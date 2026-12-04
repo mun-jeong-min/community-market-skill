@@ -193,6 +193,36 @@
             "https://travel.stackexchange.com/questions/205756/does-us-homeland-security-operate-at-the-border-of-the-compact-of-free-associati"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-17",
+          "to": "2026-10-31",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'customs-and-immigration' returned 3 indexed opening records dated inside the scope; returned dates 2026-10-24 through 2026-10-30. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=travel&order=asc&sort=creation&pagesize=100&tagged=customs-and-immigration&fromdate=1792195200&todate=1793491199",
+              "https://travel.stackexchange.com"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "Checked the border-agency locator referenced by the answer and dated nearby Travel questions. No territorial authority change within the sample window was verified.",
+            "urls": [
+              "https://www.cbp.gov/about/contact/ports"
+            ]
+          }
+        ],
+        "interpretation": "The archive shows separate border-document questions. Their publication dates and an official present-day locator cannot prove a new travel rule or explain demand.",
+        "decision": "Use source-effective date and jurisdiction as required fields in the itinerary product. Compare route confidence without giving new border advice."
       }
     },
     {
@@ -295,6 +325,36 @@
             "https://travel.stackexchange.com/questions/204706/indian-citizen-with-us-l1b-visa-traveling-to-belize-in-november-clarification"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-07",
+          "to": "2026-10-21",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'customs-and-immigration' returned 6 indexed opening records dated inside the scope; returned dates 2026-10-09 through 2026-10-14. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=travel&order=asc&sort=creation&pagesize=100&tagged=customs-and-immigration&fromdate=1791331200&todate=1792627199",
+              "https://travel.stackexchange.com"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "Reviewed current official Belize destination guidance and the dated region-adjacent Travel questions. No verified October 7–21 policy event was found for the stated visa and route.",
+            "urls": [
+              "https://www.gov.uk/foreign-travel-advice/belize/entry-requirements"
+            ]
+          }
+        ],
+        "interpretation": "The two windows are distinct, and neither the other sample nor present-day public health/safety notices establish the historical fee outcome.",
+        "decision": "Show origin, route, document type and effective date in an independent official-check card before offering version-sensitive guidance."
       }
     }
   ],

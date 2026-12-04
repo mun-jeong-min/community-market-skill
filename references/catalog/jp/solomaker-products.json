@@ -164,6 +164,59 @@
             "https://www.solomaker.dev/products/205da92b-3e7d-426d-821a-5a6438aa1917"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-23",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-25",
+            "kind": "release",
+            "relation": "before",
+            "summary": "日付計算JP 공식 사이트가 공휴일·달력 데이터의 최신 확인일을 11월 25일로 표시한다.",
+            "relevance": "11월 30일 제품 등록 때 2026·2027 공휴일 대응 근거가 이미 있었음을 보여 준다. 개발 버전 또는 최초 출시일 표시는 아니다.",
+            "urls": [
+              "https://hizukekeisan.com/"
+            ]
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "다른 계산 도구인 50대 건설 시공관리용 계산기가 같은 Solomaker에 등록됐다.",
+            "relevance": "짧은 기간에 사용 조건이 다른 계산기 두 개가 있었다. 같은 목록에 있었다는 사실은 유입 공유를 입증하지 않는다.",
+            "urls": [
+              "https://www.solomaker.dev/products/2c12a3c9-e37c-4e97-ba1d-0e586fdce08f",
+              "https://www.solomaker.dev/products"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "등록 원문과 제품 목록 및 현재 약관을 확인했다. 등록 시 첫 노출 위치나 평일별 추천 랭킹은 공개 근거가 확인되지 않았다.",
+            "urls": [
+              "https://www.solomaker.dev/products/205da92b-3e7d-426d-821a-5a6438aa1917",
+              "https://www.solomaker.dev/products",
+              "https://www.solomaker.dev/terms"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "공식 페이지의 공개 자료 업데이트 날짜를 확인했다.",
+            "urls": [
+              "https://hizukekeisan.com/"
+            ]
+          }
+        ],
+        "interpretation": "공식 공휴일 데이터로 시점 근거가 생겼지만 Solomaker 등록 날짜와 검색 유입 급증을 연결할 수는 없다.",
+        "decision": "일정 도구는 달력 연도가 바뀌기 전에 변경된 데이터 날짜와 계산 입력 예를 내보내고, 각 채널의 첫 계산 완료율을 함께 기록한다."
       }
     },
     {
@@ -249,6 +302,60 @@
             "https://www.solomaker.dev/products/2c12a3c9-e37c-4e97-ba1d-0e586fdce08f"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "relation": "before",
+            "summary": "같은 Solomaker에서 日付計算JP가 일본 영업일 계산 도구를 공개 목록에 등록했다.",
+            "relevance": "보드 이용자가 볼 수 있었던 계산 도구 비교점이다. 직군 특화 수요가 커졌다는 증거는 아니다.",
+            "urls": [
+              "https://www.solomaker.dev/products/205da92b-3e7d-426d-821a-5a6438aa1917",
+              "https://www.solomaker.dev/products"
+            ]
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "external_distribution",
+            "relation": "same_day",
+            "summary": "같은 50대 건설 시공관리 계산기가 izanami에도 등록됐다. 현지 날짜가 같고 새 글 메타데이터는 17:06 JST다.",
+            "relevance": "Solomaker의 08:04 JST 등록 이후의 외부 배포다. 양쪽 공개 수치는 각각의 플랫폼 지표다.",
+            "urls": [
+              "https://www.solomaker.dev/products/2c12a3c9-e37c-4e97-ba1d-0e586fdce08f",
+              "https://izanami.dev/post/ea4e3d4b-7f12-4ec4-95c0-06047fabc3ab"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Solomaker 제품 등록일과 izanami 메타데이터를 대조했다. 원문에 인용된 업계 조사 연도는 커뮤니티 등록의 출처가 아니다.",
+            "urls": [
+              "https://www.solomaker.dev/products/2c12a3c9-e37c-4e97-ba1d-0e586fdce08f",
+              "https://www.solomaker.dev/products",
+              "https://izanami.dev/post/ea4e3d4b-7f12-4ec4-95c0-06047fabc3ab"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "작성자가 연결한 실제 계산기 페이지에는 요건 설명이 있으나 해당 기간의 별도 제품 버전 이력은 보이지 않는다.",
+            "urls": [
+              "https://sekokan50.com/simulator/"
+            ]
+          }
+        ],
+        "interpretation": "두 매체 공개 순서와 기능은 확인되지만 실사용 계산 결과, 세션 출처, 앵커 유입은 관측할 수 없다.",
+        "decision": "직군 계산 도구라면 커뮤니티마다 한 사례의 입력·출력과 전제를 유지하면서, 비교 대상과 업종 어휘를 맞춘다. 공개 수치와 실제 계산 완료를 구분한다."
       }
     }
   ],

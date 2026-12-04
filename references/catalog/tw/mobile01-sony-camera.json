@@ -246,6 +246,45 @@
             "https://www.mobile01.com/topicdetail.php?f=254&t=7317158"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-12",
+          "to": "2026-11-26",
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=254",
+              "https://www.mobile01.com/topiclist.php?f=254&p=3",
+              "https://www.mobile01.com/topicdetail.php?f=254&t=7317158"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "실제 촬영 행사·개화·카메라 관련 공지을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=254&t=7317158"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "공개 원문의 사진은 여러 해에 걸쳐 찍혔고 올해 백악 완등 후 사진을 정리했다고 설명한다. 산별 촬영일이 없으므로 11월 카메라 행사 일정으로 여러 해의 촬영을 한꺼번에 배치할 수 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=254&t=7317158"
+            ]
+          }
+        ],
+        "interpretation": "사진 중심 실제 촬영 체험에 대한 게시일만 확인된다. 당시 실제 촬영 행사·개화·카메라 관련 공지 관련 사건이나 외부 유입이 이 글 성과에 영향을 줬는지 검증할 공개 기간 기록은 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "게시 성과를 날짜만으로 예측하지 않고 시험 전에 당시와 현재 보드 공지를 다시 확인한다. 실제 촬영날짜와 게시일을 분리하고, 같은 장면에서 프레임과 설정값 자료의 유무를 비교한다."
       }
     },
     {
@@ -384,6 +423,56 @@
             "https://www.mobile01.com/topicdetail.php?f=254&t=7318508"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-17",
+          "to": "2026-12-01",
+          "timezone": null,
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-22",
+            "kind": "external_news",
+            "summary": "타이둥현 관광 자료상 金樽 국제 서핑 대회 국제부 일정은 11/14–22였다.",
+            "relevance": "같은 장소·행사의 사진 게시물이 공식 일정 종료 이틀 뒤에 나왔다. 경기 개최와 게시판 유입은 별개다.",
+            "urls": [
+              "https://tour.taitung.gov.tw/zh-tw/event-calendar/details/6293"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=254",
+              "https://www.mobile01.com/topiclist.php?f=254&p=3",
+              "https://www.mobile01.com/topicdetail.php?f=254&t=7318508"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "실제 촬영 행사·개화·카메라 관련 공지을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=254&t=7318508"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "날짜 있는 기관·사업자·주최·편집 공표 자료로 사건의 일정과 글의 시간관계를 대조했다. 글 본문·댓글이 증명하는 범위와 별도로 기록했다.",
+            "urls": [
+              "https://tour.taitung.gov.tw/zh-tw/event-calendar/details/6293"
+            ]
+          }
+        ],
+        "interpretation": "타이둥현 관광 자료상 金樽 국제 서핑 대회 국제부 일정은 11/14–22였다. 게시판 도달률과 반응 차이의 원인은 공개 기록에서 검증할 수 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "확인된 사건일을 실험 로그에 넣고 동일 조건의 변형끼리 비교한다. 실제 촬영날짜와 게시일을 분리하고, 같은 장면에서 프레임과 설정값 자료의 유무를 비교한다."
       }
     },
     {
@@ -544,6 +633,65 @@
             "https://www.mobile01.com/topicdetail.php?f=254&t=7254735"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-04-03",
+          "to": "2026-05-02",
+          "timezone": null,
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-04-03",
+            "kind": "seasonal",
+            "summary": "일본 기상청 오사카 관구 기상대가 4/3 오사카 벚꽃 만개를 발표했다.",
+            "relevance": "두 글이 해당 지역의 개화에 맞춰 진행한 서로 다른 여정을 4/25 공개했다. 본문에 표시된 여행 시점과 공적 관측을 함께 보려고 시작을 4/3으로 넓혔다. 오사카 관측으로 다른 개별 촬영지의 개화 상태는 알 수 없다.",
+            "urls": [
+              "https://www.data.jma.go.jp/osaka/topics/R08/20260403_sakuramankai.pdf#page=1"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-04-25",
+            "kind": "community_activity",
+            "summary": "비교용 별도 스레드 「2026關西櫻花之旅（上）」가 이 게시판에 발행됐다.",
+            "relevance": "같은 시기에 볼 수 있었던 간사이 꽃구경 직접 촬영 사진 여행기 표본 1건이다. 비교 선정 글이며 게시판의 당시 전체 목록이나 이용자 흐름을 대표하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=254&t=7254865"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "비교용 별도 스레드 「2026關西櫻花之旅（上）」가 이 게시판에 발행됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=254&t=7254865",
+              "https://www.mobile01.com/topiclist.php?f=254"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "실제 촬영 행사·개화·카메라 관련 공지을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=254&t=7254735"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "두 글이 해당 지역의 개화에 맞춰 진행한 서로 다른 여정을 4/25 공개했다. 본문에 표시된 여행 시점과 공적 관측을 함께 보려고 시작을 4/3으로 넓혔다. 오사카 관측으로 다른 개별 촬영지의 개화 상태는 알 수 없다.",
+            "urls": [
+              "https://www.data.jma.go.jp/osaka/topics/R08/20260403_sakuramankai.pdf#page=1"
+            ]
+          }
+        ],
+        "interpretation": "두 글이 해당 지역의 개화에 맞춰 진행한 서로 다른 여정을 4/25 공개했다. 본문에 표시된 여행 시점과 공적 관측을 함께 보려고 시작을 4/3으로 넓혔다. 오사카 관측으로 다른 개별 촬영지의 개화 상태는 알 수 없다. 게시 시계의 UTC 오프셋과 게시판 반응 유입은 공개 원문에서 확인되지 않았다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 실제 촬영날짜와 게시일을 분리하고, 같은 장면에서 프레임과 설정값 자료의 유무를 비교한다."
       }
     },
     {
@@ -653,6 +801,65 @@
             "https://www.mobile01.com/topicdetail.php?f=254&t=7254865"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-04-03",
+          "to": "2026-05-02",
+          "timezone": null,
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-04-03",
+            "kind": "seasonal",
+            "summary": "일본 기상청 오사카 관구 기상대가 4/3 오사카 벚꽃 만개를 발표했다.",
+            "relevance": "두 글이 해당 지역의 개화에 맞춰 진행한 서로 다른 여정을 4/25 공개했다. 본문에 표시된 여행 시점과 공적 관측을 함께 보려고 시작을 4/3으로 넓혔다. 오사카 관측으로 다른 개별 촬영지의 개화 상태는 알 수 없다.",
+            "urls": [
+              "https://www.data.jma.go.jp/osaka/topics/R08/20260403_sakuramankai.pdf#page=1"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-04-25",
+            "kind": "community_activity",
+            "summary": "비교용 별도 스레드 「2026 關西自駕賞櫻之旅」가 이 게시판에 발행됐다.",
+            "relevance": "같은 시기에 볼 수 있었던 간사이 꽃구경 직접 촬영 사진 여행기 표본 1건이다. 비교 선정 글이며 게시판의 당시 전체 목록이나 이용자 흐름을 대표하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=254&t=7254735"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "비교용 별도 스레드 「2026 關西自駕賞櫻之旅」가 이 게시판에 발행됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=254&t=7254735",
+              "https://www.mobile01.com/topiclist.php?f=254"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "실제 촬영 행사·개화·카메라 관련 공지을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=254&t=7254865"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "두 글이 해당 지역의 개화에 맞춰 진행한 서로 다른 여정을 4/25 공개했다. 본문에 표시된 여행 시점과 공적 관측을 함께 보려고 시작을 4/3으로 넓혔다. 오사카 관측으로 다른 개별 촬영지의 개화 상태는 알 수 없다.",
+            "urls": [
+              "https://www.data.jma.go.jp/osaka/topics/R08/20260403_sakuramankai.pdf#page=1"
+            ]
+          }
+        ],
+        "interpretation": "두 글이 해당 지역의 개화에 맞춰 진행한 서로 다른 여정을 4/25 공개했다. 본문에 표시된 여행 시점과 공적 관측을 함께 보려고 시작을 4/3으로 넓혔다. 오사카 관측으로 다른 개별 촬영지의 개화 상태는 알 수 없다. 게시 시계의 UTC 오프셋과 게시판 반응 유입은 공개 원문에서 확인되지 않았다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 실제 촬영날짜와 게시일을 분리하고, 같은 장면에서 프레임과 설정값 자료의 유무를 비교한다."
       }
     }
   ],

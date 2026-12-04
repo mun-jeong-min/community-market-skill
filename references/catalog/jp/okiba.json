@@ -158,6 +158,48 @@
             "https://okiba-dev.com/apps/141"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-24",
+          "to": "2026-11-07",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-10-31",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "모바일 세로·가로 스크롤 이슈를 PC에서는 재현하지 못했다는 실제 感想이 등록 약 1시간 38분 후 붙었다.",
+            "relevance": "요청한 베타 피드백이 당일 실제 재현 조건으로 이어진 관측이다.",
+            "urls": [
+              "https://okiba-dev.com/apps/141#comments"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "상세의 공개 댓글 2건·버전 일지를 확인했다. 개발자 응답과 1.2.27은 11월 14일로 창 밖이다. 당시 홈 목록의 일일 순위는 확인되지 않았다.",
+            "urls": [
+              "https://okiba-dev.com/apps/141#comments",
+              "https://okiba-dev.com/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "공식 웹 게임과 OKIBA 변경 기록을 확인했다. 별도 미디어 소개는 11월 24일 이후 확인되므로 10월 말 원문 반응의 동인이 될 수 없다.",
+            "urls": [
+              "https://sygames.net/GraceForsaken/",
+              "https://pemo.jp/dev-now-mochikomi-6/"
+            ]
+          }
+        ],
+        "interpretation": "시점별로 당일 사용 의견과 다음 릴리스 반영을 구분할 수 있다. 정지 이미지에서 제품에 대한 모든 사용자 행동을 알 수는 없다.",
+        "decision": "베타 게시 시 모바일 가로 방향 한 조건을 먼저 부탁하고 24시간 안에 재현 여부를 답한다. 수정 버전과 재시험 결과를 원래 스레드에 나중에 덧붙인다."
       }
     },
     {
@@ -243,6 +285,59 @@
             "https://okiba-dev.com/apps/263"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-20",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-24",
+            "kind": "external_distribution",
+            "relation": "before",
+            "summary": "ぺも速報가 자신의 개발 작품 모집 게시물에 들어온 GraceForsaken을 기획 기사로 소개했다.",
+            "relevance": "OKIBA 안에서 먼저 본 다른 게임의 외부 노출 사례다. じゃんけん王国도 그 기사나 모집에 포함됐다는 근거는 없다.",
+            "urls": [
+              "https://pemo.jp/dev-now-mochikomi-6/",
+              "https://okiba-dev.com/apps/141"
+            ]
+          },
+          {
+            "date": "2026-11-28",
+            "kind": "release",
+            "relation": "after",
+            "summary": "같은 OKIBA의 GraceForsaken 상세에 버전 1.2.31 릴리스와 첫 편성 설명 추가가 표시됐다.",
+            "relevance": "비슷한 시기의 보드에서 변경 일지를 갱신하는 사례다. 다른 작품의 업데이트와 じゃんけん王国의 참여는 별개다.",
+            "urls": [
+              "https://okiba-dev.com/apps/141"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "じゃんけん王国 상세는 11월 27일 등록, 공개 댓글 0건, 업데이트 없음으로 표시한다. 작품의 사후 모음 게시 이력을 보지는 못했다.",
+            "urls": [
+              "https://okiba-dev.com/apps/263",
+              "https://okiba-dev.com/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "일본 App Store에는 12월 9일 예정이 표시되는 상태였다. 이 날짜는 ±7일 창 밖으로, 실제 배포 결과로 세지 않았다.",
+            "urls": [
+              "https://apps.apple.com/jp/app/id6840352200",
+              "https://okiba-dev.com/apps/263"
+            ]
+          }
+        ],
+        "interpretation": "OKIBA의 公開中 표시는 웹/Android 접근과 구분된다. 일본 iOS 예정일을 모바일 전체 출시나 공개 성과로 합산하지 않는다.",
+        "decision": "플랫폼별 준비가 다르면 브라우저로 할 수 있는 첫 대전을 먼저 제공하고 iOS 공지는 정식 스토어 접근 시에 따른 별도 측정으로 남긴다."
       }
     }
   ],

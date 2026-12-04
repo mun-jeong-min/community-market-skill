@@ -183,6 +183,60 @@
             "https://blenderartists.org/t/japanese-style-wellness/1659269"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-27",
+            "kind": "community_event",
+            "summary": "Blender Artists opened Weekend Challenge #1223 around the theme “alien religion”.",
+            "relevance": "Shows an active parallel art-submission surface during the Finished Projects references; neither reference is a challenge entry.",
+            "urls": [
+              "https://blenderartists.org/t/challenge-1223-alien-religion-27-11-26-entries-closed/1658704"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-01",
+            "kind": "community_event",
+            "summary": "The Blender Artists 25th anniversary contest section published its visual-style guide, including photorealism and non-photorealistic rendering.",
+            "relevance": "A concrete community visual-art event one day before the two showcases, without observed placement inside the contest.",
+            "urls": [
+              "https://blenderartists.org/t/ba25-styles-deep-dive/1659138"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'finished-projects' returned 49 indexed opening records dated inside the scope; returned dates 2026-11-25 through 2026-12-04. This is a present-day reconstruction, omitting removed, unindexed and private material. Another result page is indicated; this is a lower bound.",
+            "urls": [
+              "https://blenderartists.org/search.json?q=in%3Afirst+after%3A2026-11-24+before%3A2026-12-05+category%3Afinished-projects&order=oldest",
+              "https://blenderartists.org/c/artwork/finished-projects/18"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Blender release index, Contests and Blender Artists Updates were inspected. The add-on AI disclosure template is a separate category rule, so it is not evidence of how these finished artwork posts were moderated.",
+            "urls": [
+              "https://blenderartists.org/t/ba25-styles-deep-dive/1659138",
+              "https://blenderartists.org/t/challenge-1223-alien-religion-27-11-26-entries-closed/1658704",
+              "https://blenderartists.org/t/add-ons-now-have-a-form-template-for-self-reporting-ai-usage/1659025",
+              "https://www.blender.org/releases/"
+            ]
+          }
+        ],
+        "interpretation": "A real contest ran alongside these posts, but the architecture gallery remains a separate work. Neither title tags nor replies establish a contest referral. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "If a product or artwork is actually eligible, record its event category and featured placement separately from regular gallery posts."
       }
     },
     {
@@ -284,6 +338,60 @@
             "https://blenderartists.org/t/cloud-bakery/1659281"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-27",
+            "kind": "community_event",
+            "summary": "Blender Artists opened Weekend Challenge #1223 around the theme “alien religion”.",
+            "relevance": "Shows an active parallel art-submission surface during the Finished Projects references; neither reference is a challenge entry.",
+            "urls": [
+              "https://blenderartists.org/t/challenge-1223-alien-religion-27-11-26-entries-closed/1658704"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-01",
+            "kind": "community_event",
+            "summary": "The Blender Artists 25th anniversary contest section published its visual-style guide, including photorealism and non-photorealistic rendering.",
+            "relevance": "A concrete community visual-art event one day before the two showcases, without observed placement inside the contest.",
+            "urls": [
+              "https://blenderartists.org/t/ba25-styles-deep-dive/1659138"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'finished-projects' returned 49 indexed opening records dated inside the scope; returned dates 2026-11-25 through 2026-12-04. This is a present-day reconstruction, omitting removed, unindexed and private material. Another result page is indicated; this is a lower bound.",
+            "urls": [
+              "https://blenderartists.org/search.json?q=in%3Afirst+after%3A2026-11-24+before%3A2026-12-05+category%3Afinished-projects&order=oldest",
+              "https://blenderartists.org/c/artwork/finished-projects/18"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Blender release index, Contests and Blender Artists Updates were inspected. The add-on AI disclosure template is a separate category rule, so it is not evidence of how these finished artwork posts were moderated.",
+            "urls": [
+              "https://blenderartists.org/t/ba25-styles-deep-dive/1659138",
+              "https://blenderartists.org/t/challenge-1223-alien-religion-27-11-26-entries-closed/1658704",
+              "https://blenderartists.org/t/add-ons-now-have-a-form-template-for-self-reporting-ai-usage/1659025",
+              "https://www.blender.org/releases/"
+            ]
+          }
+        ],
+        "interpretation": "A week of art activity and anniversary prompts surrounds the bakery showcase. It is a standalone artwork and disclosed generated base meshes, not an entry to the contest or the add-on release form. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "Test contextual disclosure and opening media privately, then use a designated event only if the artifact matches its documented entry scope."
       }
     }
   ],

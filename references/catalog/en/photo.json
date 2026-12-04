@@ -193,6 +193,37 @@
             "https://photo.stackexchange.com/questions/138639/how-to-create-a-digital-contact-sheet"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-09-12",
+          "to": "2026-09-26",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'software' returned 1 indexed opening records dated inside the scope; returned dates 2026-09-19 through 2026-09-19. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=photo&order=asc&sort=creation&pagesize=100&tagged=software&fromdate=1789171200&todate=1790467199",
+              "https://photo.stackexchange.com"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Consulted Adobe’s Lightroom version announcements and metadata reference. September’s 15.6 source was updated September 29 and gives a month-level release; no exact within-window date or relevant version-5 behavior was established.",
+            "urls": [
+              "https://helpx.adobe.com/hk_en/lightroom-classic/desktop/introduction-to-lightroom-classic/release-notes.html",
+              "https://helpx.adobe.com/content/dam/help/en/pdf/lightroom_reference.pdf?red=a#page=149"
+            ]
+          }
+        ],
+        "interpretation": "A date-bounded tag archive finds the thumbnail issue without another software-tag match. No independent new photography product or distribution event is linked to the reported family project.",
+        "decision": "Use independent measurement of photo selection rate on a real contact sheet. Archive the output and tool version instead of implying a temporary demand spike."
       }
     },
     {
@@ -296,6 +327,37 @@
             "https://photo.stackexchange.com/questions/138632/how-to-merge-metadata-changes-in-lightroom-5"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-09-07",
+          "to": "2026-09-21",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'metadata' returned 1 indexed opening records dated inside the scope; returned dates 2026-09-14 through 2026-09-14. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=photo&order=asc&sort=creation&pagesize=100&tagged=metadata&fromdate=1788739200&todate=1790035199",
+              "https://photo.stackexchange.com"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Consulted Adobe’s Lightroom version announcements and metadata reference. September’s 15.6 source was updated September 29 and gives a month-level release; no exact within-window date or relevant version-5 behavior was established.",
+            "urls": [
+              "https://helpx.adobe.com/hk_en/lightroom-classic/desktop/introduction-to-lightroom-classic/release-notes.html",
+              "https://helpx.adobe.com/content/dam/help/en/pdf/lightroom_reference.pdf?red=a#page=149"
+            ]
+          }
+        ],
+        "interpretation": "This is a legacy Lightroom 5 question. Later Lightroom Classic documents and approximate current release month do not validate a version-5 migration issue or its traffic.",
+        "decision": "Test same-file read/write behavior on verified software version and do not market newer functions as backwards-compatible without proof."
       }
     }
   ],

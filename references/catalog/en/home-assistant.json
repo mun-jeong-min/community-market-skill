@@ -183,6 +183,60 @@
             "https://community.home-assistant.io/t/share-100-native-local-to-do-smart-shopping-list-aisle-sorting-instant-catalog-search-restock-suggestions-purchase-stats-geofenced-reminders-hacs-blueprints/1037609"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-01",
+            "kind": "rule_change",
+            "summary": "Home Assistant began directing new third-party integrations to Marketplace, with Home Assistant Core additions curated internally. Existing Core integrations were unaffected.",
+            "relevance": "Changes the available distribution path and labels for these add-ons, independently of the two topics.",
+            "urls": [
+              "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-02",
+            "kind": "release",
+            "summary": "Home Assistant 2026.12 announced Marketplace categories and a substantially expanded community integration catalogue.",
+            "relevance": "Same-calendar-day product launch environment. In the shopping-list thread, a reader raised Marketplace changes to HACS installation instructions.",
+            "urls": [
+              "https://www.home-assistant.io/blog/2026/12/02/release-202612/",
+              "https://community.home-assistant.io/t/1037609/3"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'projects' returned 20 indexed opening records dated inside the scope; returned dates 2026-11-27 through 2026-12-04. This is a present-day reconstruction, omitting removed, unindexed and private material. Another result page is indicated; this is a lower bound.",
+            "urls": [
+              "https://community.home-assistant.io/search.json?q=in%3Afirst+after%3A2026-11-24+before%3A2026-12-05+category%3Aprojects&order=oldest",
+              "https://community.home-assistant.io/c/projects/9"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Core and Contributor news archives distinguish the November transition from the December 1 submission change and December 2 release.",
+            "urls": [
+              "https://www.home-assistant.io/blog/categories/release-notes/",
+              "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
+              "https://www.home-assistant.io/blog/2026/12/02/release-202612/"
+            ]
+          }
+        ],
+        "interpretation": "The dated shift is visible in a reply correcting installation language. It can explain a concrete reader question, not the higher topic-like count. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "Link the contemporary Settings → Marketplace path in install materials. Test whether one screenshot answers the compatibility question."
       }
     },
     {
@@ -282,6 +336,60 @@
             "https://community.home-assistant.io/t/ricoh-local-integration-for-ricoh-printers-and-multifunction-devices-hacs-custom-integration/1037632"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-01",
+            "kind": "rule_change",
+            "summary": "Home Assistant began directing new third-party integrations to Marketplace, with Home Assistant Core additions curated internally. Existing Core integrations were unaffected.",
+            "relevance": "Changes the available distribution path and labels for these add-ons, independently of the two topics.",
+            "urls": [
+              "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/"
+            ],
+            "relation": "before"
+          },
+          {
+            "date": "2026-12-02",
+            "kind": "release",
+            "summary": "Home Assistant 2026.12 announced Marketplace categories and a substantially expanded community integration catalogue.",
+            "relevance": "Same-calendar-day product launch environment. In the shopping-list thread, a reader raised Marketplace changes to HACS installation instructions.",
+            "urls": [
+              "https://www.home-assistant.io/blog/2026/12/02/release-202612/",
+              "https://community.home-assistant.io/t/1037609/3"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'projects' returned 20 indexed opening records dated inside the scope; returned dates 2026-11-27 through 2026-12-04. This is a present-day reconstruction, omitting removed, unindexed and private material. Another result page is indicated; this is a lower bound.",
+            "urls": [
+              "https://community.home-assistant.io/search.json?q=in%3Afirst+after%3A2026-11-24+before%3A2026-12-05+category%3Aprojects&order=oldest",
+              "https://community.home-assistant.io/c/projects/9"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Core and Contributor news archives distinguish the November transition from the December 1 submission change and December 2 release.",
+            "urls": [
+              "https://www.home-assistant.io/blog/categories/release-notes/",
+              "https://contributors.home-assistant.io/blog/2026/12/01/new-integrations-go-to-the-marketplace/",
+              "https://www.home-assistant.io/blog/2026/12/02/release-202612/"
+            ]
+          }
+        ],
+        "interpretation": "The integration named a custom-repository install on a major release day. The public records neither identify which install UI every reader used nor indicate a traffic effect. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "Before publishing a new integration, verify both versions and whether the listing or custom-repository route exists."
       }
     }
   ],

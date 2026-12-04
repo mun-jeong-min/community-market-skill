@@ -195,6 +195,28 @@
             "https://music.stackexchange.com/questions/145451/what-is-this-clef-symbol-from-piae-cantiones"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-27",
+          "to": "2026-11-10",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'notation' returned 3 indexed opening records dated inside the scope; returned dates 2026-10-27 through 2026-11-03. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=music&order=asc&sort=creation&pagesize=100&tagged=notation&fromdate=1793059200&todate=1794355199",
+              "https://music.stackexchange.com"
+            ]
+          }
+        ],
+        "interpretation": "Public notation-tag records cover historical clefs and another practical notation query. The IMSLP score is archival material, not a contemporary music event.",
+        "decision": "For notation tooling, use a properly sourced manuscript and split historic artifact dates from dates of audience exposure."
       }
     },
     {
@@ -304,6 +326,28 @@
             "https://music.stackexchange.com/questions/145417/search-term-for-chord-progression-only-charts-for-songs"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-20",
+          "to": "2026-11-03",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'notation' returned 3 indexed opening records dated inside the scope; returned dates 2026-10-27 through 2026-11-03. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=music&order=asc&sort=creation&pagesize=100&tagged=notation&fromdate=1792454400&todate=1793750399",
+              "https://music.stackexchange.com"
+            ]
+          }
+        ],
+        "interpretation": "The archive shows timing overlap with another chord-notation question. No gig, course calendar, iReal update, or referral was corroborated.",
+        "decision": "Where a product supports charts, demonstrate an actual practice session first. Set event timing only if tied to an authorized workshop or release."
       }
     }
   ],

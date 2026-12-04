@@ -194,6 +194,28 @@
             "https://diy.stackexchange.com/questions/333791/how-can-i-identify-an-unknown-wall-paint-color-for-touch-ups-without-cutting-out"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-09",
+          "to": "2026-11-23",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'painting' returned 4 indexed opening records dated inside the scope; returned dates 2026-11-12 through 2026-11-18. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=diy&order=asc&sort=creation&pagesize=100&tagged=painting&fromdate=1794182400&todate=1795478399",
+              "https://diy.stackexchange.com"
+            ]
+          }
+        ],
+        "interpretation": "The dated painting slice includes a separate surface-preparation question and the compared radiator problem. No event ties these unlike repairs to a single household season or product release.",
+        "decision": "For a paint-matching feature, compare identical test surfaces and daylight rather than timing by a broad home-improvement theme."
       }
     },
     {
@@ -298,6 +320,28 @@
             "https://diy.stackexchange.com/questions/333751/painting-over-an-old-radiator-that-probably-has-lead-paint"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-05",
+          "to": "2026-11-19",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'painting' returned 4 indexed opening records dated inside the scope; returned dates 2026-11-12 through 2026-11-18. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=diy&order=asc&sort=creation&pagesize=100&tagged=painting&fromdate=1793836800&todate=1795132799",
+              "https://diy.stackexchange.com"
+            ]
+          }
+        ],
+        "interpretation": "Activity in the same painting tag does not contextualize a rental’s possible hazardous material history. No regulation or campaign tied to the post was verified.",
+        "decision": "Use the exact asset and jurisdictional safety evidence in product research. Keep the promotion timing hypothesis open."
       }
     }
   ],

@@ -178,6 +178,56 @@
             "https://www.dcard.tw/f/money/p/261321442"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-04-11",
+          "to": "2026-04-25",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-04-18",
+            "kind": "community_activity",
+            "summary": "비교용 별도 스레드 「今年24歲，這樣的存款跟投資可以嗎？」가 이 게시판에 발행됐다.",
+            "relevance": "같은 시기에 볼 수 있었던 저축 여력과 재무 상태 의견 질문 표본 1건이다. 비교 선정 글이며 게시판의 당시 전체 목록이나 이용자 흐름을 대표하지 않는다.",
+            "urls": [
+              "https://www.dcard.tw/f/money/p/261324597"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "비교용 별도 스레드 「今年24歲，這樣的存款跟投資可以嗎？」가 이 게시판에 발행됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/money/p/261324597",
+              "https://www.dcard.tw/f/money"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "저축·투자 상품 공지 및 경제제도 발표을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/money/p/261321442"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "저축·투자 상품 공지 및 경제제도 발표과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/money/p/261321442",
+              "https://www.dcard.tw/f/money"
+            ]
+          }
+        ],
+        "interpretation": "비교용 별도 스레드 「今年24歲，這樣的存款跟投資可以嗎？」가 이 게시판에 발행됐다. 이 날짜 근접 사례는 당시 같은 보드의 대화 일부이며 유입, 규칙 변경, 공식 행사 여부는 미확인이다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 상품 고유 혜택과 생활 예산 사례를 분리하고 같은 대상의 계획표만 비교한다."
       }
     },
     {
@@ -315,6 +365,44 @@
             "https://www.dcard.tw/f/money/p/262325575"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": null,
+          "to": null,
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "공개 원문과 게시판에서 이 글의 절대 발행일을 확인하지 못했다. 현재 목록·상대 표시·댓글 시점으로 과거 발행일을 추정하지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/money/p/262325575",
+              "https://www.dcard.tw/f/money"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "저축·투자 상품 공지 및 경제제도 발표을(를) 떠올릴 수 있는 글이지만, 대조할 게시 기준일이 없어 해당 기간의 일치 여부를 판단할 수 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/money/p/262325575"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "본문에 등장하는 경험·구매·여행 시점과 게시 시점은 별개로 봤다. 게시 전후 사건을 시간순으로 위치시킬 수 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/money/p/262325575"
+            ]
+          }
+        ],
+        "interpretation": "저축 루틴 회고의 내용은 형식·독자 반응 참고에 사용한다. 당시 행사·유통·노출의 영향은 미확인이다.",
+        "decision": "날짜를 볼 수 있는 동형 글을 확보해 달력 조건부터 재검증한다. 상품 고유 혜택과 생활 예산 사례를 분리하고 같은 대상의 계획표만 비교한다."
       }
     },
     {
@@ -456,6 +544,56 @@
             "https://www.dcard.tw/f/money/p/261321504"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-04-11",
+          "to": "2026-04-25",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-04-18",
+            "kind": "community_activity",
+            "summary": "비교용 별도 스레드 「今年24歲，這樣的存款跟投資可以嗎？」가 이 게시판에 발행됐다.",
+            "relevance": "같은 시기에 볼 수 있었던 저축 여력과 재무 상태 의견 질문 표본 1건이다. 비교 선정 글이며 게시판의 당시 전체 목록이나 이용자 흐름을 대표하지 않는다.",
+            "urls": [
+              "https://www.dcard.tw/f/money/p/261324597"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "비교용 별도 스레드 「今年24歲，這樣的存款跟投資可以嗎？」가 이 게시판에 발행됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/money/p/261324597",
+              "https://www.dcard.tw/f/money"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "저축·투자 상품 공지 및 경제제도 발표을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/money/p/261321504"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "저축·투자 상품 공지 및 경제제도 발표과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/money/p/261321504",
+              "https://www.dcard.tw/f/money"
+            ]
+          }
+        ],
+        "interpretation": "비교용 별도 스레드 「今年24歲，這樣的存款跟投資可以嗎？」가 이 게시판에 발행됐다. 이 날짜 근접 사례는 당시 같은 보드의 대화 일부이며 유입, 규칙 변경, 공식 행사 여부는 미확인이다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 상품 고유 혜택과 생활 예산 사례를 분리하고 같은 대상의 계획표만 비교한다."
       }
     },
     {
@@ -603,6 +741,56 @@
             "https://www.dcard.tw/f/money/p/261324597"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-04-11",
+          "to": "2026-04-25",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-04-18",
+            "kind": "community_activity",
+            "summary": "비교용 별도 스레드 「#分享 自己存錢的六大方式」가 이 게시판에 발행됐다.",
+            "relevance": "같은 시기에 볼 수 있었던 저축 루틴 회고 표본 1건이다. 비교 선정 글이며 게시판의 당시 전체 목록이나 이용자 흐름을 대표하지 않는다.",
+            "urls": [
+              "https://www.dcard.tw/f/money/p/261321442"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "비교용 별도 스레드 「#分享 自己存錢的六大方式」가 이 게시판에 발행됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/money/p/261321442",
+              "https://www.dcard.tw/f/money"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "저축·투자 상품 공지 및 경제제도 발표을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.dcard.tw/f/money/p/261324597"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "저축·투자 상품 공지 및 경제제도 발표과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.dcard.tw/f/money/p/261324597",
+              "https://www.dcard.tw/f/money"
+            ]
+          }
+        ],
+        "interpretation": "비교용 별도 스레드 「#分享 自己存錢的六大方式」가 이 게시판에 발행됐다. 이 날짜 근접 사례는 당시 같은 보드의 대화 일부이며 유입, 규칙 변경, 공식 행사 여부는 미확인이다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 상품 고유 혜택과 생활 예산 사례를 분리하고 같은 대상의 계획표만 비교한다."
       }
     }
   ],

@@ -155,6 +155,61 @@
             "https://qiita.com/minmmmin/items/9be91891236901b668de"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-01",
+            "kind": "community_event",
+            "relation": "before",
+            "summary": "Qiita의 12월 1~25일 Advent Calendar가 시작됐다.",
+            "relevance": "Qiita 전역 행사 시작 다음 날 두 지역 개발 연재의 슬롯이 열린다.",
+            "urls": [
+              "https://qiita.com/advent-calendar/2026"
+            ]
+          },
+          {
+            "date": "2026-12-02",
+            "kind": "community_event",
+            "relation": "same_day",
+            "summary": "대학 LoGeek와 CA Tech Lounge 양쪽의 2일 차가 같은 그림 경주 사례를 직접 연결한다.",
+            "relevance": "작성자와 관계있는 서로 다른 공식 캘린더 두 곳의 실제 노출 후보가 있다.",
+            "urls": [
+              "https://qiita.com/advent-calendar/2026/logeek",
+              "https://qiita.com/advent-calendar/2026/catechlounge",
+              "https://qiita.com/minmmmin/items/9be91891236901b668de"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "태그·연재 페이지와 공개 원문의 발행일을 대조했다. 조회 당시의 태그 순위나 현재 공개 반응만으로 최초 유입 시계열을 재현하지 않는다.",
+            "urls": [
+              "https://qiita.com/tags/python",
+              "https://qiita.com/minmmmin/items/9be91891236901b668de"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "캘린더 양쪽에서 같은 URL 배정을 확인했다. 그보다 앞선 학내 축제의 실제 배포와 12월 사례 작성은 다른 사건이다.",
+            "urls": [
+              "https://qiita.com/advent-calendar/2026/logeek",
+              "https://qiita.com/advent-calendar/2026/catechlounge",
+              "https://qiita.com/minmmmin/items/9be91891236901b668de"
+            ]
+          }
+        ],
+        "interpretation": "두 편집 목록이 글과 연결된다. 방문자 중 어느 경로에서 왔는지는 공개로 추적되지 않는다.",
+        "decision": "학교·모임용 개발 제품은 권한을 받은 행사 포맷에서 당일 사진과 전후를 설명한다. 달력별 링크 유입과 실제 데모 이용을 별도 측정한다."
       }
     },
     {
@@ -243,6 +298,58 @@
             "https://qiita.com/x02bat/items/9524bb1554ed50ae93df"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-01",
+            "kind": "community_event",
+            "relation": "before",
+            "summary": "Qiita의 12월 1~25일 Advent Calendar가 시작됐다.",
+            "relevance": "플랫폼 행사 시작 이후에 나온 교육 도구 글이지만 특정 슬롯은 확인되지 않는다.",
+            "urls": [
+              "https://qiita.com/advent-calendar/2026"
+            ]
+          },
+          {
+            "date": "2026-12-02",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "같은 Python 태그에서 대학 그림 경주 사례가 몇 시간 앞서 공개됐다.",
+            "relevance": "둘 다 실제 사용 사례여도 한쪽은 행사·캘린더, 다른 쪽은 브라우저 데모가 진입점이다.",
+            "urls": [
+              "https://qiita.com/minmmmin/items/9be91891236901b668de"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "태그·연재 페이지와 공개 원문의 발행일을 대조했다. 조회 당시의 태그 순위나 현재 공개 반응만으로 최초 유입 시계열을 재현하지 않는다.",
+            "urls": [
+              "https://qiita.com/tags/python",
+              "https://qiita.com/x02bat/items/9524bb1554ed50ae93df"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "글 내부에 Qiita 출처 표시를 갖는 로봇 데모 및 대회 링크가 존재한다. 대회 페이지의 이 시기 실제 참가자 수나 개최 날짜는 독립 확인되지 않는다.",
+            "urls": [
+              "https://algoi.jp/arachne-try.html?from=qiita1202#pycard",
+              "https://qiita.com/x02bat/items/9524bb1554ed50ae93df"
+            ]
+          }
+        ],
+        "interpretation": "대회 언급이 글의 적절한 교육 독자를 좁히지만 행사 실적이나 태그로 넘어간 유입은 별개다.",
+        "decision": "브라우저 교육 도구는 로봇을 한 번 움직인 비율을 링크 출처별로 기록한다. 교육 대회와 연계하려면 주최 일정과 실제 참가 조건부터 확정한다."
       }
     }
   ],

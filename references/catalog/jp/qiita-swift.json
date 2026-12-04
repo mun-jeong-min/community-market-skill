@@ -156,6 +156,59 @@
             "https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-17",
+          "to": "2026-12-01",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-11-22",
+            "kind": "community_activity",
+            "relation": "before",
+            "summary": "Swift 태그에 저용량 녹화 앱 LeanTake의 제작기가 먼저 공개됐다.",
+            "relevance": "개인 개발 맥 앱이 서로 며칠 차이로 등장한 맥락이다.",
+            "urls": [
+              "https://qiita.com/hooosberg/items/8ff84d5a18465b4913b9"
+            ]
+          },
+          {
+            "date": "2026-11-28",
+            "kind": "release",
+            "relation": "after",
+            "summary": "Kakiire GitHub v0.11.1에 취소 중 크래시 수정과 서명된 DMG 배포가 기록됐다.",
+            "relevance": "11월 24일 Qiita 출시 글 이후 정식 다운로드 경험이 바뀌었다. 반응이 출시 변경 때문에 늘었다는 시계열은 없다.",
+            "urls": [
+              "https://github.com/sumihiro3/kakiire/releases/tag/v0.11.1",
+              "https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "태그·연재 페이지와 공개 원문의 발행일을 대조했다. 조회 당시의 태그 순위나 현재 공개 반응만으로 최초 유입 시계열을 재현하지 않는다.",
+            "urls": [
+              "https://qiita.com/tags/swift",
+              "https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "공식 저장소의 릴리스 이력과 글에서 안내한 다운로드 위치를 대조했다.",
+            "urls": [
+              "https://github.com/sumihiro3/kakiire/releases/tag/v0.11.1",
+              "https://kakiire.tep-lab.com/"
+            ]
+          }
+        ],
+        "interpretation": "제품 소개 후 실제 바이너리 개선이 있었다. 게시·배포·반응을 같은 날짜로 뭉치면 정확한 팩트가 사라진다.",
+        "decision": "맥 앱은 다운로드 시 첫 실행 조건을 릴리스와 함께 명시하고 공개 글에서 후속 버전이 배포되면 수정 날짜를 표시한다."
       }
     },
     {
@@ -244,6 +297,58 @@
             "https://qiita.com/hooosberg/items/8ff84d5a18465b4913b9"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-15",
+          "to": "2026-11-29",
+          "timezone": "Asia/Tokyo",
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-11-24",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "별도 Swift 스크린샷 도구 Kakiire 출시 회고가 공개됐다.",
+            "relevance": "비슷한 이용자의 맥 화면 생산성이었으나 녹화와 주석의 사용 문제는 달랐다.",
+            "urls": [
+              "https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b"
+            ]
+          },
+          {
+            "date": "2026-11-28",
+            "kind": "release",
+            "relation": "after",
+            "summary": "Kakiire가 설치와 주석을 개선한 후속 버전을 공식 저장소에 냈다.",
+            "relevance": "동일 플랫폼 대안의 움직임이지 LeanTake 자체 업데이트는 아니다.",
+            "urls": [
+              "https://github.com/sumihiro3/kakiire/releases/tag/v0.11.1"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "태그·연재 페이지와 공개 원문의 발행일을 대조했다. 조회 당시의 태그 순위나 현재 공개 반응만으로 최초 유입 시계열을 재현하지 않는다.",
+            "urls": [
+              "https://qiita.com/tags/swift",
+              "https://qiita.com/hooosberg/items/8ff84d5a18465b4913b9"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "LeanTake 제품 사이트의 영상 구조화 메타데이터에 12월 2일이 표시된다. 원글보다 10일 뒤이고 현재 창 밖이며 앱 최초 출시일이 아니다.",
+            "urls": [
+              "https://leantake.hooosberg.com/ja",
+              "https://qiita.com/hooosberg/items/8ff84d5a18465b4913b9"
+            ]
+          }
+        ],
+        "interpretation": "보드에서 신규 앱을 비교할 수 있으나 LeanTake 원문 노출과 개별 앱 데모 공개는 다른 시점이다.",
+        "decision": "녹화 도구는 직접 녹화에서 파일 완성까지 걸린 시간을 같은 조건에서 비교한다. 나중에 추가한 영상은 초기 원문 성능 증거에서 분리한다."
       }
     }
   ],

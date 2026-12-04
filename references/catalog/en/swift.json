@@ -189,6 +189,59 @@
             "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-17",
+          "to": "2026-12-01",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-26",
+            "kind": "community_activity",
+            "summary": "The same Swift Showcase category hosted a separate Firebase Swift cross-platform project, listing Windows, Android and Linux.",
+            "relevance": "Points to neighboring cross-platform readership around the pair without claiming that readers arrived from this thread.",
+            "urls": [
+              "https://forums.swift.org/t/showcase-firebase-swift/91131"
+            ],
+            "relation": "after"
+          },
+          {
+            "date": "2026-11-30",
+            "kind": "release",
+            "summary": "The ActorRPC maker announced the project rename to CovalentRPC, after a naming suggestion in the thread.",
+            "relevance": "Explains why the now-captured title contains different branding and shows an actual subsequent maker response.",
+            "urls": [
+              "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044/10"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'community-showcase' returned 27 indexed opening records dated inside the scope; returned dates 2026-11-17 through 2026-12-01. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://forums.swift.org/search.json?q=in%3Afirst+after%3A2026-11-16+before%3A2026-12-02+category%3Acommunity-showcase&order=oldest",
+              "https://forums.swift.org/c/community-showcase/66"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Checked Swift public release news and the Community Showcase release/rename record. The November digest is outside both default windows.",
+            "urls": [
+              "https://www.swift.org/blog/",
+              "https://forums.swift.org/t/showcase-firebase-swift/91131",
+              "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044/10"
+            ]
+          }
+        ],
+        "interpretation": "CovalentRPC was introduced before the rename, and the date-bounded archive surfaces other cross-platform announcements. Neither justifies attributing the early reaction to the current name.",
+        "decision": "Keep original title and asset versions at publication, then timestamp later product/name changes and replies as separate evidence."
       }
     },
     {
@@ -293,6 +346,49 @@
             "https://forums.swift.org/t/swift-civil-time-plaindate-plaintime-and-plaindatetime-for-swift-no-time-zone-no-foundation/90990"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-15",
+          "to": "2026-11-29",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-26",
+            "kind": "community_activity",
+            "summary": "The same Swift Showcase category hosted a separate Firebase Swift cross-platform project, listing Windows, Android and Linux.",
+            "relevance": "Points to neighboring cross-platform readership around the pair without claiming that readers arrived from this thread.",
+            "urls": [
+              "https://forums.swift.org/t/showcase-firebase-swift/91131"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'community-showcase' returned 25 indexed opening records dated inside the scope; returned dates 2026-11-15 through 2026-11-28. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://forums.swift.org/search.json?q=in%3Afirst+after%3A2026-11-14+before%3A2026-11-30+category%3Acommunity-showcase&order=oldest",
+              "https://forums.swift.org/c/community-showcase/66"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Checked Swift public release news and the Community Showcase release/rename record. The November digest is outside both default windows.",
+            "urls": [
+              "https://www.swift.org/blog/",
+              "https://forums.swift.org/t/showcase-firebase-swift/91131",
+              "https://forums.swift.org/t/covalentrpc-was-actorrpc-distributed-actors-over-http-now-playing-in-a-browser-near-you/91044/10"
+            ]
+          }
+        ],
+        "interpretation": "Swift-civil-time preceded the separate Firebase Swift post. No comparable link/referral supports translating that event to calendar-type demand.",
+        "decision": "Use an exact civil-time bug demo and repository source, recording the package version in each exposure cohort."
       }
     }
   ],

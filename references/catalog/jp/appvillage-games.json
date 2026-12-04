@@ -159,6 +159,59 @@
             "https://www.app-village.jp/apps/b0071559-3f96-417d-b191-d8228d02904f-little-eaves"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-02",
+            "kind": "community_activity",
+            "relation": "before",
+            "summary": "같은 게임 카탈로그에 브라우저와 앱 스토어를 함께 연결한 Sudoku AI Coach가 먼저 등록됐다.",
+            "relevance": "나흘 전후의 앱 등록에서 이어지는 노출 환경을 보여 주며 동일 이용자의 이동은 관측되지 않았다.",
+            "urls": [
+              "https://www.app-village.jp/apps/57e9db95-9bbf-4c5b-95a1-2ae68069486a-aisudoku-ai-coach",
+              "https://www.app-village.jp/apps/category/game"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "kind": "community_event",
+            "relation": "before",
+            "summary": "마을 홈의 작업 일지에는 Glimshelf v1.0.2 iPad 다음 읽기 화면과 NextStep 업데이트가 표시됐다.",
+            "relevance": "신규 작품 카드와 별도로 버전 업데이트가 홈에 나오는 경로가 실제로 있다. Little Eaves의 작업 일지 노출은 확인되지 않았다.",
+            "urls": [
+              "https://www.app-village.jp/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "게임 분류와 작업 일지에서 신착·인기·일일 정렬 및 별도의 업데이트 구역을 확인했다. 게시 직전 일별 전체 순위와 유입 원장은 확인되지 않는다.",
+            "urls": [
+              "https://www.app-village.jp/apps/category/game",
+              "https://www.app-village.jp/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "일본 App Store의 버전 이력에는 최근 업데이트가 11월 23일로 나온다. 12월 4일은 AppVillage 등록일로 별도다.",
+            "urls": [
+              "https://apps.apple.com/jp/app/id6818072341",
+              "https://www.app-village.jp/apps/b0071559-3f96-417d-b191-d8228d02904f-little-eaves"
+            ]
+          }
+        ],
+        "interpretation": "유료 iOS 작품의 기존 배포와 게시판 입촌을 분리할 수 있다. 두 게시글의 즐겨찾기 수가 추천 위치에서 비롯됐는지 확인할 자료가 없다.",
+        "decision": "게임 업데이트 이력과 실제 출시일을 서로 다른 칸에 두고, 입촌 후 첫 24시간과 별도 작업 일지에 채택된 후의 체험 유입을 분리한다."
       }
     },
     {
@@ -245,6 +298,70 @@
             "https://www.app-village.jp/apps/57e9db95-9bbf-4c5b-95a1-2ae68069486a-aisudoku-ai-coach"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-30",
+            "kind": "release",
+            "relation": "before",
+            "summary": "일본 App Store에 버전 1.0.2가 배포됐다. 이용 의견에 대한 회신 표시와 연습 직후 문제 전환을 추가했다.",
+            "relevance": "카탈로그에 등록한 때 이미 실제 기능의 업데이트 근거가 있었다.",
+            "urls": [
+              "https://apps.apple.com/jp/app/id6824495064"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "kind": "external_distribution",
+            "relation": "after",
+            "summary": "같은 Sudoku AI Coach가 izanami에 제품 게시글로 등록됐다. 공개 메타데이터의 시각은 03:48 UTC다.",
+            "relevance": "AppVillage 12월 2일 18:48 UTC 게시 뒤에 다른 커뮤니티 동시 배포가 확인된다. 링크 클릭과 전환 데이터는 공개되지 않았다.",
+            "urls": [
+              "https://izanami.dev/post/7a796277-315c-4dea-8983-c82467e39b1b",
+              "https://www.app-village.jp/apps/57e9db95-9bbf-4c5b-95a1-2ae68069486a-aisudoku-ai-coach"
+            ]
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "같은 게임 카테고리에 Little Eaves의 iOS 유료 작품이 등록됐다.",
+            "relevance": "동일 카테고리에 무료 멀티플랫폼 제품과 유료 시각형 제품이 공존한 관찰 창이다.",
+            "urls": [
+              "https://www.app-village.jp/apps/b0071559-3f96-417d-b191-d8228d02904f-little-eaves",
+              "https://www.app-village.jp/apps/category/game"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "원문은 12/2로 표시하고 원문 HTML datetime도 UTC 12/2다. 분류 페이지 현재 정렬과 제품 페이지 날짜를 확인했다.",
+            "urls": [
+              "https://www.app-village.jp/apps/57e9db95-9bbf-4c5b-95a1-2ae68069486a-aisudoku-ai-coach",
+              "https://www.app-village.jp/apps/category/game"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "상점 버전 기록과 izanami 게시일을 각각 확인했다.",
+            "urls": [
+              "https://apps.apple.com/jp/app/id6824495064",
+              "https://izanami.dev/post/7a796277-315c-4dea-8983-c82467e39b1b"
+            ]
+          }
+        ],
+        "interpretation": "스토어 변경 → AppVillage 등록 → 외부 제품 게시 순서가 확인된다. 기존 스토어 사용자 평가와 AppVillage 즐겨찾기는 별개다.",
+        "decision": "퍼즐 학습 앱이면 최근 버전의 힌트 개선을 카드의 첫 사용 예로 사용하고 링크에 등록처별 유입 코드를 달아 같은 게시 후 나이에서 비교한다."
       }
     }
   ],

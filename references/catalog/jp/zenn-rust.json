@@ -155,6 +155,59 @@
             "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-23",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-27",
+            "kind": "release",
+            "relation": "before",
+            "summary": "taisan v0.3.0이 GitHub Releases에 공개됐다.",
+            "relevance": "11월 30일 Zenn 런치 설명에 실제 버전과 설치 자산이 이미 연결돼 있다.",
+            "urls": [
+              "https://github.com/ttbc-dev/taisan/releases/tag/v0.3.0",
+              "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46"
+            ]
+          },
+          {
+            "date": "2026-12-01",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "같은 Rust 태그에 Windows 만화 뷰어 도입기가 이어졌다.",
+            "relevance": "태그는 서로 다른 이용자 과업의 Rust 제품을 같은 주에 드러냈다.",
+            "urls": [
+              "https://zenn.dev/hanakos/articles/775c523f8d681b"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "태그·연재 페이지와 공개 원문의 발행일을 대조했다. 조회 당시의 태그 순위나 현재 공개 반응만으로 최초 유입 시계열을 재현하지 않는다.",
+            "urls": [
+              "https://zenn.dev/topics/rust",
+              "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "공식 GitHub Release의 11월 27일 UTC 시각과 글 발행일을 교차 확인했다.",
+            "urls": [
+              "https://github.com/ttbc-dev/taisan/releases/tag/v0.3.0",
+              "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46"
+            ]
+          }
+        ],
+        "interpretation": "릴리스에서 게시까지 사흘 차가 있다. 깃허브 설치 수와 Zenn 도달은 별도이며 효과 인과는 공개로 확인할 수 없다.",
+        "decision": "개발 도구 런치에서는 바이너리와 결과 문서를 먼저 동결하고 사후에 기술 글을 게시한다. 릴리스 직접 유입과 해설에서 온 설치를 분리한다."
       }
     },
     {
@@ -242,6 +295,58 @@
             "https://zenn.dev/hanakos/articles/775c523f8d681b"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-24",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "relation": "before",
+            "summary": "Rust 태그에 CLI 제품의 개발자가 런치 글을 먼저 발행했다.",
+            "relevance": "인접 글의 타깃은 개발자 운영이고 Mian은 읽기 경험이다.",
+            "urls": [
+              "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46"
+            ]
+          },
+          {
+            "date": "2026-12-02",
+            "kind": "external_distribution",
+            "relation": "after",
+            "summary": "Mian 공식 일본어 제품 페이지의 VideoObject에 일본어 프로모션 영상 업로드 날짜가 표시됐다.",
+            "relevance": "Zenn 공개 다음 날짜의 추가 배포 자료다. 원문이 연결한 Shorts와 이 공식 페이지의 임베드 영상 주소는 서로 다르다.",
+            "urls": [
+              "https://mian.hanakos.cc/ja/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "태그·연재 페이지와 공개 원문의 발행일을 대조했다. 조회 당시의 태그 순위나 현재 공개 반응만으로 최초 유입 시계열을 재현하지 않는다.",
+            "urls": [
+              "https://zenn.dev/topics/rust",
+              "https://zenn.dev/hanakos/articles/775c523f8d681b"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "일본어 공식 제품 페이지의 영상 메타데이터 및 Microsoft Store 제품 카드를 확인했다. 영상 업로드일을 스토어 공개와 동일시하지 않았다.",
+            "urls": [
+              "https://mian.hanakos.cc/ja/",
+              "https://apps.microsoft.com/detail/9MW4DF3VSZZX?hl=ja-JP&gl=JP"
+            ]
+          }
+        ],
+        "interpretation": "원문 및 스토어 안내 이후 공식 동영상 메타데이터가 확인된다. 각각의 캠페인 효과는 공개 자료로 분리할 수 없다.",
+        "decision": "뷰어 제품은 실제 시연 영상 공개일과 기존 스토어 출시일을 구분한다. 첫 열람 완료를 전문 포스트와 공식 영상으로 각각 비교한다."
       }
     }
   ],

@@ -191,6 +191,36 @@
             "https://graphicdesign.stackexchange.com/questions/171312/how-to-combine-paths-in-indesign"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-11",
+          "to": "2026-11-25",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'adobe-indesign' returned 2 indexed opening records dated inside the scope; returned dates 2026-11-12 through 2026-11-18. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=graphicdesign&order=asc&sort=creation&pagesize=100&tagged=adobe-indesign&fromdate=1794355200&todate=1795651199",
+              "https://graphicdesign.stackexchange.com"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Checked Adobe’s November release notes. The November 10 documentation date precedes the high reference’s window by one day, and the topic does not state a tested build.",
+            "urls": [
+              "https://helpx.adobe.com/indesign/desktop/whats-new/release-notes.html"
+            ]
+          }
+        ],
+        "interpretation": "No within-window Adobe release was confirmed for the outline problem. The archive contains two tagged posts but cannot reconstruct referral traffic.",
+        "decision": "Use a graphic fixture that makes the desired path operation clear before testing terminology and release hooks."
       }
     },
     {
@@ -291,6 +321,47 @@
             "https://graphicdesign.stackexchange.com/questions/171302/in-indesign-spreads-black-line-down-center-on-export-to-pdf-how-remove-the"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-05",
+          "to": "2026-11-19",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-10",
+            "kind": "release",
+            "summary": "Adobe’s version 22.0 release notes were updated to document the November release, including a Pages-panel command for exporting a spread.",
+            "relevance": "Two days before the export question. Relevant interface change, without evidence of which version or entry point the author used.",
+            "urls": [
+              "https://helpx.adobe.com/indesign/desktop/whats-new/release-notes.html"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'adobe-indesign' returned 2 indexed opening records dated inside the scope; returned dates 2026-11-12 through 2026-11-18. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=graphicdesign&order=asc&sort=creation&pagesize=100&tagged=adobe-indesign&fromdate=1793836800&todate=1795132799",
+              "https://graphicdesign.stackexchange.com"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Official release page supplies its dated documentation update and explicit spread export feature.",
+            "urls": [
+              "https://helpx.adobe.com/indesign/desktop/whats-new/release-notes.html"
+            ]
+          }
+        ],
+        "interpretation": "New export instructions and a real user PDF bug report overlap. The example does not connect the line artifact to version 22.0.",
+        "decision": "Show version and entry point alongside the sample PDF, and report a verified before/after asset rather than inferring the new menu fixes it."
       }
     }
   ],

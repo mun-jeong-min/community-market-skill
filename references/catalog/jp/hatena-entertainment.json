@@ -171,6 +171,70 @@
             "https://b.hatena.ne.jp/entry/s/natalie.mu/owarai/news/700921"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-26",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-03",
+            "kind": "community_event",
+            "relation": "same_day",
+            "summary": "M-1 주최자가 16시 준결승 일정과 결과 및 패자부활 안내를 같은 날짜로 기록했다.",
+            "relevance": "Natalie의 현지 21:41 진출자 기사와 날짜가 같은 실제 예능 사건이다. 보도 전까지 공식 사이트에서 누가 조회했는지는 모른다.",
+            "urls": [
+              "https://www.m-1gp.com/news/index.html",
+              "https://natalie.mu/owarai/news/700921"
+            ]
+          },
+          {
+            "date": "2026-12-03",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "Hatena에서 21:44:34 JST에 첫 확인 가능 댓글이 나온다. 최종 진출자의 사전 평판과 마지막 기회를 언급했다.",
+            "relevance": "발행 직후 이미 대회를 알고 있는 독자의 반응이 있었다. 첫 전체 유입 또는 처음 북마크를 뜻하지 않는다.",
+            "urls": [
+              "https://b.hatena.ne.jp/entry/s/natalie.mu/owarai/news/700921"
+            ]
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "같은 매체의 연말개그 방송 기사도 Entertainment에 확산됐다.",
+            "relevance": "비교에서 방송 일정 알림이 곧 승자 발표와 같은 관심 강도를 만든다고 볼 자료는 없다.",
+            "urls": [
+              "https://b.hatena.ne.jp/entry/s/natalie.mu/owarai/news/701071",
+              "https://natalie.mu/owarai/news/701071"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Entertainment 원문 엔트리의 처음 확인 댓글과 공개 댓글 범위를 확인했다. 51건 신호 중 38건만 접근한 HTML에서 직접 대조했다.",
+            "urls": [
+              "https://b.hatena.ne.jp/entrylist/entertainment",
+              "https://b.hatena.ne.jp/entry/s/natalie.mu/owarai/news/700921"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "주최자 일정과 출판사 시계를 대조했다. 결승은 12월 20일 예정으로 관측 창 밖이다.",
+            "urls": [
+              "https://www.m-1gp.com/news/index.html",
+              "https://natalie.mu/owarai/news/700921"
+            ]
+          }
+        ],
+        "interpretation": "공식 결과 → 기사 → 초기 북마크 반응의 순서다. 순서는 사람들의 클릭 출처나 원인이 모두 설명된다는 뜻이 아니다.",
+        "decision": "이벤트 발견 도구면 주최자 공개가 끝난 뒤 참가자·방송 시계를 카드에 적용하고 초기 댓글과 공식 링크 이동을 따로 측정한다."
       }
     },
     {
@@ -266,6 +330,58 @@
             "https://b.hatena.ne.jp/entry/s/natalie.mu/owarai/news/701071"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-03",
+            "kind": "external_news",
+            "relation": "before",
+            "summary": "전날 저녁 M-1 준결승과 진출 공개가 있었다. 같은 코미디 장르의 기사들이 읽히던 때다.",
+            "relevance": "같은 카테고리의 다른 큰 뉴스이고, 검색ちゃん 기사가 M-1에서 직접 유입됐는지는 확인되지 않는다.",
+            "urls": [
+              "https://www.m-1gp.com/news/index.html",
+              "https://b.hatena.ne.jp/entry/s/natalie.mu/owarai/news/700921"
+            ]
+          },
+          {
+            "date": "2026-12-04",
+            "kind": "external_distribution",
+            "relation": "same_day",
+            "summary": "TV 아사히가 2026 특집 방송과 당일부터 시작하는 방청 모집을 공식 채널에 알렸다. Natalie도 같은 날 별도 보도를 게시했다.",
+            "relevance": "포맷 변경과 모집이라는 발행 이유를 확인한다. 방송사의 12월 9일 마감은 관측일 이후 예정이다.",
+            "urls": [
+              "https://post.tv-asahi.co.jp/post-910960/",
+              "https://natalie.mu/owarai/news/701071"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Hatena에서 해당 애플리케이션 엔트리에 남은 유일한 댓글은 13:31:23 JST의 방송 방식 추정이었다.",
+            "urls": [
+              "https://b.hatena.ne.jp/entry/s/natalie.mu/owarai/news/701071"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "방송사 페이지에서 관람 모집 시작과 신청 마감, 수록 일정을 확인했다.",
+            "urls": [
+              "https://post.tv-asahi.co.jp/post-910960/"
+            ]
+          }
+        ],
+        "interpretation": "같은 날 모집 공지가 있지만 대회의 결과 발표와는 독자의 과제가 다르다. 신청·시청 전환은 공개되지 않는다.",
+        "decision": "방청 모집 제품이면 바뀐 요소보다 신청 마감과 접근 조건을 바로 연결한다. 확정되지 않은 방송 방법은 그대로 보류해 이용자 질문으로 분류한다."
       }
     }
   ],

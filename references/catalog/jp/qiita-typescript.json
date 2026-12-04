@@ -155,6 +155,58 @@
             "https://qiita.com/takuya035035/items/ab7664767613926920a3"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-01",
+            "kind": "community_event",
+            "relation": "before",
+            "summary": "Qiita의 12월 1~25일 Advent Calendar가 시작됐다.",
+            "relevance": "행사 초반과 겹치지만 React 글이 달력에 등록됐다는 증거는 없다.",
+            "urls": [
+              "https://qiita.com/advent-calendar/2026"
+            ]
+          },
+          {
+            "date": "2026-12-01",
+            "kind": "community_activity",
+            "relation": "before",
+            "summary": "같은 TypeScript 태그에 앱 설계 패턴의 실천 글이 전날 발행됐다.",
+            "relevance": "두 패턴 글의 독자가 라이브러리 특정 기능과 일반 설계 중 무엇에 반응했는지 구분할 비교점이다.",
+            "urls": [
+              "https://qiita.com/Maku-Inc/items/6b1aaa95e29356fc8d18"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "태그·연재 페이지와 공개 원문의 발행일을 대조했다. 조회 당시의 태그 순위나 현재 공개 반응만으로 최초 유입 시계열을 재현하지 않는다.",
+            "urls": [
+              "https://qiita.com/tags/typescript",
+              "https://qiita.com/takuya035035/items/ab7664767613926920a3"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "원문이 연결한 React 19.3.1은 GitHub에서 10월 14일 배포로 확인된다. 현재 출시 행사로 계산하지 않았다.",
+            "urls": [
+              "https://github.com/react/react/releases/tag/v19.3.1",
+              "https://react.dev/versions"
+            ]
+          }
+        ],
+        "interpretation": "12월 교육 글은 기존 버전의 설정을 재정리한다. 공개 반응을 새 버전의 출시 효과로 바꿔 읽을 수 없다.",
+        "decision": "프런트엔드 도구는 이미 배포된 실제 버전과 게시 시점에 지원하는 기능을 적고, 기술 예제 열람과 제품 전환을 구분한다."
       }
     },
     {
@@ -243,6 +295,58 @@
             "https://qiita.com/Maku-Inc/items/6b1aaa95e29356fc8d18"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-24",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-01",
+            "kind": "community_event",
+            "relation": "same_day",
+            "summary": "Qiita의 12월 1~25일 Advent Calendar가 시작됐다.",
+            "relevance": "일반 설계 글이 공식 행사 개시일에 나왔으나 특정 슬롯을 확인하지 못했다.",
+            "urls": [
+              "https://qiita.com/advent-calendar/2026"
+            ]
+          },
+          {
+            "date": "2026-12-02",
+            "kind": "community_activity",
+            "relation": "after",
+            "summary": "동일 TypeScript 태그의 React 특정 패턴 표본이 다음 날 공개됐다.",
+            "relevance": "주제 인접 기간의 공개 글 두 건이며 하나가 다른 글로 배포된 것은 확인되지 않았다.",
+            "urls": [
+              "https://qiita.com/takuya035035/items/ab7664767613926920a3"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "태그·연재 페이지와 공개 원문의 발행일을 대조했다. 조회 당시의 태그 순위나 현재 공개 반응만으로 최초 유입 시계열을 재현하지 않는다.",
+            "urls": [
+              "https://qiita.com/tags/typescript",
+              "https://qiita.com/Maku-Inc/items/6b1aaa95e29356fc8d18"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "본문 끝에 연계 제품 DokuPro가 공개되어 있으나 공식 사이트에 해당 글 날짜의 별도 런치 이력이 보이지 않았다.",
+            "urls": [
+              "https://dokupro.dev/",
+              "https://qiita.com/Maku-Inc/items/6b1aaa95e29356fc8d18"
+            ]
+          }
+        ],
+        "interpretation": "제품 모집 버튼의 위치와 태그 내 패턴 수요는 다른 근거다. 엔트리 반응만으로 해당 링크가 전환을 만들었는지 알 수 없다.",
+        "decision": "개발 교육 제품은 일반 설계 예제와 실제 교육 적용 사례를 차례로 보여 준다. 모집 링크는 기술 결론 뒤 관계 공개와 함께 둔다."
       }
     }
   ],

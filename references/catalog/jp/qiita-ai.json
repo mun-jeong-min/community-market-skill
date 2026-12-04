@@ -156,6 +156,58 @@
             "https://qiita.com/yuyanz/items/157311f02ee40910fc22"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-01",
+            "kind": "community_event",
+            "relation": "before",
+            "summary": "Qiita의 12월 1~25일 Advent Calendar가 시작됐다.",
+            "relevance": "글 공개 하루 전의 플랫폼 전반 문맥이다. Copilot 글의 특정 역할·슬롯은 확인되지 않았다.",
+            "urls": [
+              "https://qiita.com/advent-calendar/2026"
+            ]
+          },
+          {
+            "date": "2026-12-02",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "같은 AI 태그에 AI 재작성 기능을 만들고 폐기한 개발 회고도 먼저 공개됐다.",
+            "relevance": "동일 날짜에 실무 개선과 기능 제거라는 서로 다른 관점이 나왔다.",
+            "urls": [
+              "https://qiita.com/ryuji_kokawa_otori-eng/items/f0eee3a7a85ee573a9c3"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "태그·연재 페이지와 공개 원문의 발행일을 대조했다. 조회 당시의 태그 순위나 현재 공개 반응만으로 최초 유입 시계열을 재현하지 않는다.",
+            "urls": [
+              "https://qiita.com/tags/ai",
+              "https://qiita.com/yuyanz/items/157311f02ee40910fc22"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "원문은 다른 사람의 X 글을 출처로 연결한다. 해당 X 링크의 전체 공유 동선과 첫 노출 시각은 확인되지 않는다.",
+            "urls": [
+              "https://x.com/yugen_matuni/status/2124060235879059573",
+              "https://qiita.com/yuyanz/items/157311f02ee40910fc22"
+            ]
+          }
+        ],
+        "interpretation": "원문이 다른 사람 아이디어를 시연한 사실과 공개 반응은 확인된다. X 글과 달력의 기여 비율은 알 수 없다.",
+        "decision": "팀용 도구는 실무 사례가 내 테스트였는지 외부에서 본 개선안이었는지 먼저 표시한다. 기술 게시와 고객 전환의 CTA 성과를 분리한다."
       }
     },
     {
@@ -244,6 +296,58 @@
             "https://qiita.com/ryuji_kokawa_otori-eng/items/f0eee3a7a85ee573a9c3"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-01",
+            "kind": "community_event",
+            "relation": "before",
+            "summary": "Qiita의 12월 1~25일 Advent Calendar가 시작됐다.",
+            "relevance": "AI 태그의 이 글은 캠페인 시작 직후 올랐으나 별도 Day 연결은 확인되지 않는다.",
+            "urls": [
+              "https://qiita.com/advent-calendar/2026"
+            ]
+          },
+          {
+            "date": "2026-12-02",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "같은 날 늦게 Microsoft Copilot 적용 회고가 공개됐다.",
+            "relevance": "두 글은 AI 도구를 다루지만 입증 자료와 읽는 목적이 다르다.",
+            "urls": [
+              "https://qiita.com/yuyanz/items/157311f02ee40910fc22"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "태그·연재 페이지와 공개 원문의 발행일을 대조했다. 조회 당시의 태그 순위나 현재 공개 반응만으로 최초 유입 시계열을 재현하지 않는다.",
+            "urls": [
+              "https://qiita.com/tags/ai",
+              "https://qiita.com/ryuji_kokawa_otori-eng/items/f0eee3a7a85ee573a9c3"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "checked",
+            "note": "글이 연결하는 동일 작성자의 별도 note 글은 11월 20일로 현재 관측 창 밖이다. 서비스의 12월 초 변경 이력은 공개 자료에서 확인되지 않는다.",
+            "urls": [
+              "https://note.com/otori_eng/n/n93a240684769",
+              "https://trustscope.jp/"
+            ]
+          }
+        ],
+        "interpretation": "같은 태그 내 AI 관련 글이 이어졌다는 근거는 있다. 서비스 삭제가 보드 전체의 선호를 반영하는지는 검증되지 않았다.",
+        "decision": "제품 팀의 판단 회고에서는 버린 기능과 이유를 실제 조건에 한정해 설명한다. 기술용 판단을 보고 들어온 독자와 서비스 클릭을 따로 센다."
       }
     }
   ],

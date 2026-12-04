@@ -197,6 +197,49 @@
             "https://gamedev.stackexchange.com/questions/217453/what-is-the-execution-order-of-scene-initialization-sceneloaded-calls-in-unity"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-09-25",
+          "to": "2026-10-09",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-10-01",
+            "kind": "release",
+            "summary": "The Unity download archive lists editor build 6000.6.4f1 on October 1.",
+            "relevance": "Newer editor branch arrived one day before the scene lifecycle question, which references older 6000.2 documentation and does not establish its own tested build.",
+            "urls": [
+              "https://unity.com/releases/editor/archive",
+              "https://unity.com/releases/editor/whats-new/6000.6.4f1"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'unity' returned 2 indexed opening records dated inside the scope; returned dates 2026-09-28 through 2026-10-02. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=gamedev&order=asc&sort=creation&pagesize=100&tagged=unity&fromdate=1790294400&todate=1791590399",
+              "https://gamedev.stackexchange.com"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Unity editor release history separates the October 1 build from the version of the documentation linked by the author.",
+            "urls": [
+              "https://unity.com/releases/editor/archive",
+              "https://unity.com/releases/editor/whats-new/6000.6.4f1"
+            ]
+          }
+        ],
+        "interpretation": "The release predates the question, but does not verify a causal role in object lookup or initialization.",
+        "decision": "Use documented lifecycle stages and a fixed editor build in developer content. Repeat on the target versions before asserting a regression."
       }
     },
     {
@@ -302,6 +345,37 @@
             "https://gamedev.stackexchange.com/questions/217455/how-to-best-manage-collision-with-the-environment-when-fighting"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-09-28",
+          "to": "2026-10-12",
+          "timezone": "UTC",
+          "coverage": "historical_partial"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'collision-detection' returned 1 indexed opening records dated inside the scope; returned dates 2026-10-05 through 2026-10-05. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=gamedev&order=asc&sort=creation&pagesize=100&tagged=collision-detection&fromdate=1790553600&todate=1791849599",
+              "https://gamedev.stackexchange.com"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Inspected official Unity and Godot release channels as general context; the ordinary question identifies no engine version and cannot be attributed to a release.",
+            "urls": [
+              "https://unity.com/releases/editor/archive",
+              "https://godotengine.org/download/archive/"
+            ]
+          }
+        ],
+        "interpretation": "The available evidence is the independent state/collision example plus its dated thread, with no callback to a named vendor release.",
+        "decision": "Use the actual state diagram with one stuck scenario. Match only engine-version examples the product truly supports."
       }
     }
   ],

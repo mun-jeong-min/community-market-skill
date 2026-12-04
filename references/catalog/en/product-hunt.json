@@ -199,6 +199,51 @@
             "https://www.producthunt.com/products/readywhen"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "America/Los_Angeles",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-02",
+            "kind": "community_event",
+            "summary": "Both launches appeared on Product Hunt’s dated featured leaderboard alongside 15 other featured entries; the preserved listing has Readywhen #2 and Willow for Android #9.",
+            "relevance": "A shared editorial distribution surface and Pacific-day cohort, separate from the launch pages and their maker-comment structure.",
+            "urls": [
+              "https://www.producthunt.com/leaderboard/daily/2026/12/2",
+              "https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Original same-day featured leaderboard displays both compared launches, scores and day ranking. The archived position is corroborated by their permanent launch pages; listing is not click or first-hour data.",
+            "urls": [
+              "https://www.producthunt.com/leaderboard/daily/2026/12/2",
+              "https://www.producthunt.com/products/readywhen/launches/readywhen-5"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Permanent launch records checked against the official leaderboard and help pages for launch timing, featuring and ranking signals.",
+            "urls": [
+              "https://www.producthunt.com/leaderboard/daily/2026/12/2",
+              "https://help.producthunt.com/en/articles/17734355-3-set-your-goals-and-pick-your-launch-date",
+              "https://help.producthunt.com/en/articles/17734397-6-what-to-do-during-and-after-your-launch",
+              "https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines"
+            ]
+          }
+        ],
+        "interpretation": "Same-day featuring establishes a real visibility overlap. The archive preserves day rank and points rather than time of selection, impressions or referrals. It does not explain which before/after copy choice caused the difference. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "Use a genuine eligible release and same Pacific day baseline. Record first-day results against other featured products, and report direct clicks separately from rank."
       }
     },
     {
@@ -300,6 +345,51 @@
             "https://www.producthunt.com/products/willow-voice"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-25",
+          "to": "2026-12-04",
+          "timezone": "America/Los_Angeles",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-12-02",
+            "kind": "community_event",
+            "summary": "Both launches appeared on Product Hunt’s dated featured leaderboard alongside 15 other featured entries; the preserved listing has Readywhen #2 and Willow for Android #9.",
+            "relevance": "A shared editorial distribution surface and Pacific-day cohort, separate from the launch pages and their maker-comment structure.",
+            "urls": [
+              "https://www.producthunt.com/leaderboard/daily/2026/12/2",
+              "https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Original same-day featured leaderboard displays both compared launches, scores and day ranking. The archived position is corroborated by their permanent launch pages; listing is not click or first-hour data.",
+            "urls": [
+              "https://www.producthunt.com/leaderboard/daily/2026/12/2",
+              "https://www.producthunt.com/products/willow-voice/launches/willow-for-android"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Permanent launch records checked against the official leaderboard and help pages for launch timing, featuring and ranking signals.",
+            "urls": [
+              "https://www.producthunt.com/leaderboard/daily/2026/12/2",
+              "https://help.producthunt.com/en/articles/17734355-3-set-your-goals-and-pick-your-launch-date",
+              "https://help.producthunt.com/en/articles/17734397-6-what-to-do-during-and-after-your-launch",
+              "https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines"
+            ]
+          }
+        ],
+        "interpretation": "Willow was also featured in the cohort, so absence of leaderboard inclusion does not account for its lower observed rank. No simultaneous placement or equal exposure is proved. Latest eligible calendar dates beyond the capture date were left out.",
+        "decision": "Keep day cohort and product category fixed for comparison; preserve prominent early feature proof and capture one privately measurable store visit outcome."
       }
     }
   ],

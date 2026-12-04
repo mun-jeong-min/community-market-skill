@@ -186,6 +186,45 @@
             "https://www.mobile01.com/topicdetail.php?f=110&t=7192472"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2025-11-05",
+          "to": "2025-11-19",
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=110",
+              "https://www.mobile01.com/topicdetail.php?f=110&t=7192472"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "해당 라우터의 펌웨어·통신사·유통 변경을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=110&t=7192472"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "해당 라우터의 펌웨어·통신사·유통 변경과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=110&t=7192472",
+              "https://www.mobile01.com/topiclist.php?f=110"
+            ]
+          }
+        ],
+        "interpretation": "가정 네트워크 구축기에 대한 게시일만 확인된다. 당시 해당 라우터의 펌웨어·통신사·유통 변경 관련 사건이나 외부 유입이 이 글 성과에 영향을 줬는지 검증할 공개 기간 기록은 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "게시 성과를 날짜만으로 예측하지 않고 시험 전에 당시와 현재 보드 공지를 다시 확인한다. 동일 주거 구조와 펌웨어에서 배치도·측정 방법의 유무를 비교한다."
       }
     },
     {
@@ -353,6 +392,45 @@
             "https://www.mobile01.com/topicdetail.php?f=110&t=6490156"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2021-11-05",
+          "to": "2021-11-19",
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=110",
+              "https://www.mobile01.com/topicdetail.php?f=110&t=6490156"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "해당 라우터의 펌웨어·통신사·유통 변경을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=110&t=6490156"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "해당 라우터의 펌웨어·통신사·유통 변경과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=110&t=6490156",
+              "https://www.mobile01.com/topiclist.php?f=110"
+            ]
+          }
+        ],
+        "interpretation": "가정 네트워크 구축기에 대한 게시일만 확인된다. 당시 해당 라우터의 펌웨어·통신사·유통 변경 관련 사건이나 외부 유입이 이 글 성과에 영향을 줬는지 검증할 공개 기간 기록은 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "게시 성과를 날짜만으로 예측하지 않고 시험 전에 당시와 현재 보드 공지를 다시 확인한다. 동일 주거 구조와 펌웨어에서 배치도·측정 방법의 유무를 비교한다."
       }
     },
     {
@@ -504,6 +582,45 @@
             "https://www.mobile01.com/topicdetail.php?f=110&t=7312519"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-10-26",
+          "to": "2026-11-09",
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=110",
+              "https://www.mobile01.com/topicdetail.php?f=110&t=7312519"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "해당 라우터의 펌웨어·통신사·유통 변경을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=110&t=7312519"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "해당 라우터의 펌웨어·통신사·유통 변경과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=110&t=7312519",
+              "https://www.mobile01.com/topiclist.php?f=110"
+            ]
+          }
+        ],
+        "interpretation": "대만 다층 단독주택의 공유기 배치 질문에 대한 게시일만 확인된다. 당시 해당 라우터의 펌웨어·통신사·유통 변경 관련 사건이나 외부 유입이 이 글 성과에 영향을 줬는지 검증할 공개 기간 기록은 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "게시 성과를 날짜만으로 예측하지 않고 시험 전에 당시와 현재 보드 공지를 다시 확인한다. 동일 주거 구조와 펌웨어에서 배치도·측정 방법의 유무를 비교한다."
       }
     },
     {
@@ -652,6 +769,45 @@
             "https://www.mobile01.com/topicdetail.php?f=110&t=7318036"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-16",
+          "to": "2026-11-30",
+          "timezone": null,
+          "coverage": "unavailable"
+        },
+        "events": [],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "unavailable",
+            "note": "Mobile01의 공개 목록에 남은 발행 날짜를 대조했다. 조사창에서 날짜와 관련성을 함께 확인할 수 있는 별도 스레드·운영 행사의 기록을 확보하지 못했다. 현재 페이지의 정렬은 과거 노출 상태를 재현하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topiclist.php?f=110",
+              "https://www.mobile01.com/topicdetail.php?f=110&t=7318036"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "中嘉寬頻 공식 2026년 11월호에 광랜 할인과 가정용 연결이 광고된다. 당시 해당 글이 말한 mesh 두 대의 구체 장치, 설치 조건, 판매 채널을 같은 계약이라 확인할 수 없다.",
+            "urls": [
+              "https://www.homeplus.net.tw/cable/upload/system_operator/eMagazine/209/20261028_094851.pdf#page=3"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "해당 라우터의 펌웨어·통신사·유통 변경과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=110&t=7318036",
+              "https://www.mobile01.com/topiclist.php?f=110"
+            ]
+          }
+        ],
+        "interpretation": "대만 다층 단독주택의 공유기 배치 질문에 대한 게시일만 확인된다. 당시 해당 라우터의 펌웨어·통신사·유통 변경 관련 사건이나 외부 유입이 이 글 성과에 영향을 줬는지 검증할 공개 기간 기록은 없다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "게시 성과를 날짜만으로 예측하지 않고 시험 전에 당시와 현재 보드 공지를 다시 확인한다. 동일 주거 구조와 펌웨어에서 배치도·측정 방법의 유무를 비교한다."
       }
     }
   ],

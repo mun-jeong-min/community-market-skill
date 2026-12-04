@@ -160,6 +160,69 @@
             "https://bbs.kakaku.com/bbs/J0000049329/SortID=26594094/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-23",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-26",
+            "kind": "release",
+            "relation": "before",
+            "summary": "Sharp가 AQUOS sense11을 일본 통신사와 SIMフリー 시장에 출시했다.",
+            "relevance": "나흘 뒤 보드에서 비교한 신형과 구형의 실제 제품 출시 배경이다.",
+            "urls": [
+              "https://jp.sharp/k-tai/news/",
+              "https://corporate.jp.sharp/news/261117-b.html"
+            ]
+          },
+          {
+            "date": "2026-11-30",
+            "kind": "seasonal",
+            "relation": "same_day",
+            "summary": "일본 Amazon이 공식 블랙프라이데이 본행사를 개시했다.",
+            "relevance": "신제품 출시 직후 연말 할인 본기간도 시작됐다. 비교 글에서 할인을 통해 유입됐는지는 확인되지 않는다.",
+            "urls": [
+              "https://press.aboutamazon.com/jp/2026/11/black-friday-2026"
+            ]
+          },
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "독자가 두 AQUOS 모델의 공식 사양을 직접 대조하라고 링크했다.",
+            "relevance": "출시 직후 비교에서 사용할 수 있는 실제 제조사 근거가 댓글로 들어왔다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/J0000049329/SortID=26594094/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "현재 카테고리와 공개 스레드의 JST 게시·답글 시점을 대조했다. 발행일의 보드 순위나 당시 전체 트래픽을 복원할 수는 없다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/BBSTabNo=12/ClassCD=1/SortRule=1/",
+              "https://bbs.kakaku.com/bbs/J0000049329/SortID=26594094/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "AQUOS sense10의 기존 상품 카드 날짜와 새 sense11의 공식 일본 출시일을 나눠 확인했다.",
+            "urls": [
+              "https://kakaku.com/item/J0000049329/",
+              "https://jp.sharp/k-tai/news/"
+            ]
+          }
+        ],
+        "interpretation": "후속 출시→모델 비교 순서가 직접 확인된다. 신제품 관심과 가격 행사 가운데 반응의 기여는 분리할 수 없다.",
+        "decision": "모바일 앱에서 새 OS·기기가 나오면 새 모델과 이전 세대의 같은 작업을 실제 사양·환경으로 비교하고 출시/가격 행사 날짜를 따로 붙인다."
       }
     },
     {
@@ -248,6 +311,68 @@
             "https://bbs.kakaku.com/bbs/J0000050391/SortID=26594383/"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-23",
+          "to": "2026-12-04",
+          "timezone": "Asia/Tokyo",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-30",
+            "kind": "seasonal",
+            "relation": "same_day",
+            "summary": "일본 Amazon이 공식 블랙프라이데이 본행사를 개시했다.",
+            "relevance": "같은 날짜에 일본 소매 할인 행사가 시작됐지만 Nothing 모델의 구체 적용은 확인되지 않는다.",
+            "urls": [
+              "https://press.aboutamazon.com/jp/2026/11/black-friday-2026"
+            ]
+          },
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "같은 스마트폰 보드에서 앞서 AQUOS 신·구 비교가 나왔다.",
+            "relevance": "동일 날짜의 구매 전 호환 Q&A와 기종 선택 비교의 대조 사례다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/J0000049329/SortID=26594094/"
+            ]
+          },
+          {
+            "date": "2026-11-30",
+            "kind": "community_activity",
+            "relation": "same_day",
+            "summary": "첫 답글이 UQ 회선 관련 밴드와 데이터 이전 조건을 직접 설명했다.",
+            "relevance": "실제 이동통신사 호환과 쓰던 기능이 구매 선택의 쟁점으로 등장했다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/J0000050391/SortID=26594383/"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "현재 카테고리와 공개 스레드의 JST 게시·답글 시점을 대조했다. 발행일의 보드 순위나 당시 전체 트래픽을 복원할 수는 없다.",
+            "urls": [
+              "https://bbs.kakaku.com/bbs/-/BBSTabNo=12/ClassCD=1/SortRule=1/",
+              "https://bbs.kakaku.com/bbs/J0000050391/SortID=26594383/"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Nothing Phone (4a) Pro Rakuten SKU의 Kakaku 출시일은 4월 22일로 관측 주간 밖이다. 11월 30일의 이 글을 새 휴대폰 출시로 보지 않는다.",
+            "urls": [
+              "https://kakaku.com/item/J0000050391/",
+              "https://bbs.kakaku.com/bbs/J0000050391/SortID=26594383/"
+            ]
+          }
+        ],
+        "interpretation": "클릭이나 구매의 기록이 없이 본문과 답글의 구매 의향만 보인다. 할인 행사와 기종 이전의 직접 관계는 없다.",
+        "decision": "기기 이동 제품은 구매 전에 통신 밴드·옮겨지지 않는 기능·확인 날짜를 공식 근거와 짝지어 사용자가 직접 확인하도록 한다."
       }
     }
   ],

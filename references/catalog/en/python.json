@@ -186,6 +186,48 @@
             "https://discuss.python.org/t/syntax-to-declare-implementation-of-structural-types-without-inheritance/110143"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-09",
+          "to": "2026-11-23",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-10",
+            "kind": "release",
+            "summary": "Python announced 3.16.0 alpha 2, a development preview that preceded both Typing threads.",
+            "relevance": "A dated language-toolchain milestone. The structural-typing proposals remain independent and have no implementation link to the release.",
+            "urls": [
+              "https://blog.python.org/2026/11/python-3160-alpha-2-is-now-available/"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'typing' returned 7 indexed opening records dated inside the scope; returned dates 2026-11-09 through 2026-11-22. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://discuss.python.org/search.json?q=in%3Afirst+after%3A2026-11-08+before%3A2026-11-24+category%3Atyping&order=oldest",
+              "https://discuss.python.org/c/typing/32"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Reviewed official Python release history and the later typeshed change cited by an ordinary-thread commenter. The latter changes a related stub but does not implement the proposal.",
+            "urls": [
+              "https://blog.python.org/2026/11/python-3160-alpha-2-is-now-available/",
+              "https://github.com/python/typeshed/commit/80241943b21f31888e553d2de194c914f4ae7da2"
+            ]
+          }
+        ],
+        "interpretation": "The alpha release preceded the new-syntax proposal. The calendar proximity does not establish a planned change or traffic from release discussion.",
+        "decision": "Keep experimental proposal wording separate from working code tested with named Python versions and type checkers."
       }
     },
     {
@@ -290,6 +332,48 @@
             "https://discuss.python.org/t/lower-bounds-contravariant-type/110095"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-06",
+          "to": "2026-11-20",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-10",
+            "kind": "release",
+            "summary": "Python announced 3.16.0 alpha 2, a development preview that preceded both Typing threads.",
+            "relevance": "A dated language-toolchain milestone. The structural-typing proposals remain independent and have no implementation link to the release.",
+            "urls": [
+              "https://blog.python.org/2026/11/python-3160-alpha-2-is-now-available/"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public category slice 'typing' returned 6 indexed opening records dated inside the scope; returned dates 2026-11-09 through 2026-11-20. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://discuss.python.org/search.json?q=in%3Afirst+after%3A2026-11-05+before%3A2026-11-21+category%3Atyping&order=oldest",
+              "https://discuss.python.org/c/typing/32"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Reviewed official Python release history and the later typeshed change cited by an ordinary-thread commenter. The latter changes a related stub but does not implement the proposal.",
+            "urls": [
+              "https://blog.python.org/2026/11/python-3160-alpha-2-is-now-available/",
+              "https://github.com/python/typeshed/commit/80241943b21f31888e553d2de194c914f4ae7da2"
+            ]
+          }
+        ],
+        "interpretation": "A contemporary alpha and nearby typeshed work show changing tooling, but do not decide the proposal about lower bounds.",
+        "decision": "Compare actual checker output and concrete library failure on a pinned configuration before framing syntax as an ecosystem need."
       }
     }
   ],

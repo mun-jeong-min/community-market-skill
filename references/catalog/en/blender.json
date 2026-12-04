@@ -199,6 +199,49 @@
             "https://blender.stackexchange.com/questions/349896/how-to-fill-complex-vertices-into-a-single-face"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-16",
+          "to": "2026-11-30",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-24",
+            "kind": "release",
+            "summary": "Blender Foundation released Blender 5.2.5 LTS and 4.5.17 LTS maintenance builds.",
+            "relevance": "Both help questions fall around the maintenance releases, but neither supplies a known tested build linked to a release fix.",
+            "urls": [
+              "https://www.blender.org/releases/5-2/",
+              "https://www.blender.org/releases/"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'modeling' returned 5 indexed opening records dated inside the scope; returned dates 2026-11-23 through 2026-11-30. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=blender&order=asc&sort=creation&pagesize=100&tagged=modeling&fromdate=1794787200&todate=1796083199",
+              "https://blender.stackexchange.com"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Verified Blender public releases for LTS maintenance dates and checked modelling questions directly.",
+            "urls": [
+              "https://www.blender.org/releases/5-2/",
+              "https://www.blender.org/releases/"
+            ]
+          }
+        ],
+        "interpretation": "The maintenance builds follow this post; absent version evidence, topology is the relevant phenomenon rather than a release regression.",
+        "decision": "Record exact versions for addon demos and tag basic topology examples that remain reproducible across releases."
       }
     },
     {
@@ -304,6 +347,49 @@
             "https://blender.stackexchange.com/questions/349904/the-shading-of-my-arm-rest-is-strange-and-pinchy"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-17",
+          "to": "2026-12-01",
+          "timezone": "UTC",
+          "coverage": "contemporaneous"
+        },
+        "events": [
+          {
+            "date": "2026-11-24",
+            "kind": "release",
+            "summary": "Blender Foundation released Blender 5.2.5 LTS and 4.5.17 LTS maintenance builds.",
+            "relevance": "Both help questions fall around the maintenance releases, but neither supplies a known tested build linked to a release fix.",
+            "urls": [
+              "https://www.blender.org/releases/5-2/",
+              "https://www.blender.org/releases/"
+            ],
+            "relation": "same_day"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "Public tag slice 'modeling' returned 6 indexed opening records dated inside the scope; returned dates 2026-11-23 through 2026-12-01. This is a present-day reconstruction, omitting removed, unindexed and private material.",
+            "urls": [
+              "https://api.stackexchange.com/2.3/questions?site=blender&order=asc&sort=creation&pagesize=100&tagged=modeling&fromdate=1794873600&todate=1796169599",
+              "https://blender.stackexchange.com"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "checked",
+            "note": "Verified Blender public releases for LTS maintenance dates and checked modelling questions directly.",
+            "urls": [
+              "https://www.blender.org/releases/5-2/",
+              "https://www.blender.org/releases/"
+            ]
+          }
+        ],
+        "interpretation": "Release day overlaps the armrest question. No captured mesh or version evidence attributes the issue to a Blender update.",
+        "decision": "Show editable wireframe and final output, and record the version without treating it as the explanation."
       }
     }
   ],

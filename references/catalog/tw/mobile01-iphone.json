@@ -206,6 +206,57 @@
             "https://www.mobile01.com/topicdetail.php?f=383&t=7315205"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-05",
+          "to": "2026-11-19",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-11-16",
+            "kind": "community_activity",
+            "summary": "같은 게시판에서 「iPhone DUO值得買嗎？」가 공개됐다.",
+            "relevance": "독립 스레드가 제공하는 당시 주제의 한 갈래다. 행사의 존재, 글의 연계, 노출량을 입증하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=383&t=7316090",
+              "https://www.mobile01.com/topiclist.php?f=383"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "같은 게시판에서 「iPhone DUO值得買嗎？」가 공개됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=383&t=7316090",
+              "https://www.mobile01.com/topiclist.php?f=383"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "대만 iPhone 공식 판매·입고·수리 안내을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=383&t=7315205"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "대만 iPhone 공식 판매·입고·수리 안내과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=383&t=7315205",
+              "https://www.mobile01.com/topiclist.php?f=383"
+            ]
+          }
+        ],
+        "interpretation": "같은 게시판에서 「iPhone DUO值得買嗎？」가 공개됐다. 이 날짜 근접 사례는 당시 같은 보드의 대화 일부이며 유입, 규칙 변경, 공식 행사 여부는 미확인이다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 신제품 첫 입고와 후속 재입고를 구분하고 같은 모델의 증상 또는 사용 조건을 고정한다."
       }
     },
     {
@@ -343,6 +394,57 @@
             "https://www.mobile01.com/topicdetail.php?f=383&t=7317680"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-14",
+          "to": "2026-11-28",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-11-19",
+            "kind": "community_activity",
+            "summary": "같은 게시판에서 「11/19 下午，蘋果直營店 iPhone Duo 有現貨了」가 공개됐다.",
+            "relevance": "독립 스레드가 제공하는 당시 주제의 한 갈래다. 행사의 존재, 글의 연계, 노출량을 입증하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=383&t=7317124",
+              "https://www.mobile01.com/topiclist.php?f=383"
+            ],
+            "relation": "before"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "같은 게시판에서 「11/19 下午，蘋果直營店 iPhone Duo 有現貨了」가 공개됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=383&t=7317124",
+              "https://www.mobile01.com/topiclist.php?f=383"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "대만 iPhone 공식 판매·입고·수리 안내을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=383&t=7317680"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "대만 iPhone 공식 판매·입고·수리 안내과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=383&t=7317680",
+              "https://www.mobile01.com/topiclist.php?f=383"
+            ]
+          }
+        ],
+        "interpretation": "같은 게시판에서 「11/19 下午，蘋果直營店 iPhone Duo 有現貨了」가 공개됐다. 이 날짜 근접 사례는 당시 같은 보드의 대화 일부이며 유입, 규칙 변경, 공식 행사 여부는 미확인이다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 신제품 첫 입고와 후속 재입고를 구분하고 같은 모델의 증상 또는 사용 조건을 고정한다."
       }
     },
     {
@@ -502,6 +604,57 @@
             "https://www.mobile01.com/topicdetail.php?f=383&t=7319313"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-20",
+          "to": "2026-12-04",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-12-02",
+            "kind": "community_activity",
+            "summary": "같은 게시판에서 「買了 iPhone Duo跟 AppleCare+ 最後還是買殼了」가 공개됐다.",
+            "relevance": "독립 스레드가 제공하는 당시 주제의 한 갈래다. 행사의 존재, 글의 연계, 노출량을 입증하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=383&t=7320645",
+              "https://www.mobile01.com/topiclist.php?f=383"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "같은 게시판에서 「買了 iPhone Duo跟 AppleCare+ 最後還是買殼了」가 공개됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=383&t=7320645",
+              "https://www.mobile01.com/topiclist.php?f=383"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "대만 iPhone 공식 판매·입고·수리 안내을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=383&t=7319313"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "대만 iPhone 공식 판매·입고·수리 안내과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=383&t=7319313",
+              "https://www.mobile01.com/topiclist.php?f=383"
+            ]
+          }
+        ],
+        "interpretation": "같은 게시판에서 「買了 iPhone Duo跟 AppleCare+ 最後還是買殼了」가 공개됐다. 이 날짜 근접 사례는 당시 같은 보드의 대화 일부이며 유입, 규칙 변경, 공식 행사 여부는 미확인이다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다. 조사창 말일은 이번 관측일이며 그 이후는 미관측이다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 신제품 첫 입고와 후속 재입고를 구분하고 같은 모델의 증상 또는 사용 조건을 고정한다."
       }
     },
     {
@@ -645,6 +798,56 @@
             "https://www.mobile01.com/topicdetail.php?f=383&t=7318152"
           ]
         }
+      },
+      "period_context": {
+        "scope": {
+          "from": "2026-11-16",
+          "to": "2026-11-30",
+          "timezone": null,
+          "coverage": "historical_partial"
+        },
+        "events": [
+          {
+            "date": "2026-11-27",
+            "kind": "community_activity",
+            "summary": "비교용 별도 스레드 「我的IPHONE DUO也中槍了」가 이 게시판에 발행됐다.",
+            "relevance": "같은 시기에 볼 수 있었던 신형 iPhone 기기 결함·불편 경험 보고 표본 1건이다. 비교 선정 글이며 게시판의 당시 전체 목록이나 이용자 흐름을 대표하지 않는다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=383&t=7319313"
+            ],
+            "relation": "after"
+          }
+        ],
+        "checks": [
+          {
+            "kind": "community_archive",
+            "status": "checked",
+            "note": "비교용 별도 스레드 「我的IPHONE DUO也中槍了」가 이 게시판에 발행됐다. 공개 글의 발행 표시를 확인했다. 당시의 추천·상단 노출 기록 또는 전체 발행 시계열은 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=383&t=7319313",
+              "https://www.mobile01.com/topiclist.php?f=383"
+            ]
+          },
+          {
+            "kind": "product_news",
+            "status": "unavailable",
+            "note": "대만 iPhone 공식 판매·입고·수리 안내을(를) 게시 시점과 직접 연결할 별도의 날짜 있는 출시·가격·판매 변경 근거는 이 조사창에서 확보되지 않았다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=383&t=7318152"
+            ]
+          },
+          {
+            "kind": "external_context",
+            "status": "unavailable",
+            "note": "대만 iPhone 공식 판매·입고·수리 안내과 관련하여 이 표본의 기간 중 독립적으로 날짜를 검증하고 원문 주제에 연결할 외부 사건이나 배포 변화는 확인 범위에 없다.",
+            "urls": [
+              "https://www.mobile01.com/topicdetail.php?f=383&t=7318152",
+              "https://www.mobile01.com/topiclist.php?f=383"
+            ]
+          }
+        ],
+        "interpretation": "비교용 별도 스레드 「我的IPHONE DUO也中槍了」가 이 게시판에 발행됐다. 이 날짜 근접 사례는 당시 같은 보드의 대화 일부이며 유입, 규칙 변경, 공식 행사 여부는 미확인이다. 웹페이지에 표시된 달력 날짜를 기준으로 했으며 발행 시계의 UTC 오프셋은 확인되지 않았다.",
+        "decision": "동시기 글은 주제 선택에 참고하고 당시 주목도 가정을 성과 예측에서 제외한다. 신제품 첫 입고와 후속 재입고를 구분하고 같은 모델의 증상 또는 사용 조건을 고정한다."
       }
     }
   ],
