@@ -4,6 +4,7 @@
 import argparse
 import json
 from pathlib import Path
+import sqlite3
 import sys
 
 import campaign
@@ -56,7 +57,10 @@ def parser():
         if command == "dispatch":
             child.add_argument("--approve", required=True)
             child.add_argument("--state", type=Path, required=True)
-    reconcile = sub.add_parser("reconcile", help="record a manually verified receipt after an uncertain result")
+    status = sub.add_parser("dispatch-status", help="read the stored state for one preview digest")
+    status.add_argument("--state", type=Path, required=True)
+    status.add_argument("digest")
+    reconcile = sub.add_parser("reconcile", help="record a verified manual post or resolve an uncertain send")
     reconcile.add_argument("--state", type=Path, required=True)
     reconcile.add_argument("digest")
     reconcile.add_argument("receipt", type=Path)
@@ -84,6 +88,8 @@ def execute(args):
                               args.timezone, args.minimum), False
     if command == "evaluate":
         return campaign.evaluate(read_json(args.observations), args.metric, args.hours, args.tolerance), False
+    if command == "dispatch-status":
+        return campaign.dispatch_status(args.state, args.digest), False
     if command == "reconcile":
         return campaign.reconcile(args.state, args.digest, read_json(args.receipt)), False
     profiles, issues = load_catalog(args.catalog)
@@ -137,7 +143,7 @@ def execute(args):
 def main():
     try:
         result, failed = execute(parser().parse_args())
-    except (OSError, ValueError, KeyError, TypeError, RuntimeError, AttributeError) as error:
+    except (OSError, ValueError, KeyError, TypeError, RuntimeError, AttributeError, sqlite3.Error) as error:
         print(f"community-market: {error}", file=sys.stderr)
         return 1
     print(json.dumps(result, ensure_ascii=False, indent=2))

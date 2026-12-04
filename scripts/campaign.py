@@ -1,13 +1,13 @@
 """Campaign artifacts, equal-age analysis and duplicate-safe dispatch."""
 
+from contextlib import closing
 from datetime import datetime, timezone
 from hashlib import sha256
 import json
 from pathlib import Path
-from pathlib import Path
-from contextlib import closing
 import sqlite3
 from statistics import median
+from urllib.parse import urlsplit
 
 from catalog import https_url, metric_value, nonempty, published_date, require, text_fields
 import providers
@@ -116,6 +116,19 @@ def status_row(row):
     return {"state": row[0], "updated_at": row[1], "receipt": json.loads(row[2]) if row[2] else None}
 
 
+def dispatch_status(path, digest):
+    if path.is_file():
+        with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)) as state:
+            row = state.execute(
+                "SELECT status, updated_at, receipt, community, account, experiment, variant FROM dispatch WHERE digest = ?",
+                (digest,),
+            ).fetchone()
+        if row:
+            return {**status_row(row), "digest": digest, "community": row[3], "account": row[4],
+                    "experiment_id": row[5], "variant": row[6]}
+    return {"digest": digest, "state": "not_dispatched"}
+
+
 def dispatch(state_path, preview, connection, approval, *, identity=providers.verify_identity, send=providers.publish):
     digest = preview["digest"]
     require(approval == digest, "approval must match the preview digest")
@@ -123,51 +136,90 @@ def dispatch(state_path, preview, connection, approval, *, identity=providers.ve
     require(preview["rule_review"]["decision"] == "permitted", "the reviewed community rule must permit this message")
     if preview["scheduled_at_utc"] is not None:
         require(aware(preview["scheduled_at_utc"]) <= datetime.now(timezone.utc), "scheduled time has not arrived")
-    provider = connection["provider"]
-    if provider == "manual":
-        return {"state": "manual_handoff", "url": preview["community"], "account": connection["account"],
-                "digest": digest, "draft": preview["draft"]}
-    require(preview["catalog_automation"] != "prohibited", "the catalog records an explicit automation prohibition")
-    require(preview["rule_review"]["automation"] == "permitted", "API posting requires an affirmative automation review")
-    require(not preview["draft"].get("assets"), "this API operation supports text; use manual handoff for uploads")
+    manual = connection["provider"] == "manual"
+    handoff = {"state": "manual_handoff", "url": preview["community"], "account": connection["account"],
+               "digest": digest, "draft": preview["draft"], "assets_review": preview["assets_review"]}
+    if not manual:
+        require(preview["catalog_automation"] != "prohibited", "the catalog records an explicit automation prohibition")
+        require(preview["rule_review"]["automation"] == "permitted", "API posting requires an affirmative automation review")
+        require(not preview["draft"].get("assets"), "this API operation supports text; use manual handoff for uploads")
     with closing(open_state(state_path)) as state:
         existing = state.execute("SELECT status, updated_at, receipt FROM dispatch WHERE digest = ?", (digest,)).fetchone()
         if existing:
             return status_row(existing)
-        identity(connection)
+        if not manual:
+            identity(connection)
         try:
             with state:
-                state.execute("INSERT INTO dispatch VALUES (?, 'sending', ?, ?, ?, ?, ?, NULL)", (
-                    digest, preview["community"], connection["account"], preview["experiment_id"], preview["variant"], now(),
+                state.execute("INSERT INTO dispatch VALUES (?, ?, ?, ?, ?, ?, ?, NULL)", (
+                    digest, "manual_handoff" if manual else "sending", preview["community"], connection["account"],
+                    preview["experiment_id"], preview["variant"], now(),
                 ))
         except sqlite3.IntegrityError:
             existing = state.execute("SELECT status, updated_at, receipt FROM dispatch WHERE digest = ?", (digest,)).fetchone()
             if existing:
                 return status_row(existing)
             raise ValueError("the same community/account/experiment arm has an existing dispatch") from None
+        if manual:
+            return handoff
         try:
             receipt = send(connection, preview["draft"])
         except Exception:
             with state:
-                state.execute("UPDATE dispatch SET status = 'needs_reconciliation', updated_at = ? WHERE digest = ?", (now(), digest))
+                state.execute("UPDATE dispatch SET status = 'needs_reconciliation', updated_at = ? "
+                              "WHERE digest = ? AND status = 'sending'", (now(), digest))
             raise
         with state:
-            state.execute("UPDATE dispatch SET status = 'published', updated_at = ?, receipt = ? WHERE digest = ?",
-                          (now(), json.dumps(receipt), digest))
+            changed = state.execute("UPDATE dispatch SET status = 'published', updated_at = ?, receipt = ? "
+                                    "WHERE digest = ? AND status = 'sending'", (now(), json.dumps(receipt), digest)).rowcount
+            if not changed:
+                existing = state.execute("SELECT status, updated_at, receipt FROM dispatch WHERE digest = ?", (digest,)).fetchone()
+                return status_row(existing)
         return {"state": "published", "digest": digest, "receipt": receipt}
 
 
 def reconcile(path, digest, receipt):
     text_fields(receipt, "url post_id confirmed_by")
     require(https_url(receipt["url"]), "receipt URL must use HTTPS")
+    require(path.is_file(), "no dispatch state exists at this path")
     with closing(open_state(path)) as state, state:
-        changed = state.execute(
-            "UPDATE dispatch SET status = 'published', updated_at = ?, receipt = ? "
-            "WHERE digest = ? AND status IN ('sending', 'needs_reconciliation')",
-            (now(), json.dumps(receipt), digest),
-        ).rowcount
-        require(changed == 1, "only unresolved dispatch records can be reconciled")
+        state.execute("BEGIN IMMEDIATE")
+        row = state.execute("SELECT status, receipt, community, account FROM dispatch WHERE digest = ?", (digest,)).fetchone()
+        require(row is not None, "no dispatch exists for this digest")
+        status, previous, community, account = row
+        if status == "published":
+            require(json.loads(previous) == receipt, "a different receipt already exists for this dispatch")
+        else:
+            require(status in ("sending", "needs_reconciliation", "manual_handoff"),
+                    "only unresolved dispatch records can be reconciled")
+            if status == "manual_handoff":
+                validate_manual_receipt(receipt, community, account)
+            state.execute("UPDATE dispatch SET status = 'published', updated_at = ?, receipt = ? WHERE digest = ?",
+                          (now(), json.dumps(receipt), digest))
     return {"state": "published", "digest": digest, "receipt": receipt}
+
+
+def validate_manual_receipt(receipt, community, account):
+    text_fields(receipt, "account posted_at")
+    require(aware(receipt["posted_at"]) <= datetime.now(timezone.utc), "publication time is in the future")
+    board = urlsplit(community)
+    post = urlsplit(receipt["url"])
+    reddit_hosts = {"reddit.com", "www.reddit.com", "old.reddit.com"}
+    if board.hostname in reddit_hosts:
+        require(receipt["account"].removeprefix("u/").casefold() == account.removeprefix("u/").casefold(),
+                "receipt author differs from the approved account")
+        group = board.path.strip("/").split("/")
+        permalink = post.path.strip("/").split("/")
+        comment = len(permalink) == 6
+        require(post.hostname in reddit_hosts and len(group) >= 2 and len(permalink) >= 4 and
+                [part.casefold() for part in permalink[:3]] == ["r", group[1].casefold(), "comments"] and
+                permalink[5 if comment else 3].casefold() ==
+                receipt["post_id"].casefold().removeprefix("t1_" if comment else "t3_"),
+                "Reddit post ID or community does not match the approved destination")
+        if len(group) >= 4 and group[2].casefold() == "comments":
+            require(permalink[3].casefold() == group[3].casefold(), "Reddit permalink is for a different thread")
+    else:
+        require(receipt["account"] == account, "receipt author differs from the approved account")
 
 
 def evaluate(observations, metric, observation_hours, tolerance):

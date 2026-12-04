@@ -36,16 +36,17 @@ CLI가 표시한 공식 주소를 사용자 브라우저에서 열어 동의한 
 1. 계획 JSON에 `profile_id`, `experiment_id`, `variant`(A/B), `draft`(제목 `title`, 본문 `body`, 본문에도 적은 제품 관계 `disclosure`, 이미지·링크 목록 `assets`, `authorship`), `rule_review`(`decision`, `checked_at`, `url`, `notes`, `automation`)를 쓴다. 작성 주체 기본값은 `agent_assisted`다. `scheduled_at_utc`는 예정 시각이 있는 경우에 넣는다. 규칙 결정 값은 `permitted`, `prohibited`, `unclear`다. 예약 값은 시간이 도래하기 전 CLI 발행을 막는다.
 2. `preview`를 실행하고 사용자에게 정확한 계정·게시판·본문·소재·시각을 보여 준다. 사용자가 승인한 미리보기 해시를 보관한다. 도구를 쓸 때는 아래의 해시를 추정하지 말고 실제 결과에서 확인한다.
 3. 승인 범위에 게시가 포함되면 `dispatch`로 한 건을 실행한다. 비텍스트 첨부는 Product Hunt 등 실제로 첨부를 지원하는 공식 경로나 사용자가 글쓰기 화면에서 사용한다. CLI 서버에 반복 예약을 설치하는 경우 사용자가 허용한 예약 실행기에 승인된 작업 하나만 연결하고 실제 예약 ID를 캠페인에 기록한다.
-4. SQLite 상태 파일은 캠페인 전체에서 동일한 경로를 사용한다. `published`는 URL과 ID를 보관한다. `sending` 또는 `needs_reconciliation`이면 최근 글 목록·프로필·공식 상태에서 이미 전송되었는지 확인한다. 원 글을 찾으면 동일 계정과 본문임을 대조한 뒤 `reconcile`로 기록한다. 공식적인 전송 실패가 확인돼 새 시도가 승인된 경우에만 새로운 실행을 준비한다.
+4. SQLite 상태 파일은 캠페인 전체에서 동일한 경로를 사용한다. `dispatch-status`로 특정 미리보기의 상태를 확인한다. `published`는 URL과 ID를 보관한다. `sending`, `needs_reconciliation`, `manual_handoff` 상태이면 최근 글 목록·프로필·공식 상태에서 이미 전송되었는지 확인한다. 원 글을 찾으면 동일 계정과 본문임을 대조한 뒤 `reconcile`로 기록한다. 공식적인 전송 실패가 확인돼 새 시도가 승인된 경우에만 새로운 실행을 준비한다.
 5. 게시물 주소·ID·UTC 및 현지 시간·초안 버전·실험 조건을 보관하고 경과시간에 맞춰 공개 반응과 권한 있는 제품 분석을 읽는다.
 
 ```bash
 python3 scripts/community_market.py preview <plan.json> <connection.json>
 python3 scripts/community_market.py dispatch <plan.json> <connection.json> --approve <approved-digest> --state <campaign-dir>/dispatch.sqlite3
+python3 scripts/community_market.py dispatch-status --state <campaign-dir>/dispatch.sqlite3 <approved-digest>
 python3 scripts/community_market.py reconcile --state <campaign-dir>/dispatch.sqlite3 <approved-digest> <verified-receipt.json>
 ```
 
-확인한 게시 기록 JSON에는 실제 `url`, `post_id`, `confirmed_by`를 넣는다. 수동 연결은 `manual_handoff` 상태와 검토본을 반환한다. 이후 공식 사이트에서 한 작업의 결과 URL은 캠페인 `receipts/`에 기록한다.
+확인한 게시 기록 JSON에는 실제 `url`, `post_id`, `confirmed_by`를 넣는다. 수동 게시 기록에는 확인한 작성자 `account`와 오프셋을 포함한 게시 시각 `posted_at`도 넣는다. 첫 수동 전달은 `manual_handoff` 상태와 검토본을 반환한다. 동일 미리보기의 다음 실행은 저장 상태를 반환한다. 공식 페이지에서 게시물과 일치 여부를 확인한 뒤 상태 파일에 `reconcile`로 기록한다. Reddit 수동 기록은 서브레딧과 게시물 ID를 링크와 대조한다.
 
 공식 API에서 본인 게시물의 수치를 볼 수 있는 Qiita·Discourse·승인된 Reddit 연결은 `observe`로 공개 시각과 지표를 얻는다. 응답의 게시자와 대상 게시판을 연결 정보와 검증한다. 이 명령이 돌려준 JSON 행을 캠페인 관측 배열에 추가한다. Naver Cafe 등의 수치는 공식 화면에서 제공되는 조건을 확인하여 기록한다.
 

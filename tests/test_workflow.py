@@ -74,9 +74,50 @@ class WorkflowTest(unittest.TestCase):
             for path, data in zip(paths, [plan, connection]):
                 path.write_text(json.dumps(data))
             preview = self.call("preview", *paths)
-            receipt = self.call("dispatch", *paths, "--approve", preview["digest"], "--state", folder / "state.db")
-            self.assertEqual(receipt["state"], "manual_handoff")
-            self.assertEqual(receipt["draft"]["body"], plan["draft"]["body"])
+            state = folder / "state.db"
+            digest = preview["digest"]
+            self.assertEqual(self.call("dispatch-status", "--state", state, digest)["state"], "not_dispatched")
+            self.assertFalse(state.exists())
+            handoff = self.call("dispatch", *paths, "--approve", digest, "--state", state)
+            self.assertEqual(handoff["state"], "manual_handoff")
+            self.assertEqual(handoff["draft"]["body"], plan["draft"]["body"])
+            self.assertEqual(self.call("dispatch-status", "--state", state, digest)["account"], "operator")
+            again = self.call("dispatch", *paths, "--approve", digest, "--state", state)
+            self.assertNotIn("draft", again)
+            self.assertIsNone(again["receipt"])
+            receipt = folder / "receipt.json"
+            receipt.write_text(json.dumps({"post_id": "10", "url": "https://okky.kr/articles/10",
+                                          "confirmed_by": "operator", "account": "operator", "posted_at": campaign.now()}))
+            self.assertEqual(self.call("reconcile", "--state", state, digest, receipt)["state"], "published")
+            self.assertEqual(self.call("dispatch", *paths, "--approve", digest, "--state", state)["receipt"]["post_id"], "10")
+
+    def test_manual_reddit_receipt_matches_approved_board_and_author(self):
+        board = "https://www.reddit.com/r/ShowYourApp/"
+        profile = {**PROFILE, "url": board}
+        connection = {**CONNECTION, "provider": "manual", "account": "TraceTeam", "target": {}}
+        preview = campaign.verify_plan(PLAN, connection, profile)
+        receipt = {"post_id": "ab123", "url": board + "comments/ab123/demo/", "confirmed_by": "operator",
+                   "account": "u/traceteam", "posted_at": campaign.now()}
+        with tempfile.TemporaryDirectory() as dest:
+            state = Path(dest) / "state.db"
+            digest = preview["digest"]
+            campaign.dispatch(state, preview, connection, digest)
+            with self.assertRaisesRegex(ValueError, "author"):
+                campaign.reconcile(state, digest, {**receipt, "account": "different"})
+            with self.assertRaisesRegex(ValueError, "post ID or community"):
+                campaign.reconcile(state, digest, {**receipt, "url": receipt["url"].replace("ShowYourApp", "iosapps")})
+            self.assertEqual(campaign.dispatch_status(state, digest)["state"], "manual_handoff")
+            self.assertEqual(campaign.reconcile(state, digest, receipt), campaign.reconcile(state, digest, receipt))
+            with self.assertRaisesRegex(ValueError, "different receipt"):
+                campaign.reconcile(state, digest, {**receipt, "confirmed_by": "someone else"})
+
+    def test_manual_reddit_thread_accepts_only_its_comment_permalink(self):
+        board = "https://www.reddit.com/r/ShowYourApp/comments/ab123/topic/"
+        receipt = {"post_id": "t1_c0ffee", "url": board + "c0ffee/", "confirmed_by": "operator",
+                   "account": "TraceTeam", "posted_at": campaign.now()}
+        campaign.validate_manual_receipt(receipt, board, "TraceTeam")
+        with self.assertRaisesRegex(ValueError, "different thread"):
+            campaign.validate_manual_receipt(receipt, board.replace("ab123", "ab124"), "TraceTeam")
 
     def test_changed_post_cannot_reuse_approval(self):
         plan = copy.deepcopy(PLAN)
